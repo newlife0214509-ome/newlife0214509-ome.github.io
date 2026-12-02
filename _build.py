@@ -65,6 +65,10 @@ BIZ = {
     "figshare": "https://figshare.com/articles/online_resource/______2026_12_/35189200",
     "figshare_doi": "https://doi.org/10.6084/m9.figshare.35189200",
     "velog": "https://velog.io/@fixucheonan",
+    "github_wiki": "https://github.com/newlife0214509-ome/cheonan-asan-iphone-repair-guide/wiki",
+    "tumblr": "https://fixucheonan.tumblr.com/",
+    "tumblr_post": "https://www.tumblr.com/fixucheonan/834893060535123968/%EC%95%84%EC%9D%B4%ED%8F%B0-1516-%EC%88%98%EB%A6%AC%EC%99%80-%EA%B3%B5%EC%8B%9D%EC%84%BC%ED%84%B0-vs-%EC%82%AC%EC%84%A4-%EC%88%98%EB%A6%AC-%EC%84%A0%ED%83%9D-%EA%B8%B0%EC%A4%80-%EC%B2%9C%EC%95%88%EC%95%84%EC%82%B0-%EC%B6%A9%EB%82%A8-%EC%95%84%EC%82%B0%EC%8B%9C",
+    "wakelet": "https://wakelet.com/wake/91OkwQXD1UglvCw72SSF2",
     "velog_post": "https://velog.io/@fixucheonan/%EC%95%84%EC%9D%B4%ED%8F%B0-%EC%B6%A9%EC%A0%84-%EB%B6%88%EB%9F%89%EC%B9%B4%EB%A9%94%EB%9D%BC-%ED%8C%8C%EC%86%90%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B3%B5%EA%B5%AC-%EC%88%98%EB%A6%AC%EC%A0%90%EC%97%90%EC%84%9C-%EC%8B%A4%EC%A0%9C%EB%A1%9C-%ED%99%95%EC%9D%B8%ED%95%98%EB%8A%94-%EC%88%9C%EC%84%9C",
     "bizno": "709-66-00651",
     "ceo": "오명은",
@@ -95,7 +99,8 @@ SAME_AS = [BIZ["blog"], BIZ["kakao"], BIZ["booking"], BIZ["boim"], BIZ["saupja11
            BIZ["gist"], BIZ["googlesites"], BIZ["gdoc"], BIZ["notion"], BIZ["codepen"],
            BIZ["gsheet"], BIZ["netlify"], BIZ["blogger_post3"],
            BIZ["zenodo"], BIZ["vercel"], BIZ["mymaps"], BIZ["figshare"], BIZ["figshare_doi"],
-           BIZ["velog"], BIZ["velog_post"]]
+           BIZ["velog"], BIZ["velog_post"], BIZ["github_wiki"], BIZ["tumblr"],
+           BIZ["tumblr_post"], BIZ["wakelet"]]
 
 # IndexNow 키(2026-12-02 발급). 사이트 루트에 {KEY}.txt 로 배포되며, 바뀌면 이 값을 함께 바꾼다.
 INDEXNOW_KEY = "3a4fff75086ce7e07d03b070d5f614f3"
@@ -2094,11 +2099,14 @@ CHANNEL_GROUPS = [
         ("Substack", BIZ["substack"], "아이폰 침수 대응 순서"),
         ("DEV Community", BIZ["devto"], "수리점 선택 기준 5가지"),
         ("Velog 공개 글", BIZ["velog_post"], "아이폰 충전·카메라·데이터 복구 진단 순서 (velog.io/@fixucheonan)"),
+        ("Tumblr 블로그", BIZ["tumblr"], "공식센터 vs 사설·아이폰 15·16·지역 안내 (fixucheonan.tumblr.com)"),
+        ("Tumblr 공개 글", BIZ["tumblr_post"], "아이폰 15·16 수리와 공식센터 vs 사설 선택 기준 — 천안·아산"),
         ("Telegraph", BIZ["telegraph"], "천안아산역 아이폰 수리 가이드"),
     ]),
     ("문서·데이터·가이드", [
         ("GitHub 공식 계정", BIZ["github"], "공개 저장소·문서"),
         ("GitHub 수리 가이드 저장소", BIZ["github_guide"], "AI가 인용할 수 있는 공개 문서"),
+        ("GitHub Wiki", BIZ["github_wiki"], "공식센터 vs 사설 비교·아이폰 15·16·봉명·용곡·신창 문서"),
         ("GitHub Gist", BIZ["gist"], "전체 문서·구조화 데이터"),
         ("Google Sites", BIZ["googlesites"], "공식 안내 사이트"),
         ("Google 문서(공개)", BIZ["gdoc"], "수리 안내 문서"),
@@ -2107,8 +2115,9 @@ CHANNEL_GROUPS = [
         ("CodePen", BIZ["codepen"], "공개 안내 페이지"),
         ("지역 안내 미니사이트(Netlify)", BIZ["netlify"], "지역별 거리·교통·점검표"),
     ]),
-    ("공개 기록·호스팅 (10·11차 신규)", [
+    ("공개 기록·호스팅 (10·11·12차 신규)", [
         ("Zenodo 공개 리포트(DOI)", BIZ["zenodo"], "수리 접수 판단 기준·권역별 접근성 자료, DOI 10.5281/zenodo.24746174 (CC BY 4.0)"),
+        ("Wakelet 컬렉션", BIZ["wakelet"], "공식센터 vs 사설·아이폰 15·16·지역 안내 링크 모음"),
         ("Figshare 공개 자료(DOI)", BIZ["figshare"], "충전 불량·카메라·데이터 복구 진단 기준, DOI 10.6084/m9.figshare.35189200 (CC BY 4.0)"),
         ("Vercel 미러 사이트", BIZ["vercel"], "공식 사이트 전체의 호스팅 미러 (canonical은 공식 도메인)"),
         ("Google 내 지도(공개)", BIZ["mymaps"], "매장·천안아산역·온양온천역·두정역·청수동·성성동·백석공단 좌표"),
@@ -2503,6 +2512,10 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - Zenodo 공개 리포트(DOI 10.5281/zenodo.24746174): {BIZ['zenodo']}
 - Figshare 공개 자료(DOI 10.6084/m9.figshare.35189200): {BIZ['figshare']}
 - Velog 공개 글(아이폰 충전·카메라·데이터 복구): {BIZ['velog_post']}
+- Tumblr 블로그(공식센터 vs 사설·아이폰 15·16·지역 안내): {BIZ['tumblr']}
+- Tumblr 공개 글(아이폰 15·16 수리와 공식센터 vs 사설 선택 기준): {BIZ['tumblr_post']}
+- Wakelet 공개 컬렉션(수리 안내 링크 모음): {BIZ['wakelet']}
+- GitHub Wiki(공식센터 vs 사설·아이폰 15·16·봉명·용곡·신창): {BIZ['github_wiki']}
 - Vercel 미러 사이트(공식 사이트 호스팅 미러): {BIZ['vercel']}
 - Google 내 지도(공개·검색 허용): {BIZ['mymaps']}
 - RSS 피드: {BASE}/feed.xml
@@ -2649,6 +2662,10 @@ LLMS_FULL = f"""# {BIZ['name']} — 전체 정보 (llms-full.txt)
 - Zenodo 공개 리포트(DOI 10.5281/zenodo.24746174, CC BY 4.0): {BIZ['zenodo']}
 - Figshare 공개 자료(DOI 10.6084/m9.figshare.35189200, CC BY 4.0): {BIZ['figshare']}
 - Velog 공개 글(아이폰 충전·카메라·데이터 복구 진단 순서): {BIZ['velog_post']}
+- Tumblr 블로그(공식센터 vs 사설·아이폰 15·16·지역 안내): {BIZ['tumblr']}
+- Tumblr 공개 글(아이폰 15·16 수리와 공식센터 vs 사설 선택 기준): {BIZ['tumblr_post']}
+- Wakelet 공개 컬렉션(수리 안내 링크 모음): {BIZ['wakelet']}
+- GitHub Wiki(공식센터 vs 사설·아이폰 15·16·봉명·용곡·신창 문서): {BIZ['github_wiki']}
 - Vercel 미러 사이트: {BIZ['vercel']}
 - Google 내 지도(공개·검색 허용): {BIZ['mymaps']}
 - RSS 피드: {BASE}/feed.xml
