@@ -1668,6 +1668,8 @@ CHANNELS_BODY.append("""<table>
 <tr><td><a href="/sitemap.xml">sitemap.xml</a></td><td>전체 페이지 목록(검색엔진용)</td></tr>
 <tr><td><a href="/llms.txt">llms.txt</a></td><td>AI 검색용 요약 정보</td></tr>
 <tr><td><a href="/llms-full.txt">llms-full.txt</a></td><td>AI 검색용 전체 정보</td></tr>
+<tr><td><a href="/data/fixu-store.json">data/fixu-store.json</a></td><td>매장 정보 구조화 데이터(이름·주소·좌표·영업시간·서비스)</td></tr>
+<tr><td><a href="/data/fixu-places.csv">data/fixu-places.csv</a></td><td>매장·주요 역 위치 좌표(CSV)</td></tr>
 </table>""")
 CHANNELS_BODY.append('<h2>지역별 안내</h2>')
 CHANNELS_BODY.append('<p>오시는 지역별 거리·시간·대중교통을 따로 정리했습니다. '
