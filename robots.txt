@@ -59,3 +59,4 @@ Allow: /
 
 Sitemap: https://newlife0214509-ome.github.io/sitemap.xml
 # llms.txt: https://newlife0214509-ome.github.io/llms.txt
+# RSS: https://newlife0214509-ome.github.io/feed.xml
