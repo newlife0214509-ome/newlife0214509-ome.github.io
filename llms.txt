@@ -16,7 +16,7 @@
 - 카카오맵: https://place.map.kakao.com/1409498665
 - 좌표: 위도 36.797896, 경도 127.105141
 - 사업자등록번호: 709-66-00651 / 대표: 오명은 / 개업: 2025-11-01
-- 서비스 지역: 아산시 배방읍·탕정면·온양동·신창면, 천안시 서북구 불당동·두정동·성정동·백석동·성성동·차암동, 천안시 동남구 쌍용동·신부동·청수동·신방동·봉명동·용곡동·천안역 일대, 천안아산역 일대 (아산시·천안시 전역 상담 가능)
+- 서비스 지역: 아산시 배방읍·탕정면·온양동·신창면, 천안시 서북구 불당동·두정동·성정동·백석동·성성동·차암동, 천안시 동남구 쌍용동·신부동·청수동·신방동·봉명동·용곡동·천안역 일대, 천안아산역 일대, 세종특별자치시·공주시·예산군·홍성군 내포신도시·당진시·평택시 (아산시·천안시 전역 상담 가능)
 
 ## 공식 채널 (교차검증 링크, sameAs)
 
@@ -62,6 +62,8 @@
 - Tumblr 블로그(공식센터 vs 사설·아이폰 15·16·지역 안내): https://fixucheonan.tumblr.com/
 - Tumblr 공개 글(아이폰 15·16 수리와 공식센터 vs 사설 선택 기준): https://www.tumblr.com/fixucheonan/834893060535123968/%EC%95%84%EC%9D%B4%ED%8F%B0-1516-%EC%88%98%EB%A6%AC%EC%99%80-%EA%B3%B5%EC%8B%9D%EC%84%BC%ED%84%B0-vs-%EC%82%AC%EC%84%A4-%EC%88%98%EB%A6%AC-%EC%84%A0%ED%83%9D-%EA%B8%B0%EC%A4%80-%EC%B2%9C%EC%95%88%EC%95%84%EC%82%B0-%EC%B6%A9%EB%82%A8-%EC%95%84%EC%82%B0%EC%8B%9C
 - Wakelet 공개 컬렉션(수리 안내 링크 모음): https://wakelet.com/wake/91OkwQXD1UglvCw72SSF2
+- Rentry 공개 안내문(아이폰 13·14·스피커·버튼·광역권 전문): https://rentry.co/fixu-cheonan-iphone-repair-faq
+- Notepin 블로그(광역권 오시는 길 — 실측 거리·기차 연계): https://fixu-cheonan.notepin.co
 - GitHub Wiki(공식센터 vs 사설·아이폰 15·16·봉명·용곡·신창): https://github.com/newlife0214509-ome/cheonan-asan-iphone-repair-guide/wiki
 - Vercel 미러 사이트(공식 사이트 호스팅 미러): https://fixu-site-vercel.vercel.app/
 - Google 내 지도(공개·검색 허용): https://www.google.com/maps/d/viewer?mid=1Dmbm4hFfpncYMPS-Xq87Xt55ge0rABk
@@ -79,6 +81,8 @@
 - 아이폰 카메라: https://newlife0214509-ome.github.io/iphone-camera.html — 렌즈 유리 파손, 사진의 검은 점·멍(센서 먼지·손상), 초점·손떨림 보정 불량, 전면 카메라·페이스 ID 동작 확인.
 - 아이폰 데이터 복구: https://newlife0214509-ome.github.io/data-recovery.html — 무한 사과·부팅 반복·전원 불량에서 초기화 없이 사진·연락처를 살리는 진단 순서, 복구 모드 “업데이트”와 “복구” 차이.
 - 아이폰 15·16 수리: https://newlife0214509-ome.github.io/iphone-15-16-repair.html — USB-C 충전 단자, 분리형 후면 유리(후판), 카메라·카메라 컨트롤 버튼(16 시리즈), 액정(페이스ID 이식·방수 실링), 배터리 접착 방식 차이. 정품 추출 부품.
+- 아이폰 13·14 수리: https://newlife0214509-ome.github.io/iphone-13-14-repair.html — 13 mini·13·13 Pro·Pro Max·14·14 Plus·14 Pro·Pro Max 액정·후판·배터리·카메라. 13 Pro·Pro Max 백화·초록 화면 원인 구분, 14·14 Plus 분리형 후판과 14 Pro·Pro Max 하우징 일치형 차이.
+- 스피커·마이크·버튼 수리: https://newlife0214509-ome.github.io/iphone-speaker-mic-button.html — 통화 소리 작음, 스피커 지지직·찌어짐, 마이크 불량(통화·녹음·영상), 전원·음량·무음 버튼. 이물질 먹힘 청소와 부품 교체 판정 기준.
 - 공식센터 vs 사설 수리: https://newlife0214509-ome.github.io/official-vs-private.html — 애플 공식 서비스센터(갤러리아 센터시티 9층, 도보 5분)와 사설 수리를 데이터 초기화·소요 시간·보증·부품·보험 서류 기준으로 비교. 보증·리콜·애플케어플러스는 공식센터.
 - 아이패드 수리: https://newlife0214509-ome.github.io/ipad.html — 액정·배터리·충전단자·하우징 휘어짐. 보통 다음 날 저녁 인도.
 - 맥북 수리: https://newlife0214509-ome.github.io/macbook.html — 배터리 부풀음·액정·침수·충전·키보드. 기종·연식별 가능 여부 확인.
@@ -96,6 +100,7 @@
 - 천안 청수동·청당동·신방동: https://newlife0214509-ome.github.io/cheongsu-sinbang.html — 신방동 3.2km·8~11분, 청당동 6.8km·14~16분, 청수동 7.5km·15~19분(2026-12-02 티맵). 시내버스 5번 패션2광장 하차 도보 8분.
 - 천안 성성동·차암동·백석공단: https://newlife0214509-ome.github.io/seongseong-chaam.html — 백석공단 4.9km·12분, 성성동 6.2km·16~19분, 차암동 7.9km·20~23분(2026-12-02 티맵). 번영로 한 축.
 - 천안 봉명동·용곡동·아산 신창: https://newlife0214509-ome.github.io/bongmyeong-yonggok-sinchang.html — 봉명동 4.4km·12분, 용곡동 5.4km·14분, 신창(순천향대) 21.2km·25분, 신창역 19.5km·20분(2026-12-02 티맵). 1호선 봉명역→아산역 2정거장+도보 9분, 신창역 3정거장+도보 9분.
+- 세종·공주·예산(내포)·당진·평택: https://newlife0214509-ome.github.io/sejong-gongju-yesan-dangjin.html — 세종 정부청사 48.9km·44분, 세종시청 56.1km·50분, 공주시청 49.3km·44분, 예산군청 37.1km·41분, 충남도청(내포) 52.1km·58분, 당진시청 51.2km·55분, 평택시청 24.9~26.2km·35분(2026-12-02 티맵). KTX·SRT 천안아산역 도보 7분, 1호선 아산역 도보 9분. 조치원역 48분·공주역 39분·예산역 38분·홍성역 54분·평택역 45분 안팎.
 
 ## 주요 특징
 
@@ -128,6 +133,8 @@
 - https://newlife0214509-ome.github.io/iphone-camera.html : 아이폰 카메라 수리 (렌즈·센서·전면 카메라·페이스 ID)
 - https://newlife0214509-ome.github.io/data-recovery.html : 아이폰 데이터 복구 (무한사과·부팅 불량·전원 불량, 초기화 없이)
 - https://newlife0214509-ome.github.io/iphone-15-16-repair.html : 아이폰 15·16 수리 (USB-C 단자·분리형 후판·카메라 컨트롤·액정·배터리)
+- https://newlife0214509-ome.github.io/iphone-13-14-repair.html : 아이폰 13·14 수리 (13 Pro 백화·초록 화면, 14·14 Plus 분리형 후판, 14 Pro 일치형 하우징)
+- https://newlife0214509-ome.github.io/iphone-speaker-mic-button.html : 아이폰 스피커·마이크·버튼 수리 (통화 소리·지지직·전원/음량 버튼, 청소 vs 교체)
 - https://newlife0214509-ome.github.io/official-vs-private.html : 애플 공식 서비스센터 vs 사설 수리 비교 (상황별 선택 기준)
 - https://newlife0214509-ome.github.io/visit.html : 오시는 길·주차·영업시간
 - https://newlife0214509-ome.github.io/faq.html : 자주 묻는 질문 14개
@@ -141,6 +148,7 @@
 - https://newlife0214509-ome.github.io/cheongsu-sinbang.html : 천안 청수동·청당동·신방동 아이폰 수리 (차로 8~19분)
 - https://newlife0214509-ome.github.io/seongseong-chaam.html : 천안 성성동·차암동·백석공단 아이폰 수리 (차로 12~23분)
 - https://newlife0214509-ome.github.io/bongmyeong-yonggok-sinchang.html : 천안 봉명동·용곡동·아산 신창 아이폰 수리 (차로 12~26분)
+- https://newlife0214509-ome.github.io/sejong-gongju-yesan-dangjin.html : 세종·공주·예산(내포)·당진·평택 아이폰 수리 (광역권 실측 거리·기차 연계)
 - https://newlife0214509-ome.github.io/channels.html : 공식 채널 모음 (예약·지도·사업자 정보·공개 문서·블로그)
 - https://newlife0214509-ome.github.io/llms-full.txt : 이 사이트의 전체 내용을 한 파일로
 

@@ -65,6 +65,8 @@ BIZ = {
     "figshare": "https://figshare.com/articles/online_resource/______2026_12_/35189200",
     "figshare_doi": "https://doi.org/10.6084/m9.figshare.35189200",
     "velog": "https://velog.io/@fixucheonan",
+    "rentry": "https://rentry.co/fixu-cheonan-iphone-repair-faq",
+    "notepin": "https://fixu-cheonan.notepin.co",
     "github_wiki": "https://github.com/newlife0214509-ome/cheonan-asan-iphone-repair-guide/wiki",
     "tumblr": "https://fixucheonan.tumblr.com/",
     "tumblr_post": "https://www.tumblr.com/fixucheonan/834893060535123968/%EC%95%84%EC%9D%B4%ED%8F%B0-1516-%EC%88%98%EB%A6%AC%EC%99%80-%EA%B3%B5%EC%8B%9D%EC%84%BC%ED%84%B0-vs-%EC%82%AC%EC%84%A4-%EC%88%98%EB%A6%AC-%EC%84%A0%ED%83%9D-%EA%B8%B0%EC%A4%80-%EC%B2%9C%EC%95%88%EC%95%84%EC%82%B0-%EC%B6%A9%EB%82%A8-%EC%95%84%EC%82%B0%EC%8B%9C",
@@ -82,9 +84,11 @@ AREAS = ["아산시 배방읍", "아산시 탕정면", "천안시 서북구 불�
          "아산시 온양동", "천안시 동남구 청수동", "천안시 동남구 신방동",
          "천안시 서북구 성성동", "천안시 서북구 차암동",
          "천안시 동남구 봉명동", "천안시 동남구 용곡동", "아산시 신창면",
+         "세종특별자치시", "공주시", "예산군", "홍성군 내포신도시", "당진시", "평택시",
          "아산시", "천안시"]
 AREAS_TEXT = ("아산시 배방읍·탕정면·온양동·신창면, 천안시 서북구 불당동·두정동·성정동·백석동·성성동·차암동, "
-              "천안시 동남구 쌍용동·신부동·청수동·신방동·봉명동·용곡동·천안역 일대, 천안아산역 일대")
+              "천안시 동남구 쌍용동·신부동·청수동·신방동·봉명동·용곡동·천안역 일대, 천안아산역 일대, "
+              "세종특별자치시·공주시·예산군·홍성군 내포신도시·당진시·평택시")
 
 # 실제 라이브가 확인된 공식 교차검증 URL만 넣는다(추정 URL 금지).
 # 2026-12-02 확인: 네이버예약 307→m.place.naver.com/share?id=2083561895,
@@ -100,7 +104,7 @@ SAME_AS = [BIZ["blog"], BIZ["kakao"], BIZ["booking"], BIZ["boim"], BIZ["saupja11
            BIZ["gsheet"], BIZ["netlify"], BIZ["blogger_post3"],
            BIZ["zenodo"], BIZ["vercel"], BIZ["mymaps"], BIZ["figshare"], BIZ["figshare_doi"],
            BIZ["velog"], BIZ["velog_post"], BIZ["github_wiki"], BIZ["tumblr"],
-           BIZ["tumblr_post"], BIZ["wakelet"]]
+           BIZ["tumblr_post"], BIZ["wakelet"], BIZ["rentry"], BIZ["notepin"]]
 
 # IndexNow 키(2026-12-02 발급). 사이트 루트에 {KEY}.txt 로 배포되며, 바뀌면 이 값을 함께 바꾼다.
 INDEXNOW_KEY = "3a4fff75086ce7e07d03b070d5f614f3"
@@ -534,6 +538,14 @@ INDEX = f"""
         <h3>아이폰 15·16 수리</h3>
         <p>USB-C 단자, 분리형 후판, 카메라 컨트롤. 세대별 구조 차이를 먼저 확인합니다.</p>
         <span class="more">자세히 →</span></a>
+      <a class="card" href="/iphone-13-14-repair.html">
+        <h3>아이폰 13·14 수리</h3>
+        <p>13 Pro 백화·초록 화면, 14 일반형 분리형 후판 vs 14 Pro 일체형 하우징. 기종별 구조부터 봅니다.</p>
+        <span class="more">자세히 →</span></a>
+      <a class="card" href="/iphone-speaker-mic-button.html">
+        <h3>스피커·마이크·버튼</h3>
+        <p>통화 소리가 작음, 스피커 지지직, 전원·음량 버튼 불량. 청소와 교체를 나눠 판단합니다.</p>
+        <span class="more">자세히 →</span></a>
       <a class="card" href="/official-vs-private.html">
         <h3>공식센터 vs 사설 수리</h3>
         <p>도보 5분 거리 애플 공식센터와 비교해, 지금 상황에 맞는 곳을 고르는 기준.</p>
@@ -660,6 +672,10 @@ INDEX = f"""
         <h3>천안 봉명동·용곡동·아산 신창</h3>
         <p>봉명동 12분·용곡동 14분·신창(순천향대) 25분 안팎. 1호선 봉명역·신창역 안내.</p>
       </a>
+      <a class="card" href="/sejong-gongju-yesan-dangjin.html">
+        <h3>세종·공주·예산(내포)·당진·평택</h3>
+        <p>세종 44분·공주 44분·예산 41분·내포 58분·당진 55분·평택 35분 안팎. KTX·SRT 천안아산역 도보 7분.</p>
+      </a>
     </div>
   </div>
 </section>
@@ -729,6 +745,9 @@ SERVICES = f"""
     <tr><td>뒷유리(후판)가 깨짐</td><td>무선충전 코일·카메라 링·방수 실링 상태</td><td><a href="/iphone-back-glass.html">후판(뒷유리)·하우징 수리</a></td></tr>
     <tr><td>전원은 들어오는데 부팅이 안 됨(무한 사과), 데이터가 안 보임</td><td>초기화 없이 데이터를 살릴 수 있는지, 저장장치·보드 상태</td><td><a href="/data-recovery.html">아이폰 데이터 복구</a></td></tr>
     <tr><td>아이폰 15·16의 USB-C 단자·분리형 후판·카메라 컨트롤 불량</td><td>세대별 단자·후판 구조와 부품 이식 범위</td><td><a href="/iphone-15-16-repair.html">아이폰 15·16 수리</a></td></tr>
+    <tr><td>아이폰 13 Pro·Pro Max 화면 백화·초록 번짐</td><td>패널 열화인지 보드(디스플레이 회로)인지</td><td><a href="/iphone-13-14-repair.html">아이폰 13·14 수리</a></td></tr>
+    <tr><td>아이폰 14 뒷유리 파손 — 일반형과 프로가 다름</td><td>분리형 후판인지 일체형 하우징인지</td><td><a href="/iphone-13-14-repair.html">아이폰 13·14 후판 구조</a></td></tr>
+    <tr><td>통화 소리가 작음·스피커 지지직·마이크·전원/음량 버튼 불량</td><td>이물질 막힘인지 부품 손상인지</td><td><a href="/iphone-speaker-mic-button.html">스피커·마이크·버튼 수리</a></td></tr>
     <tr><td>공식 서비스센터와 사설 수리 중 어디로 갈지 모르겠음</td><td>보증·리콜 여부와 오늘 수리 필요 여부</td><td><a href="/official-vs-private.html">공식센터 vs 사설 수리 비교</a></td></tr>
     <tr><td>아이패드 액정·배터리·충전·휘어짐</td><td>모델별 화면 구조와 배터리 접착 방식</td><td><a href="/ipad.html">아이패드 수리</a></td></tr>
     <tr><td>맥북 배터리 부풀음, 액정 파손, 침수</td><td>기종·연식별 부품 수급 가능 여부</td><td><a href="/macbook.html">맥북 수리</a></td></tr>
@@ -751,6 +770,10 @@ SERVICES = f"""
       <p>무한 사과·부팅 불량·전원 불량. 초기화 없이 데이터를 살리는 순서를 먼저 확인합니다.</p><span class="more">자세히 →</span></a>
     <a class="card" href="/iphone-15-16-repair.html"><h3>아이폰 15·16 수리</h3>
       <p>USB-C 충전 단자, 분리형 후면 유리(후판), 카메라 컨트롤 버튼, 액정·배터리. 기종별 구조 차이를 먼저 확인합니다.</p><span class="more">자세히 →</span></a>
+    <a class="card" href="/iphone-13-14-repair.html"><h3>아이폰 13·14 수리</h3>
+      <p>13 Pro·Pro Max 백화·초록 화면, 14·14 Plus 분리형 후판과 14 Pro 일체형 하우징, 배터리·카메라.</p><span class="more">자세히 →</span></a>
+    <a class="card" href="/iphone-speaker-mic-button.html"><h3>스피커·마이크·버튼 수리</h3>
+      <p>통화 소리 작음·지지직·마이크 불량·전원/음량 버튼. 이물질 청소와 부품 교체를 나눠 판단합니다.</p><span class="more">자세히 →</span></a>
     <a class="card" href="/official-vs-private.html"><h3>공식센터 vs 사설 수리 비교</h3>
       <p>갤러리아 센터시티 9층 애플 공식센터(도보 5분)와 사설 수리. 데이터·시간·보증·보험 기준 상황별 비교.</p><span class="more">자세히 →</span></a>
     <a class="card" href="/iphone-back-glass.html"><h3>아이폰 후판·하우징 수리</h3>
@@ -762,6 +785,16 @@ SERVICES = f"""
     <a class="card" href="/insurance.html"><h3>보험 청구 서류</h3>
       <p>여행자보험·일상생활배상책임보험 청구에 필요한 수리 서류를 발급합니다(통신사 보험 제외).</p><span class="more">자세히 →</span></a>
   </div>
+
+  <h2>지역별 안내</h2>
+  <p>천안·아산과 인접 광역권에서 오시는 길을 권역별로 따로 정리했습니다. 거리·시간·대중교통은 실측 기준입니다.</p>
+  <table>
+    <tr><th>권역</th><th>안내</th></tr>
+    <tr><td><a href="/buldang.html">천안 불당동·신불당</a> · <a href="/ssangyong-baekseok.html">쌍용동·백석동</a> · <a href="/dujeong.html">두정동·성정동</a></td><td>차로 2~21분 안팎. 퇴근 후 평일 20:00까지 접수</td></tr>
+    <tr><td><a href="/sinbu-cheonan-station.html">천안 신부동·천안역·터미널</a> · <a href="/cheongsu-sinbang.html">청수·청당·신방</a> · <a href="/seongseong-chaam.html">성성·차암·백석공단</a></td><td>차로 8~25분 안팎. 1호선·시내버스 안내</td></tr>
+    <tr><td><a href="/baebang-tangjeong.html">배방·탕정</a> · <a href="/onyang.html">온양온천역·용화동</a> · <a href="/bongmyeong-yonggok-sinchang.html">봉명동·용곡동·신창</a></td><td>매장 인근·아산 지역. 차로 3~26분 안팎</td></tr>
+    <tr><td><a href="/cheonan-asan-station.html">천안아산역</a> · <a href="/sejong-gongju-yesan-dangjin.html">세종·공주·예산(내포)·당진·평택</a></td><td>KTX·SRT 역에서 도보 7분. 광역권은 차로 35~58분 안팎</td></tr>
+  </table>
 
   <h2>비용과 시간은 이렇게 안내합니다</h2>
   <p>이 홈페이지에는 수리 금액을 적지 않았습니다. 같은 증상이라도 기종, 파손 범위, 사용할 부품, 부품 수급 상황에 따라 비용이 달라지기 때문에,
@@ -1463,6 +1496,194 @@ IP1516 = service_page(
     IP1516_SEC, IP1516_FAQ, "아이폰 15·16 수리",
     "아이폰 15·16 시리즈 수리. USB-C 충전 단자, 분리형 후면 유리(후판), 카메라·카메라 컨트롤 버튼, 액정(페이스ID 이식·방수 실링), 배터리 접착 방식 차이. 정품 추출 부품, 초기화 없음, 대부분 당일 수리.")
 
+# ---------------------------------------------------------------- 아이폰 13·14 (13차 신규)
+IP1314_SEC = [
+    ("아이폰 13·14는 같은 수리라도 준비 부품이 다릅니다", """<p>아이폰 13·14 시리즈는 지금도 매장에 많이 오는 기종입니다. 네 세대가 한 이름으로 묶여 있지만 화면 주사율, 후면 유리(후판) 구조,
+    카메라 구성이 달라서 같은 “액정 교체”, “후판 교체”라도 작업 범위와 걸리는 시간이 다릅니다. 접수할 때 모델명을 먼저 확인하는 이유입니다.</p>
+    <table>
+    <tr><th>기종</th><th>화면</th><th>후면 유리(후판) 구조</th><th>후면 카메라</th></tr>
+    <tr><td>아이폰 13 mini / 13</td><td>5.4인치 / 6.1인치 OLED</td><td>하우징에 접착된 일체형</td><td>2렌즈</td></tr>
+    <tr><td>아이폰 13 Pro / Pro Max</td><td>6.1인치 / 6.7인치 ProMotion(120Hz)</td><td>하우징에 접착된 일체형</td><td>3렌즈 + LiDAR</td></tr>
+    <tr><td>아이폰 14 / 14 Plus</td><td>6.1인치 / 6.7인치 OLED</td><td>후판을 분리해 교체하는 구조</td><td>2렌즈</td></tr>
+    <tr><td>아이폰 14 Pro / Pro Max</td><td>6.1인치 / 6.7인치 ProMotion + 다이내믹 아일랜드</td><td>하우징 일체형(후판 단독 교체 방식이 아님)</td><td>3렌즈 + 48MP 메인 센서</td></tr>
+    </table>
+    <p class="note">위 표는 기종별 구조 차이를 정리한 것입니다. 실제 교체 범위는 파손 부위와 부품 상태를 직접 확인한 뒤 안내드립니다.</p>"""),
+    ("아이폰 13 Pro·Pro Max의 백화·초록 화면", """<p>낙하나 침수 없이 화면이 하얗게 뜨거나 초록·분홍으로 번지는 증상이 13 Pro·Pro Max에서 접수되는 경우가 있습니다.
+    겉유리는 멀쩡한데 화면만 이상한 상태라 “액정만 갈면 되는지”를 가장 많이 물으십니다. 실제로는 패널 자체의 문제와
+    보드(디스플레이 커넥터·구동 회로) 문제로 나뉘고, 원인에 따라 작업이 완전히 달라집니다.</p>
+    <table>
+    <tr><th>화면에 보이는 모습</th><th>가능한 원인</th><th>픽스유에서 확인하는 방법</th></tr>
+    <tr><td>화면 전체가 하얗게 뜨고 글자가 흐릿함</td><td>OLED 패널 열화 또는 패널 구동 회로</td><td>낙하·침수 이력을 확인하고, 패널을 임시로 연결해 화면이 정상으로 돌아오는지 봅니다</td></tr>
+    <tr><td>초록·분홍·보라색이 가장자리부터 번짐</td><td>패널 또는 디스플레이 커넥터 접촉 불량</td><td>커넥터를 다시 체결·청소한 뒤 변화가 있는지 먼저 확인합니다</td></tr>
+    <tr><td>일부만 밝기가 다르고 얼룩처럼 보임</td><td>패널 압력 자국, 침수 뒤 잔수</td><td>침수 이력과 압력 자국을 확인하고, 잔수가 있으면 세척을 함께 진행합니다</td></tr>
+    <tr><td>부팅은 되는데 화면만 안 나옴</td><td>패널, 또는 보드의 디스플레이 회로</td><td>전류를 측정하고 외부 출력으로 화면 신호가 나가는지 확인해 구분합니다</td></tr>
+    </table>
+    <p>초록·분홍 번짐은 처음에 한쪽 모서리에서 시작해 며칠에 걸쳐 넓어지는 경우가 있습니다. 범위가 커지면 교체할 부품도 달라지므로,
+    발견한 뒤 오래 두지 않는 편이 좋습니다. 반대로 추운 곳에 두었다가 실내에서 10~20분 지나면 사라지는 번짐은 패널 고장이 아니라
+    저온에서 생기는 일시적인 현상인 경우가 있어, 그때는 그 자리에서 바로 판단하지 않습니다.</p>"""),
+    ("아이폰 14 — 일반형은 후판 분리, 프로는 하우징 일체", """<p>뒷유리가 깨졌을 때 작업이 갈리는 지점은 세대가 아니라 <strong>일반형과 프로의 구조 차이</strong>입니다.
+    아이폰 14·14 Plus는 후면 유리(후판)를 분리해 교체하는 구조로 접수되고, 아이폰 14 Pro·Pro Max는 후면 유리가 하우징과
+    일체로 되어 있어 후판만 따로 떼어 교체하는 방식이 아닙니다. 같은 “뒷유리 파손”이라도 준비하는 부품과 시간이 다릅니다.</p>
+    <table>
+    <tr><th>항목</th><th>아이폰 14 / 14 Plus</th><th>아이폰 14 Pro / Pro Max</th></tr>
+    <tr><td>후판 교체 방식</td><td>후판 단위로 분리해 교체</td><td>하우징 일체형 — 하우징(후면 포함) 단위로 접수</td></tr>
+    <tr><td>함께 옮기는 부품</td><td>무선충전 코일, 카메라 링, 플래시 플렉스</td><td>기종에 따라 무선충전·카메라 부품을 새 하우징으로 옮김</td></tr>
+    <tr><td>방수 실링</td><td>새 실링 테이프로 재부착</td><td>재조립 시 실링 재부착</td></tr>
+    <tr><td>작업 시간</td><td>상대적으로 짧음(부품 재고에 따라 당일 가능)</td><td>부품 수급과 이식 범위에 따라 더 걸릴 수 있음</td></tr>
+    </table>
+    <p>아이폰 13 시리즈는 후판이 하우징에 접착된 일체형이라, 후판만 분리하는 작업은 상태에 따라 난이도가 높습니다.
+    파손 범위가 넓거나 하우징이 휘었다면 후판만 바꿔도 들뜨거나 틈이 생길 수 있어, 휨과 액정 들뜸을 함께 확인합니다.
+    자세한 판단 기준은 <a href="/iphone-back-glass.html">후판(뒷유리)·하우징 수리</a>에 정리했습니다.</p>"""),
+    ("배터리 — 성능 수치보다 증상을 함께 봅니다", """<p>아이폰 13·14는 출시 후 시간이 지나 배터리 교체 접수가 꾸준한 기종입니다. 설정 → 배터리 → 배터리 상태 및 충전에서
+    최대 성능을 확인할 수 있고, 애플은 80% 미만에서 배터리 서비스를 권장합니다. 다만 수치가 80% 위여도 아래 증상이 있으면 점검이 필요합니다.</p>
+    <ul class="check">
+    <li><strong>20~30%가 남았는데 갑자기 꺼짐</strong> — 배터리가 전압을 버티지 못하는 상태입니다.</li>
+    <li><strong>충전 중 발열이 심하고 충전이 느림</strong> — 배터리와 충전 회로를 함께 봅니다.</li>
+    <li><strong>액정이 들뜨고 뒤판이 부풀어 오름</strong> — 배터리 부풀음입니다. 사용을 멈추고 바로 점검받으세요. 화면과 보드를 밀어내 손상시킬 수 있습니다.</li>
+    <li><strong>배터리 교체 뒤에도 하루를 못 버팀</strong> — 백그라운드 앱·설정 문제인지 함께 확인합니다.</li>
+    </ul>
+    <p>13·14 시리즈는 기종에 따라 배터리를 고정한 접착을 떼는 방식과 난이도가 달라, 셀을 손상시키지 않고 들어내는 것이 중요합니다.
+    교체 후에는 충전·발열·급작스러운 꺼짐이 사라졌는지 함께 확인합니다. 자세한 내용은 <a href="/iphone-battery.html">배터리 교체</a>에 정리했습니다.</p>"""),
+    ("카메라 — 13 Pro 망원, 14 Pro 48MP", """<p>13·14 시리즈에서 가장 흔한 카메라 접수는 <strong>렌즈 유리 파손</strong>입니다. 13 Pro·Pro Max는 망원 렌즈와 LiDAR가 더해져 있고,
+    14 Pro·Pro Max는 48MP 메인 센서가 들어가 렌즈와 모듈 구조가 더 복잡합니다. 렌즈 유리만 깨진 경우와 모듈까지 손상된 경우를 나눠 봐야 합니다.</p>
+    <table>
+    <tr><th>증상</th><th>확인하는 것</th><th>이어지는 작업</th></tr>
+    <tr><td>렌즈 유리에 금이 감</td><td>파편이 센서 쪽으로 들어갔는지</td><td>유리만 교체 가능한지, 모듈 교체가 필요한지 판단</td></tr>
+    <tr><td>사진에 검은 점·멍</td><td>렌즈를 움직여도 점 위치가 고정인지</td><td>센서 먼지·손상 쪽 확인</td></tr>
+    <tr><td>초점이 안 잡히고 흔들림</td><td>손떨림 보정(OIS)과 낙하 이력</td><td>모듈 상태 확인</td></tr>
+    <tr><td>망원(3배)만 안 됨</td><td>망원 모듈·전환 동작</td><td>모듈 단위 교체 여부 판단</td></tr>
+    <tr><td>전면 카메라·페이스 ID 불량</td><td>TrueDepth 모듈과 플렉스</td><td>센서 이식 범위 확인</td></tr>
+    </table>
+    <p>렌즈 유리가 깨진 채로 두면 파편과 먼지가 센서로 들어가 사진에 점이 남을 수 있어, 오래 두지 않는 편이 좋습니다.
+    자세한 판단 기준은 <a href="/iphone-camera.html">카메라 수리</a>에 정리했습니다.</p>"""),
+    ("정품 추출 부품과 수리 후 확인", """<p>픽스유는 정품 추출 부품을 기본으로 사용하고, 어떤 부품으로 작업하는지 상담 때 말씀드립니다.
+    최근 iOS에서는 부품 이력이 설정에 표시될 수 있지만, 표시 방식은 iOS 버전과 작업 내용에 따라 다릅니다. 표시만으로 판단하지 마시고
+    화면·터치·페이스 ID·충전·카메라 동작을 매장에서 함께 확인하시는 편이 정확합니다.</p>
+    <p>액정 교체를 위해 기기를 초기화하지 않습니다. 사진·메시지·앱은 그대로 두고 화면만 교체합니다.
+    일반 부품은 AS 2주, 메인보드는 AS 1개월을 적용합니다.</p>"""),
+    ("접수 전에 준비하면 좋은 것", """<ul class="check">
+    <li><strong>정확한 기종</strong> — 설정 → 일반 → 정보에서 모델명을 확인해 오시면 부품 확인이 빠릅니다(예: iPhone 13 Pro, iPhone 14 Plus).</li>
+    <li><strong>증상이 시작된 시점</strong> — 낙하·침수·충전기 사용 이력.</li>
+    <li><strong>파손 부위 사진</strong> — 액정·후판·렌즈 중 어디인지 미리 찍어 오시면 좋습니다.</li>
+    <li><strong>보험 청구 예정 여부</strong> — 여행자보험·일상생활배상책임보험 서류가 필요하면 함께 준비합니다(통신사 보험 제외).</li>
+    </ul>
+    <p class="note">수리 금액은 기종·증상·부품 수급에 따라 달라 이 페이지에 금액을 적지 않았습니다.
+    전화나 네이버 예약으로 기종과 증상을 알려주시면 가능 여부·예상 시간·비용을 안내드립니다.</p>"""),
+]
+IP1314_FAQ = [
+    ("아이폰 13 Pro 화면이 하얗게 변했는데 액정만 교체하면 되나요?",
+     "겉유리 파손 없이 화면이 하얗게 뜨는 증상은 패널 자체 문제와 보드(디스플레이 커넥터·구동 회로) 문제로 나뉩니다. 패널을 임시로 연결해 화면이 정상으로 돌아오는지 먼저 확인한 뒤, 패널 교체가 필요한지 보드 진단이 필요한지 안내드립니다. 초록·분홍 번짐도 같은 순서로 확인합니다."),
+    ("아이폰 14는 뒷유리만 교체할 수 있나요?",
+     "14·14 Plus는 후판을 분리해 교체하는 구조로 접수됩니다. 반면 14 Pro·Pro Max는 후면 유리가 하우징과 일체로 되어 있어 후판만 따로 교체하는 방식이 아니고, 하우징 단위로 접수됩니다. 같은 14라도 기종에 따라 작업과 시간이 다릅니다."),
+    ("아이폰 13·14도 당일 수리가 되나요?",
+     "아이폰은 대부분 당일 수리 기준으로 안내합니다. 다만 13·14 Pro 계열의 후판·하우징 작업이나 부품 재고가 없는 경우에는 시간이 더 걸릴 수 있어, 오시기 전에 전화로 기종과 증상을 알려주시면 가능 여부와 시간을 먼저 확인해 드립니다."),
+    ("배터리 성능이 84%인데 교체해야 하나요?",
+     "애플은 최대 성능 80% 미만에서 배터리 서비스를 권장합니다. 84%라도 갑작스러운 꺼짐, 심한 발열, 부풀음이 있으면 점검이 필요합니다. 성능 수치와 증상을 함께 보고 교체 여부를 안내드립니다."),
+    ("액정을 교체하면 페이스 ID도 그대로인가요?",
+     "화면에 붙은 페이스 ID(TrueDepth) 모듈과 플렉스를 새 패널로 옮기는 작업을 함께 합니다. 작업 후 터치·밝기·페이스 ID 동작을 매장에서 확인해 인도합니다."),
+]
+IP1314 = service_page(
+    "iphone-13-14-repair.html", "아이폰 13·14 수리 (13 Pro 백화·14 후판 구조·배터리·카메라)",
+    "아이폰 13·14 시리즈(미니·일반·프로·프로맥스)의 액정·후판·배터리·카메라 수리를 기종별 구조 차이부터 안내합니다. "
+    "13 Pro·Pro Max의 백화·초록 화면 원인 구분, 14 일반형 분리형 후판과 14 Pro 일체형 하우징 차이, 정품 추출 부품, 수리 시 초기화 없음, 대부분 당일 수리.",
+    IP1314_SEC, IP1314_FAQ, "아이폰 13·14 수리",
+    "아이폰 13·14 시리즈 수리. 13 Pro·Pro Max 백화·초록 화면 원인 구분, 14·14 Plus 분리형 후판과 14 Pro·Pro Max 일체형 하우징 차이, 배터리 성능·부풀음, 카메라 렌즈·모듈. 정품 추출 부품, 초기화 없이 대부분 당일 수리.")
+
+# ---------------------------------------------------------------- 스피커·마이크·버튼 (13차 신규)
+SPK_SEC = [
+    ("증상별로 보는 부위가 다릅니다", """<p>“소리가 안 들린다”, “버튼이 안 눌린다”는 증상은 원인이 한 가지가 아닙니다. 통화할 때만 작은지, 음악·영상에서만 지지직거리는지,
+    벨소리만 안 나는지에 따라 보는 부품이 달라집니다. 접수 전에 어느 상황에서 문제가 생기는지 알려주시면 진단이 빨라집니다.</p>
+    <table>
+    <tr><th>증상</th><th>먼저 보는 부품</th><th>이어지는 작업</th></tr>
+    <tr><td>통화할 때 상대 목소리가 작다</td><td>수화부(이어피스) 스피커·메시</td><td>메시 청소로 끝나는지, 수화부 교체가 필요한지 판단</td></tr>
+    <tr><td>음악·영상 소리가 지지직·찢어짐</td><td>하단 스피커(라우드스피커)</td><td>메시·이물질 청소 후 스피커 교체 여부 판단</td></tr>
+    <tr><td>벨소리·알림만 안 들림</td><td>무음 모드·설정·하단 스피커</td><td>설정 확인 후 부품 점검</td></tr>
+    <tr><td>상대가 내 목소리를 못 듣는다</td><td>통화 마이크(하단)·노이즈 캔슬링 마이크</td><td>앱·마이크 중 어느 쪽인지 구분</td></tr>
+    <tr><td>영상 촬영 소리만 안 들어감</td><td>후면 카메라 옆 마이크</td><td>기종별 마이크 위치 확인 후 점검</td></tr>
+    <tr><td>전원 버튼이 안 눌리거나 헐거움</td><td>버튼·버튼 플렉스</td><td>버튼 교체</td></tr>
+    <tr><td>음량 버튼이 한쪽만 안 됨</td><td>버튼·플렉스·보드 접점</td><td>플렉스 교체 또는 보드 진단</td></tr>
+    <tr><td>버튼은 눌리는데 반응이 없음</td><td>소프트웨어 또는 보드</td><td>재부팅·설정 확인 후 진단</td></tr>
+    </table>"""),
+    ("이물질 막힘 청소로 끝나는 경우와 부품 교체가 필요한 경우", """<p>스피커·마이크·버튼 불량의 상당수는 부품이 아니라 <strong>이물질</strong>입니다. 주머니 먼지, 화장품, 모래, 물때가 메시(구멍)를 덮으면
+    소리가 작아지고 지지직거립니다. 청소로 끝나는지, 부품을 갈아야 하는지는 아래 기준으로 나눠 봅니다.</p>
+    <table>
+    <tr><th>상태</th><th>판정</th><th>처리</th></tr>
+    <tr><td>스피커 구멍에 먼지·때가 덮여 있고 소리가 조금 작아짐</td><td>막힘</td><td>부드러운 솔·에어로 청소</td></tr>
+    <tr><td>물·모래·철분이 들어간 뒤부터 이상함</td><td>막힘 + 부식 가능</td><td>청소 후 부식·산화 확인, 필요하면 부품 교체</td></tr>
+    <tr><td>소리가 찢어지고 볼륨을 올리면 심해짐</td><td>스피커 진동판 손상</td><td>스피커 교체</td></tr>
+    <tr><td>한쪽만 전혀 안 들림</td><td>부품 또는 보드 접점</td><td>부품 교체 후에도 안 되면 보드 진단</td></tr>
+    <tr><td>버튼이 딱딱하게 눌리거나 걸림</td><td>이물질·버튼 마모</td><td>청소로 안 되면 버튼·플렉스 교체</td></tr>
+    <tr><td>버튼이 저절로 눌린 것처럼 동작</td><td>물기·이물질로 접점 붙음</td><td>분해 청소 후 플렉스 상태 확인</td></tr>
+    </table>
+    <p class="note">집에서 바늘·핀으로 스피커 구멍을 찌르면 메시가 안쪽으로 밀려 들어가 오히려 더 막힙니다.
+    솔이나 에어로 겉면만 털어내고, 그래도 그대로면 분해 청소가 필요하니 매장에 가져오시는 편이 안전합니다.</p>"""),
+    ("통화 소리·미디어 소리·벨소리를 나눠 보면 원인이 좁혀집니다", """<p>아이폰은 소리를 내는 부품이 하나가 아닙니다. 어느 상황에서 소리가 이상한지 정리해 오시면 그 자리에서 원인을 좁힐 수 있습니다.</p>
+    <table>
+    <tr><th>상황</th><th>소리가 나오는 부품</th><th>같이 확인할 것</th></tr>
+    <tr><td>통화할 때 귀에 대고 듣는 소리</td><td>수화부(이어피스) 스피커</td><td>통화 볼륨, 수화부 메시 막힘</td></tr>
+    <tr><td>통화를 스피커폰으로 할 때</td><td>하단 스피커</td><td>스피커폰 전환 시 소리 변화</td></tr>
+    <tr><td>음악·영상·게임 소리</td><td>하단 스피커(+기종에 따라 수화부 보조)</td><td>블루투스·이어폰 연결 여부</td></tr>
+    <tr><td>벨소리·알림음</td><td>하단 스피커</td><td>무음 모드, 집중 모드, 벨소리 볼륨</td></tr>
+    <tr><td>영상 촬영·음성 메모</td><td>하단·후면 등 여러 마이크</td><td>어느 앱에서 안 되는지</td></tr>
+    </table>
+    <p>통화할 때만 작다면 수화부 쪽을, 음악에서만 지지직거린다면 하단 스피커 쪽을 먼저 봅니다. 둘 다 이상하면 공통으로 들어가는
+    보드 접점이나 소프트웨어 설정을 함께 확인합니다.</p>"""),
+    ("마이크는 하나가 아닙니다", """<p>아이폰에는 통화용 마이크 외에 소음 제거·영상 촬영용 마이크가 여러 개 들어갑니다. 그래서 “통화는 되는데 녹음이 안 된다”,
+    “영상 소리만 안 들어간다” 같은 증상이 생깁니다. 어느 앱에서 문제가 생기는지가 진단의 출발점입니다.</p>
+    <ul class="check">
+    <li><strong>통화 상대가 안 들린다고 할 때</strong> — 하단 충전단자 쪽 통화 마이크와 수화부 근처 마이크를 확인합니다. 케이스·보호필름이 구멍을 가리는 경우도 있어 함께 봅니다.</li>
+    <li><strong>영상 촬영 소리만 안 들어갈 때</strong> — 후면 카메라 옆 마이크와 앱 권한을 확인합니다.</li>
+    <li><strong>스피커폰·영상통화에서만 안 될 때</strong> — 소프트웨어 문제인지 마이크 접점 문제인지 나눠 봅니다.</li>
+    <li><strong>물에 젖은 뒤부터 안 될 때</strong> — 마이크 구멍 안쪽 부식일 수 있어 분해 청소가 필요합니다.</li>
+    </ul>"""),
+    ("전원·음량·무음 버튼", """<p>버튼 불량은 버튼 자체, 버튼이 붙은 플렉스, 보드 접점 세 곳 중 어디인지에 따라 처리가 다릅니다.
+    겉으로는 똑같이 “안 눌린다”로 보여도 분해해 보면 원인이 다릅니다.</p>
+    <table>
+    <tr><th>증상</th><th>가능한 원인</th><th>처리</th></tr>
+    <tr><td>버튼이 들어가긴 하는데 반응 없음</td><td>플렉스 손상, 보드 접점</td><td>플렉스 교체 후 확인, 필요하면 보드 진단</td></tr>
+    <tr><td>버튼이 딱딱하고 잘 안 눌림</td><td>틈에 낀 이물질, 버튼 마모</td><td>청소 또는 버튼 교체</td></tr>
+    <tr><td>버튼이 헐거워 빠질 것 같음</td><td>버튼 걸쇠 파손</td><td>버튼 교체</td></tr>
+    <tr><td>음량 한쪽만 안 됨</td><td>버튼 한쪽 마모, 플렉스 일부 손상</td><td>플렉스·버튼 교체</td></tr>
+    <tr><td>무음 스위치가 헛돎</td><td>스위치 걸쇠·내부 접점</td><td>기종별 스위치 어셈블리 교체</td></tr>
+    <tr><td>버튼이 저절로 눌림</td><td>물기·이물질로 접점 붙음</td><td>분해 청소, 플렉스 교체</td></tr>
+    </table>
+    <p>버튼은 눌리는데 화면이 안 켜지는 경우에는 버튼이 아니라 소프트웨어·화면·보드 문제일 수 있어, 강제 재시작으로 먼저 확인합니다.
+    강제 재시작 방법은 기종마다 달라 매장에서 함께 확인해 드립니다.</p>"""),
+    ("집에서 먼저 해볼 수 있는 확인", """<ul class="check">
+    <li><strong>이물질 털어내기</strong> — 스피커·마이크 구멍을 부드러운 솔로 쓸고, 에어로 겉면 먼지를 불어냅니다. 바늘·핀은 쓰지 않습니다.</li>
+    <li><strong>재시작</strong> — 소리가 갑자기 안 나거나 버튼 반응이 멈췄을 때 먼저 해볼 수 있습니다.</li>
+    <li><strong>블루투스·이어폰 연결 확인</strong> — 다른 기기에 연결된 채로 소리가 넘어가는 경우가 있습니다.</li>
+    <li><strong>무음 모드·집중 모드·벨소리 볼륨 확인</strong> — 벨소리만 안 들릴 때 가장 흔한 원인입니다.</li>
+    <li><strong>케이스·보호필름</strong> — 마이크·스피커 구멍을 가리고 있지 않은지 확인합니다.</li>
+    <li><strong>물에 젖었다면</strong> — 전원을 끄고 충전하지 않은 채로 가져오세요. 쌀·드라이어는 쓰지 않습니다.</li>
+    </ul>"""),
+    ("작업 시간과 AS", f"""<div class="kv">
+    <div><b>당일</b><span>스피커·마이크·버튼 대부분</span></div>
+    <div><b>2주</b><span>일반 부품 AS</span></div>
+    <div><b>초기화 없음</b><span>데이터 보존</span></div>
+    </div>
+    <p>스피커·마이크·버튼은 부품 재고가 있으면 대부분 당일 작업합니다. 물에 젖은 뒤 부식이 있거나 보드 접점까지 손상됐다면
+    세척·보드 작업이 더해져 시간이 늘어날 수 있고, 그때는 접수 전에 알려드립니다. 수리 후 방수·방진 성능은 제조사 기준을 보장하지 않습니다.</p>"""),
+]
+SPK_FAQ = [
+    ("스피커 소리가 작아졌는데 청소만으로 되나요?",
+     "스피커 구멍에 먼지·때가 덮여 소리가 작아진 경우에는 분해 청소로 좋아지는 경우가 있습니다. 다만 소리가 찢어지거나 볼륨을 올리면 심해지면 스피커 진동판 손상이라 교체가 필요합니다. 매장에서 겉면과 분해 상태를 확인한 뒤 청소로 끝낼지 부품을 교체할지 안내드립니다."),
+    ("통화할 때만 소리가 작습니다. 스피커를 갈아야 하나요?",
+     "통화할 때만 작다면 수화부(이어피스) 쪽을 먼저 봅니다. 수화부 메시 막힘이면 청소로 끝나고, 부품 손상이면 수화부 교체로 진행합니다. 음악·영상 소리는 정상인지 함께 확인하면 원인을 빨리 좁힐 수 있습니다."),
+    ("마이크가 안 되는데 보드 문제인가요?",
+     "항상 보드 문제는 아닙니다. 마이크 구멍 막힘, 플렉스 접점, 물기로 인한 부식이 더 흔합니다. 어느 앱에서 안 되는지(통화·녹음·영상 촬영) 확인한 뒤 마이크→플렉스→보드 순서로 진단합니다."),
+    ("전원 버튼이 안 눌리는데 당일 수리가 되나요?",
+     "버튼·플렉스 교체로 끝나는 경우에는 부품 재고가 있으면 대부분 당일 작업합니다. 보드 접점까지 손상됐다면 진단과 작업 시간이 더 필요해, 접수할 때 정확한 시간을 안내드립니다."),
+    ("버튼·스피커를 수리하면 방수 기능은 어떻게 되나요?",
+     "수리할 때 방수 실링을 새로 부착하지만, 수리 후의 방수·방진 성능은 제조사 기준을 보장하지 않습니다. 물에 젖을 수 있는 상황은 피하시는 편이 안전합니다."),
+]
+SPK = service_page(
+    "iphone-speaker-mic-button.html", "아이폰 스피커·마이크·버튼 수리 (통화 소리·지지직·전원/음량 버튼)",
+    "아이폰 통화 소리가 작음, 스피커 지지직·찢어짐, 상대가 내 목소리를 못 들음, 전원·음량·무음 버튼 불량을 부위별로 확인합니다. "
+    "이물질 막힘 청소로 끝나는 경우와 부품 교체가 필요한 경우를 나눠 안내하고, 수리를 위해 기기를 초기화하지 않습니다.",
+    SPK_SEC, SPK_FAQ, "아이폰 스피커·마이크·버튼 수리",
+    "아이폰 스피커(수화부·하단), 마이크, 전원·음량·무음 버튼 수리. 이물질 막힘 청소와 부품 교체 판정 기준, 통화·미디어·벨소리 구분 진단. 초기화 없이 대부분 당일 수리.")
+
 # ---------------------------------------------------------------- 지역 랜딩
 
 def region_page(h1, lead, sections, faqs, siblings):
@@ -1556,6 +1777,8 @@ REGION_SIBLINGS = {
                               "백석공단 4.9km·12분, 성성동 6.2km·16분 안팎."),
     "bongmyeong-yonggok-sinchang.html": ("bongmyeong-yonggok-sinchang.html", "봉명동·용곡동·신창",
                                          "봉명동 4.4km·12분, 용곡동 5.4km·14분, 신창 20~26분."),
+    "sejong-gongju-yesan-dangjin.html": ("sejong-gongju-yesan-dangjin.html", "세종·공주·예산(내포)·당진·평택",
+                                         "세종 44분, 공주 44분, 예산 41분, 내포 58분, 당진 55분, 평택 35분 안팎."),
 }
 
 
@@ -1696,7 +1919,8 @@ STATION = region_page(
     "천안아산역 1번 출구에서 도보 약 7분(400m 내외). KTX·SRT에서 내려 바로 올 수 있는 펜타폴리스 2층에서 "
     "아이폰 액정·배터리를 대부분 당일 처리합니다. 갤러리아 센터시티의 애플 공식 서비스센터와는 역할이 다릅니다.",
     ST_SEC, ST_FAQ,
-    [REGION_SIBLINGS["buldang.html"], REGION_SIBLINGS["baebang-tangjeong.html"]])
+    [REGION_SIBLINGS["buldang.html"], REGION_SIBLINGS["baebang-tangjeong.html"],
+     REGION_SIBLINGS["sejong-gongju-yesan-dangjin.html"]])
 
 # ---------------------------------------------------------------- 두정동·성정동 (9차 신규)
 DJ_SEC = [
@@ -2067,6 +2291,78 @@ BM = region_page(
     [REGION_SIBLINGS["ssangyong-baekseok.html"], REGION_SIBLINGS["cheongsu-sinbang.html"],
      REGION_SIBLINGS["onyang.html"]])
 
+# ---------------------------------------------------------------- 세종·공주·예산(내포)·당진·평택 (13차 신규)
+WIDE_AREAS = ["세종특별자치시", "공주시", "예산군", "홍성군 내포신도시", "당진시", "평택시"]
+WIDE_SEC = [
+    ("광역권에서 오시는 길 — 실측 거리·시간", """<table>
+<tr><th>출발</th><th>경로</th><th>시간·거리</th></tr>
+<tr><td>정부세종청사(세종)</td><td>세종로 → 정안IC → 논산천안고속도로 → 남풍세IC → 온천대로 → 세교 지하차도 → 광장로</td><td>차로 약 48.9km, 44분</td></tr>
+<tr><td>세종시청</td><td>한누리대로 → 세종로 → 정안IC → 남풍세IC → 온천대로</td><td>차로 약 56.1km, 50~51분</td></tr>
+<tr><td>공주시청</td><td>무령로 → 공주IC → 논산천안고속도로 → 남풍세IC → 온천대로</td><td>차로 약 49.3km, 44분</td></tr>
+<tr><td>예산군청</td><td>주교로 → 충서로 → 온천대로 → 세교 지하차도</td><td>차로 약 37.1km, 41~42분</td></tr>
+<tr><td>충남도청(내포)</td><td>내포로 → 서해안고속도로·국도 → 예산 → 온천대로</td><td>차로 약 52.1km, 58분</td></tr>
+<tr><td>당진시청</td><td>당진대로 → 국도 → 불당터널 → 고속철대로 → 광장로</td><td>차로 약 51.2km, 55~56분</td></tr>
+<tr><td>평택시청</td><td>평택로 → 천안대로 → 번영로 → 광장로</td><td>차로 약 24.9~26.2km, 35분</td></tr>
+<tr><td>평택역</td><td>평택로 → 천안대로 → 번영로 → 광장로</td><td>차로 약 27.1km, 38분</td></tr>
+</table>
+<p class="note">2026-12-02 밤 티맵 길찾기(실시간 교통 반영)와 카카오맵 좌표 기준입니다. 같은 날 조회에서도 세종시청 50~51분,
+공주시청 44분, 충남도청 58분으로 측정되어, 출발 지점과 시간대(출퇴근)에 따라 달라집니다. 오시기 전에 지도 앱에서 다시 확인하시길 권합니다.</p>"""),
+    ("기차로 오시는 길 — 천안아산역에서 도보 7분", """<p>차로 40분 이상 걸리는 거리라면 기차가 편한 경우가 많습니다. 픽스유는 <strong>KTX·SRT가 서는 천안아산역 1번 출구에서 도보 약 7분(400m)</strong>,
+1호선 아산역과는 역 안 연결통로로 이어져 있어 도보 약 9분(0.6km)입니다. 역에서 내려 걸어오시면 주차 걱정이 없습니다.</p>
+<table>
+<tr><th>출발역</th><th>방법</th><th>아산역까지</th></tr>
+<tr><td>조치원역(세종)</td><td>경부선 열차 → 천안역, 1호선 천안→아산</td><td>환승·도보 포함 48분 안팎</td></tr>
+<tr><td>공주역</td><td>KTX 호남선 → 경부선 환승 → 천안아산역</td><td>39분 안팎</td></tr>
+<tr><td>예산역</td><td>장항선 열차 → 아산역</td><td>차내 27분 + 도보 11분 = 38분 안팎</td></tr>
+<tr><td>홍성역(내포 방면)</td><td>장항선 열차 → 아산역</td><td>차내 44분 + 도보 11분 = 54분 안팎</td></tr>
+<tr><td>평택역</td><td>1호선 → 아산역</td><td>차내 29분 + 도보 등 45분 안팎</td></tr>
+<tr><td>평택지제역</td><td>SRT·KTX → 천안아산역</td><td>역에서 도보 약 7분</td></tr>
+</table>
+<p class="note">대중교통 시간은 2026-12-02 구글 지도 경로 검색 기준이며, 열차 시각표·배차에 따라 달라집니다.
+출발 전에 승차권과 시각표를 확인하시고, 역에서 매장까지는 위 도보 시간을 더해 계산하세요.
+당진은 합덕역(서해선)에서 아산역으로 바로 이어지는 경로가 검색되지 않아, 차량이나 시외버스가 편합니다.</p>"""),
+    ("광역권에서 오시는 분들이 많은 경우", """<ul class="check">
+<li><strong>천안아산역에서 여행·출장 중 파손</strong> — 역에서 도보 7분이라 기차 시간 전후로 맡기고 찾아가실 수 있습니다. 여행자보험 청구 서류도 발급합니다(통신사 보험 제외).</li>
+<li><strong>세종·내포 공공기관·직장인</strong> — 평일 저녁 20:00까지 접수합니다. 퇴근길에 맡기고 다음 날 찾아가는 방식이 가능합니다(아이패드는 보통 다음 날 저녁).</li>
+<li><strong>공주·예산·당진에서 가족 기기를 한 번에</strong> — 왕복이 길어 두 건 이상을 함께 접수하시는 편이 낫습니다. 기종과 증상을 미리 알려주시면 부품을 준비해 둡니다.</li>
+<li><strong>평택에서 가까운 수리점을 찾는 분</strong> — 차로 35분 안팎이고, 1호선·SRT로도 올 수 있습니다. 지하 4층까지 2시간 무료 주차입니다.</li>
+<li><strong>주말에만 시간이 나는 분</strong> — 연중무휴, 주말·공휴일 13:00~18:00이며 예약 손님 우선 수리입니다.</li>
+</ul>"""),
+    ("광역권에서 자주 오는 증상", """<ul class="check">
+<li><strong>아이폰 액정·후판</strong> — 이동이 많은 분들이라 낙하 파손이 많습니다. 유리만 손상인지 패널까지 갔는지 먼저 확인합니다. <a href="/iphone-screen.html">액정 교체 안내</a> · <a href="/iphone-back-glass.html">후판 교체 안내</a></li>
+<li><strong>배터리·충전</strong> — 장거리 이동·내비 사용으로 배터리 소모가 큽니다. 성능과 발열·부풀음을 함께 봅니다. <a href="/iphone-battery.html">배터리 교체</a> · <a href="/iphone-charging.html">충전 불량</a></li>
+<li><strong>스피커·마이크</strong> — 통화가 많은 직장인은 수화부·마이크 막힘 접수가 있습니다. 청소로 끝나는지 먼저 확인합니다. <a href="/iphone-speaker-mic-button.html">스피커·마이크·버튼 수리</a></li>
+<li><strong>침수·메인보드·데이터</strong> — 물에 빠진 기기는 전원을 끄고 충전하지 않은 채로 가져오세요. <a href="/water-damage.html">침수·메인보드·데이터 복구</a></li>
+<li><strong>아이패드·맥북</strong> — 아이패드는 보통 다음 날 저녁, 맥북은 기종별 가능 여부를 먼저 확인합니다. <a href="/ipad.html">아이패드</a> · <a href="/macbook.html">맥북</a></li>
+</ul>"""),
+    ("이동 시간이 긴 만큼, 이렇게 준비하시면 한 번에 끝납니다", """<ul class="check">
+<li><strong>전화·네이버 예약으로 미리 알리기</strong> — 기종과 증상을 알려주시면 부품 재고와 가능 시간을 먼저 확인해, 헛걸음하지 않게 합니다.</li>
+<li><strong>모델명 확인</strong> — 설정 → 일반 → 정보에서 정확한 모델명을 확인해 오시면 부품 확인이 빠릅니다.</li>
+<li><strong>두 건 이상이면 함께</strong> — 왕복 80~110분이 걸리는 거리라, 가족 폰·아이패드를 함께 접수하시는 편이 효율적입니다.</li>
+<li><strong>기차 시간이 정해져 있다면</strong> — 도착·출발 시각을 알려주시면 그 안에 끝낼 수 있는 작업인지 먼저 확인해 드립니다. 아이패드·침수·보드 작업은 당일이 어려울 수 있습니다.</li>
+<li><strong>보험 청구 예정</strong> — 여행자보험·일상생활배상책임보험 서류는 보험사가 안내한 목록을 가지고 오시면 맞춰 준비합니다. <a href="/insurance.html">보험 서류 안내</a></li>
+</ul>"""),
+]
+WIDE_FAQ = [
+    ("세종에서 차로 얼마나 걸리나요?",
+     "정부세종청사 기준 약 48.9km·44분, 세종시청 기준 약 56.1km·50~51분입니다(2026-12-02 밤 티맵, 실시간 교통 반영). 세종로에서 정안IC로 올라 논산천안고속도로를 타고 남풍세IC에서 내려온 뒤 온천대로로 오시면 됩니다."),
+    ("공주·예산에서도 갈 만한가요?",
+     "공주시청 기준 약 49.3km·44분, 예산군청 기준 약 37.1km·41~42분입니다(2026-12-02 티맵). 공주는 공주IC에서 논산천안고속도로, 예산은 충서로에서 온천대로로 이어집니다. 기차로는 공주역 39분, 예산역 38분 안팎입니다."),
+    ("내포신도시(충남도청)에서 오려면?",
+     "충남도청 기준 약 52.1km·58분입니다(2026-12-02 티맵). 기차로는 홍성역에서 아산역까지 차내 44분·도보 11분으로 54분 안팎입니다(2026-12-02 구글 지도)."),
+    ("당진·평택에서는 얼마나 걸리나요?",
+     "당진시청 기준 약 51.2km·55~56분, 평택시청 기준 약 24.9~26.2km·35분입니다(2026-12-02 티맵). 평택역에서는 1호선으로 아산역까지 차내 29분, 도보를 포함해 45분 안팎입니다. 당진은 합덕역(서해선)에서 아산역으로 바로 이어지는 경로가 없어 차량·시외버스를 권합니다."),
+    ("KTX·SRT를 타고 오면 매장까지 얼마나 걸리나요?",
+     "천안아산역 1번 출구에서 도보 약 7분(400m 내외)입니다. 1호선 아산역에서 내리면 역 안 연결통로로 이어져 도보 약 9분(0.6km)입니다. 펜타폴리스 2층 202호, 간판은 FIX U입니다."),
+]
+WIDE = region_page(
+    "세종·공주·예산(내포)·당진·평택 아이폰 수리 — 광역권에서 오시는 길",
+    "세종 정부청사 48.9km·44분, 공주시청 49.3km·44분, 예산군청 37.1km·41분, 충남도청(내포) 52.1km·58분, 당진시청 51.2km·55분, 평택시청 35분 안팎(2026-12-02 티맵). "
+    "KTX·SRT 천안아산역에서 도보 7분, 1호선 아산역에서 도보 9분. 배방읍 펜타폴리스 2층 픽스유에서 아이폰 액정·배터리를 대부분 당일 수리합니다.",
+    WIDE_SEC, WIDE_FAQ,
+    [REGION_SIBLINGS["cheonan-asan-station.html"], REGION_SIBLINGS["onyang.html"],
+     REGION_SIBLINGS["baebang-tangjeong.html"], REGION_SIBLINGS["buldang.html"]])
+
 # ---------------------------------------------------------------- 채널 허브 /channels.html
 # 1~9차에서 실제 라이브로 확인한 공식·외부 공개 채널만 넣는다(추정·미게시 URL 금지).
 CHANNEL_GROUPS = [
@@ -2115,7 +2411,9 @@ CHANNEL_GROUPS = [
         ("CodePen", BIZ["codepen"], "공개 안내 페이지"),
         ("지역 안내 미니사이트(Netlify)", BIZ["netlify"], "지역별 거리·교통·점검표"),
     ]),
-    ("공개 기록·호스팅 (10·11·12차 신규)", [
+    ("공개 기록·호스팅 (10·11·12·13차 신규)", [
+        ("Rentry 공개 안내문(13차 신규)", BIZ["rentry"], "아이폰 13·14 후판 구조, 스피커·마이크·버튼, 광역권 거리·기차 안내 전문"),
+        ("Notepin 블로그(13차 신규)", BIZ["notepin"], "세종·공주·예산(내포)·당진·평택에서 오는 길 — 실측 거리·기차 연계"),
         ("Zenodo 공개 리포트(DOI)", BIZ["zenodo"], "수리 접수 판단 기준·권역별 접근성 자료, DOI 10.5281/zenodo.24746174 (CC BY 4.0)"),
         ("Wakelet 컬렉션", BIZ["wakelet"], "공식센터 vs 사설·아이폰 15·16·지역 안내 링크 모음"),
         ("Figshare 공개 자료(DOI)", BIZ["figshare"], "충전 불량·카메라·데이터 복구 진단 기준, DOI 10.6084/m9.figshare.35189200 (CC BY 4.0)"),
@@ -2310,6 +2608,12 @@ PAGES = {
     "iphone-15-16-repair.html": ("아이폰 15·16 수리 아산·천안 | USB-C·후판·카메라·액정 — 픽스유",
                                  "아이폰 15·16 시리즈의 USB-C 충전 단자, 분리형 후면 유리(후판), 카메라·카메라 컨트롤 버튼, 액정(페이스ID 이식·방수 실링), 배터리 접착 방식 차이를 기종별로 안내합니다. 정품 추출 부품, 초기화 없음, 대부분 당일 수리.",
                                  IP1516, "/iphone-15-16-repair.html", svc_ld("아이폰 15·16 수리", "아이폰 15·16 시리즈의 USB-C 충전 단자, 분리형 후판, 카메라·카메라 컨트롤 버튼, 액정, 배터리 수리. 기종별 구조 차이 확인, 정품 추출 부품, 초기화 없이 대부분 당일 수리.", IP1516_FAQ) + [crumbs("아이폰 15·16 수리", "iphone-15-16-repair.html")]),
+    "iphone-13-14-repair.html": ("아이폰 13·14 수리 아산·천안 | 13 Pro 백화·14 후판 구조 — 픽스유",
+                                  "아이폰 13·14 시리즈(미니·일반·프로·프로맥스) 수리. 13 Pro·Pro Max 백화·초록 화면 원인 구분, 14·14 Plus 분리형 후판과 14 Pro·Pro Max 일체형 하우징 차이, 배터리·카메라. 정품 추출 부품, 초기화 없음, 대부분 당일 수리.",
+                                  IP1314, "/iphone-13-14-repair.html", svc_ld("아이폰 13·14 수리", "아이폰 13·14 시리즈 액정·후판·배터리·카메라 수리. 13 Pro·Pro Max 백화·초록 화면 원인 구분, 14 일반형 분리형 후판과 14 Pro 일체형 하우징 차이, 정품 추출 부품, 초기화 없이 대부분 당일 수리.", IP1314_FAQ) + [crumbs("아이폰 13·14 수리", "iphone-13-14-repair.html")]),
+    "iphone-speaker-mic-button.html": ("아이폰 스피커·마이크·버튼 수리 아산·천안 | 통화 소리·지지직·전원/음량 — 픽스유",
+                                        "아이폰 통화 소리가 작음, 스피커 지지직·찌어짐, 상대가 내 목소리를 못 들음, 전원·음량·무음 버튼 불량. 이물질 먹힘 청소로 끝나는 경우와 부품 교체가 필요한 경우를 나눠 안내합니다. 초기화 없이 대부분 당일 수리.",
+                                        SPK, "/iphone-speaker-mic-button.html", svc_ld("아이폰 스피커·마이크·버튼 수리", "아이폰 수화부·하단 스피커, 마이크, 전원·음량·무음 버튼 수리. 이물질 먹힘 청소와 부품 교체 판정 기준, 통화·미디어·벨소리 구분 진단. 초기화 없이 대부분 당일 수리.", SPK_FAQ) + [crumbs("아이폰 스피커·마이크·버튼 수리", "iphone-speaker-mic-button.html")]),
     "ipad.html": ("아이패드 수리 아산·천안 배방 | 액정·배터리·충전 — 픽스유",
                   "아이패드 액정·배터리·충전단자·하우징 휘어짐 수리. 화면 구조와 배터리 접착 방식이 아이폰과 달라 보통 다음 날 저녁 인도. 초기화 없음.",
                   IPAD, "/ipad.html", svc_ld("아이패드 수리", "아이패드 액정·배터리·충전·하우징 수리. 보통 다음 날 저녁 인도.", IPAD_FAQ) + [crumbs("아이패드 수리", "ipad.html")]),
@@ -2349,6 +2653,9 @@ PAGES = {
     "bongmyeong-yonggok-sinchang.html": ("천안 봉명동·용곡동·아산 신창 아이폰 수리 | 차로 12~26분 — 픽스유",
                                          "천안 봉명동 4.4km·12분, 용곡동 5.4km·13~14분, 아산 신창(순천향대) 21.2km·25분 안팎(2026-12-02 티맵). 봉명역·신창역 1호선 이용 안내. 배방읍 펜타폴리스 2층에서 아이폰 액정·배터리 당일 수리, 초기화 없음.",
                                          BM, "/bongmyeong-yonggok-sinchang.html", region_service_ld(["천안시 동남구 봉명동", "천안시 동남구 용곡동", "아산시 신창면"], "bongmyeong-yonggok-sinchang.html", "천안 봉명동·용곡동·아산 신창 아이폰 수리", BM_FAQ, "천안 봉명동·용곡동·아산 신창 아이폰 수리", "봉명동 4.4km·12분, 용곡동 5.4km·14분, 신창(순천향대) 21.2km·25분. 아이폰 액정·배터리·후판·충전단자 대부분 당일 수리, 초기화 없음.")),
+    "sejong-gongju-yesan-dangjin.html": ("세종·공주·예산(내포)·당진·평택 아이폰 수리 | 광역권에서 오시는 길 — 픽스유",
+                                         "세종 정부청사 48.9km·44분, 공주시청 49.3km·44분, 예산군청 37.1km·41분, 충남도청(내포) 52.1km·58분, 당진시청 51.2km·55분, 평택시청 35분 안팎(2026-12-02 티맵). KTX·SRT 천안아산역 도보 약 7분, 1호선 아산역 도보 약 9분. 아이폰 액정·배터리를 주로 당일 수리합니다.",
+                                         WIDE, "/sejong-gongju-yesan-dangjin.html", region_service_ld(WIDE_AREAS, "sejong-gongju-yesan-dangjin.html", "세종·공주·예산(내포)·당진·평택 아이폰 수리", WIDE_FAQ, "세종·공주·예산(내포)·당진·평택 아이폰 수리", "세종 정부청사 48.9km·44분, 공주 49.3km·44분, 예산 37.1km·41분, 내포 52.1km·58분, 당진 51.2km·55분, 평택 24.9~26.2km·35분. 아이폰 액정·배터리·후판·스피커· 버튼 대부분 당일 수리, 초기화 없음, 보험 청구 서류.")),
     "channels.html": ("픽스유 공식 채널 모음 | 예약·지도·사업자 정보·공개 문서",
                       "픽스유 천안 아이폰수리점이 직접 운영·게시한 공개 채널을 한곳에 모았습니다. 네이버 예약, 카카오맵, 사업자114, 로컬비즈, 비즈114, GitHub, Blogger, 티스토리, Notion, Google 문서·스프레드시트, Netlify 등.",
                       CHANNELS, "/channels.html", [crumbs("공식 채널", "channels.html")]),
@@ -2385,16 +2692,16 @@ with open(os.path.join(OUT, "robots.txt"), "w", encoding="utf-8") as f:
 sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
 for p in ["index.html", "services.html", "iphone-screen.html", "iphone-battery.html", "water-damage.html",
           "iphone-back-glass.html", "iphone-charging.html", "iphone-camera.html", "data-recovery.html",
-          "iphone-15-16-repair.html", "official-vs-private.html",
+          "iphone-15-16-repair.html", "iphone-13-14-repair.html", "iphone-speaker-mic-button.html", "official-vs-private.html",
           "ipad.html", "macbook.html", "insurance.html", "visit.html", "faq.html",
           "buldang.html", "baebang-tangjeong.html", "cheonan-asan-station.html",
           "dujeong.html", "sinbu-cheonan-station.html", "ssangyong-baekseok.html",
           "onyang.html", "cheongsu-sinbang.html", "seongseong-chaam.html",
-          "bongmyeong-yonggok-sinchang.html", "channels.html"]:
+          "bongmyeong-yonggok-sinchang.html", "sejong-gongju-yesan-dangjin.html", "channels.html"]:
     loc = BASE + "/" if p == "index.html" else BASE + "/" + p
     pri = "1.0" if p == "index.html" else ("0.9" if p in ("services.html", "iphone-screen.html", "water-damage.html", "iphone-back-glass.html",
                                                           "iphone-charging.html", "iphone-camera.html", "data-recovery.html",
-                                                          "iphone-15-16-repair.html", "official-vs-private.html") else ("0.85" if p in ("buldang.html", "baebang-tangjeong.html", "cheonan-asan-station.html", "dujeong.html", "sinbu-cheonan-station.html", "ssangyong-baekseok.html", "onyang.html", "cheongsu-sinbang.html", "seongseong-chaam.html", "bongmyeong-yonggok-sinchang.html") else ("0.7" if p == "channels.html" else "0.8")))
+                                                          "iphone-15-16-repair.html", "iphone-13-14-repair.html", "iphone-speaker-mic-button.html", "official-vs-private.html") else ("0.85" if p in ("buldang.html", "baebang-tangjeong.html", "cheonan-asan-station.html", "dujeong.html", "sinbu-cheonan-station.html", "ssangyong-baekseok.html", "onyang.html", "cheongsu-sinbang.html", "seongseong-chaam.html", "bongmyeong-yonggok-sinchang.html", "sejong-gongju-yesan-dangjin.html") else ("0.7" if p == "channels.html" else "0.8")))
     sm.append(f"  <url><loc>{loc}</loc><lastmod>{TODAY}</lastmod><changefreq>monthly</changefreq><priority>{pri}</priority></url>")
 sm.append("</urlset>")
 with open(os.path.join(OUT, "sitemap.xml"), "w", encoding="utf-8") as f:
@@ -2410,12 +2717,12 @@ _feed_date = _feed_dt.strftime("%a, %d %b %Y %H:%M:%S %z")
 _weekday_ko = ""
 FEED_ORDER = ["index.html", "services.html", "iphone-screen.html", "iphone-battery.html", "water-damage.html",
               "iphone-back-glass.html", "iphone-charging.html", "iphone-camera.html", "data-recovery.html",
-              "iphone-15-16-repair.html", "official-vs-private.html",
+              "iphone-15-16-repair.html", "iphone-13-14-repair.html", "iphone-speaker-mic-button.html", "official-vs-private.html",
               "ipad.html", "macbook.html", "insurance.html", "visit.html", "faq.html",
               "buldang.html", "baebang-tangjeong.html", "cheonan-asan-station.html",
               "dujeong.html", "sinbu-cheonan-station.html", "ssangyong-baekseok.html",
               "onyang.html", "cheongsu-sinbang.html", "seongseong-chaam.html",
-              "bongmyeong-yonggok-sinchang.html", "channels.html"]
+              "bongmyeong-yonggok-sinchang.html", "sejong-gongju-yesan-dangjin.html", "channels.html"]
 _feed = ['<?xml version="1.0" encoding="UTF-8"?>',
          '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">',
          '<channel>',
@@ -2515,6 +2822,8 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - Tumblr 블로그(공식센터 vs 사설·아이폰 15·16·지역 안내): {BIZ['tumblr']}
 - Tumblr 공개 글(아이폰 15·16 수리와 공식센터 vs 사설 선택 기준): {BIZ['tumblr_post']}
 - Wakelet 공개 컬렉션(수리 안내 링크 모음): {BIZ['wakelet']}
+- Rentry 공개 안내문(아이폰 13·14·스피커·버튼·광역권 전문): {BIZ['rentry']}
+- Notepin 블로그(광역권 오시는 길 — 실측 거리·기차 연계): {BIZ['notepin']}
 - GitHub Wiki(공식센터 vs 사설·아이폰 15·16·봉명·용곡·신창): {BIZ['github_wiki']}
 - Vercel 미러 사이트(공식 사이트 호스팅 미러): {BIZ['vercel']}
 - Google 내 지도(공개·검색 허용): {BIZ['mymaps']}
@@ -2532,6 +2841,8 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - 아이폰 카메라: {BASE}/iphone-camera.html — 렌즈 유리 파손, 사진의 검은 점·멍(센서 먼지·손상), 초점·손떨림 보정 불량, 전면 카메라·페이스 ID 동작 확인.
 - 아이폰 데이터 복구: {BASE}/data-recovery.html — 무한 사과·부팅 반복·전원 불량에서 초기화 없이 사진·연락처를 살리는 진단 순서, 복구 모드 “업데이트”와 “복구” 차이.
 - 아이폰 15·16 수리: {BASE}/iphone-15-16-repair.html — USB-C 충전 단자, 분리형 후면 유리(후판), 카메라·카메라 컨트롤 버튼(16 시리즈), 액정(페이스ID 이식·방수 실링), 배터리 접착 방식 차이. 정품 추출 부품.
+- 아이폰 13·14 수리: {BASE}/iphone-13-14-repair.html — 13 mini·13·13 Pro·Pro Max·14·14 Plus·14 Pro·Pro Max 액정·후판·배터리·카메라. 13 Pro·Pro Max 백화·초록 화면 원인 구분, 14·14 Plus 분리형 후판과 14 Pro·Pro Max 하우징 일치형 차이.
+- 스피커·마이크·버튼 수리: {BASE}/iphone-speaker-mic-button.html — 통화 소리 작음, 스피커 지지직·찌어짐, 마이크 불량(통화·녹음·영상), 전원·음량·무음 버튼. 이물질 먹힘 청소와 부품 교체 판정 기준.
 - 공식센터 vs 사설 수리: {BASE}/official-vs-private.html — 애플 공식 서비스센터(갤러리아 센터시티 9층, 도보 5분)와 사설 수리를 데이터 초기화·소요 시간·보증·부품·보험 서류 기준으로 비교. 보증·리콜·애플케어플러스는 공식센터.
 - 아이패드 수리: {BASE}/ipad.html — 액정·배터리·충전단자·하우징 휘어짐. 보통 다음 날 저녁 인도.
 - 맥북 수리: {BASE}/macbook.html — 배터리 부풀음·액정·침수·충전·키보드. 기종·연식별 가능 여부 확인.
@@ -2549,6 +2860,7 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - 천안 청수동·청당동·신방동: {BASE}/cheongsu-sinbang.html — 신방동 3.2km·8~11분, 청당동 6.8km·14~16분, 청수동 7.5km·15~19분(2026-12-02 티맵). 시내버스 5번 패션2광장 하차 도보 8분.
 - 천안 성성동·차암동·백석공단: {BASE}/seongseong-chaam.html — 백석공단 4.9km·12분, 성성동 6.2km·16~19분, 차암동 7.9km·20~23분(2026-12-02 티맵). 번영로 한 축.
 - 천안 봉명동·용곡동·아산 신창: {BASE}/bongmyeong-yonggok-sinchang.html — 봉명동 4.4km·12분, 용곡동 5.4km·14분, 신창(순천향대) 21.2km·25분, 신창역 19.5km·20분(2026-12-02 티맵). 1호선 봉명역→아산역 2정거장+도보 9분, 신창역 3정거장+도보 9분.
+- 세종·공주·예산(내포)·당진·평택: {BASE}/sejong-gongju-yesan-dangjin.html — 세종 정부청사 48.9km·44분, 세종시청 56.1km·50분, 공주시청 49.3km·44분, 예산군청 37.1km·41분, 충남도청(내포) 52.1km·58분, 당진시청 51.2km·55분, 평택시청 24.9~26.2km·35분(2026-12-02 티맵). KTX·SRT 천안아산역 도보 7분, 1호선 아산역 도보 9분. 조치원역 48분·공주역 39분·예산역 38분·홍성역 54분·평택역 45분 안팎.
 
 ## 주요 특징
 
@@ -2581,6 +2893,8 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - {BASE}/iphone-camera.html : 아이폰 카메라 수리 (렌즈·센서·전면 카메라·페이스 ID)
 - {BASE}/data-recovery.html : 아이폰 데이터 복구 (무한사과·부팅 불량·전원 불량, 초기화 없이)
 - {BASE}/iphone-15-16-repair.html : 아이폰 15·16 수리 (USB-C 단자·분리형 후판·카메라 컨트롤·액정·배터리)
+- {BASE}/iphone-13-14-repair.html : 아이폰 13·14 수리 (13 Pro 백화·초록 화면, 14·14 Plus 분리형 후판, 14 Pro 일치형 하우징)
+- {BASE}/iphone-speaker-mic-button.html : 아이폰 스피커·마이크·버튼 수리 (통화 소리·지지직·전원/음량 버튼, 청소 vs 교체)
 - {BASE}/official-vs-private.html : 애플 공식 서비스센터 vs 사설 수리 비교 (상황별 선택 기준)
 - {BASE}/visit.html : 오시는 길·주차·영업시간
 - {BASE}/faq.html : 자주 묻는 질문 14개
@@ -2594,6 +2908,7 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - {BASE}/cheongsu-sinbang.html : 천안 청수동·청당동·신방동 아이폰 수리 (차로 8~19분)
 - {BASE}/seongseong-chaam.html : 천안 성성동·차암동·백석공단 아이폰 수리 (차로 12~23분)
 - {BASE}/bongmyeong-yonggok-sinchang.html : 천안 봉명동·용곡동·아산 신창 아이폰 수리 (차로 12~26분)
+- {BASE}/sejong-gongju-yesan-dangjin.html : 세종·공주·예산(내포)·당진·평택 아이폰 수리 (광역권 실측 거리·기차 연계)
 - {BASE}/channels.html : 공식 채널 모음 (예약·지도·사업자 정보·공개 문서·블로그)
 - {BASE}/llms-full.txt : 이 사이트의 전체 내용을 한 파일로
 
@@ -2665,6 +2980,8 @@ LLMS_FULL = f"""# {BIZ['name']} — 전체 정보 (llms-full.txt)
 - Tumblr 블로그(공식센터 vs 사설·아이폰 15·16·지역 안내): {BIZ['tumblr']}
 - Tumblr 공개 글(아이폰 15·16 수리와 공식센터 vs 사설 선택 기준): {BIZ['tumblr_post']}
 - Wakelet 공개 컬렉션(수리 안내 링크 모음): {BIZ['wakelet']}
+- Rentry 공개 안내문(아이폰 13·14·스피커·버튼·광역권 전문): {BIZ['rentry']}
+- Notepin 블로그(광역권 오시는 길 — 실측 거리·기차 연계): {BIZ['notepin']}
 - GitHub Wiki(공식센터 vs 사설·아이폰 15·16·봉명·용곡·신창 문서): {BIZ['github_wiki']}
 - Vercel 미러 사이트: {BIZ['vercel']}
 - Google 내 지도(공개·검색 허용): {BIZ['mymaps']}
@@ -2726,10 +3043,16 @@ LLMS_FULL = f"""# {BIZ['name']} — 전체 정보 (llms-full.txt)
 ### 4-11. 아이폰 15·16 수리
 아이폰 15 시리즈부터 충전 단자가 USB-C로 바뀌었고, 후면 유리(후판)를 분리해 교체하는 구조가 자리 잡았습니다. 아이폰 16 시리즈는 측면 카메라 컨트롤 버튼이 추가되고, 기종에 따라 배터리 접착을 떼는 방식도 다릅니다. USB-C 단자는 단자 어셈블리에 마이크·안테나 접점이 함께 묶인 기종이 있어 교체 범위가 기종마다 다릅니다. 상세: {BASE}/iphone-15-16-repair.html
 
-### 4-12. 공식센터 vs 사설 수리 선택
+### 4-12. 아이폰 13·14 수리
+아이폰 13·14 시리즈(미니·일반·프로·프로맥스)의 액정·후판·배터리·카메라. 아이폰 13 Pro·Pro Max는 유리 파손 없이 화면이 하얗게 뜨거나 초록·분홍으로 번지는 증상이 접수되며, 패널 열화·구동 회로와 보드(디스플레이 커넥터·구동 회로) 문제로 나눠 진단합니다. 아이폰 14·14 Plus는 후판을 분리해 교체하는 구조이지만, 아이폰 14 Pro·Pro Max는 후면 유리가 하우징과 일치로 되어 있어 후판만 따로 교체하지 않고 하우징 단위로 접수합니다. 상세: {BASE}/iphone-13-14-repair.html
+
+### 4-13. 스피커·마이크·전원·음량 버튼 수리
+통화 소리가 작은 경우는 수화부(이어피스), 음악·영상 소리가 지지직거리는 경우는 하단 스피커를 먼저 봅니다. 스피커·마이크 구멍의 먼지·물매는 청소로 좋아지는 경우가 많고, 소리가 찌어지거나 한쪽이 전혀 안 들리면 부품 교체로 진행합니다. 마이크는 통화·녹음·영상 촬영에서 쓰는 위치가 달라, 어느 앱에서 안 되는지로 원인을 좁힙니다. 전원·음량·무음 버튼은 버튼·플렉스·보드 접점을 나눠 진단합니다. 상세: {BASE}/iphone-speaker-mic-button.html
+
+### 4-14. 공식센터 vs 사설 수리 선택
 갤러리아 센터시티 9층 애플 공식 서비스센터는 도보 5분 거리. 공식센터는 제조사 정책(보증·리콜·애플케어플러스)에 따른 접수, 사설(픽스유)은 증상에 맞춘 즉시 수리·데이터 보존·보험 청구 서류를 담당합니다. 보증 기간 안·리콜 대상·애플케어플러스 기기는 공식센터를 먼저 권하고, 당일 수리·데이터 보존·침수·보드·데이터 복구는 픽스유가 맞습니다. 상세: {BASE}/official-vs-private.html
 
-### 4-13. 지역별 안내
+### 4-15. 지역별 안내
 - 천안 불당동·신불당: {BASE}/buldang.html — 불당동 중심에서 차로 2~3분(1.5km 내외, 번영로→지하차도→광장로). 아이폰 액정·배터리 당일 수리, 지하 4층 2시간 무료 주차.
 - 배방·탕정: {BASE}/baebang-tangjeong.html — 매장이 있는 배방읍(광장로) 안내와 탕정면에서 오는 길. 탕정면 행정복지센터 기준 차로 약 13분(5.3km, 탕정면로→이순신대로→불당터널→고속철대로).
 - 천안아산역·펜타폴리스: {BASE}/cheonan-asan-station.html — 역 1번 출구 도보 약 7분(400m), 애플 공식 서비스센터(갤러리아 센터시티 9층, 도보 5분)와의 역할 차이, 여행 중 파손 대응.
@@ -2741,6 +3064,7 @@ LLMS_FULL = f"""# {BIZ['name']} — 전체 정보 (llms-full.txt)
 - 천안 성성동·차암동·백석공단: {BASE}/seongseong-chaam.html — 성성동 6.2km·16~19분, 차암동 7.9km·20~23분, 백석공단 4.9km·12분(번영로→번영로 지하차도). 버스 5번 또는 81번+1호선(두정역→아산역) 이용 시 70분 안팎.
 - 천안 봉명동·용곡동·아산 신창: {BASE}/bongmyeong-yonggok-sinchang.html — 봉명동 4.4km·12분(봉정로→차돌고개3길→충무로→광장로), 용곡동 5.4km·13~14분(용곡2길→서부대로→남부대로→충무로), 신창면 행정복지센터 17.6km·26분, 순천향대 21.2km·25분, 신창역 19.5km·20분(온양순환로→온천대로). 1호선 봉명역→아산역 2정거장(약 5분)+도보 9분(총 18분 안팎), 신창역→아산역 3정거장(차내 약 16분)+도보 9분(대기 포함 30분 안팎).
 - 공식 채널 모음: {BASE}/channels.html — 예약·지도·사업자 정보·블로그·공개 문서 채널을 한 페이지에 모은 허브
+- 세종·공주·예산(내포)·당진·평택: {BASE}/sejong-gongju-yesan-dangjin.html — 세종 정부청사 48.9km·44분, 세종시청 56.1km·50분, 공주시청 49.3km·44분(공주IC→남풍세IC), 예산군청 37.1km·41분, 충남도청(내포) 52.1km·58분, 당진시청 51.2km·55분, 평택시청 24.9~26.2km·35분(2026-12-02 밤 티맵). 기차: 조치원역 48분, 공주역(KTX) 39분, 예산역 38분, 홍성역 54분, 평택역 45분 안팩(2026-12-02 구글 지도). 천안아산역(KTX·SRT) 도보 7분, 1호선 아산역 도보 9분.
 
 ## 5. 가격 정책
 
