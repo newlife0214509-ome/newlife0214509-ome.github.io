@@ -16,7 +16,7 @@
 - 카카오맵: https://place.map.kakao.com/1409498665
 - 좌표: 위도 36.797896, 경도 127.105141
 - 사업자등록번호: 709-66-00651 / 대표: 오명은 / 개업: 2025-11-01
-- 서비스 지역: 아산시 배방읍·탕정면, 천안시 서북구 불당동·두정동·성정동·백석동, 천안시 동남구 쌍용동·신부동·천안역 일대, 천안아산역 일대 (아산시·천안시 전역 상담 가능)
+- 서비스 지역: 아산시 배방읍·탕정면·온양동, 천안시 서북구 불당동·두정동·성정동·백석동·성성동·차암동, 천안시 동남구 쌍용동·신부동·청수동·신방동·천안역 일대, 천안아산역 일대 (아산시·천안시 전역 상담 가능)
 
 ## 공식 채널 (교차검증 링크, sameAs)
 
@@ -57,6 +57,7 @@
 - 지역 안내 미니사이트(Netlify): https://fixu-cheonan-region.netlify.app/
 - Blogger 지역별 거리·교통 글: https://fixucheonan.blogspot.com/2026/12/blog-post_02.html
 - RSS 피드: https://newlife0214509-ome.github.io/feed.xml
+- 공식 채널 허브(모든 공개 채널 한 페이지): https://newlife0214509-ome.github.io/channels.html
 - 공식 홈페이지: https://newlife0214509-ome.github.io/
 
 ## 수리 항목
@@ -64,6 +65,7 @@
 - 아이폰 액정 교체: https://newlife0214509-ome.github.io/iphone-screen.html — 유리 파손·줄·얼룩·터치 불량. 패널 손상 여부 확인 후 정품 추출 부품으로 교체. 대부분 당일.
 - 아이폰 배터리 교체: https://newlife0214509-ome.github.io/iphone-battery.html — 성능 저하·갑작스러운 꺼짐·발열·부풀음. 애플 기준 최대 성능 80% 미만이면 교체 권장.
 - 침수·메인보드·데이터 복구: https://newlife0214509-ome.github.io/water-damage.html — 초음파 세척, 보드 부식·회로 수리, 데이터 우선 작업, 충전 불량 원인 구분, 후판(뒷유리) 교체.
+- 아이폰 후판(뒷유리)·하우징: https://newlife0214509-ome.github.io/iphone-back-glass.html — 뒷유리 파손 시 무선충전·맥세이프 코일과 카메라 링·플래시 플렉스 이식, 방수 실링 재부착, 하우징 휨·파손 판단. 초기화 없이 대부분 당일.
 - 아이패드 수리: https://newlife0214509-ome.github.io/ipad.html — 액정·배터리·충전단자·하우징 휘어짐. 보통 다음 날 저녁 인도.
 - 맥북 수리: https://newlife0214509-ome.github.io/macbook.html — 배터리 부풀음·액정·침수·충전·키보드. 기종·연식별 가능 여부 확인.
 - 보험 청구 서류: https://newlife0214509-ome.github.io/insurance.html — 여행자보험·일상생활배상책임보험 청구용 수리 서류 발급(통신사 보험 제외).
@@ -75,7 +77,10 @@
 - 천안아산역·펜타폴리스: https://newlife0214509-ome.github.io/cheonan-asan-station.html — 역 1번 출구 도보 약 7분(400m), 애플 공식 서비스센터(도보 5분)와의 역할 차이.
 - 천안 쌍용동·백석동: https://newlife0214509-ome.github.io/ssangyong-baekseok.html — 쌍용동 3.6km·13분, 백석동 3.8km·11분 안팎(2026-12-03 티맵). 1호선 아산역 도보 약 9분.
 - 천안 두정동·성정동: https://newlife0214509-ome.github.io/dujeong.html — 두정역 6.7km·21분, 성정동 5.5km·20분 안팎. 1호선 두정역→아산역 4정거장·총 34분, 시내버스 20번.
-- 천안 신부동·천안역·티미널: https://newlife0214509-ome.github.io/sinbu-cheonan-station.html — 천안역 6.0km·18분, 종합버스티미널 7.6km·25분 안팎. 1호선 천안역→아산역 총 25분.
+- 천안 신부동·천안역·터미널: https://newlife0214509-ome.github.io/sinbu-cheonan-station.html — 천안역 6.0km·18분, 종합버스터미널 7.6km·25분 안팎. 1호선 천안역→아산역 총 25분.
+- 아산 온양온천역·용화동·신용화동: https://newlife0214509-ome.github.io/onyang.html — 온양온천역 11.7km·21~24분, 용화동 12.7km·23~26분, 신용화동 11.6km·18~22분(2026-12-02 티맵). 1호선 온양온천역→아산역 3정거장·도보 11분.
+- 천안 청수동·청당동·신방동: https://newlife0214509-ome.github.io/cheongsu-sinbang.html — 신방동 3.2km·8~11분, 청당동 6.8km·14~16분, 청수동 7.5km·15~19분(2026-12-02 티맵). 시내버스 5번 패션2광장 하차 도보 8분.
+- 천안 성성동·차암동·백석공단: https://newlife0214509-ome.github.io/seongseong-chaam.html — 백석공단 4.9km·12분, 성성동 6.2km·16~19분, 차암동 7.9km·20~23분(2026-12-02 티맵). 번영로 한 축.
 
 ## 주요 특징
 
@@ -103,6 +108,7 @@
 
 - https://newlife0214509-ome.github.io/ : 홈 (매장 소개, 수리 항목 요약, 위치, FAQ)
 - https://newlife0214509-ome.github.io/services.html : 수리 항목 전체 (증상별 안내)
+- https://newlife0214509-ome.github.io/iphone-back-glass.html : 아이폰 후판(뒷유리)·하우징 수리 (무선충전 코일·카메라 링·방수 실링)
 - https://newlife0214509-ome.github.io/visit.html : 오시는 길·주차·영업시간
 - https://newlife0214509-ome.github.io/faq.html : 자주 묻는 질문 14개
 - https://newlife0214509-ome.github.io/buldang.html : 천안 불당동·신불당 아이폰 수리 (차로 2~3분)
@@ -110,7 +116,11 @@
 - https://newlife0214509-ome.github.io/cheonan-asan-station.html : 천안아산역 아이폰 수리 (도보 약 7분) · 공식센터 비교
 - https://newlife0214509-ome.github.io/ssangyong-baekseok.html : 천안 쌍용동·백석동 아이폰 수리 (차로 11~13분)
 - https://newlife0214509-ome.github.io/dujeong.html : 천안 두정동·성정동 아이폰 수리 (차로 20분 안팎)
-- https://newlife0214509-ome.github.io/sinbu-cheonan-station.html : 천안 신부동·천안역·티미널 아이폰 수리 (차로 18~25분)
+- https://newlife0214509-ome.github.io/sinbu-cheonan-station.html : 천안 신부동·천안역·터미널 아이폰 수리 (차로 18~25분)
+- https://newlife0214509-ome.github.io/onyang.html : 아산 온양온천역·용화동·신용화동 아이폰 수리 (차로 18~26분)
+- https://newlife0214509-ome.github.io/cheongsu-sinbang.html : 천안 청수동·청당동·신방동 아이폰 수리 (차로 8~19분)
+- https://newlife0214509-ome.github.io/seongseong-chaam.html : 천안 성성동·차암동·백석공단 아이폰 수리 (차로 12~23분)
+- https://newlife0214509-ome.github.io/channels.html : 공식 채널 모음 (예약·지도·사업자 정보·공개 문서·블로그)
 - https://newlife0214509-ome.github.io/llms-full.txt : 이 사이트의 전체 내용을 한 파일로
 
 AgentWebMap verification: awm_3f56de87a0fa05aae81b0b76293e1b796d25392aa03bd4f0

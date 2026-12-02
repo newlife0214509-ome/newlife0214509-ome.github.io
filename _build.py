@@ -5,6 +5,7 @@
 - 호스팅 주소가 정해지면 BASE만 바꾸고 다시 실행하면 canonical·sitemap·llms.txt가 함께 갱신된다.
   (또는 배포 후 `./set-domain.sh https://실제주소` 실행)
 """
+import hashlib
 import json
 import os
 
@@ -65,9 +66,11 @@ BIZ = {
 
 AREAS = ["아산시 배방읍", "아산시 탕정면", "천안시 서북구 불당동", "천안시 동남구 쌍용동",
          "천안시 서북구 두정동", "천안시 서북구 성정동", "천안시 서북구 백석동",
-         "천안시 동남구 신부동", "천안역 일대", "천안아산역 일대", "아산시", "천안시"]
-AREAS_TEXT = ("아산시 배방읍·탕정면, 천안시 서북구 불당동·두정동·성정동·백석동, "
-              "천안시 동남구 쌍용동·신부동·천안역 일대, 천안아산역 일대")
+         "천안시 동남구 신부동", "천안역 일대", "천안아산역 일대",
+         "아산시 온양동", "천안시 동남구 청수동", "천안시 동남구 신방동",
+         "천안시 서북구 성성동", "천안시 서북구 차암동", "아산시", "천안시"]
+AREAS_TEXT = ("아산시 배방읍·탕정면·온양동, 천안시 서북구 불당동·두정동·성정동·백석동·성성동·차암동, "
+              "천안시 동남구 쌍용동·신부동·청수동·신방동·천안역 일대, 천안아산역 일대")
 
 # 실제 라이브가 확인된 공식 교차검증 URL만 넣는다(추정 URL 금지).
 # 2026-12-02 확인: 네이버예약 307→m.place.naver.com/share?id=2083561895,
@@ -220,6 +223,33 @@ def ld(obj):
             + "\n</script>")
 
 
+def org_ld():
+    """픽스유 브랜드(Organization) 노드. LocalBusiness(#fixu)의 parentOrganization으로 연결된다.
+    schema.org에는 RepairService 타입이 없어(2026-12-02 https://schema.org/RepairService 404 확인)
+    수리 서비스는 Service + serviceType + category(RepairService)로 표현한다."""
+    return {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": BASE + "/#org",
+        "name": "FIX U",
+        "alternateName": ["픽스유", "픽스유 천안 아이폰수리점", "FIX U CENTER CITY"],
+        "url": BASE + "/",
+        "logo": BASE + "/images/fixu-logo.jpg",
+        "image": BASE + "/images/store-exterior.jpg",
+        "slogan": BIZ["slogan"],
+        "description": "충남 아산시 배방읍의 아이폰·아이패드·맥북 수리 브랜드 FIX U(픽스유).",
+        "sameAs": SAME_AS,
+        "brand": {"@type": "Brand", "name": "FIX U", "slogan": BIZ["slogan"]},
+        "contactPoint": [{
+            "@type": "ContactPoint",
+            "telephone": BIZ["phone_intl"],
+            "contactType": "고객 상담·수리 접수",
+            "areaServed": "KR",
+            "availableLanguage": ["ko"],
+        }],
+    }
+
+
 def business_ld():
     return {
         "@context": "https://schema.org",
@@ -244,6 +274,7 @@ def business_ld():
         "geo": {"@type": "GeoCoordinates", "latitude": BIZ["lat"], "longitude": BIZ["lng"]},
         "hasMap": BIZ["kakao"],
         "sameAs": SAME_AS,
+        "parentOrganization": {"@id": BASE + "/#org"},
         "subjectOf": [
             {"@type": "WebPage", "name": "네이버 스마트플레이스", "url": BIZ["booking"]},
             {"@type": "WebPage", "name": "카카오맵 매장 정보", "url": BIZ["kakao"]},
@@ -305,9 +336,11 @@ def website_ld():
 
 
 def nav(active):
-    items = [("/", "홈"), ("/services.html", "수리 항목"), ("/visit.html", "오시는 길"),
+    items = [("/", "홈"), ("/services.html", "수리 항목"), ("/iphone-back-glass.html", "후판·하우징"),
+             ("/visit.html", "오시는 길"),
              ("/#areas", "지역 안내"),
-             ("/faq.html", "자주 묻는 질문"), ("/insurance.html", "보험 서류")]
+             ("/faq.html", "자주 묻는 질문"), ("/insurance.html", "보험 서류"),
+             ("/channels.html", "공식 채널")]
     out = []
     for href, label in items:
         cur = ' aria-current="page"' if href == active else ""
@@ -357,6 +390,7 @@ def footer():
         <li><a href="/services.html">수리 항목 전체</a></li>
         <li><a href="/#areas">지역별 안내</a></li>
         <li><a href="/visit.html">오시는 길·주차</a></li>
+        <li><a href="/channels.html">공식 채널 모아보기</a></li>
       </ul>
     </div>
   </div>
@@ -372,7 +406,7 @@ def page(path, title, desc, body, active, extra_ld=None, og_image="/images/og-fi
     url = BASE + ("/" if path == "index.html" else "/" + path)
     # 지역 페이지처럼 페이지별 LocalBusiness 노드를 직접 주는 경우 기본 노드를 중복 출력하지 않는다.
     custom_biz = any(isinstance(b, dict) and b.get("@id") == BASE + "/#fixu" for b in (extra_ld or []))
-    blocks = ([] if custom_biz else [ld(business_ld())]) + [ld(website_ld())]
+    blocks = ([] if custom_biz else [ld(business_ld())]) + [ld(website_ld()), ld(org_ld())]
     for b in (extra_ld or []):
         blocks.append(ld(b))
     return f"""<!DOCTYPE html>
@@ -470,6 +504,10 @@ INDEX = f"""
       <a class="card" href="/water-damage.html#charging">
         <h3>충전단자·후판(뒷유리)</h3>
         <p>케이블을 꽂아도 충전이 안 됨, 뒷유리가 깨짐. 단자·케이블·보드 중 원인을 나눠 봅니다.</p>
+        <span class="more">자세히 →</span></a>
+      <a class="card" href="/iphone-back-glass.html">
+        <h3>후판(뒷유리)·하우징</h3>
+        <p>뒷유리 파손. 무선충전·맥세이프 코일과 카메라 링, 방수 실링, 하우징 휨까지 함께 봅니다.</p>
         <span class="more">자세히 →</span></a>
       <a class="card" href="/ipad.html">
         <h3>아이패드 수리</h3>
@@ -573,6 +611,18 @@ INDEX = f"""
         <h3>천안 신부동·천안역·터미널</h3>
         <p>천안역 18분·터미널 25분 안팎. 1호선 아산역 도보 9분.</p>
       </a>
+      <a class="card" href="/onyang.html">
+        <h3>아산 온양온천역·용화동</h3>
+        <p>온양온천역 차로 21~24분, 용화동·신용화동 18~26분. 1호선 3정거장.</p>
+      </a>
+      <a class="card" href="/cheongsu-sinbang.html">
+        <h3>천안 청수동·청당동·신방동</h3>
+        <p>신방동 8분·청당동 14분·청수동 15분 안팎. 버스 5번 패션2광장.</p>
+      </a>
+      <a class="card" href="/seongseong-chaam.html">
+        <h3>천안 성성동·차암동·백석공단</h3>
+        <p>백석공단 12분·성성동 16분·차암동 20분 안팎. 번영로 한 축.</p>
+      </a>
     </div>
   </div>
 </section>
@@ -638,7 +688,7 @@ SERVICES = f"""
     <tr><td>배터리가 빨리 닳음, 갑자기 꺼짐, 뒤가 부풀어 오름</td><td>배터리 성능 수치와 발열·부풀음 여부</td><td><a href="/iphone-battery.html">아이폰 배터리 교체</a></td></tr>
     <tr><td>물에 빠진 뒤 전원이 안 켜짐, 화면에 물결 자국</td><td>침수 범위와 보드 부식 정도</td><td><a href="/water-damage.html">침수·메인보드 수리</a></td></tr>
     <tr><td>케이블을 꽂아도 충전이 안 됨, 충전이 됐다 안 됐다 함</td><td>케이블·충전단자·보드 중 원인 구분</td><td><a href="/water-damage.html#charging">충전 불량 수리</a></td></tr>
-    <tr><td>뒷유리(후판)가 깨짐</td><td>무선충전 코일·카메라 링 상태</td><td><a href="/water-damage.html#backglass">후판(뒷유리) 교체</a></td></tr>
+    <tr><td>뒷유리(후판)가 깨짐</td><td>무선충전 코일·카메라 링·방수 실링 상태</td><td><a href="/iphone-back-glass.html">후판(뒷유리)·하우징 수리</a></td></tr>
     <tr><td>전원은 들어오는데 데이터가 안 보임, 부팅이 안 됨</td><td>저장장치·보드 상태와 데이터 우선 작업 가능성</td><td><a href="/water-damage.html#data">데이터 복구</a></td></tr>
     <tr><td>아이패드 액정·배터리·충전·휘어짐</td><td>모델별 화면 구조와 배터리 접착 방식</td><td><a href="/ipad.html">아이패드 수리</a></td></tr>
     <tr><td>맥북 배터리 부풀음, 액정 파손, 침수</td><td>기종·연식별 부품 수급 가능 여부</td><td><a href="/macbook.html">맥북 수리</a></td></tr>
@@ -653,6 +703,8 @@ SERVICES = f"""
       <p>성능 저하·갑작스러운 꺼짐·부풀음. 애플 기준 80% 미만이면 교체를 권합니다.</p><span class="more">자세히 →</span></a>
     <a class="card" href="/water-damage.html"><h3>침수·메인보드·데이터 복구</h3>
       <p>초음파 세척, 부식 제거, 전류 측정으로 원인을 좁힙니다. 데이터 우선 작업도 상담합니다.</p><span class="more">자세히 →</span></a>
+    <a class="card" href="/iphone-back-glass.html"><h3>아이폰 후판·하우징 수리</h3>
+      <p>뒷유리(후판) 파손. 무선충전·맥세이프 코일, 카메라 링, 방수 실링, 하우징 휨까지 함께 점검합니다.</p><span class="more">자세히 →</span></a>
     <a class="card" href="/ipad.html"><h3>아이패드 수리</h3>
       <p>액정·배터리·충전·휘어짐. 보통 다음 날 저녁에 찾아가실 수 있습니다.</p><span class="more">자세히 →</span></a>
     <a class="card" href="/macbook.html"><h3>맥북 수리</h3>
@@ -715,10 +767,15 @@ def service_page(path, h1, lead, sections, faqs, service_name, service_desc, ima
 
 def svc_ld(name, desc, faqs):
     return [
-        {"@context": "https://schema.org", "@type": "Service", "name": name,
-         "serviceType": name, "description": desc,
+        {"@context": "https://schema.org", "@type": "Service", "@id": BASE + "/#service-" + hashlib.md5(name.encode("utf-8")).hexdigest()[:8],
+         "name": name, "serviceType": name, "category": "수리 서비스 (RepairService)",
+         "description": desc,
          "provider": {"@id": BASE + "/#fixu"},
-         "areaServed": [{"@type": "Place", "name": a} for a in AREAS]},
+         "brand": {"@id": BASE + "/#org"},
+         "areaServed": [{"@type": "Place", "name": a} for a in AREAS],
+         "availableChannel": {"@type": "ServiceChannel",
+                              "servicePhone": {"@type": "ContactPoint", "telephone": BIZ["phone_intl"]},
+                              "serviceUrl": BIZ["booking"]}},
         {"@context": "https://schema.org", "@type": "FAQPage",
          "mainEntity": [{"@type": "Question", "name": q,
                          "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]},
@@ -947,6 +1004,69 @@ INSURANCE = service_page(
     INS_SEC, INS_FAQ, "보험 청구 수리 서류 발급",
     "여행자보험·일상생활배상책임보험 청구에 필요한 아이폰·아이패드 수리 서류 발급. 통신사 보험 청구는 제외.")
 
+# ---------------------------------------------------------------- 아이폰 후판(뒷유리)·하우징
+BG_SEC = [
+    ("후판이 깨지면 함께 확인하는 것", """<p>아이폰 후판(뒷유리)은 유리 한 장으로 끝나는 부품이 아닙니다. 무선충전(맥세이프) 코일과 자석 배열, 
+    카메라 링과 플래시·후면 마이크 플렉스, 안테나, 방수 실링이 후판에 붙어 있거나 후판을 덮고 있습니다. 
+    그래서 접수할 때는 유리만 보지 않고 아래 항목을 나눠 확인합니다.</p>
+    <table>
+    <tr><th>확인 항목</th><th>무엇을 보는가</th></tr>
+    <tr><td>무선충전 코일과 맥세이프 자석</td><td>유리 파편이 코일 위로 올라앉거나 코일이 눌렸는지. 파편이 남아 있으면 교체 후에도 충전 인식이 끊깁니다.</td></tr>
+    <tr><td>카메라 링과 렌즈</td><td>링이 휘었는지, 렌즈 코팅이 긁혔는지. 링과 렌즈를 따로 봅니다.</td></tr>
+    <tr><td>플래시·후면 마이크 플렉스</td><td>후판 분리 과정에서 찢어지기 쉬운 부위입니다. 분리 전 플래시와 카메라·마이크 동작을 먼저 기록합니다.</td></tr>
+    <tr><td>방수 실링</td><td>새 후판을 붙일 때 실링 테이프를 새로 붙입니다. 기존 접착제를 다시 쓰면 밀봉이 약해집니다.</td></tr>
+    <tr><td>하우징 휨·모서리 파손</td><td>책상에 놓았을 때 들뜨는지, 모서리가 벌어졌는지. 휨이 있으면 새 후판도 들뜰 수 있습니다.</td></tr>
+    <tr><td>배터리 부풀음</td><td>후판이 들떠 보이는 원인이 배터리 부풀음인 경우가 있습니다. 이때는 후판만 교체하면 다시 들뜁니다.</td></tr>
+    </table>"""),
+    ("맥세이프·무선충전이 안 될 때", """<p>무선충전이 안 되는 원인은 크게 세 가지로 나뉩니다. 첫째, 후판 파손으로 코일이 눌렸거나 파편이 끼어 있는 경우. 
+    둘째, 무선충전 코일과 보드를 잇는 접점이 산화되거나 플렉스가 손상된 경우. 셋째, 보드 쪽 충전 회로 문제입니다. 
+    후판을 교체한 경우에는 코일과 자석 배열을 새 후판으로 옮긴 뒤 맥세이프 자력 위치와 충전 인식이 정상인지 다시 확인합니다. 
+    후판이 멀정한데 무선충전만 안 된다면 코일·접점·보드 순서로 확인합니다.</p>"""),
+    ("후판 교체 작업 순서", """<ol>
+    <li><strong>분해 전 기록</strong> — 파손 범위, 무선충전·맥세이프 동작, 카메라·플래시·마이크 동작을 먼저 확인합니다.</li>
+    <li><strong>후판 분리</strong> — 열을 가해 접착을 풀고, 코일·플렉스를 손상 없이 떼어냅니다. 접착 방식은 기종마다 다릅니다.</li>
+    <li><strong>정리</strong> — 하우징 접착면에 남은 유리 파편과 접착제를 제거합니다. 파편을 남기면 새 후판이 들뜁니다.</li>
+    <li><strong>부품 이식</strong> — 무선충전 코일, 카메라 링, 플래시 플렉스를 새 후판으로 옮깁니다.</li>
+    <li><strong>실링·압착</strong> — 방수 실링 테이프를 새로 붙이고 일정 시간 압착합니다.</li>
+    <li><strong>기능 확인</strong> — 무선충전·맥세이프, 카메라·플래시·마이크, 버튼을 확인한 뒤 인도합니다.</li>
+    </ol>
+    <p>아이폰은 대부분 당일 수리 기준으로 안내합니다. 기종과 부품 재고에 따라 시간이 달라지면 접수할 때 정확한 시간을 말씀드립니다. 
+    수리 때문에 기기를 초기화하지 않습니다.</p>"""),
+    ("하우징 휨·파손은 따로 봅니다", """<p>하우징이 휘면 후판 접착면이 어긋나고, 새 후판을 붙여도 모서리가 들뜰 수 있습니다. 
+    휨이 심한 경우에는 후판만 교체해서는 해결되지 않으므로 하우징 교체가 필요한지 함께 판단합니다. 
+    모서리만 깨졌다면 후판과 액정에 가해지는 압력을 먼저 확인하고 작업 범위를 정합니다.</p>
+    <p>하우징을 교체하면 내부 부품을 새 하우징으로 옮기는 작업이 필요합니다. 작업 전에 기존 부품 상태(배터리·액정·보드)를 기록하고, 
+    옮길 때 손상되는 부품이 없는지 확인합니다.</p>"""),
+    ("침수와 겹칠 때는 순서가 다릅니다", """<p>후판이 깨진 상태에서 물이 들어갔다면 유리 교체보다 내부 부식 확인이 먼저입니다. 
+    초음파 세척과 보드 진단을 먼저 하고, 후판은 그 뒤에 붙입니다. 순서를 바꾸면 세척 과정에서 유리 파편이 내부로 들어갑니다. 
+    침수는 빨리 오실수록 살릴 수 있는 범위가 늘어나므로, 물에 빠진 뒤에는 전원을 끄고 충전하지 않은 채로 가져오시는 것이 좋습니다.</p>"""),
+    ("접수 전에 준비하면 좋은 것", """<ul class="check">
+    <li><strong>기종과 증상</strong> — 언제, 어떻게 파손됐는지. 같은 증상이라도 기종에 따라 준비할 부품과 시간이 다릅니다.</li>
+    <li><strong>무선충전·맥세이프가 지금 되는지</strong> — 교체 전 상태를 알아야 교체 후와 비교할 수 있습니다.</li>
+    <li><strong>침수 여부와 시점</strong> — 침수가 겹치면 작업 순서가 달라집니다.</li>
+    <li><strong>보험 청구 예정 여부</strong> — 여행자보험·일상생활배상책임보험 청구 서류가 필요하면 함께 준비합니다(통신사 보험 제외).</li>
+    </ul>
+    <p class="note">수리 금액은 기종·증상·파손 범위·부품 수급에 따라 달라 이 페이지에 금액을 적지 않았습니다. 
+    전화나 네이버 예약으로 기종과 증상을 알려주시면 가능 여부·예상 시간·비용을 안내드립니다.</p>"""),
+]
+BG_FAQ = [
+    ("뒤유리만 깨졌는데 액정도 갈아야 하나요?",
+     "대부분은 아닙니다. 후판만 손상됐고 액정과 터치가 정상이라면 후판 교체로 진행합니다. 다만 충격이 함께 들어와 액정에 줄·얼룩이 생겼거나 터치가 안 된다면 교체 범위가 달라지므로, 매장에서 두 부분을 나누어 확인합니다."),
+    ("무선충전이 안 되는데 후판 때문인가요?",
+     "후판 파손으로 코일이 눌렸거나 파편이 끼었을 때는 후판 교체로 해결되는 경우가 있습니다. 후판이 멀정하다면 코일·접점·보드 순서로 원인을 나누어 확인합니다."),
+    ("후판 교체하면 방수가 다시 되나요?",
+     "새 방수 실링 테이프를 붙여 밀봉을 복원하지만, 방수 성능을 보장하지는 않습니다. 제조사 초기 방수 등급과 동일하다고 안내하지 않으며, 물에 닿을 일이 있으면 방수 케이스를 함께 쓰시는 편이 안전합니다."),
+    ("후판 교체는 당일에 되나요?",
+     "아이폰은 대부분 당일 수리됩니다. 기종과 부품 재고에 따라 달라질 수 있어, 오시기 전에 전화로 먼저 확인하시면 시간을 아낄 수 있습니다."),
+    ("하우징이 휘었는데 후판만 교체하면 되나요?",
+     "휨이 심하면 후판만 교체해도 모서리가 들뜰 수 있습니다. 접수할 때 휨 정도와 액정 들뜸 여부를 함께 보고, 후판 교체로 충분한지 하우징까지 봐야 하는지 먼저 안내드립니다."),
+]
+BACKGLASS = service_page(
+    "iphone-back-glass.html", "아이폰 후판(뒷유리)·하우징 수리",
+    "뒷유리(후판)가 깨졌을 때는 유리만 보지 않고 무선충전 코일·맥세이프 자석, 카메라 링과 플래시 플렉스, 방수 실링, 하우징 휨과 배터리 부풀음까지 함께 확인합니다. 정품 추출 부품을 기본으로 쓰고, 수리를 위해 기기를 초기화하지 않습니다.",
+    BG_SEC, BG_FAQ, "아이폰 후판(뒷유리)·하우징 수리",
+    "아이폰 뒷유리(후판) 교체와 하우징 휨·파손 수리. 무선충전·맥세이프 코일과 카메라 링·플래시 플렉스 이식, 방수 실링 재부착, 초기화 없이 대부분 당일 수리.")
+
 # ---------------------------------------------------------------- 지역 랜딩
 
 def region_page(h1, lead, sections, faqs, siblings):
@@ -978,7 +1098,8 @@ def region_page(h1, lead, sections, faqs, siblings):
         cards.append(f'<a class="card" href="/{p}"><h3>{t}</h3><p>{d}</p></a>')
     body.append('<div class="cards">' + "".join(cards) + "</div>")
     body.append('<p style="margin-top:22px"><a href="/services.html">수리 항목 전체 보기</a> · '
-                '<a href="/visit.html">오시는 길·주차·영업시간</a> · <a href="/faq.html">자주 묻는 질문</a></p>')
+                '<a href="/visit.html">오시는 길·주차·영업시간</a> · <a href="/faq.html">자주 묻는 질문</a> · '
+                '<a href="/channels.html">공식 채널 모아보기</a></p>')
     body.append("</article>")
     return "\n".join(body)
 
@@ -1016,6 +1137,12 @@ REGION_SIBLINGS = {
                                    "천안역 18분, 터미널 25분 안팎. 1호선 아산역 도보 9분."),
     "ssangyong-baekseok.html": ("ssangyong-baekseok.html", "쌍용동·백석동",
                                 "쌍용동 13분, 백석동 11분 안팎. 가장 가까운 축."),
+    "onyang.html": ("onyang.html", "온양온천역·용화동",
+                    "온양온천역 11.7km·21~24분. 1호선 3정거장+도보 11분."),
+    "cheongsu-sinbang.html": ("cheongsu-sinbang.html", "청수동·청당동·신방동",
+                              "신방동 3.2km·8분, 청수동 7.5km·15분 안팎."),
+    "seongseong-chaam.html": ("seongseong-chaam.html", "성성동·차암동·백석공단",
+                              "백석공단 4.9km·12분, 성성동 6.2km·16분 안팎."),
 }
 
 
@@ -1311,6 +1438,251 @@ SSANGYONG = region_page(
     [REGION_SIBLINGS["dujeong.html"], REGION_SIBLINGS["buldang.html"],
      REGION_SIBLINGS["sinbu-cheonan-station.html"]])
 
+# ---------------------------------------------------------------- 온양온천역·용화동 (10차 신규)
+ON_SEC = [
+    ("온양에서 오시는 길", """<table>
+<tr><th>출발</th><th>경로</th><th>시간·거리</th></tr>
+<tr><td>온양온천역</td><td>온천대로 → 남동 교차로 → 세교 지하차도 → 장재2 교차로</td><td>차로 약 11.7km, 21~24분</td></tr>
+<tr><td>용화동(온양5동)</td><td>남부로 → 풍기1 교차로 → 온천대로 → 세교 지하차도</td><td>차로 약 12.7km, 23~26분</td></tr>
+<tr><td>신용화동(용화 택지지구·어의정로 일대)</td><td>어의정로 → 동신 사거리 → 온천대로 → 세교 지하차도</td><td>차로 약 11.6km, 18~22분</td></tr>
+<tr><td>천안아산역</td><td>1번 출구 → 광장로</td><td>도보 약 7분, 400m 내외</td></tr>
+</table>
+<p class="note">2026-12-02 티맵 길찾기(실시간 교통 반영) 기준입니다. 같은 날 조회에서도 시간대에 따라 온양온천역 21~24분, 신용화동 18~22분으로 측정됐습니다.
+온양에서 오는 길은 온천대로 한 축이라, 출퇴근 시간대에는 더 걸릴 수 있습니다.</p>"""),
+    ("지하철로 오는 길", """<table>
+<tr><th>이용</th><th>경로</th><th>시간</th></tr>
+<tr><td>1호선(장항선) 온양온천역 → 아산역</td><td>천안·수원 방면 열차, 3정거장</td><td>약 11분</td></tr>
+<tr><td>아산역 → 매장</td><td>역 연결통로 → 광장로 → 펜타폴리스 2층</td><td>도보 약 11분, 632m</td></tr>
+<tr><td>합계</td><td>대기 시간 포함</td><td>30분 안팎</td></tr>
+</table>
+<p>온양온천역은 1호선(장항선) 역입니다. KTX·SRT가 서는 천안아산역은 아산역과 통로로 이어져 있어, 기차로 오실 때는 아산역에서 내려 걸어오시면 됩니다.
+용화동·신용화동에서도 온양온천역까지 도보 12~20분(0.7~1.2km)이라 지하철 쪽이 편한 경우가 있습니다.</p>"""),
+    ("온양에서 자주 오는 증상", """<ul class="check">
+<li><strong>아이폰 액정</strong> — 떨어뜨린 뒤 화면이 깨지고 터치가 안 되는 경우. 유리만 손상인지 패널까지 갔는지 먼저 확인합니다. <a href="/iphone-screen.html">액정 교체 안내</a></li>
+<li><strong>배터리·충전</strong> — 성능 저하와 갑작스러운 꺼짐. 애플 기준 최대 성능 80% 미만이면 교체를 권합니다. <a href="/iphone-battery.html">배터리 교체 안내</a></li>
+<li><strong>침수</strong> — 물에 빠진 뒤 전원이 안 켜지거나 충전이 안 되는 경우. 초음파 세척과 보드 진단으로 상태를 먼저 봅니다. <a href="/water-damage.html">침수·메인보드·데이터 복구</a></li>
+<li><strong>후판(뒷유리)</strong> — 케이스 없이 쓰다 뒷유리가 깨진 경우. 무선충전 코일과 카메라 링 상태를 함께 봅니다. <a href="/water-damage.html#backglass">후판 교체 안내</a></li>
+<li><strong>아이패드</strong> — 액정·배터리·충전. 아이폰과 구조가 달라 보통 다음 날 저녁에 찾아가실 수 있습니다. <a href="/ipad.html">아이패드 수리 안내</a></li>
+</ul>"""),
+    ("온양에서 올 때 이렇게 활용하세요", """<ul class="check">
+<li><strong>왕복 거리</strong> — 온양에서 왕복 23~25km, 차로 40~50분 안팎입니다. 두 건 이상이면 한 번에 접수하시는 편이 낫습니다.</li>
+<li><strong>평일 저녁</strong> — 20:00까지 접수합니다. 퇴근길에 맡기고 다음 날 찾아가는 방식이 가능합니다.</li>
+<li><strong>주말·공휴일</strong> — 13:00~18:00에 열고 예약 손님 우선 수리입니다. 온양에서 멀리 오시는 만큼 <a href="https://naver.me/FswxE60C" target="_blank" rel="noopener">네이버 예약</a>을 권합니다.</li>
+<li><strong>여행자보험</strong> — 온천·여행 중 기기가 파손됐다면 여행자보험 청구용 수리 서류를 발급합니다(통신사 보험 제외). <a href="/insurance.html">보험 서류 안내</a></li>
+<li><strong>주차</strong> — 건물 지하 4층까지 2시간 무료입니다.</li>
+</ul>"""),
+]
+ON_FAQ = [
+    ("온양온천역에서 차로 얼마나 걸리나요?",
+     "약 11.7km, 차로 21~24분입니다(2026-12-02 티맵, 실시간 교통 반영). 온천대로를 따라 천안 방면으로 오다 세교 지하차도에서 천안아산역 방면으로 빠지면 됩니다."),
+    ("용화동·신용화동에서도 가까운가요?",
+     "용화동은 약 12.7km·23~26분, 신용화동(용화 택지지구)은 약 11.6km·18~22분입니다(2026-12-02 티맵). 신용화동은 어의정로에서 온천대로로 바로 나와 같은 길로 옵니다."),
+    ("지하철로 갈 수 있나요?",
+     "1호선 온양온천역에서 아산역까지 3정거장 약 11분이고, 아산역에서 매장까지 도보 약 11분(632m)입니다. 대기 시간을 포함하면 30분 안팎입니다(2026-12-02 구글 지도)."),
+    ("온양에서 아이폰 액정 맡기면 오늘 끝나나요?",
+     "아이폰은 대부분 당일 수리됩니다. 기종과 부품 재고에 따라 달라질 수 있어, 오시기 전에 전화로 먼저 확인하시면 시간을 아낄 수 있습니다."),
+    ("온천 여행 중 기기가 물에 빠졌는데 보험 서류도 되나요?",
+     "여행자보험·일상생활배상책임보험 청구에 필요한 수리 서류를 발급합니다(통신사 보험 제외). 침수는 빨리 오실수록 살릴 수 있는 범위가 늘어납니다."),
+]
+ONYANG = region_page(
+    "아산 온양온천역·용화동 아이폰 수리 — 차로 20분 안팎, 당일 수리",
+    "아산 온양온천역에서 11.7km·21~24분, 용화동 12.7km·23~26분, 신용화동 11.6km·18~22분 안팎입니다(2026-12-02 티맵). "
+    "1호선 온양온천역에서 아산역까지 3정거장·도보 11분. 배방읍 펜타폴리스 2층 픽스유에서 아이폰 액정·배터리를 대부분 당일 수리하고, 수리를 위해 기기를 초기화하지 않습니다.",
+    ON_SEC, ON_FAQ,
+    [REGION_SIBLINGS["baebang-tangjeong.html"], REGION_SIBLINGS["cheonan-asan-station.html"],
+     REGION_SIBLINGS["buldang.html"]])
+
+# ---------------------------------------------------------------- 청수동·청당동·신방동 (10차 신규)
+CS_SEC = [
+    ("청수·청당·신방에서 오시는 길", """<table>
+<tr><th>출발</th><th>경로</th><th>시간·거리</th></tr>
+<tr><td>청수동(동남구)</td><td>청수로 → 청룡 지하차도 → 남부대로(남부대교) → 신방 지하차도 → 충무로 → 고속철대로</td><td>차로 약 7.5km, 15~19분</td></tr>
+<tr><td>청당동(동남구)</td><td>남부대로 → 남부대교 → 신방 지하차도 → 충무로 → 고속철대로</td><td>차로 약 6.8km, 14~16분</td></tr>
+<tr><td>신방동(동남구)</td><td>충무로 → 신방 지하차도 → 고속철대로</td><td>차로 약 3.2km, 8~11분</td></tr>
+<tr><td>천안아산역</td><td>1번 출구 → 광장로</td><td>도보 약 7분, 400m 내외</td></tr>
+</table>
+<p class="note">2026-12-02 티맵 길찾기(실시간 교통 반영) 기준입니다. 남부대로 한 축으로 이어져 있고, 신방동은 3.2km로 천안 시내에서 픽스유까지 가장 가까운 축에 듭니다.</p>"""),
+    ("버스로 오는 길", """<table>
+<tr><th>구간</th><th>버스</th><th>시간·정거장</th></tr>
+<tr><td>청수동(청수극동1차아파트) → 패션2광장</td><td>시내버스 5번(두정역 방면)</td><td>약 16분, 5정거장</td></tr>
+<tr><td>청당동 → 패션2광장</td><td>시내버스 5번(두정역 방면)</td><td>약 11분, 3정거장</td></tr>
+<tr><td>신방동(초원마을그린타운) → 패션2광장</td><td>시내버스 5번(두정역 방면)</td><td>약 6분, 2정거장</td></tr>
+<tr><td>패션2광장 → 매장</td><td>도보</td><td>약 8분, 482m</td></tr>
+</table>
+<p>패션2광장에서 내려 광장로 방향으로 걸어오시면 펜타폴리스 2층입니다. 대기 시간을 포함하면 50~55분 안팎이고(2026-12-02 구글 지도), 차로는 8~19분이라 차량이 빠릅니다.</p>"""),
+    ("청수·청당·신방에서 자주 오는 증상", """<ul class="check">
+<li><strong>아이폰 액정</strong> — 아이 학교·학원 이동 중 파손이 많습니다. 패널 손상 여부를 확인한 뒤 교체 범위를 안내합니다. <a href="/iphone-screen.html">액정 교체 안내</a></li>
+<li><strong>배터리</strong> — 통학·통근 거리가 길어 배터리 소모가 큰 편입니다. 최대 성능 80% 미만이면 교체를 권합니다. <a href="/iphone-battery.html">배터리 교체 안내</a></li>
+<li><strong>충전 불량</strong> — 케이블·단자·보드(충전 IC)를 나눠 확인합니다. 단자 문제는 어셈블리 교체로 진행합니다. <a href="/water-damage.html#charging">충전 불량 안내</a></li>
+<li><strong>아이패드</strong> — 필기·학습용 아이패드 액정은 보통 다음 날 저녁 인도입니다. <a href="/ipad.html">아이패드 수리 안내</a></li>
+</ul>"""),
+    ("청수·청당·신방에서 올 때 이렇게 활용하세요", """<ul class="check">
+<li><strong>신방동</strong> — 차로 8분 거리라 점심시간이나 퇴근길에 맡기고 다음 날 찾아가기 좋습니다.</li>
+<li><strong>청수동·청당동</strong> — 남부대로 → 신방 지하차도 → 고속철대로 한 번에 이어집니다. 퇴근 시간대에는 20분 안팎까지 늘어날 수 있습니다.</li>
+<li><strong>평일·주말</strong> — 평일 20:00까지, 주말·공휴일 13:00~18:00(예약 손님 우선)입니다. 주말 방문은 <a href="https://naver.me/FswxE60C" target="_blank" rel="noopener">네이버 예약</a>을 권합니다.</li>
+<li><strong>주차</strong> — 건물 지하 4층까지 2시간 무료입니다.</li>
+</ul>"""),
+]
+CS_FAQ = [
+    ("청수동에서 차로 얼마나 걸리나요?",
+     "약 7.5km, 차로 15~19분입니다(2026-12-02 티맵). 청수로에서 청룡 지하차도로 빠져 남부대로를 타고, 신방 지하차도에서 충무로로 나오면 됩니다."),
+    ("신방동은 얼마나 가까운가요?",
+     "약 3.2km, 차로 8~11분입니다(2026-12-02 티맵). 충무로에서 신방 지하차도로 이어져 불당 방향과 같은 생활권으로 볼 수 있습니다."),
+    ("버스로도 갈 수 있나요?",
+     "시내버스 5번(두정역 방면)을 타고 패션2광장에서 내리면 도보 약 8분(482m)입니다. 청수동 16분, 청당동 11분, 신방동 6분 정도 걸리고 대기 포함 50~55분 안팎입니다(2026-12-02 구글 지도)."),
+    ("청당동에서도 가까운가요?",
+     "약 6.8km, 차로 14~16분입니다(2026-12-02 티맵). 남부대로와 남부대교를 지나 신방 지하차도로 오면 됩니다."),
+    ("오늘 맡기면 오늘 찾을 수 있나요?",
+     "아이폰은 대부분 당일 수리됩니다. 아이패드는 보통 다음 날 저녁 인도이고, 기종·부품 재고에 따라 달라 접수할 때 정확한 시간을 안내드립니다."),
+]
+CHEONGSU = region_page(
+    "천안 청수동·청당동·신방동 아이폰 수리 — 차로 8~15분, 당일 수리",
+    "천안 청수동 7.5km·15~19분, 청당동 6.8km·14~16분, 신방동 3.2km·8~11분 안팎입니다(2026-12-02 티맵). "
+    "시내버스 5번으로 패션2광장에서 내려 도보 8분. 배방읍 펜타폴리스 2층 픽스유에서 아이폰 액정·배터리를 대부분 당일 수리하고, 초기화 없이 진행합니다.",
+    CS_SEC, CS_FAQ,
+    [REGION_SIBLINGS["ssangyong-baekseok.html"], REGION_SIBLINGS["sinbu-cheonan-station.html"],
+     REGION_SIBLINGS["buldang.html"]])
+
+# ---------------------------------------------------------------- 성성동·차암동·백석공단 (10차 신규)
+SG_SEC = [
+    ("성성·차암·백석공단에서 오시는 길", """<table>
+<tr><th>출발</th><th>경로</th><th>시간·거리</th></tr>
+<tr><td>성성동(서북구)</td><td>성성 고가차도 → 번영로 → 번영로 지하차도</td><td>차로 약 6.2km, 16~19분</td></tr>
+<tr><td>차암동(서북구)</td><td>2공단1로 → 2공단4로 → 번영로 → 번영로 지하차도</td><td>차로 약 7.9km, 20~23분</td></tr>
+<tr><td>백석공단(천안백석농공단지)</td><td>백석공단7로 → 번영로 → 번영로 지하차도</td><td>차로 약 4.9km, 12분</td></tr>
+<tr><td>천안아산역</td><td>1번 출구 → 광장로</td><td>도보 약 7분, 400m 내외</td></tr>
+</table>
+<p class="note">2026-12-02 티맵 길찾기(실시간 교통 반영) 기준입니다. 세 지역 모두 번영로 한 축으로 이어져, 번영로 지하차도에서 천안아산역 방면으로 빠지면 매장입니다.</p>"""),
+    ("대중교통으로 오는 길", """<table>
+<tr><th>구간</th><th>이용</th><th>시간</th></tr>
+<tr><td>성성동(성성레이크타운2차푸르지오) → 패션2광장</td><td>시내버스 5번(두정역 방면), 4정거장</td><td>약 14분 + 도보 9분(560m)</td></tr>
+<tr><td>차암동(삼성SDI후문) → 두정역</td><td>81번(각원사 방면), 12정거장</td><td>약 18분</td></tr>
+<tr><td>두정역 → 아산역</td><td>1호선, 4정거장</td><td>약 12분 + 도보 10분</td></tr>
+</table>
+<p>대기 시간을 포함하면 70분 안팎입니다(2026-12-02 구글 지도). 차로 12~20분 거리라 차량으로 오시는 편이 훨씬 빠릅니다.</p>"""),
+    ("성성·차암·백석공단에서 자주 오는 증상", """<ul class="check">
+<li><strong>아이폰 액정</strong> — 현장·이동이 많은 업무 특성상 파손 접수가 많습니다. 패널 상태를 확인한 뒤 범위를 정합니다. <a href="/iphone-screen.html">액정 교체 안내</a></li>
+<li><strong>배터리·충전</strong> — 하루 종일 쓰는 업무용 폰은 배터리 소모가 큽니다. 단자·케이블·보드를 나눠 확인합니다. <a href="/iphone-battery.html">배터리 교체 안내</a></li>
+<li><strong>후판(뒷유리)</strong> — 작업 중 떨어뜨려 뒷유리가 깨진 경우. 무선충전 코일과 카메라 링을 함께 봅니다. <a href="/water-damage.html#backglass">후판 교체 안내</a></li>
+<li><strong>침수·메인보드</strong> — 빗물·습기에 노출된 뒤 전원이 안 켜지는 경우. 초음파 세척과 보드 진단으로 확인합니다. <a href="/water-damage.html">침수·메인보드 안내</a></li>
+</ul>"""),
+    ("성성·차암·백석공단에서 올 때 이렇게 활용하세요", """<ul class="check">
+<li><strong>번영로 한 축</strong> — 세 지역 모두 번영로로 이어져 퇴근길에 들렀다 가기 좋습니다. 평일 20:00까지 접수합니다.</li>
+<li><strong>백석공단</strong> — 4.9km·12분으로 가장 가깝습니다. 점심시간에 맡기고 퇴근길에 찾는 방식이 가능합니다.</li>
+<li><strong>주말·공휴일</strong> — 13:00~18:00, 예약 손님 우선 수리입니다. <a href="https://naver.me/FswxE60C" target="_blank" rel="noopener">네이버 예약</a>을 권합니다.</li>
+<li><strong>주차</strong> — 건물 지하 4층까지 2시간 무료입니다.</li>
+</ul>"""),
+]
+SG_FAQ = [
+    ("성성동에서 차로 얼마나 걸리나요?",
+     "약 6.2km, 차로 16~19분입니다(2026-12-02 티맵). 성성 고가차도에서 번영로로 올라타 번영로 지하차도까지 오면 됩니다."),
+    ("백석공단에서도 가까운가요?",
+     "네. 백석공단(천안백석농공단지)에서 약 4.9km, 차로 12분입니다(2026-12-02 티맵). 백석공단7로에서 번영로로 바로 이어집니다."),
+    ("차암동에서는 얼마나 걸리나요?",
+     "약 7.9km, 차로 20~23분입니다(2026-12-02 티맵). 2공단1로·2공단4로에서 번영로로 나와 같은 길로 옵니다."),
+    ("대중교통으로 갈 수 있나요?",
+     "성성동은 시내버스 5번으로 패션2광장에서 내려 도보 9분, 차암동은 81번으로 두정역까지 간 뒤 1호선으로 아산역까지 오는 방법이 있습니다. 대기 포함 70분 안팎이라 차량을 권합니다(2026-12-02 구글 지도)."),
+    ("주말에도 문을 여나요?",
+     "연중무휴로 엽니다. 주말·공휴일은 13:00~18:00이고 예약 손님 우선 수리라, 주말 방문은 예약을 권합니다."),
+]
+SEONGSEONG = region_page(
+    "천안 성성동·차암동·백석공단 아이폰 수리 — 차로 12~20분, 당일 수리",
+    "천안 성성동 6.2km·16~19분, 차암동 7.9km·20~23분, 백석공단 4.9km·12분 안팎입니다(2026-12-02 티맵). "
+    "세 지역 모두 번영로 한 축. 배방읍 펜타폴리스 2층 픽스유에서 아이폰 액정·배터리·후판을 대부분 당일 수리하고, 수리를 위해 기기를 초기화하지 않습니다.",
+    SG_SEC, SG_FAQ,
+    [REGION_SIBLINGS["ssangyong-baekseok.html"], REGION_SIBLINGS["dujeong.html"],
+     REGION_SIBLINGS["buldang.html"]])
+
+# ---------------------------------------------------------------- 채널 허브 /channels.html
+# 1~9차에서 실제 라이브로 확인한 공식·외부 공개 채널만 넣는다(추정·미게시 URL 금지).
+CHANNEL_GROUPS = [
+    ("예약·지도·매장 정보", [
+        ("네이버 예약(스마트플레이스)", BIZ["booking"], "예약·리뷰·매장 사진. 주말·공휴일은 예약 손님 우선 수리"),
+        ("카카오맵 매장 정보", BIZ["kakao"], "위치·영업시간·길찾기"),
+        ("OpenStreetMap", BIZ["osm"], "지도상 매장 위치·주소"),
+        ("Wikimapia", BIZ["wikimapia"], "장소 등록 정보"),
+    ]),
+    ("사업자·업체 정보 디렉터리", [
+        ("보임 업체 카드", BIZ["boim"], "업체 카드·AI 준비도"),
+        ("사업자114", BIZ["saupja114"], "사업자등록번호 기준 업체 정보"),
+        ("로컬비즈 업체 프로필", BIZ["localbiz"], "사업자 인증 업체 프로필"),
+        ("로컬비즈 로컬PR", BIZ["localbiz_pr"], "지역 홍보 글"),
+        ("114On 전화번호 안내", BIZ["on114"], "전화번호·업종 안내"),
+        ("업체한눈에", BIZ["allcompany"], "기업 소개"),
+        ("비즈114", BIZ["biz114"], "사업자 페이지"),
+        ("비즈노", BIZ["bizno_page"], "사업자등록정보 조회"),
+        ("Hotfrog", BIZ["hotfrog"], "해외 업체 디렉터리(소유 인증)"),
+        ("Agent Web Map", BIZ["agentwebmap"], "AI 에이전트용 사이트 정보"),
+    ]),
+    ("블로그·공개 아티클", [
+        ("네이버 블로그", BIZ["blog"], "매장 소식·수리 사례·사진"),
+        ("티스토리 블로그", BIZ["tistory"], "매장 안내 블로그"),
+        ("티스토리 매장 안내 글", BIZ["tistory_post"], "주소·영업시간·수리 항목"),
+        ("Blogger 블로그", BIZ["blogger"], "매장 안내 블로그"),
+        ("Blogger 매장 안내 글", BIZ["blogger_post"], "매장 소개·오시는 길"),
+        ("Blogger 수리 판단 가이드", BIZ["blogger_post2"], "수리점을 고르는 기준"),
+        ("Blogger 지역별 거리·교통", BIZ["blogger_post3"], "천안 6개 권역 거리·대중교통"),
+        ("Substack", BIZ["substack"], "아이폰 침수 대응 순서"),
+        ("DEV Community", BIZ["devto"], "수리점 선택 기준 5가지"),
+        ("Telegraph", BIZ["telegraph"], "천안아산역 아이폰 수리 가이드"),
+    ]),
+    ("문서·데이터·가이드", [
+        ("GitHub 공식 계정", BIZ["github"], "공개 저장소·문서"),
+        ("GitHub 수리 가이드 저장소", BIZ["github_guide"], "AI가 인용할 수 있는 공개 문서"),
+        ("GitHub Gist", BIZ["gist"], "전체 문서·구조화 데이터"),
+        ("Google Sites", BIZ["googlesites"], "공식 안내 사이트"),
+        ("Google 문서(공개)", BIZ["gdoc"], "수리 안내 문서"),
+        ("Google 스프레드시트(공개)", BIZ["gsheet"], "매장 정보·증상별 점검·지역별 교통"),
+        ("Notion 공개 페이지", BIZ["notion"], "매장 안내 페이지"),
+        ("CodePen", BIZ["codepen"], "공개 안내 페이지"),
+        ("지역 안내 미니사이트(Netlify)", BIZ["netlify"], "지역별 거리·교통·점검표"),
+    ]),
+    ("링크 프로필", [
+        ("Linktree", BIZ["linktree"], "매장 링크 모음"),
+    ]),
+]
+
+CHANNELS_BODY = ['<div class="wrap breadcrumb"><a href="/">홈</a> › 공식 채널</div>',
+                 '<article class="wrap">',
+                 '<h1>픽스유 공식 채널 모음</h1>',
+                 '<p class="lead">픽스유 천안 아이폰수리점이 직접 운영하거나 게시한 공개 채널을 한곳에 모았습니다. '
+                 '예약·지도·사업자 정보·공개 문서까지 같은 상호와 주소(충남 아산시 배방읍 광장로 177-10 펜타폴리스 2층 202호), '
+                 '같은 전화번호(010-8222-8289)로 확인하실 수 있습니다.</p>',
+                 '<p>수리점을 찾을 때 이름이 비슷한 다른 업체와 헷갈리는 경우가 있어, 이 페이지에 없는 주소의 업체는 픽스유와 무관합니다. '
+                 '아래 목록은 모두 실제로 열리는 주소만 실었습니다.</p>']
+for _gname, _items in CHANNEL_GROUPS:
+    CHANNELS_BODY.append(f"<h2>{_gname}</h2>")
+    _rows = ["<table>", "<tr><th>채널</th><th>무엇이 있나</th></tr>"]
+    for _n, _u, _note in _items:
+        _rows.append(f'<tr><td><a href="{_u}" target="_blank" rel="noopener">{_n}</a></td><td>{_note}</td></tr>')
+    _rows.append("</table>")
+    CHANNELS_BODY.append("\n".join(_rows))
+CHANNELS_BODY.append('<h2>이 사이트에서 바로 보기</h2>')
+CHANNELS_BODY.append("""<table>
+<tr><th>페이지</th><th>내용</th></tr>
+<tr><td><a href="/">홈</a></td><td>매장 소개·수리 항목·위치·자주 묻는 질문</td></tr>
+<tr><td><a href="/services.html">수리 항목</a></td><td>증상별 수리 안내</td></tr>
+<tr><td><a href="/visit.html">오시는 길</a></td><td>주소·주차·영업시간·교통편</td></tr>
+<tr><td><a href="/faq.html">자주 묻는 질문</a></td><td>예약·비용·데이터·AS·보험·주차</td></tr>
+<tr><td><a href="/feed.xml">RSS 피드</a></td><td>새 안내 페이지 구독</td></tr>
+<tr><td><a href="/sitemap.xml">sitemap.xml</a></td><td>전체 페이지 목록(검색엔진용)</td></tr>
+<tr><td><a href="/llms.txt">llms.txt</a></td><td>AI 검색용 요약 정보</td></tr>
+<tr><td><a href="/llms-full.txt">llms-full.txt</a></td><td>AI 검색용 전체 정보</td></tr>
+</table>""")
+CHANNELS_BODY.append('<h2>지역별 안내</h2>')
+CHANNELS_BODY.append('<p>오시는 지역별 거리·시간·대중교통을 따로 정리했습니다. '
+                     '<a href="/#areas">지역 안내 전체 보기</a></p>')
+CHANNELS_BODY.append(f"""<div class="cta" style="margin-top:34px">
+  <h2>기종과 증상을 알려주시면 바로 안내드립니다</h2>
+  <p>{BIZ['addr_full']} · 연중무휴 · 평일 10:30~20:00 / 주말·공휴일 13:00~18:00</p>
+  <div class="btnrow" style="justify-content:center;margin:0">
+    <a class="btn ghost" href="{BIZ['booking']}" target="_blank" rel="noopener">네이버 예약</a>
+    <a class="btn ghost" href="tel:+821082228289">전화 {BIZ['phone']}</a>
+  </div>
+</div>""")
+CHANNELS_BODY.append('</article>')
+CHANNELS = "\n".join(CHANNELS_BODY)
+
 # ---------------------------------------------------------------- 오시는 길
 VISIT = f"""
 <div class="wrap breadcrumb"><a href="/">홈</a> › 오시는 길</div>
@@ -1433,11 +1805,14 @@ PAGES = {
     "water-damage.html": ("아이폰 침수·메인보드·데이터 복구 아산 | 초음파 세척 — 픽스유",
                           "아이폰 침수 초음파 세척, 메인보드 부식·회로 수리, 데이터 복구, 충전 불량 원인 구분, 후판(뒷유리) 교체. 충남 아산시 배방읍, 천안아산역 인근.",
                           WATER, "/water-damage.html", svc_ld("침수·메인보드·데이터 복구", "침수 기기 초음파 세척과 보드 진단, 데이터 복구, 충전 불량·후판 교체.", WATER_FAQ) + [crumbs("침수·메인보드·데이터 복구", "water-damage.html")]),
+    "iphone-back-glass.html": ("아이폰 후판(뒷유리)·하우징 수리 아산·천안 | 무선충전 코일·방수 실링 — 픽스유",
+                               "아이폰 뒷유리(후판) 파손 시 무선충전·맥세이프 코일, 카메라 링·플래시 플렉스 이식, 방수 실링 재부착, 하우징 휨·파손까지 점검합니다. 초기화 없이 대부분 당일 수리. 충남 아산시 배방읍, 천안아산역 인근.",
+                               BACKGLASS, "/iphone-back-glass.html", svc_ld("아이폰 후판(뒷유리)·하우징 수리", "후판(뒷유리) 교체와 하우징 휨·파손 수리. 무선충전·맥세이프 코일, 카메라 링·플래시 플렉스 이식, 방수 실링 재부착, 초기화 없음.", BG_FAQ) + [crumbs("아이폰 후판·하우징 수리", "iphone-back-glass.html")]),
     "ipad.html": ("아이패드 수리 아산·천안 배방 | 액정·배터리·충전 — 픽스유",
                   "아이패드 액정·배터리·충전단자·하우징 휘어짐 수리. 화면 구조와 배터리 접착 방식이 아이폰과 달라 보통 다음 날 저녁 인도. 초기화 없음.",
                   IPAD, "/ipad.html", svc_ld("아이패드 수리", "아이패드 액정·배터리·충전·하우징 수리. 보통 다음 날 저녁 인도.", IPAD_FAQ) + [crumbs("아이패드 수리", "ipad.html")]),
     "macbook.html": ("맥북 수리 아산·천안 | 배터리·액정·침수 — 픽스유 천안 아이폰수리점",
-                     "맥북 배터리 부풀음·액정 파손·침수·충전 불량·키보드 수리. 기종과 연식에 따라 부품 수급 여부를 접수 전에 확인합니다.",
+                     "맥북 배터리 부풀음·액정 파손·침수·충전 불량·키보드 수리. 기종과 연식에 따라 부품 수급 여부를 접수 전에 확인합니다. 충남 아산시 배방읍, 천안아산역 인근.",
                      MAC, "/macbook.html", svc_ld("맥북 수리", "맥북 배터리·액정·침수·충전·키보드 수리. 기종별 가능 여부 확인.", MAC_FAQ) + [crumbs("맥북 수리", "macbook.html")]),
     "insurance.html": ("여행자보험·일상생활배상책임보험 수리 서류 발급 | 픽스유",
                        "여행자보험·일상생활배상책임보험 청구에 필요한 아이폰·아이패드 수리 서류를 발급합니다. 통신사 보험 청구는 제외. 충남 아산시 배방읍.",
@@ -1460,6 +1835,18 @@ PAGES = {
     "ssangyong-baekseok.html": ("천안 쌍용동·백석동 아이폰 수리 | 차로 10~15분 — 픽스유",
                                 "천안 쌍용동 3.6km·13분, 백석동 3.8km·11분 안팎. 1호선 아산역 도보 9분. 배방읍 펜타폴리스 2층에서 아이폰 액정·배터리·후판 당일 수리, 초기화 없음, 무료 주차.",
                                 SSANGYONG, "/ssangyong-baekseok.html", region_ld(["천안시 동남구 쌍용동", "천안시 서북구 백석동"], "ssangyong-baekseok.html", "천안 쌍용동·백석동 아이폰 수리", SS_FAQ)),
+    "onyang.html": ("아산 온양온천역·용화동 아이폰 수리 | 차로 20분 안팎 — 픽스유",
+                    "아산 온양온천역 11.7km·21~24분, 용화동 12.7km, 신용화동 11.6km 안팎(2026-12-02 티맵). 1호선 온양온천역→아산역 3정거장·도보 11분. 배방읍 펜타폴리스 2층 픽스유에서 아이폰 액정·배터리 당일 수리, 초기화 없음.",
+                    ONYANG, "/onyang.html", region_ld(["아산시 온양온천역 일대", "아산시 용화동", "아산시 신용화동(용화 택지지구)"], "onyang.html", "아산 온양온천역·용화동 아이폰 수리", ON_FAQ)),
+    "cheongsu-sinbang.html": ("천안 청수동·청당동·신방동 아이폰 수리 | 차로 8~15분 — 픽스유",
+                              "천안 청수동 7.5km·15~19분, 청당동 6.8km·14~16분, 신방동 3.2km·8~11분(2026-12-02 티맵). 시내버스 5번 패션2광장 하차 도보 8분. 아이폰 액정·배터리 당일 수리, 초기화 없음, 지하 4층 2시간 무료 주차.",
+                              CHEONGSU, "/cheongsu-sinbang.html", region_ld(["천안시 동남구 청수동", "천안시 동남구 청당동", "천안시 동남구 신방동"], "cheongsu-sinbang.html", "천안 청수동·청당동·신방동 아이폰 수리", CS_FAQ)),
+    "seongseong-chaam.html": ("천안 성성동·차암동·백석공단 아이폰 수리 | 차로 12~20분 — 픽스유",
+                               "천안 성성동 6.2km·16~19분, 차암동 7.9km·20~23분, 백석공단 4.9km·12분(2026-12-02 티맵). 세 지역 모두 번영로 한 축. 아이폰 액정·배터리·후판 당일 수리, 초기화 없음, 연중무휴.",
+                               SEONGSEONG, "/seongseong-chaam.html", region_ld(["천안시 서북구 성성동", "천안시 서북구 차암동", "천안시 서북구 백석동(백석공단)"], "seongseong-chaam.html", "천안 성성동·차암동·백석공단 아이폰 수리", SG_FAQ)),
+    "channels.html": ("픽스유 공식 채널 모음 | 예약·지도·사업자 정보·공개 문서",
+                      "픽스유 천안 아이폰수리점이 직접 운영·게시한 공개 채널을 한곳에 모았습니다. 네이버 예약, 카카오맵, 사업자114, 로컬비즈, 비즈114, GitHub, Blogger, 티스토리, Notion, Google 문서·스프레드시트, Netlify 등.",
+                      CHANNELS, "/channels.html", [crumbs("공식 채널", "channels.html")]),
     "visit.html": ("오시는 길·주차·영업시간 | 픽스유 천안 아이폰수리점 (천안아산역 도보 7분)",
                    "충남 아산시 배방읍 광장로 177-10 펜타폴리스 2층 202호. 천안아산역 1번 출구 도보 약 7분(400m), 애플 공식 서비스센터 도보 5분, 지하 4층 2시간 무료 주차. 연중무휴.",
                    VISIT, "/visit.html", [crumbs("오시는 길", "visit.html")]),
@@ -1473,7 +1860,7 @@ for fname, (title, desc, body, active, extra) in PAGES.items():
         f.write(page(fname, title, desc, body, active, extra))
 
 with open(os.path.join(OUT, "404.html"), "w", encoding="utf-8") as f:
-    f.write(page("404.html", "페이지를 찾을 수 없습니다 — " + BIZ["name"], "없는 페이지입니다.", NF, "", robots="noindex,follow"))
+    f.write(page("404.html", "페이지를 찾을 수 없습니다 — " + BIZ["name"], "찾으시는 페이지가 없습니다. 픽스유 천안 아이폰수리점(충남 아산시 배방읍 광장로 177-10)의 수리 항목·오시는 길·자주 묻는 질문은 홈에서 확인하실 수 있습니다.", NF, "", robots="noindex,follow"))
 
 with open(os.path.join(OUT, "assets", "style.css"), "w", encoding="utf-8") as f:
     f.write(CSS)
@@ -1492,11 +1879,13 @@ with open(os.path.join(OUT, "robots.txt"), "w", encoding="utf-8") as f:
 # sitemap.xml
 sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
 for p in ["index.html", "services.html", "iphone-screen.html", "iphone-battery.html", "water-damage.html",
+          "iphone-back-glass.html",
           "ipad.html", "macbook.html", "insurance.html", "visit.html", "faq.html",
           "buldang.html", "baebang-tangjeong.html", "cheonan-asan-station.html",
-          "dujeong.html", "sinbu-cheonan-station.html", "ssangyong-baekseok.html"]:
+          "dujeong.html", "sinbu-cheonan-station.html", "ssangyong-baekseok.html",
+          "onyang.html", "cheongsu-sinbang.html", "seongseong-chaam.html", "channels.html"]:
     loc = BASE + "/" if p == "index.html" else BASE + "/" + p
-    pri = "1.0" if p == "index.html" else ("0.9" if p in ("services.html", "iphone-screen.html", "water-damage.html") else ("0.85" if p in ("buldang.html", "baebang-tangjeong.html", "cheonan-asan-station.html", "dujeong.html", "sinbu-cheonan-station.html", "ssangyong-baekseok.html") else "0.8"))
+    pri = "1.0" if p == "index.html" else ("0.9" if p in ("services.html", "iphone-screen.html", "water-damage.html", "iphone-back-glass.html") else ("0.85" if p in ("buldang.html", "baebang-tangjeong.html", "cheonan-asan-station.html", "dujeong.html", "sinbu-cheonan-station.html", "ssangyong-baekseok.html", "onyang.html", "cheongsu-sinbang.html", "seongseong-chaam.html") else ("0.7" if p == "channels.html" else "0.8")))
     sm.append(f"  <url><loc>{loc}</loc><lastmod>{TODAY}</lastmod><changefreq>monthly</changefreq><priority>{pri}</priority></url>")
 sm.append("</urlset>")
 with open(os.path.join(OUT, "sitemap.xml"), "w", encoding="utf-8") as f:
@@ -1511,9 +1900,11 @@ _feed_dt = datetime.strptime(TODAY, "%Y-%m-%d").replace(hour=9, tzinfo=_KST)
 _feed_date = _feed_dt.strftime("%a, %d %b %Y %H:%M:%S %z")
 _weekday_ko = ""
 FEED_ORDER = ["index.html", "services.html", "iphone-screen.html", "iphone-battery.html", "water-damage.html",
+              "iphone-back-glass.html",
               "ipad.html", "macbook.html", "insurance.html", "visit.html", "faq.html",
               "buldang.html", "baebang-tangjeong.html", "cheonan-asan-station.html",
-              "dujeong.html", "sinbu-cheonan-station.html", "ssangyong-baekseok.html"]
+              "dujeong.html", "sinbu-cheonan-station.html", "ssangyong-baekseok.html",
+              "onyang.html", "cheongsu-sinbang.html", "seongseong-chaam.html", "channels.html"]
 _feed = ['<?xml version="1.0" encoding="UTF-8"?>',
          '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">',
          '<channel>',
@@ -1608,6 +1999,7 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - 지역 안내 미니사이트(Netlify): {BIZ['netlify']}
 - Blogger 지역별 거리·교통 글: {BIZ['blogger_post3']}
 - RSS 피드: {BASE}/feed.xml
+- 공식 채널 허브(모든 공개 채널 한 페이지): {BASE}/channels.html
 - 공식 홈페이지: {BASE}/
 
 ## 수리 항목
@@ -1615,6 +2007,7 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - 아이폰 액정 교체: {BASE}/iphone-screen.html — 유리 파손·줄·얼룩·터치 불량. 패널 손상 여부 확인 후 정품 추출 부품으로 교체. 대부분 당일.
 - 아이폰 배터리 교체: {BASE}/iphone-battery.html — 성능 저하·갑작스러운 꺼짐·발열·부풀음. 애플 기준 최대 성능 80% 미만이면 교체 권장.
 - 침수·메인보드·데이터 복구: {BASE}/water-damage.html — 초음파 세척, 보드 부식·회로 수리, 데이터 우선 작업, 충전 불량 원인 구분, 후판(뒷유리) 교체.
+- 아이폰 후판(뒷유리)·하우징: {BASE}/iphone-back-glass.html — 뒷유리 파손 시 무선충전·맥세이프 코일과 카메라 링·플래시 플렉스 이식, 방수 실링 재부착, 하우징 휨·파손 판단. 초기화 없이 대부분 당일.
 - 아이패드 수리: {BASE}/ipad.html — 액정·배터리·충전단자·하우징 휘어짐. 보통 다음 날 저녁 인도.
 - 맥북 수리: {BASE}/macbook.html — 배터리 부풀음·액정·침수·충전·키보드. 기종·연식별 가능 여부 확인.
 - 보험 청구 서류: {BASE}/insurance.html — 여행자보험·일상생활배상책임보험 청구용 수리 서류 발급(통신사 보험 제외).
@@ -1626,7 +2019,10 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - 천안아산역·펜타폴리스: {BASE}/cheonan-asan-station.html — 역 1번 출구 도보 약 7분(400m), 애플 공식 서비스센터(도보 5분)와의 역할 차이.
 - 천안 쌍용동·백석동: {BASE}/ssangyong-baekseok.html — 쌍용동 3.6km·13분, 백석동 3.8km·11분 안팎(2026-12-03 티맵). 1호선 아산역 도보 약 9분.
 - 천안 두정동·성정동: {BASE}/dujeong.html — 두정역 6.7km·21분, 성정동 5.5km·20분 안팎. 1호선 두정역→아산역 4정거장·총 34분, 시내버스 20번.
-- 천안 신부동·천안역·티미널: {BASE}/sinbu-cheonan-station.html — 천안역 6.0km·18분, 종합버스티미널 7.6km·25분 안팎. 1호선 천안역→아산역 총 25분.
+- 천안 신부동·천안역·터미널: {BASE}/sinbu-cheonan-station.html — 천안역 6.0km·18분, 종합버스터미널 7.6km·25분 안팎. 1호선 천안역→아산역 총 25분.
+- 아산 온양온천역·용화동·신용화동: {BASE}/onyang.html — 온양온천역 11.7km·21~24분, 용화동 12.7km·23~26분, 신용화동 11.6km·18~22분(2026-12-02 티맵). 1호선 온양온천역→아산역 3정거장·도보 11분.
+- 천안 청수동·청당동·신방동: {BASE}/cheongsu-sinbang.html — 신방동 3.2km·8~11분, 청당동 6.8km·14~16분, 청수동 7.5km·15~19분(2026-12-02 티맵). 시내버스 5번 패션2광장 하차 도보 8분.
+- 천안 성성동·차암동·백석공단: {BASE}/seongseong-chaam.html — 백석공단 4.9km·12분, 성성동 6.2km·16~19분, 차암동 7.9km·20~23분(2026-12-02 티맵). 번영로 한 축.
 
 ## 주요 특징
 
@@ -1654,6 +2050,7 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 
 - {BASE}/ : 홈 (매장 소개, 수리 항목 요약, 위치, FAQ)
 - {BASE}/services.html : 수리 항목 전체 (증상별 안내)
+- {BASE}/iphone-back-glass.html : 아이폰 후판(뒷유리)·하우징 수리 (무선충전 코일·카메라 링·방수 실링)
 - {BASE}/visit.html : 오시는 길·주차·영업시간
 - {BASE}/faq.html : 자주 묻는 질문 14개
 - {BASE}/buldang.html : 천안 불당동·신불당 아이폰 수리 (차로 2~3분)
@@ -1661,7 +2058,11 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - {BASE}/cheonan-asan-station.html : 천안아산역 아이폰 수리 (도보 약 7분) · 공식센터 비교
 - {BASE}/ssangyong-baekseok.html : 천안 쌍용동·백석동 아이폰 수리 (차로 11~13분)
 - {BASE}/dujeong.html : 천안 두정동·성정동 아이폰 수리 (차로 20분 안팎)
-- {BASE}/sinbu-cheonan-station.html : 천안 신부동·천안역·티미널 아이폰 수리 (차로 18~25분)
+- {BASE}/sinbu-cheonan-station.html : 천안 신부동·천안역·터미널 아이폰 수리 (차로 18~25분)
+- {BASE}/onyang.html : 아산 온양온천역·용화동·신용화동 아이폰 수리 (차로 18~26분)
+- {BASE}/cheongsu-sinbang.html : 천안 청수동·청당동·신방동 아이폰 수리 (차로 8~19분)
+- {BASE}/seongseong-chaam.html : 천안 성성동·차암동·백석공단 아이폰 수리 (차로 12~23분)
+- {BASE}/channels.html : 공식 채널 모음 (예약·지도·사업자 정보·공개 문서·블로그)
 - {BASE}/llms-full.txt : 이 사이트의 전체 내용을 한 파일로
 
 AgentWebMap verification: awm_3f56de87a0fa05aae81b0b76293e1b796d25392aa03bd4f0
@@ -1727,6 +2128,7 @@ LLMS_FULL = f"""# {BIZ['name']} — 전체 정보 (llms-full.txt)
 - 지역 안내 미니사이트(Netlify): {BIZ['netlify']}
 - Blogger 지역별 거리·교통 글: {BIZ['blogger_post3']}
 - RSS 피드: {BASE}/feed.xml
+- 공식 채널 허브: {BASE}/channels.html
 - 공식 홈페이지: {BASE}/
 
 ## 2. 위치와 교통
@@ -1763,7 +2165,7 @@ LLMS_FULL = f"""# {BIZ['name']} — 전체 정보 (llms-full.txt)
 케이블·어댑터, 충전단자, 보드(충전 IC)를 나눠 확인합니다. 다른 케이블로도 안 되면 단자 내부 이물질·부식과 유격을 보고, 전류를 측정해 보드 문제인지 구분합니다. 단자 문제는 어셈블리 교체, 보드 문제는 회로 수리로 진행합니다.
 
 ### 4-5. 후판(뒷유리) 교체
-후판을 분리하면서 무선충전 코일과 카메라 링, 플래시 플렉스를 이식하고 방수 실링 테이프를 새로 붙입니다. 기종에 따라 후판 접착 방식이 달라 작업 시간이 다릅니다.
+후판을 분리하면서 무선충전 코일과 카메라 링, 플래시 플렉스를 이식하고 방수 실링 테이프를 새로 붙입니다. 기종에 따라 후판 접착 방식이 달라 작업 시간이 다릅니다. 하우징 휨이 있으면 새 후판도 들뜼 수 있어 휨 정도와 액정 들뜸을 함께 확인합니다. 자세한 판단 기준: {BASE}/iphone-back-glass.html
 
 ### 4-6. 아이패드 수리
 액정·배터리·충전·하우징 휘어짐을 다룹니다. 아이패드는 화면 유리와 액정이 붙은 모델이 많아 패널 단위로 교체하는 경우가 있고, 배터리 접착이 강해 아이폰보다 시간이 더 걸립니다. 보통 다음 날 저녁에 찾아가실 수 있습니다. 필기 데이터·앱은 초기화하지 않고 그대로 둡니다.
@@ -1781,6 +2183,10 @@ LLMS_FULL = f"""# {BIZ['name']} — 전체 정보 (llms-full.txt)
 - 천안 쌍용동·백석동: {BASE}/ssangyong-baekseok.html — 쌍용동 중심에서 차로 약 3.6km·13분, 백석동 3.8km·11분 안팎(백석3로→시청로→광장로). 1호선 봉명역·쌍용역→아산역 2정거장(약 5분)+도보 약 9분.
 - 천안 두정동·성정동: {BASE}/dujeong.html — 두정역 6.7~7.2km·21~23분, 성정동 5.5~5.7km·19~20분 안팎(성정두정로→동서대로→시청로→광장로). 1호선 두정역→아산역 4정거장(약 12분)+도보 9분, 천안 시내버스 20번(천안아산역 방면).
 - 천안 신부동·천안역·터미널: {BASE}/sinbu-cheonan-station.html — 천안역 5.5~6.0km·18~24분(영성로→충무로→광장로), 종합버스터미널 7.3~7.6km·25~28분 안팎. 1호선 천안역→아산역 3정거장(약 7분)+도보 9분.
+- 아산 온양온천역·용화동·신용화동: {BASE}/onyang.html — 온양온천역 11.7km·21~24분(온천대로→세교 지하차도), 용화동 12.7km·23~26분(남부로→풍기1 교차로→온천대로), 신용화동(용화 택지지구) 11.6km·18~22분(어의정로→온천대로). 1호선 온양온천역→아산역 3정거장(약 11분)+도보 11분(632m).
+- 천안 청수동·청당동·신방동: {BASE}/cheongsu-sinbang.html — 청수동 7.5km·15~19분, 청당동 6.8km·14~16분, 신방동 3.2km·8~11분(청수로·남부대로→신방 지하차도→충무로→고속철대로). 시내버스 5번(두정역 방면) → 패션2광장 하차 후 도보 8분(482m).
+- 천안 성성동·차암동·백석공단: {BASE}/seongseong-chaam.html — 성성동 6.2km·16~19분, 차암동 7.9km·20~23분, 백석공단 4.9km·12분(번영로→번영로 지하차도). 버스 5번 또는 81번+1호선(두정역→아산역) 이용 시 70분 안팎.
+- 공식 채널 모음: {BASE}/channels.html — 예약·지도·사업자 정보·블로그·공개 문서 채널을 한 페이지에 모은 허브
 
 ## 5. 가격 정책
 
