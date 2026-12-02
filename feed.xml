@@ -119,6 +119,30 @@
     <description>천안아산역 1번 출구에서 도보 약 7분(400m), 펜타폴리스 2층 픽스유. 여행 중 파손·급한 수리, 애플 공식 서비스센터(도보 5분)와의 역할 차이, 여행자보험 청구 서류.</description>
   </item>
   <item>
+    <title>천안 두정동·성정동 아이폰 수리 | 차로 20분 안팎 — 픽스유</title>
+    <link>https://newlife0214509-ome.github.io/dujeong.html</link>
+    <guid isPermaLink="true">https://newlife0214509-ome.github.io/dujeong.html</guid>
+    <pubDate>Wed, 02 Dec 2026 09:00:00 +0900</pubDate>
+    <dc:creator>픽스유 천안 아이폰수리점</dc:creator>
+    <description>천안 서북구 두정동·성정동에서 차로 5.5~6.7km, 20분 안팎. 1호선 두정역→아산역 34분, 시내버스 20번. 배방읍 펜타폴리스 2층에서 아이폰 액정·배터리 당일 수리, 초기화 없음.</description>
+  </item>
+  <item>
+    <title>천안 신부동·천안역·터미널 아이폰 수리 | 차로 20~25분 — 픽스유</title>
+    <link>https://newlife0214509-ome.github.io/sinbu-cheonan-station.html</link>
+    <guid isPermaLink="true">https://newlife0214509-ome.github.io/sinbu-cheonan-station.html</guid>
+    <pubDate>Wed, 02 Dec 2026 09:00:00 +0900</pubDate>
+    <dc:creator>픽스유 천안 아이폰수리점</dc:creator>
+    <description>천안역 6.0km·18분, 종합버스터미널 7.6km·25분 안팎. 1호선 천안역→아산역 25분, KTX 천안아산역 도보 7분. 아이폰 액정·배터리 당일 수리, 여행자보험 서류.</description>
+  </item>
+  <item>
+    <title>천안 쌍용동·백석동 아이폰 수리 | 차로 10~15분 — 픽스유</title>
+    <link>https://newlife0214509-ome.github.io/ssangyong-baekseok.html</link>
+    <guid isPermaLink="true">https://newlife0214509-ome.github.io/ssangyong-baekseok.html</guid>
+    <pubDate>Wed, 02 Dec 2026 09:00:00 +0900</pubDate>
+    <dc:creator>픽스유 천안 아이폰수리점</dc:creator>
+    <description>천안 쌍용동 3.6km·13분, 백석동 3.8km·11분 안팎. 1호선 아산역 도보 9분. 배방읍 펜타폴리스 2층에서 아이폰 액정·배터리·후판 당일 수리, 초기화 없음, 무료 주차.</description>
+  </item>
+  <item>
     <title>공식 수리 가이드 (GitHub Gist)</title>
     <link>https://gist.github.com/newlife0214509-ome/a228adbfb79424c933b8ef0b5dd148c0</link>
     <guid isPermaLink="true">https://gist.github.com/newlife0214509-ome/a228adbfb79424c933b8ef0b5dd148c0</guid>
@@ -157,6 +181,30 @@
     <pubDate>Wed, 02 Dec 2026 09:00:00 +0900</pubDate>
     <dc:creator>픽스유 천안 아이폰수리점</dc:creator>
     <description>매장 정보·증상별 기준·FAQ를 한 장으로 만든 공개 안내 페이지.</description>
+  </item>
+  <item>
+    <title>공개 안내표 (Google 스프레드시트)</title>
+    <link>https://docs.google.com/spreadsheets/d/e/2PACX-1vRhfywnLFyfkYmZpJFN30GIR79-6bvMChT4VVuDKezu6xgg9Is9e8KoztM-fmQODsDcGz5BvOIgzDft/pubhtml</link>
+    <guid isPermaLink="true">https://docs.google.com/spreadsheets/d/e/2PACX-1vRhfywnLFyfkYmZpJFN30GIR79-6bvMChT4VVuDKezu6xgg9Is9e8KoztM-fmQODsDcGz5BvOIgzDft/pubhtml</guid>
+    <pubDate>Wed, 02 Dec 2026 09:00:00 +0900</pubDate>
+    <dc:creator>픽스유 천안 아이폰수리점</dc:creator>
+    <description>매장 정보·증상별 점검 항목과 수리 방식·지역별 거리와 교통을 표로 정리한 공개 안내표.</description>
+  </item>
+  <item>
+    <title>지역 안내 미니사이트 (Netlify)</title>
+    <link>https://fixu-cheonan-region.netlify.app/</link>
+    <guid isPermaLink="true">https://fixu-cheonan-region.netlify.app/</guid>
+    <pubDate>Wed, 02 Dec 2026 09:00:00 +0900</pubDate>
+    <dc:creator>픽스유 천안 아이폰수리점</dc:creator>
+    <description>천안 지역별 거리·교통과 아이폰 증상별 점검 항목만 따로 모은 안내 사이트.</description>
+  </item>
+  <item>
+    <title>지역별 거리·교통 안내 (Blogger)</title>
+    <link>https://fixucheonan.blogspot.com/2026/12/blog-post_02.html</link>
+    <guid isPermaLink="true">https://fixucheonan.blogspot.com/2026/12/blog-post_02.html</guid>
+    <pubDate>Wed, 02 Dec 2026 09:00:00 +0900</pubDate>
+    <dc:creator>픽스유 천안 아이폰수리점</dc:creator>
+    <description>천안 두정·성정·신부·쌍용·백석에서 매장까지 거리와 시간, 대중교통 안내.</description>
   </item>
 </channel>
 </rss>

@@ -53,6 +53,9 @@ BIZ = {
     "blogger": "https://fixucheonan.blogspot.com/",
     "blogger_post": "https://fixucheonan.blogspot.com/2026/12/7.html",
     "blogger_post2": "https://fixucheonan.blogspot.com/2026/12/blog-post.html",
+    "blogger_post3": "https://fixucheonan.blogspot.com/2026/12/blog-post_02.html",
+    "gsheet": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRhfywnLFyfkYmZpJFN30GIR79-6bvMChT4VVuDKezu6xgg9Is9e8KoztM-fmQODsDcGz5BvOIgzDft/pubhtml",
+    "netlify": "https://fixu-cheonan-region.netlify.app/",
     "bizno_page": "https://bizno.net/article/7096600651",
     "bizno": "709-66-00651",
     "ceo": "오명은",
@@ -60,9 +63,11 @@ BIZ = {
     "slogan": "내 손안의 세상을 다시 빛나게",
 }
 
-AREAS = ["아산시 배방읍", "아산시 탕정면", "천안시 서북구 불당동", "천안시 서북구 쌍용동",
-         "천안아산역 일대", "아산시", "천안시"]
-AREAS_TEXT = "아산시 배방읍·탕정면, 천안시 서북구 불당동·쌍용동, 천안아산역 일대"
+AREAS = ["아산시 배방읍", "아산시 탕정면", "천안시 서북구 불당동", "천안시 동남구 쌍용동",
+         "천안시 서북구 두정동", "천안시 서북구 성정동", "천안시 서북구 백석동",
+         "천안시 동남구 신부동", "천안역 일대", "천안아산역 일대", "아산시", "천안시"]
+AREAS_TEXT = ("아산시 배방읍·탕정면, 천안시 서북구 불당동·두정동·성정동·백석동, "
+              "천안시 동남구 쌍용동·신부동·천안역 일대, 천안아산역 일대")
 
 # 실제 라이브가 확인된 공식 교차검증 URL만 넣는다(추정 URL 금지).
 # 2026-12-02 확인: 네이버예약 307→m.place.naver.com/share?id=2083561895,
@@ -74,7 +79,8 @@ SAME_AS = [BIZ["blog"], BIZ["kakao"], BIZ["booking"], BIZ["boim"], BIZ["saupja11
            BIZ["osm"], BIZ["github"], BIZ["hotfrog"], BIZ["wikimapia"], BIZ["github_guide"],
            BIZ["telegraph"], BIZ["devto"], BIZ["substack"], BIZ["tistory"], BIZ["biz114"],
            BIZ["blogger"], BIZ["blogger_post"], BIZ["blogger_post2"], BIZ["bizno_page"],
-           BIZ["gist"], BIZ["googlesites"], BIZ["gdoc"], BIZ["notion"], BIZ["codepen"]]
+           BIZ["gist"], BIZ["googlesites"], BIZ["gdoc"], BIZ["notion"], BIZ["codepen"],
+           BIZ["gsheet"], BIZ["netlify"], BIZ["blogger_post3"]]
 
 # IndexNow 키(2026-12-02 발급). 사이트 루트에 {KEY}.txt 로 배포되며, 바뀌면 이 값을 함께 바꾼다.
 INDEXNOW_KEY = "3a4fff75086ce7e07d03b070d5f614f3"
@@ -555,6 +561,18 @@ INDEX = f"""
         <h3>천안아산역·펜타폴리스</h3>
         <p>역 1번 출구에서 도보 약 7분(400m). 공식 서비스센터와의 역할 차이.</p>
       </a>
+      <a class="card" href="/ssangyong-baekseok.html">
+        <h3>천안 쌍용동·백석동</h3>
+        <p>쌍용동 13분·백석동 11분 안팎(3.6~3.8km). 1호선 아산역 도보 9분.</p>
+      </a>
+      <a class="card" href="/dujeong.html">
+        <h3>천안 두정동·성정동</h3>
+        <p>두정역 차로 21분·성정동 20분 안팎. 퇴근 후에도 평일 20:00까지.</p>
+      </a>
+      <a class="card" href="/sinbu-cheonan-station.html">
+        <h3>천안 신부동·천안역·터미널</h3>
+        <p>천안역 18분·터미널 25분 안팎. 1호선 아산역 도보 9분.</p>
+      </a>
     </div>
   </div>
 </section>
@@ -992,6 +1010,12 @@ REGION_SIBLINGS = {
                                "매장이 있는 배방읍과 탕정면(차로 13분) 안내."),
     "cheonan-asan-station.html": ("cheonan-asan-station.html", "천안아산역",
                                   "역에서 도보 7분, 애플 공식센터와의 역할 차이."),
+    "dujeong.html": ("dujeong.html", "두정동·성정동",
+                     "두정역에서 차로 21분 안팎. 성정동은 20분 안팎."),
+    "sinbu-cheonan-station.html": ("sinbu-cheonan-station.html", "신부동·천안역·터미널",
+                                   "천안역 18분, 터미널 25분 안팎. 1호선 아산역 도보 9분."),
+    "ssangyong-baekseok.html": ("ssangyong-baekseok.html", "쌍용동·백석동",
+                                "쌍용동 13분, 백석동 11분 안팎. 가장 가까운 축."),
 }
 
 
@@ -1134,6 +1158,159 @@ STATION = region_page(
     ST_SEC, ST_FAQ,
     [REGION_SIBLINGS["buldang.html"], REGION_SIBLINGS["baebang-tangjeong.html"]])
 
+# ---------------------------------------------------------------- 두정동·성정동 (9차 신규)
+DJ_SEC = [
+    ("두정동·성정동에서 오는 길", """<table>
+<tr><th>출발</th><th>경로</th><th>시간·거리</th></tr>
+<tr><td>두정역(두정동)</td><td>성정두정로 → 동서대로 → 시청로 → 광장로</td><td>차로 약 6.7km, 21분 안팎</td></tr>
+<tr><td>성정동 중심</td><td>봉정로 → 봉명로 → 서부대로 → 불당대로 → 광장로</td><td>차로 약 5.5km, 20분 안팎</td></tr>
+<tr><td>천안아산역</td><td>1번 출구 → 광장로</td><td>도보 약 7분, 400m 내외</td></tr>
+</table>
+<p class="note">2026-12-02~03 티맵 길찾기 기준입니다. 같은 구간이 퇴근 시간대(17시)에는 두정역 출발 7.2km·23분으로 늘어났습니다.
+신호 대기와 정체에 따라 달라지므로, 시간이 정해져 있다면 10분 정도 여유를 두고 출발하시는 편이 좋습니다.</p>"""),
+    ("지하철·버스로 오는 길", """<table>
+<tr><th>이용</th><th>경로</th><th>시간</th></tr>
+<tr><td>1호선</td><td>두정역 → 아산역 4정거장(약 12분) → 아산역에서 도보 약 9분(0.6km)</td><td>총 34분 안팎</td></tr>
+<tr><td>시내버스 20번</td><td>천안아산역 방면 승차 → Y-씨티 정류장 하차 → 도보 2분</td><td>두정대우1차 기준 19개 정류장</td></tr>
+</table>
+<p>천안아산역(KTX·SRT)과 1호선 아산역은 역 안 연결통로로 이어져 있어, 아산역에서 내려 통로를 따라 나오면 광장로 방향입니다.
+버스 노선과 배차 간격은 바뀔 수 있어 출발 전에 지도 앱에서 확인하시길 권합니다.</p>"""),
+    ("두정동·성정동에서 자주 오는 증상", """<ul class="check">
+<li><strong>아이폰 액정·후판</strong> — 떨어뜨린 뒤 화면 일부가 안 나오거나 터치가 안 되는 경우. 유리만 깨진 것인지 패널까지 간 것인지 먼저 확인합니다. <a href="/iphone-screen.html">액정 교체 안내</a></li>
+<li><strong>배터리·충전</strong> — 하루 종일 쓰는 분이 많아 성능 저하와 충전 불량이 함께 오는 경우가 많습니다. <a href="/iphone-battery.html">배터리 교체 안내</a></li>
+<li><strong>충전단자</strong> — 차량 충전기·보조배터리를 자주 쓰면 단자에 이물질이 붙거나 유격이 생깁니다. 케이블·단자·보드 중 원인을 나눠 봅니다. <a href="/water-damage.html#charging">충전 불량 안내</a></li>
+<li><strong>침수·메인보드</strong> — 물에 빠뜨린 뒤 전원이 안 켜지는 경우. 초음파 세척과 전류 측정으로 상태를 확인합니다. <a href="/water-damage.html">침수 수리 안내</a></li>
+</ul>"""),
+    ("이동 시간이 있는 만큼, 이렇게 비교해 보세요", """<p>픽스유는 천안 시내가 아니라 <strong>아산시 배방읍(천안아산역 옆)</strong>에 있습니다. 두정동·성정동에서 차로 20분 안팎이 걸리는 거리라,
+가까운 수리점과 비교하실 때는 이동 시간만이 아니라 아래 항목을 같이 보시는 편이 좋습니다.</p>
+<ul class="check">
+<li><strong>오늘 끝낼 수 있는가</strong> — 아이폰 액정·배터리는 대부분 당일 처리합니다. 기종과 부품 재고에 따라 달라 접수할 때 정확한 시간을 안내합니다.</li>
+<li><strong>대기 없이 접수되는가</strong> — 전화·네이버 예약으로 기종과 증상을 미리 알려주시면 부품을 준비해 두고 방문 시간에 맞춰 작업합니다.</li>
+<li><strong>어떤 부품을 쓰는가</strong> — 정품 추출 부품을 기본으로 사용합니다.</li>
+<li><strong>초기화를 요구하는가</strong> — 수리를 위해 고객 기기를 초기화하지 않습니다.</li>
+<li><strong>주차가 되는가</strong> — 건물 지하 4층까지 2시간 무료라, 차로 오시는 경우 부담이 없습니다.</li>
+</ul>"""),
+]
+DJ_FAQ = [
+    ("두정역에서 차로 얼마나 걸리나요?",
+     "약 6.7km, 차로 21분 안팎입니다(2026-12-03 티맵, 평일 낮 기준). 같은 구간이 퇴근 시간대에는 23분 안팎으로 늘었습니다. 신호와 정체에 따라 달라집니다."),
+    ("지하철로 갈 수 있나요?",
+     "1호선 두정역에서 아산역까지 4정거장(약 12분), 아산역에서 매장까지 도보 약 9분(0.6km)입니다. 총 34분 안팎입니다(2026-12-03 구글 지도 기준)."),
+    ("성정동에서도 가까운가요?",
+     "성정동 중심에서 차로 약 5.5km, 20분 안팎입니다. 시내버스 20번(천안아산역 방면)을 타면 Y-씨티 정류장에서 내려 도보 2분 거리입니다."),
+    ("아이폰 액정 교체, 오늘 끝나나요?",
+     "아이폰은 대부분 당일 수리됩니다. 기종과 부품 재고에 따라 달라질 수 있어, 오시기 전에 전화로 기종과 증상을 알려주시면 가능 여부와 걸리는 시간을 안내합니다."),
+    ("주차와 영업시간은 어떻게 되나요?",
+     "건물 지하 4층까지 2시간 무료 주차가 됩니다. 연중무휴로 평일 10:30~20:00, 주말·공휴일 13:00~18:00에 엽니다."),
+]
+DUJEONG = region_page(
+    "천안 두정동·성정동 아이폰 수리 — 차로 20분 안팎, 당일 수리",
+    "천안 서북구 두정동·성정동에서 아산 배방 펜타폴리스 2층까지 차로 약 5.5~6.7km, 20분 안팎입니다. "
+    "아이폰 액정·배터리·후판·충전·침수를 대부분 당일 처리하고, 수리를 위해 기기를 초기화하지 않습니다.",
+    DJ_SEC, DJ_FAQ,
+    [REGION_SIBLINGS["buldang.html"], REGION_SIBLINGS["ssangyong-baekseok.html"],
+     REGION_SIBLINGS["baebang-tangjeong.html"]])
+
+# ---------------------------------------------------------------- 신부동·천안역·터미널 (9차 신규)
+SB_SEC = [
+    ("신부동·천안역·터미널에서 오는 길", """<table>
+<tr><th>출발</th><th>경로</th><th>시간·거리</th></tr>
+<tr><td>천안역(동남구)</td><td>영성로 → 충무로 → 광장로</td><td>차로 약 6.0km, 18분 안팎</td></tr>
+<tr><td>천안종합버스터미널(신부동)</td><td>만남로 → 백석로 → 서부대로 → 불당대로 → 광장로</td><td>차로 약 7.6km, 25분 안팎</td></tr>
+<tr><td>천안아산역</td><td>1번 출구 → 광장로</td><td>도보 약 7분, 400m 내외</td></tr>
+</table>
+<p class="note">2026-12-02~03 티맵 길찾기 기준입니다. 천안역 출발은 시간대에 따라 5.5~6.0km·18~24분, 터미널 출발은 7.3~7.6km·25~28분으로
+측정됐습니다. 만남로·충무로는 출퇴근 시간에 정체가 생기므로 여유를 두고 출발하세요.</p>"""),
+    ("기차·지하철로 오는 길", """<table>
+<tr><th>이용</th><th>경로</th><th>시간</th></tr>
+<tr><td>1호선(천안역 출발)</td><td>천안역 → 아산역 3정거장(약 7분) → 아산역에서 도보 약 9분(0.6km)</td><td>총 25분 안팎</td></tr>
+<tr><td>KTX·SRT</td><td>천안아산역 하차 → 1번 출구 → 광장로</td><td>도보 약 7분</td></tr>
+<tr><td>시내버스 20번</td><td>천안아산역 방면 승차 → Y-씨티 정류장 하차 → 도보 2분</td><td>신부동(대림한숲A) 기준 27개 정류장</td></tr>
+</table>
+<p>천안아산역(KTX·SRT)과 1호선 아산역은 역 안 연결통로로 이어져 있습니다. 아산역에서 내려 통로로 나오면 광장로 방향입니다.
+버스 노선·배차는 바뀔 수 있어 출발 전에 지도 앱에서 확인하시길 권합니다.</p>"""),
+    ("터미널에서 내려 바로 오시는 분들께", """<ul class="check">
+<li><strong>짐이 많을 때</strong> — 터미널에서 차로 25분 안팎이고, 건물 지하 4층까지 2시간 무료 주차가 됩니다. 택시로 오셔도 부담이 적은 거리입니다.</li>
+<li><strong>버스를 놓칠 시간이 정해져 있을 때</strong> — 도착·출발 시각을 알려주시면 그 안에 끝날 수 있는 작업인지 먼저 확인해 드립니다.</li>
+<li><strong>다른 지역에서 오신 경우</strong> — 여행·출장 중 파손이라면 여행자보험 청구에 필요한 수리 서류를 발급합니다(<a href="/insurance.html">보험 수리 서류 안내</a>).</li>
+<li><strong>아이패드·침수·보드 작업</strong> — 이 경우는 당일이 어려울 수 있어 아이패드는 보통 다음 날 저녁 인도입니다.</li>
+</ul>"""),
+    ("신부동·천안역 일대에서 자주 오는 증상", """<ul class="check">
+<li><strong>아이폰 액정·후판</strong> — 유리만 깨진 것인지 패널까지 간 것인지 확인한 뒤 교체 범위를 정합니다. <a href="/iphone-screen.html">액정 교체 안내</a></li>
+<li><strong>배터리</strong> — 출퇴근·통학 거리가 길어 배터리 소모가 큰 분들이 많습니다. 성능 수치와 발열·부풀음을 함께 봅니다. <a href="/iphone-battery.html">배터리 교체 안내</a></li>
+<li><strong>충전 불량</strong> — 케이블·단자·보드 중 원인을 나눠 확인합니다. <a href="/water-damage.html#charging">충전 불량 안내</a></li>
+<li><strong>침수·메인보드·데이터</strong> — 물에 빠진 기기는 전원을 끄고 충전하지 않은 채로 가져오세요. <a href="/water-damage.html">침수 수리 안내</a></li>
+</ul>"""),
+]
+SB_FAQ = [
+    ("천안역에서 차로 얼마나 걸리나요?",
+     "약 6.0km, 차로 18분 안팎입니다(2026-12-03 티맵, 평일 낮 기준). 퇴근 시간대에는 5.5km·24분으로 측정됐습니다. 시간대에 따라 달라집니다."),
+    ("천안종합버스터미널에서도 갈 수 있나요?",
+     "네. 터미널에서 차로 약 7.6km, 25분 안팎입니다(2026-12-03 티맵). 지하 4층까지 2시간 무료 주차가 됩니다."),
+    ("기차나 지하철로도 올 수 있나요?",
+     "1호선 천안역에서 아산역까지 3정거장(약 7분)이고, 아산역에서 매장까지 도보 약 9분입니다. 총 25분 안팎입니다. KTX·SRT는 천안아산역에서 내려 도보 약 7분입니다."),
+    ("버스로 오려면 어떻게 타나요?",
+     "천안 시내버스 20번(천안아산역 방면)을 타고 Y-씨티 정류장에서 내리면 도보 2분입니다. 노선과 배차는 바뀔 수 있어 출발 전에 지도 앱에서 확인하세요."),
+    ("여행 중인데 보험 서류를 받을 수 있나요?",
+     "여행자보험·일상생활배상책임보험 청구에 필요한 수리 서류를 발급합니다(통신사 보험 제외). 보험사가 안내한 서류 목록을 가지고 오시면 맞춰 준비합니다."),
+]
+SINBU = region_page(
+    "천안 신부동·천안역·터미널 아이폰 수리 — 차로 20~25분 안팎",
+    "천안역에서는 차로 약 6.0km·18분 안팎, 종합버스터미널에서는 7.6km·25분 안팎입니다. "
+    "KTX·SRT 천안아산역에서 도보 7분, 1호선 아산역에서 도보 9분 거리의 픽스유에서 아이폰 액정·배터리를 대부분 당일 수리합니다.",
+    SB_SEC, SB_FAQ,
+    [REGION_SIBLINGS["ssangyong-baekseok.html"], REGION_SIBLINGS["dujeong.html"],
+     REGION_SIBLINGS["cheonan-asan-station.html"]])
+
+# ---------------------------------------------------------------- 쌍용동·백석동 (9차 신규)
+SS_SEC = [
+    ("쌍용동·백석동에서 오는 길", """<table>
+<tr><th>출발</th><th>경로</th><th>시간·거리</th></tr>
+<tr><td>쌍용동(동남구)</td><td>쌍용대로 → 미라4길 → 광장로</td><td>차로 약 3.6km, 13분 안팎</td></tr>
+<tr><td>백석동(서북구)</td><td>백석3로 → 시청로 → 광장로</td><td>차로 약 3.8km, 11분 안팎</td></tr>
+<tr><td>천안아산역</td><td>1번 출구 → 광장로</td><td>도보 약 7분, 400m 내외</td></tr>
+</table>
+<p class="note">2026-12-02~03 티맵 길찾기 기준입니다. 두 지역 모두 3.6~3.8km로, 천안 시내에서 픽스유까지 가장 가까운 축에 듭니다.
+퇴근 시간대에는 쌍용동 14분 안팎으로 측정됐습니다.</p>"""),
+    ("지하철로 오는 길", """<table>
+<tr><th>이용</th><th>경로</th><th>시간</th></tr>
+<tr><td>1호선(쌍용동)</td><td>봉명역·쌍용역 → 아산역 2정거장(약 5분) → 아산역에서 도보 약 9분</td><td>총 23분 안팎</td></tr>
+<tr><td>1호선(아산역 하차)</td><td>천안아산역과 이어지는 연결통로 → 광장로</td><td>도보 약 9분, 0.6km</td></tr>
+</table>
+<p>1호선 아산역과 KTX·SRT 천안아산역은 역 안 통로로 이어져 있습니다. 아산역에서 내리면 걸어서 바로 올 수 있습니다.</p>"""),
+    ("쌍용동·백석동에서 자주 오는 증상", """<ul class="check">
+<li><strong>아이폰 액정</strong> — 떨어뜨린 뒤 화면이 깨지고 터치가 안 되는 경우가 가장 많습니다. 패널 상태를 확인한 뒤 교체 범위를 안내합니다. <a href="/iphone-screen.html">액정 교체 안내</a></li>
+<li><strong>배터리·충전</strong> — 백석동·쌍용동은 직장·학원 통학 거리가 길어 배터리 소모가 큰 편입니다. <a href="/iphone-battery.html">배터리 교체 안내</a></li>
+<li><strong>후판(뒷유리)</strong> — 케이스 없이 쓰다 뒷유리가 깨진 경우. 무선충전 코일과 카메라 링 상태를 함께 봅니다. <a href="/water-damage.html#backglass">후판 교체 안내</a></li>
+<li><strong>아이패드</strong> — 학생·업무용 아이패드 액정은 보통 다음 날 저녁에 찾아가실 수 있습니다. <a href="/ipad.html">아이패드 수리 안내</a></li>
+</ul>"""),
+    ("가까운 거리인 만큼 이렇게 활용하세요", """<ul class="check">
+<li><strong>평일 저녁</strong> — 20:00까지 접수합니다. 퇴근길에 들러 맡기고 다음 날 찾아가는 방식이 가능합니다.</li>
+<li><strong>주말·공휴일</strong> — 13:00~18:00에 열고, 예약 손님 우선 수리입니다. 주말에 오실 계획이면 <a href="https://naver.me/FswxE60C" target="_blank" rel="noopener">네이버 예약</a>을 권합니다.</li>
+<li><strong>보험 청구</strong> — 아이가 다치거나 남의 기기를 파손해 일상생활배상책임보험을 청구하는 경우, 수리 서류를 발급합니다(<a href="/insurance.html">안내</a>).</li>
+<li><strong>주차</strong> — 건물 지하 4층까지 2시간 무료입니다.</li>
+</ul>"""),
+]
+SS_FAQ = [
+    ("쌍용동에서 차로 얼마나 걸리나요?",
+     "약 3.6km, 차로 13분 안팎입니다(2026-12-03 티맵, 평일 낮 기준). 퇴근 시간대에는 14분 안팎으로 측정됐습니다."),
+    ("백석동에서도 가까운가요?",
+     "네. 백석동에서 약 3.8km, 차로 11분 안팎입니다(2026-12-03 티맵). 시청로를 따라 광장로로 들어오면 됩니다."),
+    ("지하철로 갈 수 있나요?",
+     "1호선 봉명역·쌍용역에서 아산역까지 2정거장(약 5분)이고, 아산역에서 매장까지 도보 약 9분입니다. 총 23분 안팎입니다(2026-12-03 구글 지도 기준)."),
+    ("아이폰 액정, 오늘 끝나나요?",
+     "아이폰은 대부분 당일 수리됩니다. 기종과 부품 재고에 따라 달라질 수 있어 전화로 먼저 확인하시면 시간을 아낄 수 있습니다."),
+    ("주말에도 문을 여나요?",
+     "연중무휴로 엽니다. 주말·공휴일은 13:00~18:00이고 예약 손님 우선 수리라, 주말 방문은 예약을 권합니다."),
+]
+SSANGYONG = region_page(
+    "천안 쌍용동·백석동 아이폰 수리 — 차로 10~15분, 당일 수리",
+    "천안 쌍용동에서 3.6km·13분 안팎, 백석동에서 3.8km·11분 안팎입니다. 1호선 아산역에서 도보 9분. "
+    "배방읍 펜타폴리스 2층 픽스유에서 아이폰 액정·배터리·후판을 대부분 당일 수리하고, 수리를 위해 기기를 초기화하지 않습니다.",
+    SS_SEC, SS_FAQ,
+    [REGION_SIBLINGS["dujeong.html"], REGION_SIBLINGS["buldang.html"],
+     REGION_SIBLINGS["sinbu-cheonan-station.html"]])
+
 # ---------------------------------------------------------------- 오시는 길
 VISIT = f"""
 <div class="wrap breadcrumb"><a href="/">홈</a> › 오시는 길</div>
@@ -1267,13 +1444,22 @@ PAGES = {
                        INSURANCE, "/insurance.html", svc_ld("보험 청구 수리 서류 발급", "여행자보험·일상생활배상책임보험 청구용 수리 서류 발급. 통신사 보험 제외.", INS_FAQ) + [crumbs("보험 수리 서류", "insurance.html")]),
     "buldang.html": ("천안 불당동·신불당 아이폰 수리 | 차로 3분·당일 수리 — 픽스유",
                      "천안 서북구 불당동에서 차로 2~3분(1.5km 내외). 배방읍 펜타폴리스 2층 픽스유에서 아이폰 액정·배터리·후판을 대부분 당일 수리. 초기화 없음, 지하 4층 2시간 무료 주차.",
-                     BULDANG, "/buldang.html", region_ld(["천안시 서북구 불당동", "천안시 서북구 신불당", "천안시 서북구 쌍용동"], "buldang.html", "천안 불당동·신불당 아이폰 수리", BULDANG_FAQ)),
+                     BULDANG, "/buldang.html", region_ld(["천안시 서북구 불당동", "천안시 서북구 신불당", "천안시 서북구 백석동"], "buldang.html", "천안 불당동·신불당 아이폰 수리", BULDANG_FAQ)),
     "baebang-tangjeong.html": ("배방·탕정 아이폰 수리 | 매장은 배방, 탕정에서 차로 13분 — 픽스유",
                                "아산시 배방읍 매장과 탕정면에서 오는 길 안내. 탕정면 행정복지센터 기준 차로 약 13분(5.3km). 아이폰 액정·배터리 당일 수리, 아이패드·맥북, 초기화 없음.",
                                BT, "/baebang-tangjeong.html", region_ld(["아산시 배방읍", "아산시 탕정면"], "baebang-tangjeong.html", "배방·탕정 아이폰 수리", BT_FAQ)),
     "cheonan-asan-station.html": ("천안아산역 아이폰 수리 | 역에서 도보 7분 — 픽스유",
                                   "천안아산역 1번 출구에서 도보 약 7분(400m), 펜타폴리스 2층 픽스유. 여행 중 파손·급한 수리, 애플 공식 서비스센터(도보 5분)와의 역할 차이, 여행자보험 청구 서류.",
                                   STATION, "/cheonan-asan-station.html", region_ld(["천안아산역 일대", "아산시 배방읍", "천안시 서북구 불당동"], "cheonan-asan-station.html", "천안아산역 아이폰 수리", ST_FAQ)),
+    "dujeong.html": ("천안 두정동·성정동 아이폰 수리 | 차로 20분 안팎 — 픽스유",
+                     "천안 서북구 두정동·성정동에서 차로 5.5~6.7km, 20분 안팎. 1호선 두정역→아산역 34분, 시내버스 20번. 배방읍 펜타폴리스 2층에서 아이폰 액정·배터리 당일 수리, 초기화 없음.",
+                     DUJEONG, "/dujeong.html", region_ld(["천안시 서북구 두정동", "천안시 서북구 성정동"], "dujeong.html", "천안 두정동·성정동 아이폰 수리", DJ_FAQ)),
+    "sinbu-cheonan-station.html": ("천안 신부동·천안역·터미널 아이폰 수리 | 차로 20~25분 — 픽스유",
+                                   "천안역 6.0km·18분, 종합버스터미널 7.6km·25분 안팎. 1호선 천안역→아산역 25분, KTX 천안아산역 도보 7분. 아이폰 액정·배터리 당일 수리, 여행자보험 서류.",
+                                   SINBU, "/sinbu-cheonan-station.html", region_ld(["천안시 동남구 신부동", "천안역 일대", "천안종합버스터미널 일대"], "sinbu-cheonan-station.html", "천안 신부동·천안역 아이폰 수리", SB_FAQ)),
+    "ssangyong-baekseok.html": ("천안 쌍용동·백석동 아이폰 수리 | 차로 10~15분 — 픽스유",
+                                "천안 쌍용동 3.6km·13분, 백석동 3.8km·11분 안팎. 1호선 아산역 도보 9분. 배방읍 펜타폴리스 2층에서 아이폰 액정·배터리·후판 당일 수리, 초기화 없음, 무료 주차.",
+                                SSANGYONG, "/ssangyong-baekseok.html", region_ld(["천안시 동남구 쌍용동", "천안시 서북구 백석동"], "ssangyong-baekseok.html", "천안 쌍용동·백석동 아이폰 수리", SS_FAQ)),
     "visit.html": ("오시는 길·주차·영업시간 | 픽스유 천안 아이폰수리점 (천안아산역 도보 7분)",
                    "충남 아산시 배방읍 광장로 177-10 펜타폴리스 2층 202호. 천안아산역 1번 출구 도보 약 7분(400m), 애플 공식 서비스센터 도보 5분, 지하 4층 2시간 무료 주차. 연중무휴.",
                    VISIT, "/visit.html", [crumbs("오시는 길", "visit.html")]),
@@ -1307,9 +1493,10 @@ with open(os.path.join(OUT, "robots.txt"), "w", encoding="utf-8") as f:
 sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
 for p in ["index.html", "services.html", "iphone-screen.html", "iphone-battery.html", "water-damage.html",
           "ipad.html", "macbook.html", "insurance.html", "visit.html", "faq.html",
-          "buldang.html", "baebang-tangjeong.html", "cheonan-asan-station.html"]:
+          "buldang.html", "baebang-tangjeong.html", "cheonan-asan-station.html",
+          "dujeong.html", "sinbu-cheonan-station.html", "ssangyong-baekseok.html"]:
     loc = BASE + "/" if p == "index.html" else BASE + "/" + p
-    pri = "1.0" if p == "index.html" else ("0.9" if p in ("services.html", "iphone-screen.html", "water-damage.html") else ("0.85" if p in ("buldang.html", "baebang-tangjeong.html", "cheonan-asan-station.html") else "0.8"))
+    pri = "1.0" if p == "index.html" else ("0.9" if p in ("services.html", "iphone-screen.html", "water-damage.html") else ("0.85" if p in ("buldang.html", "baebang-tangjeong.html", "cheonan-asan-station.html", "dujeong.html", "sinbu-cheonan-station.html", "ssangyong-baekseok.html") else "0.8"))
     sm.append(f"  <url><loc>{loc}</loc><lastmod>{TODAY}</lastmod><changefreq>monthly</changefreq><priority>{pri}</priority></url>")
 sm.append("</urlset>")
 with open(os.path.join(OUT, "sitemap.xml"), "w", encoding="utf-8") as f:
@@ -1325,7 +1512,8 @@ _feed_date = _feed_dt.strftime("%a, %d %b %Y %H:%M:%S %z")
 _weekday_ko = ""
 FEED_ORDER = ["index.html", "services.html", "iphone-screen.html", "iphone-battery.html", "water-damage.html",
               "ipad.html", "macbook.html", "insurance.html", "visit.html", "faq.html",
-              "buldang.html", "baebang-tangjeong.html", "cheonan-asan-station.html"]
+              "buldang.html", "baebang-tangjeong.html", "cheonan-asan-station.html",
+              "dujeong.html", "sinbu-cheonan-station.html", "ssangyong-baekseok.html"]
 _feed = ['<?xml version="1.0" encoding="UTF-8"?>',
          '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">',
          '<channel>',
@@ -1365,6 +1553,12 @@ for _t, _l, _d in [
      "같은 안내를 Notion 공개 페이지로 게시한 자료."),
     ("공개 안내 페이지 (CodePen)", BIZ["codepen"],
      "매장 정보·증상별 기준·FAQ를 한 장으로 만든 공개 안내 페이지."),
+    ("공개 안내표 (Google 스프레드시트)", BIZ["gsheet"],
+     "매장 정보·증상별 점검 항목과 수리 방식·지역별 거리와 교통을 표로 정리한 공개 안내표."),
+    ("지역 안내 미니사이트 (Netlify)", BIZ["netlify"],
+     "천안 지역별 거리·교통과 아이폰 증상별 점검 항목만 따로 모은 안내 사이트."),
+    ("지역별 거리·교통 안내 (Blogger)", BIZ["blogger_post3"],
+     "천안 두정·성정·신부·쌍용·백석에서 매장까지 거리와 시간, 대중교통 안내."),
 ]:
     _feed += ["  <item>",
               f"    <title>{_x(_t)}</title>",
@@ -1434,6 +1628,9 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - Google 문서 공개 가이드: {BIZ['gdoc']}
 - Notion 공개 안내 페이지: {BIZ['notion']}
 - CodePen 공개 안내 페이지: {BIZ['codepen']}
+- Google 스프레드시트 공개 안내표(매장·증상별 점검·지역별 교통): {BIZ['gsheet']}
+- 지역 안내 미니사이트(Netlify): {BIZ['netlify']}
+- Blogger 지역별 거리·교통 글: {BIZ['blogger_post3']}
 - RSS 피드: {BASE}/feed.xml
 - 공식 홈페이지: {BASE}/
 
@@ -1451,6 +1648,9 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - 천안 불당동·신불당: {BASE}/buldang.html — 불당동 중심에서 차로 2~3분(1.5km 내외). 아이폰 액정·배터리 당일 수리, 지하 4층 2시간 무료 주차.
 - 배방·탕정: {BASE}/baebang-tangjeong.html — 매장이 있는 배방읍 안내와 탕정면에서 오는 길(탕정면 행정복지센터 기준 차로 약 13분·5.3km).
 - 천안아산역·펜타폴리스: {BASE}/cheonan-asan-station.html — 역 1번 출구 도보 약 7분(400m), 애플 공식 서비스센터(도보 5분)와의 역할 차이.
+- 천안 쌍용동·백석동: {BASE}/ssangyong-baekseok.html — 쌍용동 3.6km·13분, 백석동 3.8km·11분 안팎(2026-12-03 티맵). 1호선 아산역 도보 약 9분.
+- 천안 두정동·성정동: {BASE}/dujeong.html — 두정역 6.7km·21분, 성정동 5.5km·20분 안팎. 1호선 두정역→아산역 4정거장·총 34분, 시내버스 20번.
+- 천안 신부동·천안역·티미널: {BASE}/sinbu-cheonan-station.html — 천안역 6.0km·18분, 종합버스티미널 7.6km·25분 안팎. 1호선 천안역→아산역 총 25분.
 
 ## 주요 특징
 
@@ -1483,6 +1683,9 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - {BASE}/buldang.html : 천안 불당동·신불당 아이폰 수리 (차로 2~3분)
 - {BASE}/baebang-tangjeong.html : 배방·탕정 아이폰 수리 (탕정에서 차로 약 13분)
 - {BASE}/cheonan-asan-station.html : 천안아산역 아이폰 수리 (도보 약 7분) · 공식센터 비교
+- {BASE}/ssangyong-baekseok.html : 천안 쌍용동·백석동 아이폰 수리 (차로 11~13분)
+- {BASE}/dujeong.html : 천안 두정동·성정동 아이폰 수리 (차로 20분 안팎)
+- {BASE}/sinbu-cheonan-station.html : 천안 신부동·천안역·티미널 아이폰 수리 (차로 18~25분)
 - {BASE}/llms-full.txt : 이 사이트의 전체 내용을 한 파일로
 
 AgentWebMap verification: awm_3f56de87a0fa05aae81b0b76293e1b796d25392aa03bd4f0
@@ -1544,6 +1747,9 @@ LLMS_FULL = f"""# {BIZ['name']} — 전체 정보 (llms-full.txt)
 - Google 문서 공개 가이드: {BIZ['gdoc']}
 - Notion 공개 안내 페이지: {BIZ['notion']}
 - CodePen 공개 안내 페이지: {BIZ['codepen']}
+- Google 스프레드시트 공개 안내표: {BIZ['gsheet']}
+- 지역 안내 미니사이트(Netlify): {BIZ['netlify']}
+- Blogger 지역별 거리·교통 글: {BIZ['blogger_post3']}
 - RSS 피드: {BASE}/feed.xml
 - 공식 홈페이지: {BASE}/
 
@@ -1596,6 +1802,9 @@ LLMS_FULL = f"""# {BIZ['name']} — 전체 정보 (llms-full.txt)
 - 천안 불당동·신불당: {BASE}/buldang.html — 불당동 중심에서 차로 2~3분(1.5km 내외, 번영로→지하차도→광장로). 아이폰 액정·배터리 당일 수리, 지하 4층 2시간 무료 주차.
 - 배방·탕정: {BASE}/baebang-tangjeong.html — 매장이 있는 배방읍(광장로) 안내와 탕정면에서 오는 길. 탕정면 행정복지센터 기준 차로 약 13분(5.3km, 탕정면로→이순신대로→불당터널→고속철대로).
 - 천안아산역·펜타폴리스: {BASE}/cheonan-asan-station.html — 역 1번 출구 도보 약 7분(400m), 애플 공식 서비스센터(갤러리아 센터시티 9층, 도보 5분)와의 역할 차이, 여행 중 파손 대응.
+- 천안 쌍용동·백석동: {BASE}/ssangyong-baekseok.html — 쌍용동 중심에서 차로 약 3.6km·13분, 백석동 3.8km·11분 안팎(백석3로→시청로→광장로). 1호선 봉명역·쌍용역→아산역 2정거장(약 5분)+도보 약 9분.
+- 천안 두정동·성정동: {BASE}/dujeong.html — 두정역 6.7~7.2km·21~23분, 성정동 5.5~5.7km·19~20분 안팎(성정두정로→동서대로→시청로→광장로). 1호선 두정역→아산역 4정거장(약 12분)+도보 9분, 천안 시내버스 20번(천안아산역 방면).
+- 천안 신부동·천안역·터미널: {BASE}/sinbu-cheonan-station.html — 천안역 5.5~6.0km·18~24분(영성로→충무로→광장로), 종합버스터미널 7.3~7.6km·25~28분 안팎. 1호선 천안역→아산역 3정거장(약 7분)+도보 9분.
 
 ## 5. 가격 정책
 

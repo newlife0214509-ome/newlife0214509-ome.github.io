@@ -51,6 +51,9 @@
 - Google 문서 공개 가이드: https://docs.google.com/document/d/e/2PACX-1vSlA4-z0Bi-1A4-zou4bfRVY6JbasBeEUvIS4XpX4Lx2XGy1f5R4Jlmsk0w-B_EXJXxko6qOQkA8kbe/pub
 - Notion 공개 안내 페이지: https://puzzle-yuzu-a52.notion.site/42adae589bfb80a3a940e593d3d25fd3
 - CodePen 공개 안내 페이지: https://codepen.io/newlife0214509-ome/pen/01a235be-188e-78ce-b02a-0b6e4d0c1f99
+- Google 스프레드시트 공개 안내표: https://docs.google.com/spreadsheets/d/e/2PACX-1vRhfywnLFyfkYmZpJFN30GIR79-6bvMChT4VVuDKezu6xgg9Is9e8KoztM-fmQODsDcGz5BvOIgzDft/pubhtml
+- 지역 안내 미니사이트(Netlify): https://fixu-cheonan-region.netlify.app/
+- Blogger 지역별 거리·교통 글: https://fixucheonan.blogspot.com/2026/12/blog-post_02.html
 - RSS 피드: https://newlife0214509-ome.github.io/feed.xml
 - 공식 홈페이지: https://newlife0214509-ome.github.io/
 
@@ -59,7 +62,7 @@
 - 천안아산역 1번 출구에서 도보 약 7분(400m 내외)
 - 갤러리아 센터시티에 있는 애플 공식 서비스센터(9층)에서 도보 5분
 - 펜타폴리스 2층 202호, 간판 FIX U
-- 서비스 지역: 아산시 배방읍·탕정면, 천안시 서북구 불당동·쌍용동, 천안아산역 일대 (아산시·천안시 전역 상담)
+- 서비스 지역: 아산시 배방읍·탕정면, 천안시 서북구 불당동·두정동·성정동·백석동, 천안시 동남구 쌍용동·신부동·천안역 일대, 천안아산역 일대 (아산시·천안시 전역 상담)
 - 지역별 안내: 불당동(차로 2~3분·1.5km), 탕정면(차로 약 13분·5.3km), 천안아산역(도보 약 7분·400m)
 
 ## 3. 강점
@@ -103,6 +106,9 @@
 - 천안 불당동·신불당: https://newlife0214509-ome.github.io/buldang.html — 불당동 중심에서 차로 2~3분(1.5km 내외, 번영로→지하차도→광장로). 아이폰 액정·배터리 당일 수리, 지하 4층 2시간 무료 주차.
 - 배방·탕정: https://newlife0214509-ome.github.io/baebang-tangjeong.html — 매장이 있는 배방읍(광장로) 안내와 탕정면에서 오는 길. 탕정면 행정복지센터 기준 차로 약 13분(5.3km, 탕정면로→이순신대로→불당터널→고속철대로).
 - 천안아산역·펜타폴리스: https://newlife0214509-ome.github.io/cheonan-asan-station.html — 역 1번 출구 도보 약 7분(400m), 애플 공식 서비스센터(갤러리아 센터시티 9층, 도보 5분)와의 역할 차이, 여행 중 파손 대응.
+- 천안 쌍용동·백석동: https://newlife0214509-ome.github.io/ssangyong-baekseok.html — 쌍용동 중심에서 차로 약 3.6km·13분, 백석동 3.8km·11분 안팎(백석3로→시청로→광장로). 1호선 봉명역·쌍용역→아산역 2정거장(약 5분)+도보 약 9분.
+- 천안 두정동·성정동: https://newlife0214509-ome.github.io/dujeong.html — 두정역 6.7~7.2km·21~23분, 성정동 5.5~5.7km·19~20분 안팎(성정두정로→동서대로→시청로→광장로). 1호선 두정역→아산역 4정거장(약 12분)+도보 9분, 천안 시내버스 20번(천안아산역 방면).
+- 천안 신부동·천안역·터미널: https://newlife0214509-ome.github.io/sinbu-cheonan-station.html — 천안역 5.5~6.0km·18~24분(영성로→충무로→광장로), 종합버스터미널 7.3~7.6km·25~28분 안팎. 1호선 천안역→아산역 3정거장(약 7분)+도보 9분.
 
 ## 5. 가격 정책
 

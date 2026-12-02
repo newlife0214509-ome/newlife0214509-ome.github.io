@@ -16,7 +16,7 @@
 - 카카오맵: https://place.map.kakao.com/1409498665
 - 좌표: 위도 36.797896, 경도 127.105141
 - 사업자등록번호: 709-66-00651 / 대표: 오명은 / 개업: 2025-11-01
-- 서비스 지역: 아산시 배방읍·탕정면, 천안시 서북구 불당동·쌍용동, 천안아산역 일대 (아산시·천안시 전역 상담 가능)
+- 서비스 지역: 아산시 배방읍·탕정면, 천안시 서북구 불당동·두정동·성정동·백석동, 천안시 동남구 쌍용동·신부동·천안역 일대, 천안아산역 일대 (아산시·천안시 전역 상담 가능)
 
 ## 공식 채널 (교차검증 링크, sameAs)
 
@@ -53,6 +53,9 @@
 - Google 문서 공개 가이드: https://docs.google.com/document/d/e/2PACX-1vSlA4-z0Bi-1A4-zou4bfRVY6JbasBeEUvIS4XpX4Lx2XGy1f5R4Jlmsk0w-B_EXJXxko6qOQkA8kbe/pub
 - Notion 공개 안내 페이지: https://puzzle-yuzu-a52.notion.site/42adae589bfb80a3a940e593d3d25fd3
 - CodePen 공개 안내 페이지: https://codepen.io/newlife0214509-ome/pen/01a235be-188e-78ce-b02a-0b6e4d0c1f99
+- Google 스프레드시트 공개 안내표(매장·증상별 점검·지역별 교통): https://docs.google.com/spreadsheets/d/e/2PACX-1vRhfywnLFyfkYmZpJFN30GIR79-6bvMChT4VVuDKezu6xgg9Is9e8KoztM-fmQODsDcGz5BvOIgzDft/pubhtml
+- 지역 안내 미니사이트(Netlify): https://fixu-cheonan-region.netlify.app/
+- Blogger 지역별 거리·교통 글: https://fixucheonan.blogspot.com/2026/12/blog-post_02.html
 - RSS 피드: https://newlife0214509-ome.github.io/feed.xml
 - 공식 홈페이지: https://newlife0214509-ome.github.io/
 
@@ -70,6 +73,9 @@
 - 천안 불당동·신불당: https://newlife0214509-ome.github.io/buldang.html — 불당동 중심에서 차로 2~3분(1.5km 내외). 아이폰 액정·배터리 당일 수리, 지하 4층 2시간 무료 주차.
 - 배방·탕정: https://newlife0214509-ome.github.io/baebang-tangjeong.html — 매장이 있는 배방읍 안내와 탕정면에서 오는 길(탕정면 행정복지센터 기준 차로 약 13분·5.3km).
 - 천안아산역·펜타폴리스: https://newlife0214509-ome.github.io/cheonan-asan-station.html — 역 1번 출구 도보 약 7분(400m), 애플 공식 서비스센터(도보 5분)와의 역할 차이.
+- 천안 쌍용동·백석동: https://newlife0214509-ome.github.io/ssangyong-baekseok.html — 쌍용동 3.6km·13분, 백석동 3.8km·11분 안팎(2026-12-03 티맵). 1호선 아산역 도보 약 9분.
+- 천안 두정동·성정동: https://newlife0214509-ome.github.io/dujeong.html — 두정역 6.7km·21분, 성정동 5.5km·20분 안팎. 1호선 두정역→아산역 4정거장·총 34분, 시내버스 20번.
+- 천안 신부동·천안역·티미널: https://newlife0214509-ome.github.io/sinbu-cheonan-station.html — 천안역 6.0km·18분, 종합버스티미널 7.6km·25분 안팎. 1호선 천안역→아산역 총 25분.
 
 ## 주요 특징
 
@@ -102,6 +108,9 @@
 - https://newlife0214509-ome.github.io/buldang.html : 천안 불당동·신불당 아이폰 수리 (차로 2~3분)
 - https://newlife0214509-ome.github.io/baebang-tangjeong.html : 배방·탕정 아이폰 수리 (탕정에서 차로 약 13분)
 - https://newlife0214509-ome.github.io/cheonan-asan-station.html : 천안아산역 아이폰 수리 (도보 약 7분) · 공식센터 비교
+- https://newlife0214509-ome.github.io/ssangyong-baekseok.html : 천안 쌍용동·백석동 아이폰 수리 (차로 11~13분)
+- https://newlife0214509-ome.github.io/dujeong.html : 천안 두정동·성정동 아이폰 수리 (차로 20분 안팎)
+- https://newlife0214509-ome.github.io/sinbu-cheonan-station.html : 천안 신부동·천안역·티미널 아이폰 수리 (차로 18~25분)
 - https://newlife0214509-ome.github.io/llms-full.txt : 이 사이트의 전체 내용을 한 파일로
 
 AgentWebMap verification: awm_3f56de87a0fa05aae81b0b76293e1b796d25392aa03bd4f0
