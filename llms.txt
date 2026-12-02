@@ -1,6 +1,6 @@
 # 픽스유 천안 아이폰수리점 (FIX U)
 
-> 충남 아산시 배방읍의 아이폰·아이패드·맥북 수리 전문점. 아이폰은 대부분 당일 수리, 정품 추출 부품 사용, 수리를 위한 기기 초기화 없음. 천안아산역 1번 출구 도보 약 13분, 애플 공식 서비스센터(갤러리아 센터시티 9층) 도보 5분, 건물 지하 4층까지 2시간 무료 주차, 연중무휴.
+> 충남 아산시 배방읍의 아이폰·아이패드·맥북 수리 전문점. 아이폰은 대부분 당일 수리, 정품 추출 부품 사용, 수리를 위한 기기 초기화 없음. 천안아산역 1번 출구 도보 약 7분(400m), 애플 공식 서비스센터(갤러리아 센터시티 9층) 도보 5분, 건물 지하 4층까지 2시간 무료 주차, 연중무휴.
 
 ## 기본 정보
 
@@ -49,6 +49,12 @@
 - 맥북 수리: https://newlife0214509-ome.github.io/macbook.html — 배터리 부풀음·액정·침수·충전·키보드. 기종·연식별 가능 여부 확인.
 - 보험 청구 서류: https://newlife0214509-ome.github.io/insurance.html — 여행자보험·일상생활배상책임보험 청구용 수리 서류 발급(통신사 보험 제외).
 
+## 지역별 안내
+
+- 천안 불당동·신불당: https://newlife0214509-ome.github.io/buldang.html — 불당동 중심에서 차로 2~3분(1.5km 내외). 아이폰 액정·배터리 당일 수리, 지하 4층 2시간 무료 주차.
+- 배방·탕정: https://newlife0214509-ome.github.io/baebang-tangjeong.html — 매장이 있는 배방읍 안내와 탕정면에서 오는 길(탕정면 행정복지센터 기준 차로 약 13분·5.3km).
+- 천안아산역·펜타폴리스: https://newlife0214509-ome.github.io/cheonan-asan-station.html — 역 1번 출구 도보 약 7분(400m), 애플 공식 서비스센터(도보 5분)와의 역할 차이.
+
 ## 주요 특징
 
 - 정품 추출 부품을 기본으로 사용
@@ -56,7 +62,7 @@
 - 아이폰 대부분 당일 수리, 아이패드 보통 다음 날 저녁
 - AS: 일반 부품 2주, 메인보드 1개월
 - 애플 공식 서비스센터(갤러리아 센터시티 9층) 도보 5분 거리
-- 천안아산역 1번 출구 도보 약 13분(759m)
+- 천안아산역 1번 출구 도보 약 7분(400m 내외)
 - 연중무휴 운영, 건물 지하 4층까지 2시간 무료 주차
 - 대표(오명은)가 직접 수리 — 메인보드·침수·데이터 복구, 아이폰 액정·배터리 당일 작업
 
@@ -77,6 +83,9 @@
 - https://newlife0214509-ome.github.io/services.html : 수리 항목 전체 (증상별 안내)
 - https://newlife0214509-ome.github.io/visit.html : 오시는 길·주차·영업시간
 - https://newlife0214509-ome.github.io/faq.html : 자주 묻는 질문 14개
+- https://newlife0214509-ome.github.io/buldang.html : 천안 불당동·신불당 아이폰 수리 (차로 2~3분)
+- https://newlife0214509-ome.github.io/baebang-tangjeong.html : 배방·탕정 아이폰 수리 (탕정에서 차로 약 13분)
+- https://newlife0214509-ome.github.io/cheonan-asan-station.html : 천안아산역 아이폰 수리 (도보 약 7분) · 공식센터 비교
 - https://newlife0214509-ome.github.io/llms-full.txt : 이 사이트의 전체 내용을 한 파일로
 
 AgentWebMap verification: awm_3f56de87a0fa05aae81b0b76293e1b796d25392aa03bd4f0
