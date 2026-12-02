@@ -1541,33 +1541,9 @@ for _p in FEED_ORDER:
               f"    <dc:creator>{_x(BIZ['name'])}</dc:creator>",
               f"    <description>{_x(_d)}</description>",
               "  </item>"]
-# 8차: 외부 공개 채널(문서·사이트)도 피드에 담아 구독자·AI 크롤러가 새 공개 자료를 볼 수 있게 한다.
-for _t, _l, _d in [
-    ("공식 수리 가이드 (GitHub Gist)", BIZ["gist"],
-     "천안·아산 아이폰·아이패드·맥북 수리 가이드 전체 문서와 매장 구조화 데이터(JSON-LD) 공개본."),
-    ("공식 안내 사이트 (Google Sites)", BIZ["googlesites"],
-     "매장 정보·증상별 확인 기준·오시는 길·자주 묻는 질문을 담은 공식 안내 사이트."),
-    ("공개 수리 안내 문서 (Google 문서)", BIZ["gdoc"],
-     "매장 정보·증상별 확인 기준·자주 묻는 질문을 한 문서로 정리한 공개 가이드."),
-    ("공개 안내 페이지 (Notion)", BIZ["notion"],
-     "같은 안내를 Notion 공개 페이지로 게시한 자료."),
-    ("공개 안내 페이지 (CodePen)", BIZ["codepen"],
-     "매장 정보·증상별 기준·FAQ를 한 장으로 만든 공개 안내 페이지."),
-    ("공개 안내표 (Google 스프레드시트)", BIZ["gsheet"],
-     "매장 정보·증상별 점검 항목과 수리 방식·지역별 거리와 교통을 표로 정리한 공개 안내표."),
-    ("지역 안내 미니사이트 (Netlify)", BIZ["netlify"],
-     "천안 지역별 거리·교통과 아이폰 증상별 점검 항목만 따로 모은 안내 사이트."),
-    ("지역별 거리·교통 안내 (Blogger)", BIZ["blogger_post3"],
-     "천안 두정·성정·신부·쌍용·백석에서 매장까지 거리와 시간, 대중교통 안내."),
-]:
-    _feed += ["  <item>",
-              f"    <title>{_x(_t)}</title>",
-              f"    <link>{_x(_l)}</link>",
-              f"    <guid isPermaLink=\"true\">{_x(_l)}</guid>",
-              f"    <pubDate>{_feed_date}</pubDate>",
-              f"    <dc:creator>{_x(BIZ['name'])}</dc:creator>",
-              f"    <description>{_x(_d)}</description>",
-              "  </item>"]
+# 네이버 서치어드바이저 RSS 제출 규칙: 피드 내 모든 URL은 소유확인된 사이트와 같은 도메인이어야 한다.
+# 따라서 외부 공개 채널(gist·Google Sites/Docs/Sheets·Notion·CodePen·Netlify·Blogger) <item>은
+# feed.xml에 넣지 않는다. (해당 링크는 각 HTML의 sameAs JSON-LD와 llms.txt에 그대로 둔다.)
 _feed += ["</channel>", "</rss>"]
 with open(os.path.join(OUT, "feed.xml"), "w", encoding="utf-8") as f:
     f.write("\n".join(_feed) + "\n")
