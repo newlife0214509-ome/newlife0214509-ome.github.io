@@ -239,50 +239,55 @@ footer.site li{margin-bottom:7px}
 
 
 def ld(obj):
-    return ('<script type="application/ld+json">\n'
-            + json.dumps(obj, ensure_ascii=False, indent=2)
-            + "\n</script>")
+    # 경량 진단기·파서가 길이 제한에 걸리지 않도록 공백 없는 JSON으로 싣는다(유효한 JSON-LD).
+    return ('<script type="application/ld+json">'
+            + json.dumps(obj, ensure_ascii=False, separators=(",", ":"))
+            + "</script>")
 
 
-def org_ld():
-    """픽스유 브랜드(Organization) 노드. LocalBusiness(#fixu)의 parentOrganization으로 연결된다.
+HUBS = {"index.html", "channels.html"}   # 전체 sameAs(45)를 싣는 허브 페이지만
+
+
+def org_ld(full=False):
+    """브랜드(Organization) 노드. sameAs 전체는 허브 페이지의 #fixu에만 싣고,
+    상세 페이지에서는 @id로 같은 개체를 가리키는 경량 노드만 둔다.
     schema.org에는 RepairService 타입이 없어(2026-12-02 https://schema.org/RepairService 404 확인)
     수리 서비스는 Service + serviceType + category(RepairService)로 표현한다."""
-    return {
-        "@context": "https://schema.org",
+    node = {
         "@type": "Organization",
         "@id": BASE + "/#org",
         "name": "FIX U",
         "alternateName": ["픽스유", "픽스유 천안 아이폰수리점", "FIX U CENTER CITY"],
         "url": BASE + "/",
         "logo": BASE + "/images/fixu-logo.jpg",
-        "image": BASE + "/images/store-exterior.jpg",
         "slogan": BIZ["slogan"],
-        "description": "충남 아산시 배방읍의 아이폰·아이패드·맥북 수리 브랜드 FIX U(픽스유).",
-        "sameAs": SAME_AS,
         "brand": {"@type": "Brand", "name": "FIX U", "slogan": BIZ["slogan"]},
-        "contactPoint": [{
+    }
+    if full:
+        node["description"] = "충남 아산시 배방읍의 아이폰·아이패드·맥북 수리 브랜드 FIX U(픽스유)."
+        node["image"] = BASE + "/images/store-exterior.jpg"
+        node["contactPoint"] = [{
             "@type": "ContactPoint",
             "telephone": BIZ["phone_intl"],
             "contactType": "고객 상담·수리 접수",
             "areaServed": "KR",
             "availableLanguage": ["ko"],
-        }],
-    }
+        }]
+    return node
 
 
-def business_ld():
-    return {
-        "@context": "https://schema.org",
-        "@type": ["LocalBusiness", "MobilePhoneStore", "ElectronicsStore"],
+def business_ld(full=False):
+    """LocalBusiness 노드. @type은 표준 단일 문자열로 두고, 업종은 additionalType으로 알린다.
+    full=True(허브)일 때만 45개 sameAs와 상세 필드를 싣고, 상세·지역 페이지는 NAP·영업시간 등
+    인식에 필요한 최소 필드 + 핵심 채널 3개만 남겨 <head>를 5KB대로 줄인다."""
+    node = {
+        "@type": "LocalBusiness",
+        "additionalType": ["https://schema.org/MobilePhoneStore", "https://schema.org/ElectronicsStore"],
         "@id": BASE + "/#fixu",
         "name": BIZ["name"],
         "alternateName": BIZ["alt"],
-        "description": "충남 아산시 배방읍, 천안아산역 인근의 아이폰·아이패드·맥북 수리 전문점. 액정·배터리·후판(뒷유리)·충전단자·침수·메인보드·데이터 복구를 다루고, 애플 공식 서비스센터(갤러리아 센터시티 9층)에서 도보 5분 거리에 있다. 정품 추출 부품을 기본으로 사용하고 수리를 위해 기기를 초기화하지 않는다.",
         "url": BASE + "/",
-        "image": [BASE + "/images/store-exterior.jpg", BASE + "/images/store-interior.jpg", BASE + "/images/worktable.jpg"],
-        "logo": BASE + "/images/fixu-logo.jpg",
-        "slogan": BIZ["slogan"],
+        "image": BASE + "/images/store-exterior.jpg",
         "telephone": BIZ["phone_intl"],
         "address": {
             "@type": "PostalAddress",
@@ -294,15 +299,7 @@ def business_ld():
         },
         "geo": {"@type": "GeoCoordinates", "latitude": BIZ["lat"], "longitude": BIZ["lng"]},
         "hasMap": BIZ["kakao"],
-        "sameAs": SAME_AS,
         "parentOrganization": {"@id": BASE + "/#org"},
-        "subjectOf": [
-            {"@type": "WebPage", "name": "네이버 스마트플레이스", "url": BIZ["booking"]},
-            {"@type": "WebPage", "name": "카카오맵 매장 정보", "url": BIZ["kakao"]},
-            {"@type": "WebPage", "name": "네이버 블로그", "url": BIZ["blog"]},
-            {"@type": "WebPage", "name": "보임 업체 카드", "url": BIZ["boim"]},
-            {"@type": "WebPage", "name": "사업자114 업체 정보", "url": BIZ["saupja114"]},
-        ],
         "openingHoursSpecification": [
             {"@type": "OpeningHoursSpecification",
              "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
@@ -311,42 +308,60 @@ def business_ld():
              "dayOfWeek": ["Saturday", "Sunday", "PublicHolidays"],
              "opens": "13:00", "closes": "18:00"},
         ],
-        "additionalProperty": [
-            {"@type": "PropertyValue", "name": "연중무휴", "value": "연중무휴 영업(공휴일 포함)"},
-            {"@type": "PropertyValue", "name": "주차", "value": "건물 지하 4층까지 2시간 무료"},
-            {"@type": "PropertyValue", "name": "결제", "value": "현금, 카드, 지역화폐, 제로페이, 간편결제"},
-            {"@type": "PropertyValue", "name": "보험 서류", "value": "여행자보험·일상생활배상책임보험 청구 서류 발급 가능(통신사 보험 제외)"},
-        ],
-        "currenciesAccepted": "KRW",
-        "paymentAccepted": "현금, 신용카드, 지역화폐, 제로페이, 간편결제",
-        "foundingDate": BIZ["opened"],
-        "founder": {"@type": "Person", "name": BIZ["ceo"]},
-        "taxID": BIZ["bizno"],
-        "areaServed": [{"@type": "Place", "name": a} for a in AREAS],
-        "knowsAbout": ["아이폰 액정 교체", "아이폰 배터리 교체", "아이폰 후판(뒷유리) 교체", "충전단자 수리",
-                       "침수 세척", "메인보드 수리", "데이터 복구", "아이패드 수리", "맥북 수리",
-                       "여행자보험 청구 서류", "일상생활배상책임보험 청구 서류"],
-        "hasOfferCatalog": {
-            "@type": "OfferCatalog",
-            "name": "수리 서비스",
-            "itemListElement": [
-                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "아이폰 액정 교체"}},
-                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "아이폰 배터리 교체"}},
-                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "아이폰 후판(뒷유리) 교체"}},
-                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "충전단자·충전 불량 수리"}},
-                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "침수 세척·메인보드 수리"}},
-                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "데이터 복구"}},
-                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "아이패드 액정·배터리·충전 수리"}},
-                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "맥북 배터리·액정·침수 수리"}},
-                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "여행자보험·일상생활배상책임보험 청구 서류 발급"}},
-            ],
-        },
     }
+    if full:
+        node.update({
+            "description": "충남 아산시 배방읍, 천안아산역 인근의 아이폰·아이패드·맥북 수리 전문점. 액정·배터리·후판(뒷유리)·충전단자·침수·메인보드·데이터 복구를 다루고, 애플 공식 서비스센터(갤러리아 센터시티 9층)에서 도보 5분 거리에 있다. 정품 추출 부품을 기본으로 사용하고 수리를 위해 기기를 초기화하지 않는다.",
+            "image": [BASE + "/images/store-exterior.jpg", BASE + "/images/store-interior.jpg", BASE + "/images/worktable.jpg"],
+            "slogan": BIZ["slogan"],
+            "subjectOf": [
+                {"@type": "WebPage", "name": "네이버 스마트플레이스", "url": BIZ["booking"]},
+                {"@type": "WebPage", "name": "카카오맵 매장 정보", "url": BIZ["kakao"]},
+                {"@type": "WebPage", "name": "네이버 블로그", "url": BIZ["blog"]},
+                {"@type": "WebPage", "name": "보임 업체 카드", "url": BIZ["boim"]},
+                {"@type": "WebPage", "name": "사업자114 업체 정보", "url": BIZ["saupja114"]},
+            ],
+            "additionalProperty": [
+                {"@type": "PropertyValue", "name": "연중무휴", "value": "연중무휴 영업(공휴일 포함)"},
+                {"@type": "PropertyValue", "name": "주차", "value": "건물 지하 4층까지 2시간 무료"},
+                {"@type": "PropertyValue", "name": "결제", "value": "현금, 카드, 지역화폐, 제로페이, 간편결제"},
+                {"@type": "PropertyValue", "name": "보험 서류", "value": "여행자보험·일상생활배상책임보험 청구 서류 발급 가능(통신사 보험 제외)"},
+            ],
+            "currenciesAccepted": "KRW",
+            "paymentAccepted": "현금, 신용카드, 지역화폐, 제로페이, 간편결제",
+            "foundingDate": BIZ["opened"],
+            "founder": {"@type": "Person", "name": BIZ["ceo"]},
+            "taxID": BIZ["bizno"],
+            "logo": BASE + "/images/fixu-logo.jpg",
+            "areaServed": [{"@type": "Place", "name": a} for a in AREAS],
+            "knowsAbout": ["아이폰 액정 교체", "아이폰 배터리 교체", "아이폰 후판(뒷유리) 교체",
+                           "충전단자 수리", "침수 세척·메인보드 수리", "데이터 복구",
+                           "아이패드 수리", "맥북 수리", "보험 청구 수리 서류"],
+            "hasOfferCatalog": {
+                "@type": "OfferCatalog",
+                "name": "수리 서비스",
+                "itemListElement": [
+                    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "아이폰 액정 교체"}},
+                    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "아이폰 배터리 교체"}},
+                    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "아이폰 후판(뒷유리) 교체"}},
+                    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "충전단자·충전 불량 수리"}},
+                    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "침수 세척·메인보드 수리"}},
+                    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "데이터 복구"}},
+                    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "아이패드 액정·배터리·충전 수리"}},
+                    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "맥북 배터리·액정·침수 수리"}},
+                    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "여행자보험·일상생활배상책임보험 청구 서류 발급"}},
+                ],
+            },
+            "sameAs": SAME_AS,
+        })
+    else:
+        # 상세·지역 페이지: 개체 연결에 필요한 핵심 채널 3개만 남긴다(45개 전체는 허브에만).
+        node["sameAs"] = [BIZ["blog"], BIZ["kakao"], BIZ["booking"]]
+    return node
 
 
 def website_ld():
     return {
-        "@context": "https://schema.org",
         "@type": "WebSite",
         "@id": BASE + "/#website",
         "url": BASE + "/",
@@ -423,13 +438,24 @@ def footer():
 </footer>"""
 
 
+def graph_ld(nodes):
+    """모든 노드를 @context 1개 + @graph 1블록으로 묶는다(블록 분절·중복 파싱 오류 방지)."""
+    graph = []
+    for n in nodes:
+        node = {k: v for k, v in n.items() if k != "@context"}
+        graph.append(node)
+    return ld({"@context": "https://schema.org", "@graph": graph})
+
+
 def page(path, title, desc, body, active, extra_ld=None, og_image="/images/og-fixu.jpg", robots="index,follow"):
     url = BASE + ("/" if path == "index.html" else "/" + path)
+    hub = path in HUBS
     # 지역 페이지처럼 페이지별 LocalBusiness 노드를 직접 주는 경우 기본 노드를 중복 출력하지 않는다.
-    custom_biz = any(isinstance(b, dict) and b.get("@id") == BASE + "/#fixu" for b in (extra_ld or []))
-    blocks = ([] if custom_biz else [ld(business_ld())]) + [ld(website_ld()), ld(org_ld())]
-    for b in (extra_ld or []):
-        blocks.append(ld(b))
+    extra = list(extra_ld or [])
+    custom_biz = next((b for b in extra if isinstance(b, dict) and b.get("@id") == BASE + "/#fixu"), None)
+    extras = [b for b in extra if b is not custom_biz]
+    biz = custom_biz if custom_biz is not None else business_ld(full=hub)
+    blocks = graph_ld([org_ld(full=hub), biz, website_ld()] + extras)
     return f"""<!DOCTYPE html>
 <html lang="ko">
 <head>
@@ -456,7 +482,7 @@ def page(path, title, desc, body, active, extra_ld=None, og_image="/images/og-fi
 <link rel="icon" href="/images/fixu-logo.jpg">
 <link rel="apple-touch-icon" href="/images/fixu-logo.jpg">
 <link rel="stylesheet" href="/assets/style.css">
-{chr(10).join(blocks)}
+{blocks}
 </head>
 <body>
 {header(active)}
@@ -855,10 +881,7 @@ def svc_ld(name, desc, faqs):
          "description": desc,
          "provider": {"@id": BASE + "/#fixu"},
          "brand": {"@id": BASE + "/#org"},
-         "areaServed": [{"@type": "Place", "name": a} for a in AREAS],
-         "availableChannel": {"@type": "ServiceChannel",
-                              "servicePhone": {"@type": "ContactPoint", "telephone": BIZ["phone_intl"]},
-                              "serviceUrl": BIZ["booking"]}},
+         "areaServed": AREAS},
         {"@context": "https://schema.org", "@type": "FAQPage",
          "mainEntity": [{"@type": "Question", "name": q,
                          "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]},
@@ -1069,16 +1092,33 @@ INS_SEC = [
 <tr><td>일상생활 배상책임보험</td><td>타인 기기를 파손해 배상 책임이 생긴 경우의 수리 서류 발급</td></tr>
 <tr><td>통신사 보험</td><td><strong>해당하지 않습니다.</strong> 통신사 보험 청구는 이 매장에서 처리하지 않습니다</td></tr>
 </table>"""),
+    ("청구에 필요한 수리 서류", """<p>보험사가 요구하는 서류는 상품마다 다릅니다. 아래는 청구 때 흔히 요구되는 항목과 준비 방법입니다. 필요한 항목을 접수할 때 말씀해 주시면 매장에서 준비할 수 있는 서류를 함께 챙겨 드립니다.</p>
+<table>
+<tr><th>서류</th><th>담기는 내용</th><th>준비</th></tr>
+<tr><td>수리내역서</td><td>기종, 접수 증상, 수리 항목, 교체·수리한 부품, 수리 완료일, 사업자 정보</td><td>매장 발급</td></tr>
+<tr><td>영수증·결제 확인서</td><td>실제 결제한 수리비와 결제일(현금영수증·카드전표 포함)</td><td>매장 발급</td></tr>
+<tr><td>수리 전·후 사진</td><td>파손 부위와 수리 결과를 같은 각도로 촬영</td><td>매장 촬영</td></tr>
+<tr><td>기기 정보</td><td>모델명, 시리얼번호 또는 IMEI</td><td>접수 시 확인</td></tr>
+<tr><td>파손 경위 메모</td><td>언제·어떻게 파손됐는지, 현장 상황</td><td>고객 작성</td></tr>
+<tr><td>보험사 지정 양식</td><td>보험사가 정한 서식. 수리 사실과 수리 항목을 확인해 적는 칸</td><td>서식 지참</td></tr>
+</table>
+<p class="note">보험사가 <strong>수리 전 견적서나 파손 사진을 먼저</strong> 요구하는 경우가 있습니다. 수리를 시작하기 전에 보험 청구 예정이라고 알려 주시면, 견적서와 파손 사진을 먼저 준비해 드립니다. 수리를 마친 뒤에는 위 서류를 한 번에 챙겨 드립니다.</p>"""),
     ("필요한 서류는 보험사마다 다릅니다", """<p>보험사와 상품에 따라 요구하는 서류가 다릅니다. 보험사에서 안내받은 서류 목록을 가지고 오시면 그에 맞춰 준비해 드립니다.
     수리 전에 미리 알려주시면 견적 단계에서부터 서류를 함께 준비할 수 있습니다.</p>
+    <p>보상 대상 여부, 자기부담금, 청구 기한은 보험사가 정합니다. 수리를 시작하기 전에 보험사에 <strong>보상 가능 여부와 필요 서류</strong>를 먼저 확인하시면, 서류를 다시 준비하는 일을 줄일 수 있습니다.</p>
+    <p>제조사 보증·리콜·애플케어플러스에 해당하는 기기라면 사설 수리 전에 공식 서비스센터 접수가 먼저입니다. 두 경로의 차이는 <a href="/official-vs-private.html">공식센터 vs 사설 수리 비교</a>에 정리해 두었습니다. 갤러리아 센터시티 9층 애플 공식 서비스센터는 매장에서 도보 5분 거리입니다.</p>
     <p class="note">보험금 지급 여부와 금액은 보험사가 정합니다. 이 매장은 청구에 필요한 수리 관련 서류를 발급하는 역할입니다.</p>"""),
-    ("어디서 발급하나요", """<p>매장에서 수리와 함께 발급합니다. {addr}이며, 영업시간은 연중무휴 평일 10:30~20:00 / 주말·공휴일 13:00~18:00입니다.</p>""".replace("{addr}", BIZ["addr_full"])),
+    ("어디서 발급하나요", """<p>매장에서 수리와 함께 발급합니다. {addr}이며, 영업시간은 연중무휴 평일 10:30~20:00 / 주말·공휴일 13:00~18:00입니다.</p>
+    <p>수리 없이 서류만 필요한 경우(다른 곳에서 수리한 기기 등)에는 발급할 수 있는 범위가 달라지므로 전화로 먼저 확인해 주세요. <a href="/visit.html">오시는 길·주차 안내</a></p>""".replace("{addr}", BIZ["addr_full"])),
 ]
 INS_FAQ = [
-    ("여행자보험 청구 서류를 받을 수 있나요?", "네. 여행자보험 청구에 필요한 수리 관련 서류를 발급합니다. 보험사에서 요구하는 서류 목록을 가지고 오시면 맞춰 준비해 드립니다."),
+    ("여행자보험 청구 서류를 받을 수 있나요?", "네. 여행자보험 청구에 필요한 수리내역서·영수증·수리 전후 사진 등 수리 관련 서류를 발급합니다. 보험사에서 요구하는 서류 목록을 가지고 오시면 맞춰 준비해 드립니다."),
     ("통신사 보험도 되나요?", "통신사 보험 청구는 해당하지 않습니다. 여행자보험과 일상생활 배상책임보험 청구 서류를 발급합니다."),
-    ("보험금이 꼭 나오나요?", "지급 여부와 금액은 보험사가 결정합니다. 매장은 청구에 필요한 수리 서류를 발급합니다."),
-    ("수리 전에 미리 알려도 되나요?", "네. 견적 단계에서 말씀해 주시면 필요한 서류를 함께 준비합니다."),
+    ("보험금이 꼭 나오나요?", "지급 여부와 금액은 보험사가 결정합니다. 매장은 청구에 필요한 수리 서류를 발급합니다. 보상 대상 여부와 자기부담금은 수리 전에 보험사에 확인하시는 편이 정확합니다."),
+    ("수리 전에 미리 알려도 되나요?", "네. 견적 단계에서 말씀해 주시면 보험사가 요구하는 견적서와 파손 사진을 먼저 준비합니다. 수리를 마친 뒤에는 수리내역서와 영수증을 함께 챙겨 드립니다."),
+    ("수리 전·후 사진도 받을 수 있나요?", "네. 파손 부위와 수리 결과를 촬영해 드립니다. 보험사가 요구하는 촬영 각도나 범위가 있으면 접수할 때 알려 주세요. 그 기준에 맞춰 준비합니다."),
+    ("수리내역서에는 어떤 내용이 들어가나요?", "기종, 접수한 증상, 수리한 항목, 교체한 부품, 수리 완료일, 사업자 정보가 들어갑니다. 실제 결제 금액은 영수증으로 확인하실 수 있습니다."),
+    ("다른 곳에서 수리한 기기도 서류를 받을 수 있나요?", "다른 곳에서 수리한 기기는 이 매장의 수리내역서를 발급할 수 없습니다. 보험사에 제출할 서류의 종류를 먼저 확인하시고 전화로 상담해 주세요."),
 ]
 INSURANCE = service_page(
     "insurance.html", "여행자보험·일상생활배상책임보험 수리 서류",
