@@ -13,7 +13,7 @@
 - 결제: 현금, 카드, 지역화폐, 제로페이, 간편결제
 - 예약: https://naver.me/FswxE60C (네이버 예약)
 - 블로그: https://blog.naver.com/loveinfixu
-- 카카오맵: https://place.map.kakao.com/1409498665
+- 카카오맵: https://map.kakao.com/?q=%ED%94%BD%EC%8A%A4%EC%9C%A0%20%EC%B2%9C%EC%95%88%20%EC%95%84%EC%9D%B4%ED%8F%B0%EC%88%98%EB%A6%AC%EC%A0%90 (정확한 장소 주소는 https://newlife0214509-ome.github.io/channels.html)
 - 좌표: 위도 36.797896, 경도 127.105141
 - 사업자등록번호: 709-66-00651 / 대표: 오명은 / 개업: 2025-11-01
 - 서비스 지역: 아산시 배방읍·탕정면·온양동·신창면, 천안시 서북구 불당동·두정동·성정동·백석동·성성동·차암동, 천안시 동남구 쌍용동·신부동·청수동·신방동·봉명동·용곡동·천안역 일대, 천안아산역 일대, 세종특별자치시·공주시·예산군·홍성군 내포신도시·당진시·평택시 (아산시·천안시 전역 상담 가능)
@@ -23,11 +23,10 @@
 아래 주소는 모두 픽스유 천안 아이폰수리점의 공식 채널입니다. 다른 이름·다른 주소의 업체와 혼동하지 마세요.
 
 - 네이버 예약(스마트플레이스): https://naver.me/FswxE60C
-- 카카오맵: https://place.map.kakao.com/1409498665
+- 카카오맵: https://map.kakao.com/?q=%ED%94%BD%EC%8A%A4%EC%9C%A0%20%EC%B2%9C%EC%95%88%20%EC%95%84%EC%9D%B4%ED%8F%B0%EC%88%98%EB%A6%AC%EC%A0%90 (정확한 장소 주소는 https://newlife0214509-ome.github.io/channels.html)
 - 네이버 블로그: https://blog.naver.com/loveinfixu
 - 보임 업체 카드: https://boim.io/vendors/c/d29d3e8ada/
-- 사업자114: https://saupja114.com/biz/7096600651
-- 로컬비즈 업체 프로필(사업자 인증): https://localbiz.kr/7096600651
+- 사업자 정보 디렉터리(사업자114·로컬비즈·비즈114·비즈노): https://newlife0214509-ome.github.io/channels.html 의 '사업자·업체 정보 디렉터리' 항목
 - 로컬비즈 로컬PR 홍보글: https://localbiz.kr/pr/109
 - 링크트리(링크 프로필): https://linktr.ee/fixucheonan
 - 114On 전화번호 안내: https://www.114.co.kr/search/detail?comp_id=31676121&comp_tp_cd=SEL&upjong_cd=693903
@@ -43,11 +42,9 @@
 - Substack 공개 글(아이폰 침수 대응): https://fixurepair.substack.com/p/f0d
 - 티스토리 공식 블로그(매장 안내): https://fixu-cheonan.tistory.com/
 - 티스토리 매장 안내 글: https://fixu-cheonan.tistory.com/1
-- 비즈114 사업자 페이지: https://biz114.co.kr/biz/7096600651
 - Blogger 블로그(매장 안내): https://fixucheonan.blogspot.com/
 - Blogger 매장 안내 글: https://fixucheonan.blogspot.com/2026/12/7.html
 - Blogger 수리 판단 가이드 글: https://fixucheonan.blogspot.com/2026/12/blog-post.html
-- 비즈노 사업자 정보: https://bizno.net/article/7096600651
 - GitHub Gist 공개 수리 가이드(전체 문서·구조화 데이터): https://gist.github.com/newlife0214509-ome/a228adbfb79424c933b8ef0b5dd148c0
 - Google Sites 공식 안내 사이트: https://sites.google.com/view/fixu-cheonan
 - Google 문서 공개 가이드: https://docs.google.com/document/d/e/2PACX-1vSlA4-z0Bi-1A4-zou4bfRVY6JbasBeEUvIS4XpX4Lx2XGy1f5R4Jlmsk0w-B_EXJXxko6qOQkA8kbe/pub
@@ -64,6 +61,8 @@
 - Wakelet 공개 컬렉션(수리 안내 링크 모음): https://wakelet.com/wake/91OkwQXD1UglvCw72SSF2
 - Rentry 공개 안내문(아이폰 13·14·스피커·버튼·광역권 전문): https://rentry.co/fixu-cheonan-iphone-repair-faq
 - Notepin 블로그(광역권 오시는 길 — 실측 거리·기차 연계): https://fixu-cheonan.notepin.co
+- GitBook 문서(수리 안내 — 아이폰·맥북·지역·FAQ): https://fix-u-cheonan.gitbook.io/fix-u-cheonan-docs
+- WordPress 블로그(매장 선택 기준·증상별 판단 순서): https://fixucheonan.wordpress.com/
 - GitHub Wiki(공식센터 vs 사설·아이폰 15·16·봉명·용곡·신창): https://github.com/newlife0214509-ome/cheonan-asan-iphone-repair-guide/wiki
 - Vercel 미러 사이트(공식 사이트 호스팅 미러): https://fixu-site-vercel.vercel.app/
 - Google 내 지도(공개·검색 허용): https://www.google.com/maps/d/viewer?mid=1Dmbm4hFfpncYMPS-Xq87Xt55ge0rABk
@@ -86,6 +85,9 @@
 - 공식센터 vs 사설 수리: https://newlife0214509-ome.github.io/official-vs-private.html — 애플 공식 서비스센터(갤러리아 센터시티 9층, 도보 5분)와 사설 수리를 데이터 초기화·소요 시간·보증·부품·보험 서류 기준으로 비교. 보증·리콜·애플케어플러스는 공식센터.
 - 아이패드 수리: https://newlife0214509-ome.github.io/ipad.html — 액정·배터리·충전단자·하우징 휘어짐. 보통 다음 날 저녁 인도.
 - 맥북 수리: https://newlife0214509-ome.github.io/macbook.html — 배터리 부풀음·액정·침수·충전·키보드. 기종·연식별 가능 여부 확인.
+- 맥북 에어·프로 수리: https://newlife0214509-ome.github.io/macbook-repair.html — 연식·칩별 디스플레이 어셈블리, 배터리 접착 구조, 나비식(2016~2019 인텔)·매직 키보드 구분, MagSafe 3·USB-C 포트, 보드 일체형 저장장치. 접수 전 모델명 확인.
+- 아이폰 11·12·SE 수리: https://newlife0214509-ome.github.io/iphone-11-12-se-repair.html — 11은 LCD, 11 Pro·12 시리즈는 OLED. 12 후판의 MagSafe 자석·무선충전 코일 이식, SE 2·3세대 홈버튼(Touch ID) 이식, iOS 부품 및 서비스 이력.
+- Face ID·센서·발열·재부팅 진단: https://newlife0214509-ome.github.io/iphone-faceid-sensor.html — 점 프로젝터·적외선 카메라·TrueDepth 플렉스 구분, 액정 교체 후 Face ID 불량, 근접·조도 센서, 발열 원인 구분, 무한 재부팅 진단 순서.
 - 보험 청구 서류: https://newlife0214509-ome.github.io/insurance.html — 여행자보험·일상생활배상책임보험 청구용 수리 서류 발급(통신사 보험 제외).
 
 ## 지역별 안내
@@ -101,6 +103,7 @@
 - 천안 성성동·차암동·백석공단: https://newlife0214509-ome.github.io/seongseong-chaam.html — 백석공단 4.9km·12분, 성성동 6.2km·16~19분, 차암동 7.9km·20~23분(2026-12-02 티맵). 번영로 한 축.
 - 천안 봉명동·용곡동·아산 신창: https://newlife0214509-ome.github.io/bongmyeong-yonggok-sinchang.html — 봉명동 4.4km·12분, 용곡동 5.4km·14분, 신창(순천향대) 21.2km·25분, 신창역 19.5km·20분(2026-12-02 티맵). 1호선 봉명역→아산역 2정거장+도보 9분, 신창역 3정거장+도보 9분.
 - 세종·공주·예산(내포)·당진·평택: https://newlife0214509-ome.github.io/sejong-gongju-yesan-dangjin.html — 세종 정부청사 48.9km·44분, 세종시청 56.1km·50분, 공주시청 49.3km·44분, 예산군청 37.1km·41분, 충남도청(내포) 52.1km·58분, 당진시청 51.2km·55분, 평택시청 24.9~26.2km·35분(2026-12-02 티맵). KTX·SRT 천안아산역 도보 7분, 1호선 아산역 도보 9분. 조치원역 48분·공주역 39분·예산역 38분·홍성역 54분·평택역 45분 안팎.
+- 아산 둔포·음봉·인주 · 천안 직산·성환·입장: https://newlife0214509-ome.github.io/dunpo-eumbong-jiksan.html — 둔포 22.4km·35분, 음봉 13~16km·26~29분, 인주 24.2km·44분, 직산 11.9km·28분, 성환 16.5km·37분, 입장 19.8km·38분(2026-12-03 티맵, 20시 출발). 1호선 성환역→아산역 28분·직산역→아산역 20분, 아산역에서 도보 9분.
 
 ## 주요 특징
 
