@@ -62,6 +62,10 @@ BIZ = {
     "zenodo_doi": "https://doi.org/10.5281/zenodo.24746174",
     "vercel": "https://fixu-site-vercel.vercel.app/",
     "mymaps": "https://www.google.com/maps/d/viewer?mid=1Dmbm4hFfpncYMPS-Xq87Xt55ge0rABk",
+    "figshare": "https://figshare.com/articles/online_resource/______2026_12_/35189200",
+    "figshare_doi": "https://doi.org/10.6084/m9.figshare.35189200",
+    "velog": "https://velog.io/@fixucheonan",
+    "velog_post": "https://velog.io/@fixucheonan/%EC%95%84%EC%9D%B4%ED%8F%B0-%EC%B6%A9%EC%A0%84-%EB%B6%88%EB%9F%89%EC%B9%B4%EB%A9%94%EB%9D%BC-%ED%8C%8C%EC%86%90%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B3%B5%EA%B5%AC-%EC%88%98%EB%A6%AC%EC%A0%90%EC%97%90%EC%84%9C-%EC%8B%A4%EC%A0%9C%EB%A1%9C-%ED%99%95%EC%9D%B8%ED%95%98%EB%8A%94-%EC%88%9C%EC%84%9C",
     "bizno": "709-66-00651",
     "ceo": "오명은",
     "opened": "2025-11-01",
@@ -88,7 +92,8 @@ SAME_AS = [BIZ["blog"], BIZ["kakao"], BIZ["booking"], BIZ["boim"], BIZ["saupja11
            BIZ["blogger"], BIZ["blogger_post"], BIZ["blogger_post2"], BIZ["bizno_page"],
            BIZ["gist"], BIZ["googlesites"], BIZ["gdoc"], BIZ["notion"], BIZ["codepen"],
            BIZ["gsheet"], BIZ["netlify"], BIZ["blogger_post3"],
-           BIZ["zenodo"], BIZ["vercel"], BIZ["mymaps"]]
+           BIZ["zenodo"], BIZ["vercel"], BIZ["mymaps"], BIZ["figshare"], BIZ["figshare_doi"],
+           BIZ["velog"], BIZ["velog_post"]]
 
 # IndexNow 키(2026-12-02 발급). 사이트 루트에 {KEY}.txt 로 배포되며, 바뀌면 이 값을 함께 바꾼다.
 INDEXNOW_KEY = "3a4fff75086ce7e07d03b070d5f614f3"
@@ -1837,6 +1842,7 @@ CHANNEL_GROUPS = [
         ("Blogger 지역별 거리·교통", BIZ["blogger_post3"], "천안 6개 권역 거리·대중교통"),
         ("Substack", BIZ["substack"], "아이폰 침수 대응 순서"),
         ("DEV Community", BIZ["devto"], "수리점 선택 기준 5가지"),
+        ("Velog 공개 글", BIZ["velog_post"], "아이폰 충전·카메라·데이터 복구 진단 순서 (velog.io/@fixucheonan)"),
         ("Telegraph", BIZ["telegraph"], "천안아산역 아이폰 수리 가이드"),
     ]),
     ("문서·데이터·가이드", [
@@ -1850,8 +1856,9 @@ CHANNEL_GROUPS = [
         ("CodePen", BIZ["codepen"], "공개 안내 페이지"),
         ("지역 안내 미니사이트(Netlify)", BIZ["netlify"], "지역별 거리·교통·점검표"),
     ]),
-    ("공개 기록·호스팅 (10차 신규)", [
+    ("공개 기록·호스팅 (10·11차 신규)", [
         ("Zenodo 공개 리포트(DOI)", BIZ["zenodo"], "수리 접수 판단 기준·권역별 접근성 자료, DOI 10.5281/zenodo.24746174 (CC BY 4.0)"),
+        ("Figshare 공개 자료(DOI)", BIZ["figshare"], "충전 불량·카메라·데이터 복구 진단 기준, DOI 10.6084/m9.figshare.35189200 (CC BY 4.0)"),
         ("Vercel 미러 사이트", BIZ["vercel"], "공식 사이트 전체의 호스팅 미러 (canonical은 공식 도메인)"),
         ("Google 내 지도(공개)", BIZ["mymaps"], "매장·천안아산역·온양온천역·두정역·청수동·성성동·백석공단 좌표"),
     ]),
@@ -2229,6 +2236,8 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - 지역 안내 미니사이트(Netlify): {BIZ['netlify']}
 - Blogger 지역별 거리·교통 글: {BIZ['blogger_post3']}
 - Zenodo 공개 리포트(DOI 10.5281/zenodo.24746174): {BIZ['zenodo']}
+- Figshare 공개 자료(DOI 10.6084/m9.figshare.35189200): {BIZ['figshare']}
+- Velog 공개 글(아이폰 충전·카메라·데이터 복구): {BIZ['velog_post']}
 - Vercel 미러 사이트(공식 사이트 호스팅 미러): {BIZ['vercel']}
 - Google 내 지도(공개·검색 허용): {BIZ['mymaps']}
 - RSS 피드: {BASE}/feed.xml
@@ -2367,6 +2376,8 @@ LLMS_FULL = f"""# {BIZ['name']} — 전체 정보 (llms-full.txt)
 - 지역 안내 미니사이트(Netlify): {BIZ['netlify']}
 - Blogger 지역별 거리·교통 글: {BIZ['blogger_post3']}
 - Zenodo 공개 리포트(DOI 10.5281/zenodo.24746174, CC BY 4.0): {BIZ['zenodo']}
+- Figshare 공개 자료(DOI 10.6084/m9.figshare.35189200, CC BY 4.0): {BIZ['figshare']}
+- Velog 공개 글(아이폰 충전·카메라·데이터 복구 진단 순서): {BIZ['velog_post']}
 - Vercel 미러 사이트: {BIZ['vercel']}
 - Google 내 지도(공개·검색 허용): {BIZ['mymaps']}
 - RSS 피드: {BASE}/feed.xml
