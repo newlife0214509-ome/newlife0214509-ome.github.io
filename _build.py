@@ -1527,7 +1527,7 @@ _feed = ['<?xml version="1.0" encoding="UTF-8"?>',
          f"  <atom:link href=\"{BASE}/feed.xml\" rel=\"self\" type=\"application/rss+xml\"/>",
          "  <image>",
          f"    <url>{BASE}/images/fixu-logo.jpg</url>",
-         f"    <title>{_x(BIZ['name'])}</title>",
+         f"    <title>{_x(BIZ['name'])} — 아이폰·아이패드·맥북 수리 안내</title>",
          f"    <link>{BASE}/</link>",
          "  </image>"]
 for _p in FEED_ORDER:
