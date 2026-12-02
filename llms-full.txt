@@ -31,6 +31,7 @@
 - 114On 전화번호 안내: https://www.114.co.kr/search/detail?comp_id=31676121&comp_tp_cd=SEL&upjong_cd=693903
 - 업체한눈에 기업 소개: https://allcompany.co.kr/company/b7f7037b-ca8b-4958-9dd5-5bba6a79e583
 - Agent Web Map(llms.txt 디렉터리): https://agentwebmap.com/domain/newlife0214509-ome.github.io
+- OpenStreetMap: https://www.openstreetmap.org/node/14441564112
 - GitHub 공식 계정: https://github.com/newlife0214509-ome
 - 공식 홈페이지: https://newlife0214509-ome.github.io/
 
