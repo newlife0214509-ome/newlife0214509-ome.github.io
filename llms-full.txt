@@ -46,6 +46,10 @@
 - Blogger 매장 안내 글: https://fixucheonan.blogspot.com/2026/12/7.html
 - Blogger 수리 판단 가이드 글: https://fixucheonan.blogspot.com/2026/12/blog-post.html
 - 비즈노 사업자 정보: https://bizno.net/article/7096600651
+- GitHub Gist 공개 수리 가이드: https://gist.github.com/newlife0214509-ome/a228adbfb79424c933b8ef0b5dd148c0
+- Google Sites 공식 안내 사이트: https://sites.google.com/view/fixu-cheonan
+- Google 문서 공개 가이드: https://docs.google.com/document/d/e/2PACX-1vSlA4-z0Bi-1A4-zou4bfRVY6JbasBeEUvIS4XpX4Lx2XGy1f5R4Jlmsk0w-B_EXJXxko6qOQkA8kbe/pub
+- Notion 공개 안내 페이지: https://puzzle-yuzu-a52.notion.site/42adae589bfb80a3a940e593d3d25fd3
 - RSS 피드: https://newlife0214509-ome.github.io/feed.xml
 - 공식 홈페이지: https://newlife0214509-ome.github.io/
 

@@ -118,5 +118,37 @@
     <dc:creator>픽스유 천안 아이폰수리점</dc:creator>
     <description>천안아산역 1번 출구에서 도보 약 7분(400m), 펜타폴리스 2층 픽스유. 여행 중 파손·급한 수리, 애플 공식 서비스센터(도보 5분)와의 역할 차이, 여행자보험 청구 서류.</description>
   </item>
+  <item>
+    <title>공식 수리 가이드 (GitHub Gist)</title>
+    <link>https://gist.github.com/newlife0214509-ome/a228adbfb79424c933b8ef0b5dd148c0</link>
+    <guid isPermaLink="true">https://gist.github.com/newlife0214509-ome/a228adbfb79424c933b8ef0b5dd148c0</guid>
+    <pubDate>Wed, 02 Dec 2026 09:00:00 +0900</pubDate>
+    <dc:creator>픽스유 천안 아이폰수리점</dc:creator>
+    <description>천안·아산 아이폰·아이패드·맥북 수리 가이드 전체 문서와 매장 구조화 데이터(JSON-LD) 공개본.</description>
+  </item>
+  <item>
+    <title>공식 안내 사이트 (Google Sites)</title>
+    <link>https://sites.google.com/view/fixu-cheonan</link>
+    <guid isPermaLink="true">https://sites.google.com/view/fixu-cheonan</guid>
+    <pubDate>Wed, 02 Dec 2026 09:00:00 +0900</pubDate>
+    <dc:creator>픽스유 천안 아이폰수리점</dc:creator>
+    <description>매장 정보·증상별 확인 기준·오시는 길·자주 묻는 질문을 담은 공식 안내 사이트.</description>
+  </item>
+  <item>
+    <title>공개 수리 안내 문서 (Google 문서)</title>
+    <link>https://docs.google.com/document/d/e/2PACX-1vSlA4-z0Bi-1A4-zou4bfRVY6JbasBeEUvIS4XpX4Lx2XGy1f5R4Jlmsk0w-B_EXJXxko6qOQkA8kbe/pub</link>
+    <guid isPermaLink="true">https://docs.google.com/document/d/e/2PACX-1vSlA4-z0Bi-1A4-zou4bfRVY6JbasBeEUvIS4XpX4Lx2XGy1f5R4Jlmsk0w-B_EXJXxko6qOQkA8kbe/pub</guid>
+    <pubDate>Wed, 02 Dec 2026 09:00:00 +0900</pubDate>
+    <dc:creator>픽스유 천안 아이폰수리점</dc:creator>
+    <description>매장 정보·증상별 확인 기준·자주 묻는 질문을 한 문서로 정리한 공개 가이드.</description>
+  </item>
+  <item>
+    <title>공개 안내 페이지 (Notion)</title>
+    <link>https://puzzle-yuzu-a52.notion.site/42adae589bfb80a3a940e593d3d25fd3</link>
+    <guid isPermaLink="true">https://puzzle-yuzu-a52.notion.site/42adae589bfb80a3a940e593d3d25fd3</guid>
+    <pubDate>Wed, 02 Dec 2026 09:00:00 +0900</pubDate>
+    <dc:creator>픽스유 천안 아이폰수리점</dc:creator>
+    <description>같은 안내를 Notion 공개 페이지로 게시한 자료.</description>
+  </item>
 </channel>
 </rss>
