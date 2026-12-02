@@ -111,7 +111,7 @@ header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);bo
 .brand span{font-size:12.5px;color:var(--muted);font-weight:600;display:block;line-height:1.2}
 nav.main{margin-left:auto;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
 nav.main::-webkit-scrollbar{display:none}
-nav.main a{padding:8px 10px;border-radius:9px;color:var(--ink);font-size:14.5px;font-weight:600;white-space:nowrap}
+nav.main a{padding:7px 8px;border-radius:9px;color:var(--ink);font-size:14px;font-weight:600;white-space:nowrap}
 nav.main a:hover{background:var(--soft);text-decoration:none}
 nav.main a[aria-current=page]{color:var(--blue);background:#eaf1ff}
 .hd .call{white-space:nowrap;background:var(--blue);color:#fff;padding:10px 14px;border-radius:10px;font-weight:800;font-size:14.5px}
@@ -339,8 +339,8 @@ def nav(active):
     items = [("/", "홈"), ("/services.html", "수리 항목"), ("/iphone-back-glass.html", "후판·하우징"),
              ("/visit.html", "오시는 길"),
              ("/#areas", "지역 안내"),
-             ("/faq.html", "자주 묻는 질문"), ("/insurance.html", "보험 서류"),
-             ("/channels.html", "공식 채널")]
+             ("/faq.html", "FAQ"), ("/insurance.html", "보험 서류"),
+             ("/channels.html", "채널")]
     out = []
     for href, label in items:
         cur = ' aria-current="page"' if href == active else ""
