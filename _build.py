@@ -49,6 +49,7 @@ BIZ = {
     "googlesites": "https://sites.google.com/view/fixu-cheonan",
     "gdoc": "https://docs.google.com/document/d/e/2PACX-1vSlA4-z0Bi-1A4-zou4bfRVY6JbasBeEUvIS4XpX4Lx2XGy1f5R4Jlmsk0w-B_EXJXxko6qOQkA8kbe/pub",
     "notion": "https://puzzle-yuzu-a52.notion.site/42adae589bfb80a3a940e593d3d25fd3",
+    "codepen": "https://codepen.io/newlife0214509-ome/pen/01a235be-188e-78ce-b02a-0b6e4d0c1f99",
     "blogger": "https://fixucheonan.blogspot.com/",
     "blogger_post": "https://fixucheonan.blogspot.com/2026/12/7.html",
     "blogger_post2": "https://fixucheonan.blogspot.com/2026/12/blog-post.html",
@@ -73,7 +74,7 @@ SAME_AS = [BIZ["blog"], BIZ["kakao"], BIZ["booking"], BIZ["boim"], BIZ["saupja11
            BIZ["osm"], BIZ["github"], BIZ["hotfrog"], BIZ["wikimapia"], BIZ["github_guide"],
            BIZ["telegraph"], BIZ["devto"], BIZ["substack"], BIZ["tistory"], BIZ["biz114"],
            BIZ["blogger"], BIZ["blogger_post"], BIZ["blogger_post2"], BIZ["bizno_page"],
-           BIZ["gist"], BIZ["googlesites"], BIZ["gdoc"], BIZ["notion"]]
+           BIZ["gist"], BIZ["googlesites"], BIZ["gdoc"], BIZ["notion"], BIZ["codepen"]]
 
 # IndexNow 키(2026-12-02 발급). 사이트 루트에 {KEY}.txt 로 배포되며, 바뀌면 이 값을 함께 바꾼다.
 INDEXNOW_KEY = "3a4fff75086ce7e07d03b070d5f614f3"
@@ -1362,6 +1363,8 @@ for _t, _l, _d in [
      "매장 정보·증상별 확인 기준·자주 묻는 질문을 한 문서로 정리한 공개 가이드."),
     ("공개 안내 페이지 (Notion)", BIZ["notion"],
      "같은 안내를 Notion 공개 페이지로 게시한 자료."),
+    ("공개 안내 페이지 (CodePen)", BIZ["codepen"],
+     "매장 정보·증상별 기준·FAQ를 한 장으로 만든 공개 안내 페이지."),
 ]:
     _feed += ["  <item>",
               f"    <title>{_x(_t)}</title>",
@@ -1430,6 +1433,7 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - Google Sites 공식 안내 사이트: {BIZ['googlesites']}
 - Google 문서 공개 가이드: {BIZ['gdoc']}
 - Notion 공개 안내 페이지: {BIZ['notion']}
+- CodePen 공개 안내 페이지: {BIZ['codepen']}
 - RSS 피드: {BASE}/feed.xml
 - 공식 홈페이지: {BASE}/
 
@@ -1539,6 +1543,7 @@ LLMS_FULL = f"""# {BIZ['name']} — 전체 정보 (llms-full.txt)
 - Google Sites 공식 안내 사이트: {BIZ['googlesites']}
 - Google 문서 공개 가이드: {BIZ['gdoc']}
 - Notion 공개 안내 페이지: {BIZ['notion']}
+- CodePen 공개 안내 페이지: {BIZ['codepen']}
 - RSS 피드: {BASE}/feed.xml
 - 공식 홈페이지: {BASE}/
 
