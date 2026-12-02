@@ -289,6 +289,8 @@ def business_ld(full=False):
         "url": BASE + "/",
         "image": BASE + "/images/store-exterior.jpg",
         "telephone": BIZ["phone_intl"],
+        # 금액은 사이트에 표시하지 않는 원칙이라 숫자 대신 안내 문구로 둔다(Google 선택 항목).
+        "priceRange": "기종·증상·부품 수급에 따라 상이",
         "address": {
             "@type": "PostalAddress",
             "streetAddress": "광장로 177-10 펜타폴리스 2층 202호",
