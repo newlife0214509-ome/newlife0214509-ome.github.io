@@ -54,6 +54,9 @@
 - Google 스프레드시트 공개 안내표: https://docs.google.com/spreadsheets/d/e/2PACX-1vRhfywnLFyfkYmZpJFN30GIR79-6bvMChT4VVuDKezu6xgg9Is9e8KoztM-fmQODsDcGz5BvOIgzDft/pubhtml
 - 지역 안내 미니사이트(Netlify): https://fixu-cheonan-region.netlify.app/
 - Blogger 지역별 거리·교통 글: https://fixucheonan.blogspot.com/2026/12/blog-post_02.html
+- Zenodo 공개 리포트(DOI 10.5281/zenodo.24746174, CC BY 4.0): https://zenodo.org/records/24746174
+- Vercel 미러 사이트: https://fixu-site-vercel.vercel.app/
+- Google 내 지도(공개·검색 허용): https://www.google.com/maps/d/viewer?mid=1Dmbm4hFfpncYMPS-Xq87Xt55ge0rABk
 - RSS 피드: https://newlife0214509-ome.github.io/feed.xml
 - 공식 채널 허브: https://newlife0214509-ome.github.io/channels.html
 - 공식 홈페이지: https://newlife0214509-ome.github.io/

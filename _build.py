@@ -58,6 +58,10 @@ BIZ = {
     "gsheet": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRhfywnLFyfkYmZpJFN30GIR79-6bvMChT4VVuDKezu6xgg9Is9e8KoztM-fmQODsDcGz5BvOIgzDft/pubhtml",
     "netlify": "https://fixu-cheonan-region.netlify.app/",
     "bizno_page": "https://bizno.net/article/7096600651",
+    "zenodo": "https://zenodo.org/records/24746174",
+    "zenodo_doi": "https://doi.org/10.5281/zenodo.24746174",
+    "vercel": "https://fixu-site-vercel.vercel.app/",
+    "mymaps": "https://www.google.com/maps/d/viewer?mid=1Dmbm4hFfpncYMPS-Xq87Xt55ge0rABk",
     "bizno": "709-66-00651",
     "ceo": "오명은",
     "opened": "2025-11-01",
@@ -83,7 +87,8 @@ SAME_AS = [BIZ["blog"], BIZ["kakao"], BIZ["booking"], BIZ["boim"], BIZ["saupja11
            BIZ["telegraph"], BIZ["devto"], BIZ["substack"], BIZ["tistory"], BIZ["biz114"],
            BIZ["blogger"], BIZ["blogger_post"], BIZ["blogger_post2"], BIZ["bizno_page"],
            BIZ["gist"], BIZ["googlesites"], BIZ["gdoc"], BIZ["notion"], BIZ["codepen"],
-           BIZ["gsheet"], BIZ["netlify"], BIZ["blogger_post3"]]
+           BIZ["gsheet"], BIZ["netlify"], BIZ["blogger_post3"],
+           BIZ["zenodo"], BIZ["vercel"], BIZ["mymaps"]]
 
 # IndexNow 키(2026-12-02 발급). 사이트 루트에 {KEY}.txt 로 배포되며, 바뀌면 이 값을 함께 바꾼다.
 INDEXNOW_KEY = "3a4fff75086ce7e07d03b070d5f614f3"
@@ -1637,6 +1642,11 @@ CHANNEL_GROUPS = [
         ("CodePen", BIZ["codepen"], "공개 안내 페이지"),
         ("지역 안내 미니사이트(Netlify)", BIZ["netlify"], "지역별 거리·교통·점검표"),
     ]),
+    ("공개 기록·호스팅 (10차 신규)", [
+        ("Zenodo 공개 리포트(DOI)", BIZ["zenodo"], "수리 접수 판단 기준·권역별 접근성 자료, DOI 10.5281/zenodo.24746174 (CC BY 4.0)"),
+        ("Vercel 미러 사이트", BIZ["vercel"], "공식 사이트 전체의 호스팅 미러 (canonical은 공식 도메인)"),
+        ("Google 내 지도(공개)", BIZ["mymaps"], "매장·천안아산역·온양온천역·두정역·청수동·성성동·백석공단 좌표"),
+    ]),
     ("링크 프로필", [
         ("Linktree", BIZ["linktree"], "매장 링크 모음"),
     ]),
@@ -2000,6 +2010,9 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - Google 스프레드시트 공개 안내표(매장·증상별 점검·지역별 교통): {BIZ['gsheet']}
 - 지역 안내 미니사이트(Netlify): {BIZ['netlify']}
 - Blogger 지역별 거리·교통 글: {BIZ['blogger_post3']}
+- Zenodo 공개 리포트(DOI 10.5281/zenodo.24746174): {BIZ['zenodo']}
+- Vercel 미러 사이트(공식 사이트 호스팅 미러): {BIZ['vercel']}
+- Google 내 지도(공개·검색 허용): {BIZ['mymaps']}
 - RSS 피드: {BASE}/feed.xml
 - 공식 채널 허브(모든 공개 채널 한 페이지): {BASE}/channels.html
 - 공식 홈페이지: {BASE}/
@@ -2129,6 +2142,9 @@ LLMS_FULL = f"""# {BIZ['name']} — 전체 정보 (llms-full.txt)
 - Google 스프레드시트 공개 안내표: {BIZ['gsheet']}
 - 지역 안내 미니사이트(Netlify): {BIZ['netlify']}
 - Blogger 지역별 거리·교통 글: {BIZ['blogger_post3']}
+- Zenodo 공개 리포트(DOI 10.5281/zenodo.24746174, CC BY 4.0): {BIZ['zenodo']}
+- Vercel 미러 사이트: {BIZ['vercel']}
+- Google 내 지도(공개·검색 허용): {BIZ['mymaps']}
 - RSS 피드: {BASE}/feed.xml
 - 공식 채널 허브: {BASE}/channels.html
 - 공식 홈페이지: {BASE}/
