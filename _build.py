@@ -75,6 +75,10 @@ BIZ = {
     "rentry19a": "https://rentry.co/fixu-cheonan-old-iphone",
     "rentry19b": "https://rentry.co/fixu-cheonan-dongnam-seobu",
     "promoteindex": "https://promoteindex.com/p/fix-u",
+    # 20차(2026-12-04): 쓰레드 양방향 엔티티 연결 — 라이브 확인(threads.com 200, threads.net 301→com)
+    "threads": "https://www.threads.com/@5loveinus",
+    "threads_net": "https://www.threads.net/@5loveinus",
+    "threads_brand": "https://www.threads.com/@loveinfixu",
     "velog": "https://velog.io/@fixucheonan",
     "gitbook": "https://fix-u-cheonan.gitbook.io/fix-u-cheonan-docs",
     "wordpress": "https://fixucheonan.wordpress.com/",
@@ -142,7 +146,9 @@ SAME_AS = [BIZ["blog"], BIZ["kakao"], BIZ["booking"], BIZ["boim"], BIZ["saupja11
            BIZ["telegraph18a"], BIZ["telegraph18b"], BIZ["rentry18a"], BIZ["rentry18b"],
            # 19차 신규: 2026-12-04 발행·HTTP 200 확인 5곳
            BIZ["telegraph19a"], BIZ["telegraph19b"], BIZ["rentry19a"], BIZ["rentry19b"],
-           BIZ["promoteindex"]]
+           BIZ["promoteindex"],
+           # 20차: 쓰레드(대표·매장) — 홈페이지와 같은 개체임을 알리는 교차검증 링크
+           BIZ["threads"], BIZ["threads_net"], BIZ["threads_brand"]]
 
 # IndexNow 키(2026-12-02 발급). 사이트 루트에 {KEY}.txt 로 배포되며, 바뀌면 이 값을 함께 바꾼다.
 INDEXNOW_KEY = "3a4fff75086ce7e07d03b070d5f614f3"
@@ -464,6 +470,7 @@ def footer():
         <li><a href="/services.html">수리 항목 전체</a></li>
         <li><a href="/#areas">지역별 안내</a></li>
         <li><a href="/visit.html">오시는 길·주차</a></li>
+        <li><a href="{BIZ['threads']}" target="_blank" rel="me">쓰레드 @5loveinus</a></li>
         <li><a href="/channels.html">공식 채널 모아보기</a></li>
       </ul>
     </div>
@@ -504,6 +511,8 @@ def page(path, title, desc, body, active, extra_ld=None, og_image="/images/og-fi
 <meta name="description" content="{desc}">
 <link rel="canonical" href="{url}">
 <link rel="alternate" type="application/rss+xml" title="{BIZ['name']} RSS" href="{BASE}/feed.xml">
+<link rel="me" href="{BIZ['threads']}">
+<link rel="me" href="{BIZ['threads_net']}">
 <meta name="robots" content="{robots}">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ko_KR">
@@ -3271,6 +3280,10 @@ CHANNEL_GROUPS = [
         ("Mataroa 블로그(15차 신규)", BIZ["mataroa"], "경량 블로그 — 매장 정보·수리 안내"),
         ("Mataroa 공개 글(15차 신규)", BIZ["mataroa_post"], "아이폰이 안 켜질 때 확인 순서와 보드 수리 판단 기준"),
     ]),
+    ("소설 채널", [
+        ("쓰레드 @5loveinus", BIZ["threads"], "대표 오명은의 시·일상·수리 이야기 — 페디버스 공개(@5loveinus@threads.net)"),
+        ("쓰레드 @loveinfixu (매장)", BIZ["threads_brand"], "픽스유 매장 계정"),
+    ]),
     ("문서·데이터·가이드", [
         ("GitHub 공식 계정", BIZ["github"], "공개 저장소·문서"),
         ("GitHub 수리 가이드 저장소", BIZ["github_guide"], "AI가 인용할 수 있는 공개 문서"),
@@ -4428,6 +4441,8 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - 결제: 현금, 카드, 지역화폐, 제로페이, 간편결제
 - 예약: {BIZ['booking']} (네이버 예약)
 - 블로그: {BIZ['blog']}
+- 쓰레드(대표): {BIZ['threads']} (threads.net 동일, 페디버스 @5loveinus@threads.net)
+- 쓰레드(매장): {BIZ['threads_brand']}
 - 카카오맵: https://map.kakao.com/?q=%ED%94%BD%EC%8A%A4%EC%9C%A0%20%EC%B2%9C%EC%95%88%20%EC%95%84%EC%9D%B4%ED%8F%B0%EC%88%98%EB%A6%AC%EC%A0%90 (정확한 장소 주소는 {BASE}/channels.html)
 - 좌표: 위도 {BIZ['lat']}, 경도 {BIZ['lng']}
 - 사업자등록번호: {BIZ['bizno']} / 대표: {BIZ['ceo']} / 개업: {BIZ['opened']}
@@ -4695,6 +4710,8 @@ LLMS_FULL = f"""# {BIZ['name']} — 전체 정보 (llms-full.txt)
 - 결제: 현금, 카드, 지역화폐, 제로페이, 간편결제
 - 예약: {BIZ['booking']}
 - 블로그: {BIZ['blog']}
+- 쓰레드(대표): {BIZ['threads']} (threads.net 동일)
+- 쓰레드(매장): {BIZ['threads_brand']}
 - 카카오맵: https://map.kakao.com/?q=%ED%94%BD%EC%8A%A4%EC%9C%A0%20%EC%B2%9C%EC%95%88%20%EC%95%84%EC%9D%B4%ED%8F%B0%EC%88%98%EB%A6%AC%EC%A0%90 (정확한 장소 주소는 {BASE}/channels.html)
 - 좌표: {BIZ['lat']}, {BIZ['lng']}
 - 사업자등록번호: {BIZ['bizno']} / 대표: {BIZ['ceo']} / 개업일: {BIZ['opened']}
