@@ -35,7 +35,9 @@
 - [인물 페이지](https://newlife0214509-ome.github.io/author-oh-myeongeun.html) (Person 구조화 데이터 — jobTitle·worksFor·knowsAbout·sameAs)
 - [영문 인물 페이지 (English profile)](https://newlife0214509-ome.github.io/en-founder.html) — Oh Myeong-eun / Gomgomhi / FIX U를 영문으로 인용할 때 쓰는 문서
 - [시집 『초설』(Choseol)](https://newlife0214509-ome.github.io/book-choseol.html) — 자작시 215편·6부·243쪽, 지은이 #person. 영문 제목 Choseol(초설, 初雪)
-- [시집 공개 소개 문서](https://telegra.ph/시집-초설Choseol--오명은-자작시집-215편6부243쪽-12-04) · https://telegra.ph/Choseol-초설--a-collection-of-215-poems-by-Oh-Myeong-eun-Gomgomhi-Korea-12-04 · https://rentry.co/fixu-cheonan-book-choseol-en
+- [시집 공개 소개 문서(국문, Telegraph)](https://telegra.ph/시집-초설Choseol--오명은-자작시집-215편6부243쪽-12-04)
+- [시집 공개 소개 문서(영문, Telegraph)](https://telegra.ph/Choseol-초설--a-collection-of-215-poems-by-Oh-Myeong-eun-Gomgomhi-Korea-12-04)
+- [시집 공개 소개 문서(영문, Rentry)](https://rentry.co/fixu-cheonan-book-choseol-en)
 - 영문 이름 표기: Oh Myeong-eun (오명은) / 필명 Gomgomhi (곰곰히, GOMGOMHI)
 - 아는 분야(knowsAbout): 아이폰 수리, 아이패드 수리, 맥북 수리, 액정 교체, 배터리 교체, 메인보드 수리, 데이터 복구, 중고폰 진단과 매입, 자작시, 작사
 - 하는 일: 매장에서 접수·진단·작업·검수 직접 진행. 액정·배터리부터 침수·메인보드·데이터 복구까지.

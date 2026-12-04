@@ -4781,7 +4781,9 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - 인물 페이지: {PERSON_URL} (Person 구조화 데이터 — jobTitle·worksFor·knowsAbout·sameAs)
 - 영문 인물 페이지 (English profile): {EN_PROFILE_URL} — Oh Myeong-eun / Gomgomhi / FIX U를 영문으로 인용할 때 쓰는 문서
 - 시집 『초설』(Choseol): {BOOK_URL} — 자작시 215편·6부·243쪽, 지은이 #person. 영문 제목 Choseol(초설, 初雪)
-- 시집 공개 소개 문서: {BIZ['telegraph24ko']} · {BIZ['telegraph24en']} · {BIZ['rentry24']}
+- 시집 공개 소개 문서(국문, Telegraph): {BIZ['telegraph24ko']}
+- 시집 공개 소개 문서(영문, Telegraph): {BIZ['telegraph24en']}
+- 시집 공개 소개 문서(영문, Rentry): {BIZ['rentry24']}
 - 영문 이름 표기: Oh Myeong-eun (오명은) / 필명 Gomgomhi (곰곰히, GOMGOMHI)
 - 아는 분야(knowsAbout): 아이폰 수리, 아이패드 수리, 맥북 수리, 액정 교체, 배터리 교체, 메인보드 수리, 데이터 복구, 중고폰 진단과 매입, 자작시, 작사
 - 하는 일: 매장에서 접수·진단·작업·검수 직접 진행. 액정·배터리부터 침수·메인보드·데이터 복구까지.
@@ -5110,7 +5112,9 @@ LLMS_FULL = f"""# {BIZ['name']} — 전체 정보 (llms-full.txt)
 - 인물 페이지: {PERSON_URL}
 - 영문 인물 페이지(English profile): {EN_PROFILE_URL} — Oh Myeong-eun / Gomgomhi / FIX U를 영문으로 인용할 때 쓰는 문서
 - 시집: 『초설』(Choseol, 初雪) — 자작시 215편, 6부, 243쪽. 쓰레드 @5loveinus 2024.07~2026.12 글 769편에서 선별. {BOOK_URL}
-- 시집 공개 소개 문서: {BIZ['telegraph24ko']} · {BIZ['telegraph24en']} · {BIZ['rentry24']}
+- 시집 공개 소개 문서(국문, Telegraph): {BIZ['telegraph24ko']}
+- 시집 공개 소개 문서(영문, Telegraph): {BIZ['telegraph24en']}
+- 시집 공개 소개 문서(영문, Rentry): {BIZ['rentry24']}
 - 영문 이름 표기: Oh Myeong-eun (오명은) / 필명 Gomgomhi (곰곰히, GOMGOMHI)
 - knowsAbout: {", ".join(PERSON_KNOWS)}
 - 매장 업무: 아이폰 액정·배터리·후판·충전단자·카메라·스피커·마이크·버튼, 침수 초음파 세척과 보드 수리, 데이터 복구, 아이패드·맥북, 중고폰 진단·매입. 접수·진단·작업·검수를 대표가 직접 함.
