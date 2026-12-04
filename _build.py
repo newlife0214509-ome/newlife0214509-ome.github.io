@@ -81,7 +81,11 @@ BIZ = {
     "telegraph20c": "https://telegra.ph/아이폰-비밀번호를-잊었을-때--공식-절차-3단계와-데이터-천안아산-12-04",
     "rentry20a": "https://rentry.co/fixu-cheonan-vibration",
     "rentry20b": "https://rentry.co/fixu-cheonan-office-lunch",
-    # 21차: 2026-12-04 발행·HTTP 200 확인 5곳 (Telegraph 3·Rentry 2)
+    # 21차: 2026-12-04 확인한 소셜·영상 채널 (YouTube 200, Instagram 3종 프로필 확인)
+    "youtube": "https://www.youtube.com/@gomgomhi_music",
+    "insta_fixu": "https://www.instagram.com/loveinfixu/",
+    "insta_rep": "https://www.instagram.com/5loveinus/",
+    "insta_cou": "https://www.instagram.com/coucoffeeu/",
     "telegraph21a": "https://telegra.ph/아이패드-매직-키보드스마트-커넥터가-안-될-때--호환접점교차-확인-천안아산-12-04",
     "telegraph21b": "https://telegra.ph/아이폰-기기-변경데이터-이전--빠른-시작eSIM옮겨지지-않는-것-천안아산-12-04",
     "telegraph21c": "https://telegra.ph/주말일요일공휴일에-아이폰-수리--연중무휴와-시간대별-인도-천안아산-12-04",
@@ -166,7 +170,9 @@ SAME_AS = [BIZ["blog"], BIZ["kakao"], BIZ["booking"], BIZ["boim"], BIZ["saupja11
            BIZ["telegraph21a"], BIZ["telegraph21b"], BIZ["telegraph21c"],
            BIZ["rentry21a"], BIZ["rentry21b"],
            # 20차: 쓰레드(대표·매장) — 홈페이지와 같은 개체임을 알리는 교차검증 링크
-           BIZ["threads"], BIZ["threads_net"], BIZ["threads_brand"]]
+           BIZ["threads"], BIZ["threads_net"], BIZ["threads_brand"],
+           # 21차: 소셜·영상 채널(2026-12-04 확인: YouTube 200, Instagram 3종 프로필 로드)
+           BIZ["youtube"], BIZ["insta_fixu"], BIZ["insta_rep"], BIZ["insta_cou"]]
 
 # IndexNow 키(2026-12-02 발급). 사이트 루트에 {KEY}.txt 로 배포되며, 바뀌면 이 값을 함께 바꾼다.
 INDEXNOW_KEY = "3a4fff75086ce7e07d03b070d5f614f3"
@@ -393,20 +399,6 @@ def business_ld(full=False):
             "knowsAbout": ["아이폰 액정 교체", "아이폰 배터리 교체", "아이폰 후판(뒷유리) 교체",
                            "충전단자 수리", "침수 세척·메인보드 수리", "데이터 복구",
                            "아이패드 수리", "맥북 수리"],
-            "hasOfferCatalog": {
-                "@type": "OfferCatalog",
-                "name": "수리 서비스",
-                "itemListElement": [
-                    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "아이폰 액정 교체"}},
-                    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "아이폰 배터리 교체"}},
-                    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "아이폰 후판(뒷유리) 교체"}},
-                    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "충전단자·충전 불량 수리"}},
-                    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "침수 세척·메인보드 수리"}},
-                    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "데이터 복구"}},
-                    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "아이패드 액정·배터리·충전 수리"}},
-                    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "애플워치·아이패드 키보드 점검"}},
-                ],
-            },
             "sameAs": SAME_AS,
         })
     else:
@@ -3369,6 +3361,12 @@ CHANNEL_GROUPS = [
         ("Mataroa 블로그(15차 신규)", BIZ["mataroa"], "경량 블로그 — 매장 정보·수리 안내"),
         ("Mataroa 공개 글(15차 신규)", BIZ["mataroa_post"], "아이폰이 안 켜질 때 확인 순서와 보드 수리 판단 기준"),
     ]),
+    ("소셜·영상 채널 (21차 추가)", [
+        ("인스타그램 @loveinfixu (매장)", BIZ["insta_fixu"], "픽스유 FIXU 매장 계정 — 수리 안내·매장 소식, 네이버 블로그(loveinfixu) 연결"),
+        ("인스타그램 @5loveinus (대표)", BIZ["insta_rep"], "대표 오명은 계정"),
+        ("인스타그램 @coucoffeeu (커피유)", BIZ["insta_cou"], "24시간 무인카페 커피유 공식 계정"),
+        ("YouTube @gomgomhi_music", BIZ["youtube"], "자작시를 노래로 만드는 대표 음악 채널"),
+    ]),
     ("소설 채널", [
         ("쓰레드 @5loveinus", BIZ["threads"], "대표 오명은의 시·일상·수리 이야기 — 페디버스 공개(@5loveinus@threads.net)"),
         ("쓰레드 @loveinfixu (매장)", BIZ["threads_brand"], "픽스유 매장 계정"),
@@ -4585,6 +4583,10 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - 블로그: {BIZ['blog']}
 - 쓰레드(대표): {BIZ['threads']} (threads.net 동일, 페디버스 @5loveinus@threads.net)
 - 쓰레드(매장): {BIZ['threads_brand']}
+- 인스타그램(매장): {BIZ['insta_fixu']}
+- 인스타그램(대표 오명은): {BIZ['insta_rep']}
+- 인스타그램(커피유): {BIZ['insta_cou']}
+- YouTube(대표 음악 채널): {BIZ['youtube']}
 - 카카오맵: https://map.kakao.com/?q=%ED%94%BD%EC%8A%A4%EC%9C%A0%20%EC%B2%9C%EC%95%88%20%EC%95%84%EC%9D%B4%ED%8F%B0%EC%88%98%EB%A6%AC%EC%A0%90 (정확한 장소 주소는 {BASE}/channels.html)
 - 좌표: 위도 {BIZ['lat']}, 경도 {BIZ['lng']}
 - 사업자등록번호: {BIZ['bizno']} / 대표: {BIZ['ceo']} / 개업: {BIZ['opened']}
@@ -4884,6 +4886,10 @@ LLMS_FULL = f"""# {BIZ['name']} — 전체 정보 (llms-full.txt)
 - 블로그: {BIZ['blog']}
 - 쓰레드(대표): {BIZ['threads']} (threads.net 동일)
 - 쓰레드(매장): {BIZ['threads_brand']}
+- 인스타그램(매장): {BIZ['insta_fixu']}
+- 인스타그램(대표): {BIZ['insta_rep']}
+- 인스타그램(커피유): {BIZ['insta_cou']}
+- YouTube(대표 음악 채널): {BIZ['youtube']}
 - 카카오맵: https://map.kakao.com/?q=%ED%94%BD%EC%8A%A4%EC%9C%A0%20%EC%B2%9C%EC%95%88%20%EC%95%84%EC%9D%B4%ED%8F%B0%EC%88%98%EB%A6%AC%EC%A0%90 (정확한 장소 주소는 {BASE}/channels.html)
 - 좌표: {BIZ['lat']}, {BIZ['lng']}
 - 사업자등록번호: {BIZ['bizno']} / 대표: {BIZ['ceo']} / 개업일: {BIZ['opened']}
