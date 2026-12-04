@@ -69,6 +69,12 @@ BIZ = {
     "telegraph18b": "https://telegra.ph/%EC%B2%9C%EC%95%88%EC%95%84%EC%82%B0-%EB%8C%80%ED%95%99%EA%B0%80-%EC%95%84%EC%9D%B4%ED%8F%B0-%EC%88%98%EB%A6%AC--%EC%84%A0%EB%AC%B8%EB%8C%80%ED%98%B8%EC%84%9C%EB%8C%80%EB%8B%A8%EA%B5%AD%EB%8C%80%EC%97%90%EC%84%9C-%EC%98%A4%EB%8A%94-%EC%8B%9C%EA%B0%84%EA%B3%BC-%ED%95%99%EA%B8%B0-%EC%A4%91-%EC%88%98%EB%A6%AC-%EC%9D%BC%EC%A0%95-2026%EB%85%84-12%EC%9B%94-12-04",
     "rentry18a": "https://rentry.co/fixu-cheonan-ghost-touch",
     "rentry18b": "https://rentry.co/fixu-cheonan-backup-before-repair",
+    # 19차: 2026-12-04 발행·HTTP 200 확인
+    "telegraph19a": "https://telegra.ph/아이폰-수리-시간--접수부터-인도까지-오늘-찾을-수-있는-경우-천안아산-12-04",
+    "telegraph19b": "https://telegra.ph/아이패드-액정-파손--유리만-깨졌는지-패널까지-갔는지-천안아산-12-04",
+    "rentry19a": "https://rentry.co/fixu-cheonan-old-iphone",
+    "rentry19b": "https://rentry.co/fixu-cheonan-dongnam-seobu",
+    "promoteindex": "https://promoteindex.com/p/fix-u",
     "velog": "https://velog.io/@fixucheonan",
     "gitbook": "https://fix-u-cheonan.gitbook.io/fix-u-cheonan-docs",
     "wordpress": "https://fixucheonan.wordpress.com/",
@@ -133,7 +139,10 @@ SAME_AS = [BIZ["blog"], BIZ["kakao"], BIZ["booking"], BIZ["boim"], BIZ["saupja11
            # 17차 신규: 2026-12-04 발행·HTTP 200 확인 3곳
            BIZ["telegraph17"], BIZ["rentry17"], BIZ["wakelet17"],
            # 18차 신규: 2026-12-04 발행·HTTP 200 확인 4곳 (figshare 폐지 보충)
-           BIZ["telegraph18a"], BIZ["telegraph18b"], BIZ["rentry18a"], BIZ["rentry18b"]]
+           BIZ["telegraph18a"], BIZ["telegraph18b"], BIZ["rentry18a"], BIZ["rentry18b"],
+           # 19차 신규: 2026-12-04 발행·HTTP 200 확인 5곳
+           BIZ["telegraph19a"], BIZ["telegraph19b"], BIZ["rentry19a"], BIZ["rentry19b"],
+           BIZ["promoteindex"]]
 
 # IndexNow 키(2026-12-02 발급). 사이트 루트에 {KEY}.txt 로 배포되며, 바뀌면 이 값을 함께 바꾼다.
 INDEXNOW_KEY = "3a4fff75086ce7e07d03b070d5f614f3"
@@ -349,8 +358,6 @@ def business_ld(full=False):
                 {"@type": "WebPage", "name": "네이버 스마트플레이스", "url": BIZ["booking"]},
                 {"@type": "WebPage", "name": "카카오맵 매장 정보", "url": BIZ["kakao"]},
                 {"@type": "WebPage", "name": "네이버 블로그", "url": BIZ["blog"]},
-                {"@type": "WebPage", "name": "보임 업체 카드", "url": BIZ["boim"]},
-                {"@type": "WebPage", "name": "사업자114 업체 정보", "url": BIZ["saupja114"]},
             ],
             "additionalProperty": [
                 {"@type": "PropertyValue", "name": "연중무휴", "value": "연중무휴 영업(공휴일 포함)"},
@@ -364,7 +371,7 @@ def business_ld(full=False):
             "founder": {"@type": "Person", "name": BIZ["ceo"]},
             "taxID": BIZ["bizno"],
             "logo": BASE + "/images/fixu-logo.jpg",
-            "areaServed": [{"@type": "Place", "name": a} for a in AREAS],
+            "areaServed": AREAS,
             "knowsAbout": ["아이폰 액정 교체", "아이폰 배터리 교체", "아이폰 후판(뒷유리) 교체",
                            "충전단자 수리", "침수 세척·메인보드 수리", "데이터 복구",
                            "아이패드 수리", "맥북 수리", "보험 청구 수리 서류"],
@@ -694,6 +701,22 @@ INDEX = f"""
         <h3>대학가 수리 안내</h3>
         <p>선문대 10분·호서대 21분·공주대 20분. 수업 사이 당일 수리와 학기 중 데이터.</p>
         <span class="more">자세히 →</span></a>
+      <a class="card" href="/iphone-repair-time.html">
+        <h3>수리 시간·진행 흐름</h3>
+        <p>접수→진단→견적→작업→검수 5단계. 오늘 찾을 수 있는 경우와 아닌 경우.</p>
+        <span class="more">자세히 →</span></a>
+      <a class="card" href="/iphone-old-models-repair.html">
+        <h3>구형 아이폰 수리</h3>
+        <p>6s·7·8·X·XS·XR·SE 1세대. Apple 부품 5년·7년 규칙과 정품 추출·재생·호환 차이.</p>
+        <span class="more">자세히 →</span></a>
+      <a class="card" href="/ipad-screen-repair.html">
+        <h3>아이패드 액정 파손</h3>
+        <p>유리만 깨졌는지, 패널까지 갔는지. 라미네이트 구조와 다음 날 인도 이유.</p>
+        <span class="more">자세히 →</span></a>
+      <a class="card" href="/cheonan-east-asan-west.html">
+        <h3>천안 동남부·아산 서남부</h3>
+        <p>목천 31분·병천 33분·풍세 20분·송악 24분·염치 23분·도고 36분 실측.</p>
+        <span class="more">자세히 →</span></a>
     </div>
   </div>
 </section>
@@ -812,6 +835,10 @@ INDEX = f"""
         <h3>아산 북부·천안 북부</h3>
         <p>둔포 35분·음봉 26~29분·인주 44분·직산 28분·성환 37분·입장 38분 안팎. 1호선 성환·직산역.</p>
       </a>
+      <a class="card" href="/cheonan-east-asan-west.html">
+        <h3>천안 동남부·아산 서남부</h3>
+        <p>목천 31분·병천 33분·풍세 20분·송악 24분·염치 23분·도고 36분 안팎. 읍·면별 실측.</p>
+      </a>
     </div>
   </div>
 </section>
@@ -905,6 +932,10 @@ SERVICES = f"""
     <tr><td>화면이 저절로 눌리거나 터치가 튐(고스트 터치)</td><td>충전기·필름·패널·터치 IC 중 원인 구분</td><td><a href="/iphone-ghost-touch.html">고스트 터치·터치 불량</a></td></tr>
     <tr><td>수리 후 AS 기간·재수리 기준이 궁금함</td><td>작업 부위와 인도일 기준 적용 여부</td><td><a href="/repair-warranty-as.html">수리 후 보증·AS</a></td></tr>
     <tr><td>대학가(선문대·호서대·단국대 등)에서 오는 길</td><td>캠퍼스별 거리·시간과 수업 일정</td><td><a href="/university-district.html">대학가 수리 안내</a></td></tr>
+    <tr><td>오늘 찾을 수 있는지, 얼마나 기다려야 하는지</td><td>접수·진단·작업·검수 단계와 증상별 인도 기준</td><td><a href="/iphone-repair-time.html">수리 시간·진행 흐름</a></td></tr>
+    <tr><td>구형 아이폰(6s·7·8·X)을 고칠지 바꿀지 고민</td><td>부품 공급 기간(5년·최대 7년)과 수리·교체·매입 비교</td><td><a href="/iphone-old-models-repair.html">구형 아이폰 수리</a></td></tr>
+    <tr><td>아이패드 액정이 깨졌음</td><td>유리만·패널·터치 불량 구분과 모델번호</td><td><a href="/ipad-screen-repair.html">아이패드 액정 파손</a></td></tr>
+    <tr><td>목천·병천·풍세·송악·염치·도고에서 오는 길</td><td>읍·면별 실측 거리·시간과 대리 접수</td><td><a href="/cheonan-east-asan-west.html">천안 동남부·아산 서남부</a></td></tr>
     <tr><td>보험 청구용 서류가 필요함</td><td>보험사가 요구하는 서류 목록</td><td><a href="/insurance.html">보험 서류 발급</a></td></tr>
   </table>
 
@@ -974,6 +1005,14 @@ SERVICES = f"""
       <p>일반 부품 2주·메인보드 1개월. AS 적용·제외 사유와 접수 방법.</p></a>
     <a class="card" href="/university-district.html"><h3>대학가 수리 안내</h3>
       <p>선문대·호서대·순천향대·단국대·백석대·상명대·공주대·남서울대 실측 시간.</p></a>
+    <a class="card" href="/iphone-repair-time.html"><h3>수리 시간·진행 흐름</h3>
+      <p>접수→진단→견적→작업→검수 5단계. 부품 주문·보드 진단·침수처럼 일정이 늘어나는 경우.</p></a>
+    <a class="card" href="/iphone-old-models-repair.html"><h3>구형 아이폰 수리</h3>
+      <p>6s·7·8·X·XS·XR·SE 1세대. 부품 5년·7년 규칙과 정품 추출·재생·호환 차이.</p></a>
+    <a class="card" href="/ipad-screen-repair.html"><h3>아이패드 액정 파손</h3>
+      <p>유리만 균열·패널 손상·터치 불량 구분. 라미네이트 구조와 다음 날 인도 이유.</p></a>
+    <a class="card" href="/cheonan-east-asan-west.html"><h3>천안 동남부·아산 서남부</h3>
+      <p>목천·병천·풍세·송악·염치·도고에서 오는 길. 읍·면별 실측 20~36분.</p></a>
     <a class="card" href="/insurance.html"><h3>보험 청구 서류</h3>
       <p>여행자보험·일상생활배상책임보험 청구에 필요한 수리 서류를 발급합니다(통신사 보험 제외).</p><span class="more">자세히 →</span></a>
   </div>
@@ -987,6 +1026,7 @@ SERVICES = f"""
     <tr><td><a href="/baebang-tangjeong.html">배방·탕정</a> · <a href="/onyang.html">온양온천역·용화동</a> · <a href="/bongmyeong-yonggok-sinchang.html">봉명동·용곡동·신창</a></td><td>매장 인근·아산 지역. 차로 3~26분 안팎</td></tr>
     <tr><td><a href="/cheonan-asan-station.html">천안아산역</a> · <a href="/sejong-gongju-yesan-dangjin.html">세종·공주·예산(내포)·당진·평택</a></td><td>KTX·SRT 역에서 도보 7분. 광역권은 차로 35~58분 안팎</td></tr>
     <tr><td><a href="/dunpo-eumbong-jiksan.html">아산 둔포·음봉·인주 · 천안 직산·성환·입장</a></td><td>북부권역. 차로 26~44분 안팎, 1호선 성환·직산역에서 아산역 한 번에</td></tr>
+    <tr><td><a href="/cheonan-east-asan-west.html">천안 목천·병천·풍세 · 아산 송악·염치·도고</a></td><td>동남부·서남부 외곽. 차로 20~36분 안팎, 남부대로·취암산터널 축</td></tr>
   </table>
 
   <h2>비용과 시간은 이렇게 안내합니다</h2>
@@ -3249,6 +3289,11 @@ CHANNEL_GROUPS = [
         ("Rentry 공개 안내문(18차 신규)", BIZ["rentry18b"], "수리 전 백업·초기화·나의 찾기 — 초기화 없이 고치는 조건"),
         ("Telegraph 공개 가이드(18차 신규)", BIZ["telegraph18a"], "수리 전 백업·초기화와 고스트 터치, AS 기준"),
         ("Telegraph 공개 가이드(18차 신규)", BIZ["telegraph18b"], "대학가 아이폰 수리 — 캠퍼스별 시간과 학기 중 일정 점검"),
+        ("Telegraph 공개 가이드(19차 신규)", BIZ["telegraph19a"], "아이폰 수리 시간 — 접수부터 인도까지 5단계, 오늘 찾을 수 있는 경우"),
+        ("Telegraph 공개 가이드(19차 신규)", BIZ["telegraph19b"], "아이패드 액정 파손 — 유리만인지 패널까지인지, 다음 날 인도 이유"),
+        ("Rentry 공개 안내문(19차 신규)", BIZ["rentry19a"], "구형 아이폰(6s·7·8·X·XS·XR·SE 1세대) — 부품 5년·7년 규칙과 교체 판단"),
+        ("Rentry 공개 안내문(19차 신규)", BIZ["rentry19b"], "천안 동남부·아산 서남부 — 읍·면별 실측 20~36분과 오는 길"),
+        ("PromoteIndex 프로젝트 목록(19차 신규)", BIZ["promoteindex"], "AI 에이전트 대상 프로젝트 디렉토리 — 매장 정보·설명·웹사이트 링크"),
         ("Notepin 블로그(13차 신규)", BIZ["notepin"], "세종·공주·예산(내포)·당진·평택에서 오는 길 — 실측 거리·기차 연계"),
         ("Zenodo 공개 리포트(DOI)", BIZ["zenodo"], "수리 접수 판단 기준·권역별 접근성 자료, DOI 10.5281/zenodo.24746174 (CC BY 4.0)"),
         ("Wakelet 컬렉션", BIZ["wakelet"], "공식센터 vs 사설·아이폰 15·16·지역 안내 링크 모음"),
@@ -4096,6 +4141,9 @@ WR = service_page(
 # 18차 신규 4종 페이지 콘텐츠(_new18.py) 병합
 exec(compile(open(os.path.join(OUT, "_new18.py"), encoding="utf-8").read(), "_new18.py", "exec"))
 
+# 19차 신규 4종 페이지 콘텐츠(_new19.py) 병합
+exec(compile(open(os.path.join(OUT, "_new19.py"), encoding="utf-8").read(), "_new19.py", "exec"))
+
 PAGES = {
     "index.html": ("천안·아산 아이폰 수리 픽스유 | 배방·천안아산역 당일 수리",
                    "충남 아산 배방읍 천안아산역 인근 아이폰·아이패드·맥북 수리점. 액정·배터리·침수·보드, 정품 추출 부품, 초기화 없음, 연중무휴.",
@@ -4248,6 +4296,19 @@ PAGES = {
     "university-district.html": ("천안·아산 대학가 아이폰·아이패드 수리 | 선문대·호서대·순천향대·단국대·백석대·상명대 — 픽스유",
                                   "선문대 3.8km·10분, 호서대 8.0km·21분, 공주대 천안 10.4km·20분, 상명대 11.3km·26분, 백석대 12.0km·27분, 단국대 15.3km·29분, 남서울대 16.7km·29분, 순천향대 20.7km·28분(TMAP 실시간). 수업 사이 당일 수리, 학기 중 데이터 보존, 아이패드 일정까지.",
                                   UNIV, "/university-district.html", region_service_ld(UNIV_AREAS, "university-district.html", "천안·아산 대학가 아이폰·아이패드 수리", UNIV_FAQ, "천안·아산 대학가 아이폰·아이패드 수리", "선문대 3.8km·10분, 호서대 8.0km·21분, 공주대 천안 10.4km·20분, 상명대 11.3km·26분, 백석대 12.0km·27분, 단국대 15.3km·29분, 남서울대 16.7km·29분, 순천향대 20.7km·28분. 아이폰 대부분 당일, 아이패드 다음 날 저녁, 초기화 없음, 주차 2시간 무료.")),
+    # 19차 신규 4종
+    "iphone-repair-time.html": ("아이폰 수리 시간 아산·천안 | 접수부터 인도까지, 당일이 되는 경우 — 픽스유",
+                                "아이폰 액정·배터리는 부품이 있으면 대부분 당일, 아이패드는 보통 다음 날 저녁. 접수·진단·견적·작업·검수 5단계와 부품 주문·보드 진단·침수·데이터 복구처럼 일정이 늘어나는 경우, 기다리는 시간을 줄이는 준비까지 정리했습니다.",
+                                RT, "/iphone-repair-time.html", svc_ld("아이폰·아이패드 수리 소요 시간 안내", "수리 접수부터 인도까지 5단계와 증상별 인도 기준. 아이폰 액정·배터리·후판·충전단자는 부품이 있으면 당일, 아이패드는 다음 날 저녁, 보드·침수·데이터 복구는 진단 후 일정 안내. 예약·백업·계정 준비로 시간을 줄이는 방법.", RT_FAQ) + [crumbs("수리 시간·진행 흐름", "iphone-repair-time.html")]),
+    "iphone-old-models-repair.html": ("구형 아이폰 수리 아산·천안 | 6s·7·8·X·XS·XR·SE 1세대 부품 수급 — 픽스유",
+                                       "구형 아이폰은 부품 수급이 수리 가능 여부를 정합니다. Apple 부품 공급 5년·최대 7년 규칙(102772), 6s·7·8·X·XS·XR·SE 1세대의 LCD·OLED·후판·홈버튼 구조 차이, 정품 추출·재생·호환 부품 구분, 수리·교체·매입 판단 기준.",
+                                       OLD, "/iphone-old-models-repair.html", svc_ld("구형 아이폰(6s·7·8·X·XS·XR·SE 1세대) 수리", "구형 아이폰 수리. Apple 부품 공급 5년·7년 규칙, 기종별 구조 차이, 정품 추출·재생·호환 부품 구분, 배터리·액정·충전단자·홈버튼 증상, 수리·교체·매입 판단 기준. 금액은 기종·증상 확인 후 안내.", OLD_FAQ) + [crumbs("구형 아이폰 수리", "iphone-old-models-repair.html")]),
+    "ipad-screen-repair.html": ("아이패드 액정 파손·교체 아산·천안 | 유리만인지 패널까지인지 — 픽스유",
+                                "아이패드 액정 파손은 유리만 균열·패널 손상·터치 불량·화면 들뜸으로 나뉩니다. 라미네이트·비라미네이트 구조 차이와 모델번호 확인, 접착·경화 때문에 보통 다음 날 저녁 인도, Apple Pencil·터치 전역·밝기 검수까지 정리했습니다.",
+                                IPS, "/ipad-screen-repair.html", svc_ld("아이패드 액정 파손·교체 수리", "아이패드 액정 파손 수리. 유리만 균열·패널 손상·터치 불량·화면 들뜸 구분, 라미네이트·비라미네이트 구조 차이, 모델번호 확인, 다음 날 저녁 인도, Apple Pencil·터치 전역·밝기 검수. 금액은 모델·증상 확인 후 안내.", IPS_FAQ) + [crumbs("아이패드 액정 파손·교체", "ipad-screen-repair.html")]),
+    "cheonan-east-asan-west.html": ("천안 목천·병천·풍세 · 아산 송악·염치·도고 아이폰 수리 | 실측 20~36분 — 픽스유",
+                                     "풍세 13.8km·20분, 염치 14.1km·23분, 목천 17.5km·31분, 송악 18.5km·24분, 병천 21.2km·33분, 도고 26.6km·36분(2026-12-04 TMAP 실시간). 각 읍·면 행정복지센터 기준 실측 시간과 오는 길, 대리 접수, 일정 잡는 방법.",
+                                     ESW, "/cheonan-east-asan-west.html", region_service_ld(ESW_AREAS, "cheonan-east-asan-west.html", "천안 동남부·아산 서남부 아이폰 수리", ESW_FAQ, "천안 목천·병천·풍세 · 아산 송악·염치·도고 아이폰 수리", "풍세 13.8km·20분, 염치 14.1km·23분, 목천 17.5km·31분, 송악 18.5km·24분, 병천 21.2km·33분, 도고 26.6km·36분(2026-12-04 TMAP 실시간). 아이폰 액정·배터리는 부품이 있으면 당일, 아이패드는 다음 날 저녁, 초기화 없음, 주차 2시간 무료.")),
 }
 
 for fname, (title, desc, body, active, extra) in PAGES.items():
@@ -4282,12 +4343,13 @@ for p in ["index.html", "services.html", "iphone-screen.html", "iphone-battery.h
           "dujeong.html", "sinbu-cheonan-station.html", "ssangyong-baekseok.html",
           "onyang.html", "cheongsu-sinbang.html", "seongseong-chaam.html",
           "bongmyeong-yonggok-sinchang.html", "sejong-gongju-yesan-dangjin.html", "dunpo-eumbong-jiksan.html",
-          "university-district.html", "iphone-backup-before-repair.html", "iphone-ghost-touch.html", "repair-warranty-as.html", "channels.html"]:
+          "university-district.html", "iphone-backup-before-repair.html", "iphone-ghost-touch.html", "repair-warranty-as.html",
+          "iphone-repair-time.html", "iphone-old-models-repair.html", "ipad-screen-repair.html", "cheonan-east-asan-west.html", "channels.html"]:
     loc = BASE + "/" if p == "index.html" else BASE + "/" + p
     pri = "1.0" if p == "index.html" else ("0.9" if p in ("services.html", "iphone-screen.html", "water-damage.html", "iphone-back-glass.html",
                                                           "iphone-charging.html", "iphone-camera.html", "data-recovery.html",
                                                           "iphone-15-16-repair.html", "iphone-13-14-repair.html", "iphone-speaker-mic-button.html", "official-vs-private.html", "macbook-repair.html", "iphone-11-12-se-repair.html", "iphone-faceid-sensor.html", "mainboard-power-short.html", "iphone-wifi-cellular.html", "broken-phone-buyback.html", "ipad-model-repair.html", "iphone-17-repair.html", "iphone-repair-cost.html", "used-iphone-check.html", "ipad-battery-charging.html", "apple-watch-repair.html", "iphone-error-code-recovery.html", "iphone-display-parts.html", "iphone-water-resistance.html",
-                                                          "iphone-backup-before-repair.html", "iphone-ghost-touch.html", "repair-warranty-as.html") else ("0.85" if p in ("buldang.html", "baebang-tangjeong.html", "cheonan-asan-station.html", "dujeong.html", "sinbu-cheonan-station.html", "ssangyong-baekseok.html", "onyang.html", "cheongsu-sinbang.html", "seongseong-chaam.html", "bongmyeong-yonggok-sinchang.html", "sejong-gongju-yesan-dangjin.html", "dunpo-eumbong-jiksan.html", "university-district.html") else ("0.7" if p == "channels.html" else "0.8")))
+                                                          "iphone-backup-before-repair.html", "iphone-ghost-touch.html", "repair-warranty-as.html", "iphone-repair-time.html", "iphone-old-models-repair.html", "ipad-screen-repair.html") else ("0.85" if p in ("buldang.html", "baebang-tangjeong.html", "cheonan-asan-station.html", "dujeong.html", "sinbu-cheonan-station.html", "ssangyong-baekseok.html", "onyang.html", "cheongsu-sinbang.html", "seongseong-chaam.html", "bongmyeong-yonggok-sinchang.html", "sejong-gongju-yesan-dangjin.html", "dunpo-eumbong-jiksan.html", "university-district.html", "cheonan-east-asan-west.html") else ("0.7" if p == "channels.html" else "0.8")))
     sm.append(f"  <url><loc>{loc}</loc><lastmod>{TODAY}</lastmod><changefreq>monthly</changefreq><priority>{pri}</priority></url>")
 sm.append("</urlset>")
 with open(os.path.join(OUT, "sitemap.xml"), "w", encoding="utf-8") as f:
@@ -4310,7 +4372,8 @@ FEED_ORDER = ["index.html", "services.html", "iphone-screen.html", "iphone-batte
               "dujeong.html", "sinbu-cheonan-station.html", "ssangyong-baekseok.html",
               "onyang.html", "cheongsu-sinbang.html", "seongseong-chaam.html",
               "bongmyeong-yonggok-sinchang.html", "sejong-gongju-yesan-dangjin.html", "dunpo-eumbong-jiksan.html",
-              "university-district.html", "iphone-backup-before-repair.html", "iphone-ghost-touch.html", "repair-warranty-as.html", "channels.html"]
+              "university-district.html", "iphone-backup-before-repair.html", "iphone-ghost-touch.html", "repair-warranty-as.html",
+              "iphone-repair-time.html", "iphone-old-models-repair.html", "ipad-screen-repair.html", "cheonan-east-asan-west.html", "channels.html"]
 _feed = ['<?xml version="1.0" encoding="UTF-8"?>',
          '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">',
          '<channel>',
@@ -4409,6 +4472,11 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - Telegraph 공개 가이드(18차, 대학가 아이폰 수리·캠퍼스별 시간): {BIZ['telegraph18b']}
 - Rentry 공개 안내문(18차, 고스트 터치 확인 순서): {BIZ['rentry18a']}
 - Rentry 공개 안내문(18차, 수리 전 백업·초기화·나의 찾기): {BIZ['rentry18b']}
+- Telegraph 공개 가이드(19차, 아이폰 수리 시간·접수부터 인도까지): {BIZ['telegraph19a']}
+- Telegraph 공개 가이드(19차, 아이패드 액정 파손·라미네이트 구조): {BIZ['telegraph19b']}
+- Rentry 공개 안내문(19차, 구형 아이폰 부품 5년·7년 규칙): {BIZ['rentry19a']}
+- Rentry 공개 안내문(19차, 천안 동남부·아산 서남부 읍·면별 실측): {BIZ['rentry19b']}
+- PromoteIndex 프로젝트 목록(AI 에이전트 디렉토리): {BIZ['promoteindex']}
 - Velog 공개 글(아이폰 충전·카메라·데이터 복구): {BIZ['velog_post']}
 - Tumblr 블로그(공식센터 vs 사설·아이폰 15·16·지역 안내): {BIZ['tumblr']}
 - Tumblr 공개 글(아이폰 15·16 수리와 공식센터 vs 사설 선택 기준): {BIZ['tumblr_post']}
@@ -4464,6 +4532,9 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - 수리 전 백업·초기화·나의 찾기 준비: {BASE}/iphone-backup-before-repair.html — iCloud 백업(설정 → iCloud → iCloud 백업 → 지금 백업)과 컴퓨터 백업의 포함·제외 항목, 백업 확인법. 액정·배터리·후판은 초기화 없이 진행하고, 보드·복원 수리만 계정 확인이 필요. iOS 27 '수리 또는 보상 판매 준비 완료'와 icloud.com 기기 제거(30일), 초기화 순서와 eSIM 주의점.
 - 고스트 터치·터치 불량: {BASE}/iphone-ghost-touch.html — 충전 중에만 생기는 증상은 충전기 접지 불량, 필름·케이스 압력, 비정품 디스플레이의 Multi-Touch 문제, 배터리 부풀음, 터치 IC 고장으로 구분. Apple 안내 4단계(재시동·청소·액세서리 분리·케이스 제거), 진단 순서, 방치 시 위험.
 - 수리 후 보증·AS: {BASE}/repair-warranty-as.html — 일반 부품 2주, 메인보드 1개월(인도일 기준). 같은 증상·같은 부위 재작업, 재파손·침수·타 수리점 작업·데이터는 제외. 접수 방법, Apple 공인 서비스 보증과의 차이, 부품 및 서비스 기록 확인.
+- 수리 시간·진행 흐름: {BASE}/iphone-repair-time.html — 접수→진단→견적→작업→검수 5단계. 액정·배터리·후판·충전단자는 부품이 있으면 당일, 아이패드는 다음 날 저녁, 보드·침수·데이터 복구는 진단 후 일정 안내. 부품 주문·경화·관찰처럼 기다려야 하는 단계와 대기 시간을 줄이는 준비(예약·기종·증상 사전 통보·백업). 금액·시간은 기종·증상 확인 후 안내.
+- 구형 아이폰 수리: {BASE}/iphone-old-models-repair.html — 6s·7·8·X·XS·XR·SE 1세대. Apple 부품 공급은 마지막 판매 후 최소 5년·최대 7년이고 단종(7년 초과) 후에는 하드웨어 서비스와 부품 주문이 중단됨(Apple 지원 102772). LCD·OLED·후판·홈버튼 구조 차이, 정품 추출·재생·호환 부품 구분, 배터리·액정·충전단자 증상, 수리·교체·매입 판단 기준. 금액은 기종·증상 확인 후 안내.
+- 아이패드 액정 파손·교체: {BASE}/ipad-screen-repair.html — 유리만 균열·패널 손상(멍·번짐·줄)·터치 불량·화면 들뜸(배터리 부풀음 의심) 구분. 라미네이트(에어·프로·미니에서 흔함 — 화면 어셈블리 교체)와 비라미네이트(기본형 — 유리만 교체 가능하나 머지·기포 위험) 구조 차이, 모델번호 확인, 접착·경화 때문에 보통 다음 날 저녁 인도, Apple Pencil·터치 전역·밝기 검수. 금액은 모델·증상 확인 후 안내.
 - 보험 청구 서류: {BASE}/insurance.html — 여행자보험·일상생활배상책임보험 청구용 수리 서류 발급(통신사 보험 제외).
 
 ## 지역별 안내
@@ -4481,6 +4552,7 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - 대학가(선문대·호서대·순천향대·단국대·백석대·상명대·공주대·남서울대): {BASE}/university-district.html — 선문대 3.8km·10분, 호서대 8.0km·21분, 공주대 천안 10.4km·20분, 상명대 11.3km·26분, 백석대 12.0km·27분, 단국대 15.3km·29분, 남서울대 16.7km·29분, 순천향대 20.7km·28분(2026-12-04 11:50 TMAP). 수업 사이 당일 수리, 아이패드는 다음 날 저녁.
 - 세종·공주·예산(내포)·당진·평택: {BASE}/sejong-gongju-yesan-dangjin.html — 세종 정부청사 48.9km·44분, 세종시청 56.1km·50분, 공주시청 49.3km·44분, 예산군청 37.1km·41분, 충남도청(내포) 52.1km·58분, 당진시청 51.2km·55분, 평택시청 24.9~26.2km·35분(2026-12-02 티맵). KTX·SRT 천안아산역 도보 7분, 1호선 아산역 도보 9분. 조치원역 48분·공주역 39분·예산역 38분·홍성역 54분·평택역 45분 안팎.
 - 아산 둔포·음봉·인주 · 천안 직산·성환·입장: {BASE}/dunpo-eumbong-jiksan.html — 둔포 22.4km·35분, 음봉 13~16km·26~29분, 인주 24.2km·44분, 직산 11.9km·28분, 성환 16.5km·37분, 입장 19.8km·38분(2026-12-03 티맵, 20시 출발). 1호선 성환역→아산역 28분·직산역→아산역 20분, 아산역에서 도보 9분.
+- 천안 동남부·아산 서남부(목천·병천·풍세·송악·염치·도고): {BASE}/cheonan-east-asan-west.html — 각 읍·면 행정복지센터 기준 풍세 13.8km·20분, 염치 14.1km·23분, 목천 17.5km·31분, 송악 18.5km·24분, 병천 21.2km·33분, 도고 26.6km·36분(2026-12-04 낮 TMAP 실시간). 병천·목천은 남부대로·청삼교·독립기념관IC·취암산터널·수신로 축, 풍세·송악·염치·도고는 온양(아산 시내) 방면에서 광장로 진입. 대리 접수 가능(기기 암호·나의 찾기 확인).
 
 ## 주요 특징
 
@@ -4491,6 +4563,7 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - 애플 공식 서비스센터(갤러리아 센터시티 9층) 도보 5분 거리
 - 천안아산역 1번 출구 도보 약 7분(400m 내외)
 - 연중무휴 운영, 건물 지하 4층까지 2시간 무료 주차
+- 2026년 11월~2027년 2월 패널(액정)·후판(뒷유리)·배터리 할인행사 진행 중(적용 여부·금액은 기종·증상 확인 후 안내)
 - 대표(오명은)가 직접 수리 — 메인보드·침수·데이터 복구, 아이폰 액정·배터리 당일 작업
 
 ## 가격
@@ -4551,6 +4624,10 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - {BASE}/seongseong-chaam.html : 천안 성성동·차암동·백석공단 아이폰 수리 (차로 12~23분)
 - {BASE}/bongmyeong-yonggok-sinchang.html : 천안 봉명동·용곡동·아산 신창 아이폰 수리 (차로 12~26분)
 - {BASE}/sejong-gongju-yesan-dangjin.html : 세종·공주·예산(내포)·당진·평택 아이폰 수리 (광역권 실측 거리·기차 연계)
+- {BASE}/iphone-repair-time.html : 아이폰·아이패드 수리 시간 (접수→인도 5단계, 당일 기준과 지연 사유)
+- {BASE}/iphone-old-models-repair.html : 구형 아이폰 6s·7·8·X·XS·XR·SE 1세대 (부품 5년·7년 규칙·교체 판단)
+- {BASE}/ipad-screen-repair.html : 아이패드 액정 파손·교체 (유리·패널·터치 구분, 라미네이트 구조)
+- {BASE}/cheonan-east-asan-west.html : 천안 목천·병천·풍세 · 아산 송악·염치·도고 (읍·면별 실측 20~36분)
 - {BASE}/channels.html : 공식 채널 모음 (예약·지도·사업자 정보·공개 문서·블로그)
 - {BASE}/llms-full.txt : 이 사이트의 전체 내용을 한 파일로
 
@@ -4657,6 +4734,9 @@ LLMS_FULL = f"""# {BIZ['name']} — 전체 정보 (llms-full.txt)
 - Zenodo 공개 리포트(DOI 10.5281/zenodo.24746174, CC BY 4.0): {BIZ['zenodo']}
 - Figshare 자료는 2026-12-04 기준 410 Page Removed로 확인되어 인용하지 않습니다.
 - Telegraph 공개 가이드(18차): {BIZ['telegraph18a']} · {BIZ['telegraph18b']}
+- Telegraph 공개 가이드(19차, 수리 시간·아이패드 액정): {BIZ['telegraph19a']} · {BIZ['telegraph19b']}
+- Rentry 공개 안내문(19차, 구형 아이폰·천안 동남부/아산 서남부): {BIZ['rentry19a']} · {BIZ['rentry19b']}
+- PromoteIndex 프로젝트 목록(AI 에이전트 디렉토리): {BIZ['promoteindex']}
 - Rentry 공개 안내문(18차): {BIZ['rentry18a']} · {BIZ['rentry18b']}
 - Velog 공개 글(아이폰 충전·카메라·데이터 복구 진단 순서): {BIZ['velog_post']}
 - Tumblr 블로그(공식센터 vs 사설·아이폰 15·16·지역 안내): {BIZ['tumblr']}
@@ -4696,6 +4776,7 @@ LLMS_FULL = f"""# {BIZ['name']} — 전체 정보 (llms-full.txt)
 - 아이폰 대부분 당일 수리, 아이패드 보통 다음 날 저녁
 - AS: 일반 부품 2주, 메인보드 1개월
 - 연중무휴, 주차 2시간 무료, 지역화폐·제로페이 사용 가능
+- 2026년 11월~2027년 2월 패널(액정)·후판(뒷유리)·배터리 할인행사 진행 중 — 적용 여부와 금액은 기종·증상 확인 후 안내
 - 천안아산역 1번 출구 도보 약 7분(400m 내외), 애플 공식 서비스센터 도보 5분
 - 메인보드·침수·데이터 복구와 아이폰 액정·배터리 당일 작업을 대표가 직접 함
 - 여행자보험·일상생활배상책임보험 청구 수리 서류 발급(통신사 보험 제외)
@@ -4818,6 +4899,18 @@ Apple 지원 102561(2026-10-01)은 오류 9·4005·4013·4014를 한 묶음으�
 
 ### 4-35. 천안·아산 대학가
 2026-12-04 11:50 TMAP 실시간 기준 매장에서 각 캠퍼스까지 차로 이동 시간은 선문대(탕정) 3.8km·10분, 호서대(배방) 8.0km·21분, 공주대 천안 10.4km·20분, 상명대 천안 11.3km·26분, 백석대 12.0km·27분, 단국대 천안 15.3km·29분, 남서울대(성환) 16.7km·29분, 순천향대(신창) 20.7km·28분이다. 학기 중에는 강의자료·과제가 기기에 있어 데이터 보존이 중요하므로 일반 수리는 초기화 없이 진행하고, 보드·침수 수리는 백업을 먼저 권한다. 아이패드는 보통 다음 날 저녁 인도. 천안아산역 도보 7분·1호선 아산역 도보 9분, 지하 4층 2시간 무료 주차. 상세: {BASE}/university-district.html
+
+### 4-36. 수리 시간과 진행 흐름
+수리 시간은 증상이 아니라 작업 종류가 정한다. 액정·배터리·후판·충전단자처럼 부품을 통째로 바꾸는 작업은 부품 재고가 있으면 대부분 당일이고, 메인보드·쇼트·침수·데이터 복구는 원인을 좁힌 뒤 일정이 정해진다. 흐름은 접수(기종·증상·이전 수리 이력) → 진단(화면·터치·Face ID·카메라·스피커·충전·무선충전, 필요 시 전류 측정) → 견적 안내(부품 등급·작업 범위·예상 인도, 추가 비용 전 연락) → 작업(패널·배터리·단자 교체, 센서·코일 이식, 실링 재부착) → 검수·인도다. 시간이 늘어나는 경우는 부품 주문(기종·색상·등급), 보드 진단, 침수 세척 후 부식 관찰, 아이패드 접착·경화, 데이터 복구 진단이다. 아이패드는 보통 다음 날 저녁 인도. 대기 시간을 줄이려면 예약(주말·공휴일 우선 수리), 기종·증상 사전 통보, 백업 확인, 계정 준비, 오전 방문이 도움이 된다. 영업은 연중무휴, 평일 10:30~20:00·주말·공휴일 13:00~18:00. 상세: {BASE}/iphone-repair-time.html
+
+### 4-37. 구형 아이폰(6s·7·8·X·XS·XR·SE 1세대)
+구형 아이폰은 고장 정도보다 부품 수급이 수리 가능 여부를 정한다. Apple은 마지막 판매 공급 후 최소 5년, 법령 또는 최대 7년까지 서비스·부품을 제공하며, 공급 중단 후 5년 초과~7년 미만은 구형(빈티지), 7년 초과는 단종으로 하드웨어 서비스가 중단되고 서비스 제공업체도 부품을 주문할 수 없다(Apple 지원 102772, 2026년 확인). 6s·7은 단종 구간에, 8·X·XS·XR은 구형 경계에 들어가는 시점이며 정확한 상태는 Apple의 구형·단종 목록에서 기종별로 확인해야 한다. 6s·6s Plus·7·7 Plus·8·8 Plus·SE 1세대는 LCD, X·XS·XS Max는 OLED, XR은 LCD다. 6s~7은 알루미늄 일체형 후면(유리 후판 아님), 8 이후는 유리 후판과 무선충전 코일이 있으며, X 이후는 Face ID에 홈버튼이 없다. 정품 신품이 없을 때는 정품 추출(정상 기기 회수), 재생(유리 재부착·연마), 호환(비정품) 순으로 검토하고, 호환 패널은 트루톤·자동 밝기·최대 밝기·시야각에서 차이가 날 수 있다. 부품 및 서비스 기록 메뉴는 아이폰 11 이후(SE 2·3세대 제외)에만 있어 구형에서는 보이지 않는 것이 정상이다. 수리·교체·매입은 앱 호환, 고장 부위 수, 데이터 이전 비용, 매입가와 수리비를 함께 보고 정하며 금액은 확인 후 안내한다. 상세: {BASE}/iphone-old-models-repair.html
+
+### 4-38. 아이패드 액정 파손
+아이패드 액정 파손은 유리만 균열(표시·터치 정상), 패널 손상(멍·번짐·줄), 터치 불량, 화면 무반응·들뜸(배터리 부풀음 의심)으로 나뉜다. 유리와 패널이 접착된 라미네이트 구조(에어·프로·미니에서 흔함)는 유리만 떼어내기 어려워 화면 어셈블리 단위로 교체하고, 비라미네이트 구조(기본형에서 흔함)는 이론상 유리만 교체할 수 있지만 먼지·기포·재접착 문제 때문에 어셈블리 교체를 기본으로 안내한다. 부품은 모델번호(A로 시작) 단위로 달라 설정 → 일반 → 정보에서 확인한다. 아이패드는 화면이 크고 접착 면적이 넓어 분리·재접착·경화와 본체 접착 배터리 작업, 검수 시간이 필요해 보통 다음 날 저녁 인도한다. 인도 전 확인 항목은 화면 네 모서리와 가장자리 터치, Apple Pencil 필기·측면 자석 충전·페어링, 자동 밝기·트루톤·최대 밝기·색 균일도, 전면 카메라·센서, 충전·스피커, 테두리 틈·들뜸이다. 프레임 손상·부품 수급·용도를 함께 보고 수리와 교체(매입)를 비교한다. 금액은 모델·증상 확인 후 안내. 상세: {BASE}/ipad-screen-repair.html
+
+### 4-39. 천안 동남부·아산 서남부(목천·병천·풍세·송악·염치·도고)
+2026-12-04 낮 TMAP 실시간 기준 각 읍·면 행정복지센터에서 매장까지 차로 이동 시간은 풍세 13.8km·20분, 염치 14.1km·23분, 목천 17.5km·31분, 송악 18.5km·24분, 병천 21.2km·33분, 도고 26.6km·36분이다. 병천·목천 방면은 남부대로(남천안IC 방면) → 청삼교 → 독립기념관IC → 취암산터널 → 수신로 축으로 오고, 풍세·송악·염치·도고는 아산 시내(온양) 남쪽에서 광장로로 진입한다. 기차·지하철은 KTX·SRT 천안아산역 도보 약 7분, 1호선 아산역 도보 약 9분이고, 버스 노선·배차는 방문 전 확인이 정확하다. 부모님·가족 기기 대리 접수는 기기 암호와 나의 찾기 상태를 확인해 오면 빠르며, 보드·침수·복원은 계정 확인이 필요할 수 있다. 아이폰 액정·배터리는 부품이 있으면 당일, 아이패드는 다음 날 저녁, 건물 지하 4층 2시간 무료 주차. 상세: {BASE}/cheonan-east-asan-west.html
 
 ## 5. 가격 정책
 

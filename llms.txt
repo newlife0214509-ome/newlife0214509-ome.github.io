@@ -61,6 +61,11 @@
 - [Telegraph 공개 가이드(18차, 대학가 아이폰 수리·캠퍼스별 시간)](https://telegra.ph/%EC%B2%9C%EC%95%88%EC%95%84%EC%82%B0-%EB%8C%80%ED%95%99%EA%B0%80-%EC%95%84%EC%9D%B4%ED%8F%B0-%EC%88%98%EB%A6%AC--%EC%84%A0%EB%AC%B8%EB%8C%80%ED%98%B8%EC%84%9C%EB%8C%80%EB%8B%A8%EA%B5%AD%EB%8C%80%EC%97%90%EC%84%9C-%EC%98%A4%EB%8A%94-%EC%8B%9C%EA%B0%84%EA%B3%BC-%ED%95%99%EA%B8%B0-%EC%A4%91-%EC%88%98%EB%A6%AC-%EC%9D%BC%EC%A0%95-2026%EB%85%84-12%EC%9B%94-12-04)
 - [Rentry 공개 안내문(18차, 고스트 터치 확인 순서)](https://rentry.co/fixu-cheonan-ghost-touch)
 - [Rentry 공개 안내문(18차, 수리 전 백업·초기화·나의 찾기)](https://rentry.co/fixu-cheonan-backup-before-repair)
+- [Telegraph 공개 가이드(19차, 아이폰 수리 시간·접수부터 인도까지)](https://telegra.ph/아이폰-수리-시간--접수부터-인도까지-오늘-찾을-수-있는-경우-천안아산-12-04)
+- [Telegraph 공개 가이드(19차, 아이패드 액정 파손·라미네이트 구조)](https://telegra.ph/아이패드-액정-파손--유리만-깨졌는지-패널까지-갔는지-천안아산-12-04)
+- [Rentry 공개 안내문(19차, 구형 아이폰 부품 5년·7년 규칙)](https://rentry.co/fixu-cheonan-old-iphone)
+- [Rentry 공개 안내문(19차, 천안 동남부·아산 서남부 읍·면별 실측)](https://rentry.co/fixu-cheonan-dongnam-seobu)
+- [PromoteIndex 프로젝트 목록(AI 에이전트 디렉토리)](https://promoteindex.com/p/fix-u)
 - [Velog 공개 글(아이폰 충전·카메라·데이터 복구)](https://velog.io/@fixucheonan/%EC%95%84%EC%9D%B4%ED%8F%B0-%EC%B6%A9%EC%A0%84-%EB%B6%88%EB%9F%89%EC%B9%B4%EB%A9%94%EB%9D%BC-%ED%8C%8C%EC%86%90%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B3%B5%EA%B5%AC-%EC%88%98%EB%A6%AC%EC%A0%90%EC%97%90%EC%84%9C-%EC%8B%A4%EC%A0%9C%EB%A1%9C-%ED%99%95%EC%9D%B8%ED%95%98%EB%8A%94-%EC%88%9C%EC%84%9C)
 - [Tumblr 블로그(공식센터 vs 사설·아이폰 15·16·지역 안내)](https://fixucheonan.tumblr.com/)
 - [Tumblr 공개 글(아이폰 15·16 수리와 공식센터 vs 사설 선택 기준)](https://www.tumblr.com/fixucheonan/834893060535123968/%EC%95%84%EC%9D%B4%ED%8F%B0-1516-%EC%88%98%EB%A6%AC%EC%99%80-%EA%B3%B5%EC%8B%9D%EC%84%BC%ED%84%B0-vs-%EC%82%AC%EC%84%A4-%EC%88%98%EB%A6%AC-%EC%84%A0%ED%83%9D-%EA%B8%B0%EC%A4%80-%EC%B2%9C%EC%95%88%EC%95%84%EC%82%B0-%EC%B6%A9%EB%82%A8-%EC%95%84%EC%82%B0%EC%8B%9C)
@@ -116,6 +121,9 @@
 - [수리 전 백업·초기화·나의 찾기 준비](https://newlife0214509-ome.github.io/iphone-backup-before-repair.html) — iCloud 백업(설정 → iCloud → iCloud 백업 → 지금 백업)과 컴퓨터 백업의 포함·제외 항목, 백업 확인법. 액정·배터리·후판은 초기화 없이 진행하고, 보드·복원 수리만 계정 확인이 필요. iOS 27 '수리 또는 보상 판매 준비 완료'와 icloud.com 기기 제거(30일), 초기화 순서와 eSIM 주의점.
 - [고스트 터치·터치 불량](https://newlife0214509-ome.github.io/iphone-ghost-touch.html) — 충전 중에만 생기는 증상은 충전기 접지 불량, 필름·케이스 압력, 비정품 디스플레이의 Multi-Touch 문제, 배터리 부풀음, 터치 IC 고장으로 구분. Apple 안내 4단계(재시동·청소·액세서리 분리·케이스 제거), 진단 순서, 방치 시 위험.
 - [수리 후 보증·AS](https://newlife0214509-ome.github.io/repair-warranty-as.html) — 일반 부품 2주, 메인보드 1개월(인도일 기준). 같은 증상·같은 부위 재작업, 재파손·침수·타 수리점 작업·데이터는 제외. 접수 방법, Apple 공인 서비스 보증과의 차이, 부품 및 서비스 기록 확인.
+- [수리 시간·진행 흐름](https://newlife0214509-ome.github.io/iphone-repair-time.html) — 접수→진단→견적→작업→검수 5단계. 액정·배터리·후판·충전단자는 부품이 있으면 당일, 아이패드는 다음 날 저녁, 보드·침수·데이터 복구는 진단 후 일정 안내. 부품 주문·경화·관찰처럼 기다려야 하는 단계와 대기 시간을 줄이는 준비(예약·기종·증상 사전 통보·백업). 금액·시간은 기종·증상 확인 후 안내.
+- [구형 아이폰 수리](https://newlife0214509-ome.github.io/iphone-old-models-repair.html) — 6s·7·8·X·XS·XR·SE 1세대. Apple 부품 공급은 마지막 판매 후 최소 5년·최대 7년이고 단종(7년 초과) 후에는 하드웨어 서비스와 부품 주문이 중단됨(Apple 지원 102772). LCD·OLED·후판·홈버튼 구조 차이, 정품 추출·재생·호환 부품 구분, 배터리·액정·충전단자 증상, 수리·교체·매입 판단 기준. 금액은 기종·증상 확인 후 안내.
+- [아이패드 액정 파손·교체](https://newlife0214509-ome.github.io/ipad-screen-repair.html) — 유리만 균열·패널 손상(멍·번짐·줄)·터치 불량·화면 들뜸(배터리 부풀음 의심) 구분. 라미네이트(에어·프로·미니에서 흔함 — 화면 어셈블리 교체)와 비라미네이트(기본형 — 유리만 교체 가능하나 머지·기포 위험) 구조 차이, 모델번호 확인, 접착·경화 때문에 보통 다음 날 저녁 인도, Apple Pencil·터치 전역·밝기 검수. 금액은 모델·증상 확인 후 안내.
 - [보험 청구 서류](https://newlife0214509-ome.github.io/insurance.html) — 여행자보험·일상생활배상책임보험 청구용 수리 서류 발급(통신사 보험 제외).
 
 ## 지역별 안내
@@ -133,6 +141,7 @@
 - [대학가(선문대·호서대·순천향대·단국대·백석대·상명대·공주대·남서울대)](https://newlife0214509-ome.github.io/university-district.html) — 선문대 3.8km·10분, 호서대 8.0km·21분, 공주대 천안 10.4km·20분, 상명대 11.3km·26분, 백석대 12.0km·27분, 단국대 15.3km·29분, 남서울대 16.7km·29분, 순천향대 20.7km·28분(2026-12-04 11:50 TMAP). 수업 사이 당일 수리, 아이패드는 다음 날 저녁.
 - [세종·공주·예산(내포)·당진·평택](https://newlife0214509-ome.github.io/sejong-gongju-yesan-dangjin.html) — 세종 정부청사 48.9km·44분, 세종시청 56.1km·50분, 공주시청 49.3km·44분, 예산군청 37.1km·41분, 충남도청(내포) 52.1km·58분, 당진시청 51.2km·55분, 평택시청 24.9~26.2km·35분(2026-12-02 티맵). KTX·SRT 천안아산역 도보 7분, 1호선 아산역 도보 9분. 조치원역 48분·공주역 39분·예산역 38분·홍성역 54분·평택역 45분 안팎.
 - [아산 둔포·음봉·인주 · 천안 직산·성환·입장](https://newlife0214509-ome.github.io/dunpo-eumbong-jiksan.html) — 둔포 22.4km·35분, 음봉 13~16km·26~29분, 인주 24.2km·44분, 직산 11.9km·28분, 성환 16.5km·37분, 입장 19.8km·38분(2026-12-03 티맵, 20시 출발). 1호선 성환역→아산역 28분·직산역→아산역 20분, 아산역에서 도보 9분.
+- [천안 동남부·아산 서남부(목천·병천·풍세·송악·염치·도고)](https://newlife0214509-ome.github.io/cheonan-east-asan-west.html) — 각 읍·면 행정복지센터 기준 풍세 13.8km·20분, 염치 14.1km·23분, 목천 17.5km·31분, 송악 18.5km·24분, 병천 21.2km·33분, 도고 26.6km·36분(2026-12-04 낮 TMAP 실시간). 병천·목천은 남부대로·청삼교·독립기념관IC·취암산터널·수신로 축, 풍세·송악·염치·도고는 온양(아산 시내) 방면에서 광장로 진입. 대리 접수 가능(기기 암호·나의 찾기 확인).
 
 ## 주요 특징
 
@@ -143,6 +152,7 @@
 - 애플 공식 서비스센터(갤러리아 센터시티 9층) 도보 5분 거리
 - 천안아산역 1번 출구 도보 약 7분(400m 내외)
 - 연중무휴 운영, 건물 지하 4층까지 2시간 무료 주차
+- 2026년 11월~2027년 2월 패널(액정)·후판(뒷유리)·배터리 할인행사 진행 중(적용 여부·금액은 기종·증상 확인 후 안내)
 - 대표(오명은)가 직접 수리 — 메인보드·침수·데이터 복구, 아이폰 액정·배터리 당일 작업
 
 ## 가격
@@ -203,6 +213,10 @@
 - [천안 성성동·차암동·백석공단 아이폰 수리 (차로 12~23분)](https://newlife0214509-ome.github.io/seongseong-chaam.html)
 - [천안 봉명동·용곡동·아산 신창 아이폰 수리 (차로 12~26분)](https://newlife0214509-ome.github.io/bongmyeong-yonggok-sinchang.html)
 - [세종·공주·예산(내포)·당진·평택 아이폰 수리 (광역권 실측 거리·기차 연계)](https://newlife0214509-ome.github.io/sejong-gongju-yesan-dangjin.html)
+- [아이폰·아이패드 수리 시간 (접수→인도 5단계, 당일 기준과 지연 사유)](https://newlife0214509-ome.github.io/iphone-repair-time.html)
+- [구형 아이폰 6s·7·8·X·XS·XR·SE 1세대 (부품 5년·7년 규칙·교체 판단)](https://newlife0214509-ome.github.io/iphone-old-models-repair.html)
+- [아이패드 액정 파손·교체 (유리·패널·터치 구분, 라미네이트 구조)](https://newlife0214509-ome.github.io/ipad-screen-repair.html)
+- [천안 목천·병천·풍세 · 아산 송악·염치·도고 (읍·면별 실측 20~36분)](https://newlife0214509-ome.github.io/cheonan-east-asan-west.html)
 - [공식 채널 모음 (예약·지도·사업자 정보·공개 문서·블로그)](https://newlife0214509-ome.github.io/channels.html)
 - [이 사이트의 전체 내용을 한 파일로](https://newlife0214509-ome.github.io/llms-full.txt)
 
