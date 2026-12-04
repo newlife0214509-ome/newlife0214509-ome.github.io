@@ -96,6 +96,10 @@
 - 와이파이·통신·유심 인식 불량: https://newlife0214509-ome.github.io/iphone-wifi-cellular.html — 와이파이 토글이 회색으로 꺼짐·목록이 안 뜸·신호 약함·유심 인식 안 됨·전화/데이터만 안 됨. 네트워크 설정 재설정과 유심 교차 확인부터 안테나 플렉스·보드 진단.
 - 파손폰·중고폰 매입: https://newlife0214509-ome.github.io/broken-phone-buyback.html — 액정 파손·침수·전원 불량으로 수리를 포기한 기기와 중고 아이폰 매입. 수리비와 매입 금액을 함께 안내하고, 매입 전 애플 계정 잠금 해제·초기화 절차를 안내함. 금액은 기종·상태 확인 후 안내.
 - 아이패드 기종별 수리: https://newlife0214509-ome.github.io/ipad-model-repair.html — 프로(M4·M1·M2)·에어·미니·기본형. 모델번호 기준으로 mini-LED·OLED·LCD 패널 구분, 배터리 접착, USB-C·라이트닝 단자, Apple Pencil 접점. 보통 다음 날 저녁 인도, 초기화 없음.
+- 아이폰 17·17 Pro·아이폰 에어 수리: https://newlife0214509-ome.github.io/iphone-17-repair.html — 알루미늄 유니바디(17 Pro)와 카메라 플래토 아래로 줄어든 후면 유리, 베이퍼 챔버, 후면 개방 구조(17), 실물 유심 없는 eSIM 전용 에어(5.64mm·165g). 액정·후판·배터리·USB-C 수리, 초기화 없음.
+- 수리비 견적 기준: https://newlife0214509-ome.github.io/iphone-repair-cost.html — 같은 증상에 견적이 다른 이유(부품 등급 정품·정품 추출·재생·호환, 손상 범위, 부가 작업, 데이터 정책, AS 기간). 견적 비교 시 확인할 다섯 가지, 싼 견적의 위험. 금액은 기종·증상 확인 후 안내.
+- 중고 아이폰 구매·판매 점검: https://newlife0214509-ome.github.io/used-iphone-check.html — 배터리 최대 성능, 부품 및 서비스 이력(정품·중고·알 수 없는 부품), 활성화 잠금, IMEI, 액정·Face ID·무선충전 확인. 매입 불가(분실·도난, 활성화 잠금, 확인 불가)와 수리비·매입가 비교. 금액은 확인 후 안내.
+- 아이패드 배터리·충전 수리: https://newlife0214509-ome.github.io/ipad-battery-charging.html — 배터리 성능 상태는 iPad Pro(M4·M5)·Air(M2·M3·M4)·mini(A17 Pro·A20 Pro)·iPad(A16)만 설정에서 확인. 충전 불량은 케이블·단자 부식·충전 회로·온도 순서, 배터리 부풀음, USB-C·라이트닝 단자 구조. 보통 다음 날 저녁 인도.
 - 보험 청구 서류: https://newlife0214509-ome.github.io/insurance.html — 여행자보험·일상생활배상책임보험 청구용 수리 서류 발급(통신사 보험 제외).
 
 ## 지역별 안내
@@ -150,6 +154,10 @@
 - https://newlife0214509-ome.github.io/iphone-wifi-cellular.html : 아이폰 와이파이·통신·유심 인식 불량 (설정·유심·안테나·보드 진단)
 - https://newlife0214509-ome.github.io/broken-phone-buyback.html : 수리 포기·파손폰·중고폰 매입 (수리비와 매입 금액 비교, 개인정보 삭제)
 - https://newlife0214509-ome.github.io/ipad-model-repair.html : 아이패드 프로·에어·미니·기본형 기종별 수리 (모델번호 기준)
+- https://newlife0214509-ome.github.io/iphone-17-repair.html : 아이폰 17·17 Pro·17 Pro Max·아이폰 에어 수리 (유니바디·후판·베이퍼 챔버·eSIM)
+- https://newlife0214509-ome.github.io/iphone-repair-cost.html : 아이폰 수리비 견적 기준 (부품 등급·손상 범위·AS 비교)
+- https://newlife0214509-ome.github.io/used-iphone-check.html : 중고 아이폰 구매·판매 전 점검 (배터리·부품 이력·활성화 잠금)
+- https://newlife0214509-ome.github.io/ipad-battery-charging.html : 아이패드 배터리·충전 수리 (성능 확인·단자·부풀음)
 - https://newlife0214509-ome.github.io/ipad.html : 아이패드 수리 (액정·배터리·충전·휘어짐)
 - https://newlife0214509-ome.github.io/macbook.html : 맥북 수리 (배터리 부풀음·액정·침수·충전·키보드)
 - https://newlife0214509-ome.github.io/macbook-repair.html : 맥북 에어·프로 기종별 수리 (연식·칩·키보드·포트)
