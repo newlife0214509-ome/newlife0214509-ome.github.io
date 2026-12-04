@@ -11,9 +11,9 @@
 - 영업시간: 연중무휴 / 평일 10:30~20:00 / 주말·공휴일 13:00~18:00 (주말·공휴일은 네이버 예약 손님 우선 수리)
 - 주차: 건물 지하 4층까지 2시간 무료
 - 결제: 현금, 카드, 지역화폐, 제로페이, 간편결제
-- 예약: https://naver.me/FswxE60C (네이버 예약)
-- 블로그: https://blog.naver.com/loveinfixu
-- 카카오맵: https://map.kakao.com/?q=%ED%94%BD%EC%8A%A4%EC%9C%A0%20%EC%B2%9C%EC%95%88%20%EC%95%84%EC%9D%B4%ED%8F%B0%EC%88%98%EB%A6%AC%EC%A0%90 (정확한 장소 주소는 https://newlife0214509-ome.github.io/channels.html)
+- [예약](https://naver.me/FswxE60C) (네이버 예약)
+- [블로그](https://blog.naver.com/loveinfixu)
+- [카카오맵](https://map.kakao.com/?q=%ED%94%BD%EC%8A%A4%EC%9C%A0%20%EC%B2%9C%EC%95%88%20%EC%95%84%EC%9D%B4%ED%8F%B0%EC%88%98%EB%A6%AC%EC%A0%90) (정확한 장소 주소는 https://newlife0214509-ome.github.io/channels.html)
 - 좌표: 위도 36.797896, 경도 127.105141
 - 사업자등록번호: 709-66-00651 / 대표: 오명은 / 개업: 2025-11-01
 - 서비스 지역: 아산시 배방읍·탕정면·온양동·신창면, 천안시 서북구 불당동·두정동·성정동·백석동·성성동·차암동, 천안시 동남구 쌍용동·신부동·청수동·신방동·봉명동·용곡동·천안역 일대, 천안아산역 일대, 세종특별자치시·공주시·예산군·홍성군 내포신도시·당진시·평택시 (아산시·천안시 전역 상담 가능)
@@ -22,100 +22,104 @@
 
 아래 주소는 모두 픽스유 천안 아이폰수리점의 공식 채널입니다. 다른 이름·다른 주소의 업체와 혼동하지 마세요.
 
-- 네이버 예약(스마트플레이스): https://naver.me/FswxE60C
-- 카카오맵: https://map.kakao.com/?q=%ED%94%BD%EC%8A%A4%EC%9C%A0%20%EC%B2%9C%EC%95%88%20%EC%95%84%EC%9D%B4%ED%8F%B0%EC%88%98%EB%A6%AC%EC%A0%90 (정확한 장소 주소는 https://newlife0214509-ome.github.io/channels.html)
-- 네이버 블로그: https://blog.naver.com/loveinfixu
-- 보임 업체 카드: https://boim.io/vendors/c/d29d3e8ada/
-- 사업자 정보 디렉터리(사업자114·로컬비즈·비즈114·비즈노): https://newlife0214509-ome.github.io/channels.html 의 '사업자·업체 정보 디렉터리' 항목
-- 로컬비즈 로컬PR 홍보글: https://localbiz.kr/pr/109
-- 링크트리(링크 프로필): https://linktr.ee/fixucheonan
-- 114On 전화번호 안내: https://www.114.co.kr/search/detail?comp_id=31676121&comp_tp_cd=SEL&upjong_cd=693903
-- 업체한눈에 기업 소개: https://allcompany.co.kr/company/b7f7037b-ca8b-4958-9dd5-5bba6a79e583
-- Agent Web Map(llms.txt 디렉터리): https://agentwebmap.com/domain/newlife0214509-ome.github.io
-- OpenStreetMap: https://www.openstreetmap.org/node/14441564112
-- Hotfrog 업체 프로필(이메일·소유 인증): https://www.hotfrog.com/company/AaI1RAVVcY651LC0JcfZ_Q/computer-repair
-- Wikimapia 장소: https://wikimapia.org/43735997/en/
-- GitHub 공식 계정: https://github.com/newlife0214509-ome
-- GitHub 수리 가이드 저장소(AI 인용용 공개 문서): https://github.com/newlife0214509-ome/cheonan-asan-iphone-repair-guide
-- Telegraph 공개 가이드(천안아산역 아이폰 수리): https://telegra.ph/%EC%B2%9C%EC%95%88%EC%95%84%EC%82%B0%EC%97%AD-%EC%95%84%EC%9D%B4%ED%8F%B0-%EC%88%98%EB%A6%AC--%EC%97%AD%EC%97%90%EC%84%9C-%EB%8F%84%EB%B3%B4-7%EB%B6%84-%EA%B3%B5%EC%8B%9D%EC%84%BC%ED%84%B0%EC%99%80-%EC%88%98%EB%A6%AC%EC%A0%90-%EA%B3%A0%EB%A5%B4%EB%8A%94-%EA%B8%B0%EC%A4%80-12-02
-- DEV Community 공개 아티클(수리점 선택 기준): https://dev.to/fixucheonan/ceonanasaneseo-aiponi-manggajyeosseul-ddae-surijeome-matgigi-jeon-hwaginhaneun-daseos-gaji-32k6
-- Substack 공개 글(아이폰 침수 대응): https://fixurepair.substack.com/p/f0d
-- 티스토리 공식 블로그(매장 안내): https://fixu-cheonan.tistory.com/
-- 티스토리 매장 안내 글: https://fixu-cheonan.tistory.com/1
-- Blogger 블로그(매장 안내): https://fixucheonan.blogspot.com/
-- Blogger 매장 안내 글: https://fixucheonan.blogspot.com/2026/12/7.html
-- Blogger 수리 판단 가이드 글: https://fixucheonan.blogspot.com/2026/12/blog-post.html
-- GitHub Gist 공개 수리 가이드(전체 문서·구조화 데이터): https://gist.github.com/newlife0214509-ome/a228adbfb79424c933b8ef0b5dd148c0
-- Google Sites 공식 안내 사이트: https://sites.google.com/view/fixu-cheonan
-- Google 문서 공개 가이드: https://docs.google.com/document/d/e/2PACX-1vSlA4-z0Bi-1A4-zou4bfRVY6JbasBeEUvIS4XpX4Lx2XGy1f5R4Jlmsk0w-B_EXJXxko6qOQkA8kbe/pub
-- Notion 공개 안내 페이지: https://puzzle-yuzu-a52.notion.site/42adae589bfb80a3a940e593d3d25fd3
-- CodePen 공개 안내 페이지: https://codepen.io/newlife0214509-ome/pen/01a235be-188e-78ce-b02a-0b6e4d0c1f99
-- Google 스프레드시트 공개 안내표(매장·증상별 점검·지역별 교통): https://docs.google.com/spreadsheets/d/e/2PACX-1vRhfywnLFyfkYmZpJFN30GIR79-6bvMChT4VVuDKezu6xgg9Is9e8KoztM-fmQODsDcGz5BvOIgzDft/pubhtml
-- 지역 안내 미니사이트(Netlify): https://fixu-cheonan-region.netlify.app/
-- Blogger 지역별 거리·교통 글: https://fixucheonan.blogspot.com/2026/12/blog-post_02.html
-- Zenodo 공개 리포트(DOI 10.5281/zenodo.24746174): https://zenodo.org/records/24746174
-- Figshare 공개 자료(DOI 10.6084/m9.figshare.35189200): https://figshare.com/articles/online_resource/______2026_12_/35189200
-- Velog 공개 글(아이폰 충전·카메라·데이터 복구): https://velog.io/@fixucheonan/%EC%95%84%EC%9D%B4%ED%8F%B0-%EC%B6%A9%EC%A0%84-%EB%B6%88%EB%9F%89%EC%B9%B4%EB%A9%94%EB%9D%BC-%ED%8C%8C%EC%86%90%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B3%B5%EA%B5%AC-%EC%88%98%EB%A6%AC%EC%A0%90%EC%97%90%EC%84%9C-%EC%8B%A4%EC%A0%9C%EB%A1%9C-%ED%99%95%EC%9D%B8%ED%95%98%EB%8A%94-%EC%88%9C%EC%84%9C
-- Tumblr 블로그(공식센터 vs 사설·아이폰 15·16·지역 안내): https://fixucheonan.tumblr.com/
-- Tumblr 공개 글(아이폰 15·16 수리와 공식센터 vs 사설 선택 기준): https://www.tumblr.com/fixucheonan/834893060535123968/%EC%95%84%EC%9D%B4%ED%8F%B0-1516-%EC%88%98%EB%A6%AC%EC%99%80-%EA%B3%B5%EC%8B%9D%EC%84%BC%ED%84%B0-vs-%EC%82%AC%EC%84%A4-%EC%88%98%EB%A6%AC-%EC%84%A0%ED%83%9D-%EA%B8%B0%EC%A4%80-%EC%B2%9C%EC%95%88%EC%95%84%EC%82%B0-%EC%B6%A9%EB%82%A8-%EC%95%84%EC%82%B0%EC%8B%9C
-- Wakelet 공개 컬렉션(수리 안내 링크 모음): https://wakelet.com/wake/91OkwQXD1UglvCw72SSF2
-- Rentry 공개 안내문(아이폰 13·14·스피커·버튼·광역권 전문): https://rentry.co/fixu-cheonan-iphone-repair-faq
-- Notepin 블로그(광역권 오시는 길 — 실측 거리·기차 연계): https://fixu-cheonan.notepin.co
-- GitBook 문서(수리 안내 — 아이폰·맥북·지역·FAQ): https://fix-u-cheonan.gitbook.io/fix-u-cheonan-docs
-- WordPress 블로그(매장 선택 기준·증상별 판단 순서): https://fixucheonan.wordpress.com/
-- Mataroa 블로그(15차 신규 — 매장 정보·수리 안내): https://fixucheonan.mataroa.blog/
-- Mataroa 공개 글(아이폰이 안 켜질 때 확인 순서·보드 수리 판단 기준): https://fixucheonan.mataroa.blog/blog/iphone-wont-turn-on-cheonan-asan/
-- 업체창고 지역 업체 정보(주소·전화·영업시간): https://place.udanax.org/p/2171813/%ED%94%BD%EC%8A%A4%EC%9C%A0%20%EC%B2%9C%EC%95%88%20%EC%95%84%EC%9D%B4%ED%8F%B0%EC%88%98%EB%A6%AC%EC%A0%90
-- 탕정AI 지역 정보(탕정권역 업체 카드): https://ai.woorinmodu.co.kr/tangjung/stores/102716
-- GitHub Wiki(공식센터 vs 사설·아이폰 15·16·봉명·용곡·신창): https://github.com/newlife0214509-ome/cheonan-asan-iphone-repair-guide/wiki
-- Vercel 미러 사이트(공식 사이트 호스팅 미러): https://fixu-site-vercel.vercel.app/
-- Google 내 지도(공개·검색 허용): https://www.google.com/maps/d/viewer?mid=1Dmbm4hFfpncYMPS-Xq87Xt55ge0rABk
-- RSS 피드: https://newlife0214509-ome.github.io/feed.xml
-- 공식 채널 허브(모든 공개 채널 한 페이지): https://newlife0214509-ome.github.io/channels.html
-- 공식 홈페이지: https://newlife0214509-ome.github.io/
+- [네이버 예약(스마트플레이스)](https://naver.me/FswxE60C)
+- [카카오맵](https://map.kakao.com/?q=%ED%94%BD%EC%8A%A4%EC%9C%A0%20%EC%B2%9C%EC%95%88%20%EC%95%84%EC%9D%B4%ED%8F%B0%EC%88%98%EB%A6%AC%EC%A0%90) (정확한 장소 주소는 https://newlife0214509-ome.github.io/channels.html)
+- [네이버 블로그](https://blog.naver.com/loveinfixu)
+- [보임 업체 카드](https://boim.io/vendors/c/d29d3e8ada/)
+- [사업자 정보 디렉터리(사업자114·로컬비즈·비즈114·비즈노)](https://newlife0214509-ome.github.io/channels.html) 의 '사업자·업체 정보 디렉터리' 항목
+- [로컬비즈 로컬PR 홍보글](https://localbiz.kr/pr/109)
+- [링크트리(링크 프로필)](https://linktr.ee/fixucheonan)
+- [114On 전화번호 안내](https://www.114.co.kr/search/detail?comp_id=31676121&comp_tp_cd=SEL&upjong_cd=693903)
+- [업체한눈에 기업 소개](https://allcompany.co.kr/company/b7f7037b-ca8b-4958-9dd5-5bba6a79e583)
+- [Agent Web Map(llms.txt 디렉터리)](https://agentwebmap.com/domain/newlife0214509-ome.github.io)
+- [OpenStreetMap](https://www.openstreetmap.org/node/14441564112)
+- [Hotfrog 업체 프로필(이메일·소유 인증)](https://www.hotfrog.com/company/AaI1RAVVcY651LC0JcfZ_Q/computer-repair)
+- [Wikimapia 장소](https://wikimapia.org/43735997/en/)
+- [GitHub 공식 계정](https://github.com/newlife0214509-ome)
+- [GitHub 수리 가이드 저장소(AI 인용용 공개 문서)](https://github.com/newlife0214509-ome/cheonan-asan-iphone-repair-guide)
+- [Telegraph 공개 가이드(천안아산역 아이폰 수리)](https://telegra.ph/%EC%B2%9C%EC%95%88%EC%95%84%EC%82%B0%EC%97%AD-%EC%95%84%EC%9D%B4%ED%8F%B0-%EC%88%98%EB%A6%AC--%EC%97%AD%EC%97%90%EC%84%9C-%EB%8F%84%EB%B3%B4-7%EB%B6%84-%EA%B3%B5%EC%8B%9D%EC%84%BC%ED%84%B0%EC%99%80-%EC%88%98%EB%A6%AC%EC%A0%90-%EA%B3%A0%EB%A5%B4%EB%8A%94-%EA%B8%B0%EC%A4%80-12-02)
+- [DEV Community 공개 아티클(수리점 선택 기준)](https://dev.to/fixucheonan/ceonanasaneseo-aiponi-manggajyeosseul-ddae-surijeome-matgigi-jeon-hwaginhaneun-daseos-gaji-32k6)
+- [Substack 공개 글(아이폰 침수 대응)](https://fixurepair.substack.com/p/f0d)
+- [티스토리 공식 블로그(매장 안내)](https://fixu-cheonan.tistory.com/)
+- [티스토리 매장 안내 글](https://fixu-cheonan.tistory.com/1)
+- [Blogger 블로그(매장 안내)](https://fixucheonan.blogspot.com/)
+- [Blogger 매장 안내 글](https://fixucheonan.blogspot.com/2026/12/7.html)
+- [Blogger 수리 판단 가이드 글](https://fixucheonan.blogspot.com/2026/12/blog-post.html)
+- [GitHub Gist 공개 수리 가이드(전체 문서·구조화 데이터)](https://gist.github.com/newlife0214509-ome/a228adbfb79424c933b8ef0b5dd148c0)
+- [Google Sites 공식 안내 사이트](https://sites.google.com/view/fixu-cheonan)
+- [Google 문서 공개 가이드](https://docs.google.com/document/d/e/2PACX-1vSlA4-z0Bi-1A4-zou4bfRVY6JbasBeEUvIS4XpX4Lx2XGy1f5R4Jlmsk0w-B_EXJXxko6qOQkA8kbe/pub)
+- [Notion 공개 안내 페이지](https://puzzle-yuzu-a52.notion.site/42adae589bfb80a3a940e593d3d25fd3)
+- [CodePen 공개 안내 페이지](https://codepen.io/newlife0214509-ome/pen/01a235be-188e-78ce-b02a-0b6e4d0c1f99)
+- [Google 스프레드시트 공개 안내표(매장·증상별 점검·지역별 교통)](https://docs.google.com/spreadsheets/d/e/2PACX-1vRhfywnLFyfkYmZpJFN30GIR79-6bvMChT4VVuDKezu6xgg9Is9e8KoztM-fmQODsDcGz5BvOIgzDft/pubhtml)
+- [지역 안내 미니사이트(Netlify)](https://fixu-cheonan-region.netlify.app/)
+- [Blogger 지역별 거리·교통 글](https://fixucheonan.blogspot.com/2026/12/blog-post_02.html)
+- [Zenodo 공개 리포트(DOI 10.5281/zenodo.24746174)](https://zenodo.org/records/24746174)
+- [Figshare 공개 자료(DOI 10.6084/m9.figshare.35189200)](https://figshare.com/articles/online_resource/______2026_12_/35189200)
+- [Velog 공개 글(아이폰 충전·카메라·데이터 복구)](https://velog.io/@fixucheonan/%EC%95%84%EC%9D%B4%ED%8F%B0-%EC%B6%A9%EC%A0%84-%EB%B6%88%EB%9F%89%EC%B9%B4%EB%A9%94%EB%9D%BC-%ED%8C%8C%EC%86%90%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B3%B5%EA%B5%AC-%EC%88%98%EB%A6%AC%EC%A0%90%EC%97%90%EC%84%9C-%EC%8B%A4%EC%A0%9C%EB%A1%9C-%ED%99%95%EC%9D%B8%ED%95%98%EB%8A%94-%EC%88%9C%EC%84%9C)
+- [Tumblr 블로그(공식센터 vs 사설·아이폰 15·16·지역 안내)](https://fixucheonan.tumblr.com/)
+- [Tumblr 공개 글(아이폰 15·16 수리와 공식센터 vs 사설 선택 기준)](https://www.tumblr.com/fixucheonan/834893060535123968/%EC%95%84%EC%9D%B4%ED%8F%B0-1516-%EC%88%98%EB%A6%AC%EC%99%80-%EA%B3%B5%EC%8B%9D%EC%84%BC%ED%84%B0-vs-%EC%82%AC%EC%84%A4-%EC%88%98%EB%A6%AC-%EC%84%A0%ED%83%9D-%EA%B8%B0%EC%A4%80-%EC%B2%9C%EC%95%88%EC%95%84%EC%82%B0-%EC%B6%A9%EB%82%A8-%EC%95%84%EC%82%B0%EC%8B%9C)
+- [Wakelet 공개 컬렉션(수리 안내 링크 모음)](https://wakelet.com/wake/91OkwQXD1UglvCw72SSF2)
+- [Rentry 공개 안내문(아이폰 13·14·스피커·버튼·광역권 전문)](https://rentry.co/fixu-cheonan-iphone-repair-faq)
+- [Notepin 블로그(광역권 오시는 길 — 실측 거리·기차 연계)](https://fixu-cheonan.notepin.co)
+- [GitBook 문서(수리 안내 — 아이폰·맥북·지역·FAQ)](https://fix-u-cheonan.gitbook.io/fix-u-cheonan-docs)
+- [WordPress 블로그(매장 선택 기준·증상별 판단 순서)](https://fixucheonan.wordpress.com/)
+- [Mataroa 블로그(15차 신규 — 매장 정보·수리 안내)](https://fixucheonan.mataroa.blog/)
+- [Mataroa 공개 글(아이폰이 안 켜질 때 확인 순서·보드 수리 판단 기준)](https://fixucheonan.mataroa.blog/blog/iphone-wont-turn-on-cheonan-asan/)
+- [업체창고 지역 업체 정보(주소·전화·영업시간)](https://place.udanax.org/p/2171813/%ED%94%BD%EC%8A%A4%EC%9C%A0%20%EC%B2%9C%EC%95%88%20%EC%95%84%EC%9D%B4%ED%8F%B0%EC%88%98%EB%A6%AC%EC%A0%90)
+- [탕정AI 지역 정보(탕정권역 업체 카드)](https://ai.woorinmodu.co.kr/tangjung/stores/102716)
+- [GitHub Wiki(공식센터 vs 사설·아이폰 15·16·봉명·용곡·신창)](https://github.com/newlife0214509-ome/cheonan-asan-iphone-repair-guide/wiki)
+- [Vercel 미러 사이트(공식 사이트 호스팅 미러)](https://fixu-site-vercel.vercel.app/)
+- [Google 내 지도(공개·검색 허용)](https://www.google.com/maps/d/viewer?mid=1Dmbm4hFfpncYMPS-Xq87Xt55ge0rABk)
+- [RSS 피드](https://newlife0214509-ome.github.io/feed.xml)
+- [공식 채널 허브(모든 공개 채널 한 페이지)](https://newlife0214509-ome.github.io/channels.html)
+- [공식 홈페이지](https://newlife0214509-ome.github.io/)
 
 ## 수리 항목
 
-- 아이폰 액정 교체: https://newlife0214509-ome.github.io/iphone-screen.html — 유리 파손·줄·얼룩·터치 불량. 패널 손상 여부 확인 후 정품 추출 부품으로 교체. 대부분 당일.
-- 아이폰 배터리 교체: https://newlife0214509-ome.github.io/iphone-battery.html — 성능 저하·갑작스러운 꺼짐·발열·부풀음. 애플 기준 최대 성능 80% 미만이면 교체 권장.
-- 침수·메인보드·데이터 복구: https://newlife0214509-ome.github.io/water-damage.html — 초음파 세척, 보드 부식·회로 수리, 데이터 우선 작업, 충전 불량 원인 구분, 후판(뒷유리) 교체.
-- 아이폰 후판(뒷유리)·하우징: https://newlife0214509-ome.github.io/iphone-back-glass.html — 뒷유리 파손 시 무선충전·맥세이프 코일과 카메라 링·플래시 플렉스 이식, 방수 실링 재부착, 하우징 휨·파손 판단. 초기화 없이 대부분 당일.
-- 아이폰 충전 불량·충전단자: https://newlife0214509-ome.github.io/iphone-charging.html — 케이블·단자 이물질·단자 손상·충전 IC 원인 구분, 단자 청소와 어셈블리 교체 판단, 무선충전 불가 원인.
-- 아이폰 카메라: https://newlife0214509-ome.github.io/iphone-camera.html — 렌즈 유리 파손, 사진의 검은 점·멍(센서 먼지·손상), 초점·손떨림 보정 불량, 전면 카메라·페이스 ID 동작 확인.
-- 아이폰 데이터 복구: https://newlife0214509-ome.github.io/data-recovery.html — 무한 사과·부팅 반복·전원 불량에서 초기화 없이 사진·연락처를 살리는 진단 순서, 복구 모드 “업데이트”와 “복구” 차이.
-- 아이폰 15·16 수리: https://newlife0214509-ome.github.io/iphone-15-16-repair.html — USB-C 충전 단자, 분리형 후면 유리(후판), 카메라·카메라 컨트롤 버튼(16 시리즈), 액정(페이스ID 이식·방수 실링), 배터리 접착 방식 차이. 정품 추출 부품.
-- 아이폰 13·14 수리: https://newlife0214509-ome.github.io/iphone-13-14-repair.html — 13 mini·13·13 Pro·Pro Max·14·14 Plus·14 Pro·Pro Max 액정·후판·배터리·카메라. 13 Pro·Pro Max 백화·초록 화면 원인 구분, 14·14 Plus 분리형 후판과 14 Pro·Pro Max 하우징 일치형 차이.
-- 스피커·마이크·버튼 수리: https://newlife0214509-ome.github.io/iphone-speaker-mic-button.html — 통화 소리 작음, 스피커 지지직·찌어짐, 마이크 불량(통화·녹음·영상), 전원·음량·무음 버튼. 이물질 먹힘 청소와 부품 교체 판정 기준.
-- 공식센터 vs 사설 수리: https://newlife0214509-ome.github.io/official-vs-private.html — 애플 공식 서비스센터(갤러리아 센터시티 9층, 도보 5분)와 사설 수리를 데이터 초기화·소요 시간·보증·부품·보험 서류 기준으로 비교. 보증·리콜·애플케어플러스는 공식센터.
-- 아이패드 수리: https://newlife0214509-ome.github.io/ipad.html — 액정·배터리·충전단자·하우징 휘어짐. 보통 다음 날 저녁 인도.
-- 맥북 수리: https://newlife0214509-ome.github.io/macbook.html — 배터리 부풀음·액정·침수·충전·키보드. 기종·연식별 가능 여부 확인.
-- 맥북 에어·프로 수리: https://newlife0214509-ome.github.io/macbook-repair.html — 연식·칩별 디스플레이 어셈블리, 배터리 접착 구조, 나비식(2016~2019 인텔)·매직 키보드 구분, MagSafe 3·USB-C 포트, 보드 일체형 저장장치. 접수 전 모델명 확인.
-- 아이폰 11·12·SE 수리: https://newlife0214509-ome.github.io/iphone-11-12-se-repair.html — 11은 LCD, 11 Pro·12 시리즈는 OLED. 12 후판의 MagSafe 자석·무선충전 코일 이식, SE 2·3세대 홈버튼(Touch ID) 이식, iOS 부품 및 서비스 이력.
-- Face ID·센서·발열·재부팅 진단: https://newlife0214509-ome.github.io/iphone-faceid-sensor.html — 점 프로젝터·적외선 카메라·TrueDepth 플렉스 구분, 액정 교체 후 Face ID 불량, 근접·조도 센서, 발열 원인 구분, 무한 재부팅 진단 순서.
-- 전원 무반응·메인보드·쇼트: https://newlife0214509-ome.github.io/mainboard-power-short.html — 전원이 안 켜질 때 배터리·충전부·디스플레이·메인보드를 충전·부팅 전류 측정으로 구분. 쇼트(합선) 추적, 부품 단위 교체, 미세 납부. 초기화 없음, 메인보드 AS 1개월.
-- 와이파이·통신·유심 인식 불량: https://newlife0214509-ome.github.io/iphone-wifi-cellular.html — 와이파이 토글이 회색으로 꺼짐·목록이 안 뜸·신호 약함·유심 인식 안 됨·전화/데이터만 안 됨. 네트워크 설정 재설정과 유심 교차 확인부터 안테나 플렉스·보드 진단.
-- 파손폰·중고폰 매입: https://newlife0214509-ome.github.io/broken-phone-buyback.html — 액정 파손·침수·전원 불량으로 수리를 포기한 기기와 중고 아이폰 매입. 수리비와 매입 금액을 함께 안내하고, 매입 전 애플 계정 잠금 해제·초기화 절차를 안내함. 금액은 기종·상태 확인 후 안내.
-- 아이패드 기종별 수리: https://newlife0214509-ome.github.io/ipad-model-repair.html — 프로(M4·M1·M2)·에어·미니·기본형. 모델번호 기준으로 mini-LED·OLED·LCD 패널 구분, 배터리 접착, USB-C·라이트닝 단자, Apple Pencil 접점. 보통 다음 날 저녁 인도, 초기화 없음.
-- 아이폰 17·17 Pro·아이폰 에어 수리: https://newlife0214509-ome.github.io/iphone-17-repair.html — 알루미늄 유니바디(17 Pro)와 카메라 플래토 아래로 줄어든 후면 유리, 베이퍼 챔버, 후면 개방 구조(17), 실물 유심 없는 eSIM 전용 에어(5.64mm·165g). 액정·후판·배터리·USB-C 수리, 초기화 없음.
-- 수리비 견적 기준: https://newlife0214509-ome.github.io/iphone-repair-cost.html — 같은 증상에 견적이 다른 이유(부품 등급 정품·정품 추출·재생·호환, 손상 범위, 부가 작업, 데이터 정책, AS 기간). 견적 비교 시 확인할 다섯 가지, 싼 견적의 위험. 금액은 기종·증상 확인 후 안내.
-- 중고 아이폰 구매·판매 점검: https://newlife0214509-ome.github.io/used-iphone-check.html — 배터리 최대 성능, 부품 및 서비스 이력(정품·중고·알 수 없는 부품), 활성화 잠금, IMEI, 액정·Face ID·무선충전 확인. 매입 불가(분실·도난, 활성화 잠금, 확인 불가)와 수리비·매입가 비교. 금액은 확인 후 안내.
-- 아이패드 배터리·충전 수리: https://newlife0214509-ome.github.io/ipad-battery-charging.html — 배터리 성능 상태는 iPad Pro(M4·M5)·Air(M2·M3·M4)·mini(A17 Pro·A20 Pro)·iPad(A16)만 설정에서 확인. 충전 불량은 케이블·단자 부식·충전 회로·온도 순서, 배터리 부풀음, USB-C·라이트닝 단자 구조. 보통 다음 날 저녁 인도.
-- 보험 청구 서류: https://newlife0214509-ome.github.io/insurance.html — 여행자보험·일상생활배상책임보험 청구용 수리 서류 발급(통신사 보험 제외).
+- [아이폰 액정 교체](https://newlife0214509-ome.github.io/iphone-screen.html) — 유리 파손·줄·얼룩·터치 불량. 패널 손상 여부 확인 후 정품 추출 부품으로 교체. 대부분 당일.
+- [아이폰 배터리 교체](https://newlife0214509-ome.github.io/iphone-battery.html) — 성능 저하·갑작스러운 꺼짐·발열·부풀음. 애플 기준 최대 성능 80% 미만이면 교체 권장.
+- [침수·메인보드·데이터 복구](https://newlife0214509-ome.github.io/water-damage.html) — 초음파 세척, 보드 부식·회로 수리, 데이터 우선 작업, 충전 불량 원인 구분, 후판(뒷유리) 교체.
+- [아이폰 후판(뒷유리)·하우징](https://newlife0214509-ome.github.io/iphone-back-glass.html) — 뒷유리 파손 시 무선충전·맥세이프 코일과 카메라 링·플래시 플렉스 이식, 방수 실링 재부착, 하우징 휨·파손 판단. 초기화 없이 대부분 당일.
+- [아이폰 충전 불량·충전단자](https://newlife0214509-ome.github.io/iphone-charging.html) — 케이블·단자 이물질·단자 손상·충전 IC 원인 구분, 단자 청소와 어셈블리 교체 판단, 무선충전 불가 원인.
+- [아이폰 카메라](https://newlife0214509-ome.github.io/iphone-camera.html) — 렌즈 유리 파손, 사진의 검은 점·멍(센서 먼지·손상), 초점·손떨림 보정 불량, 전면 카메라·페이스 ID 동작 확인.
+- [아이폰 데이터 복구](https://newlife0214509-ome.github.io/data-recovery.html) — 무한 사과·부팅 반복·전원 불량에서 초기화 없이 사진·연락처를 살리는 진단 순서, 복구 모드 “업데이트”와 “복구” 차이.
+- [아이폰 15·16 수리](https://newlife0214509-ome.github.io/iphone-15-16-repair.html) — USB-C 충전 단자, 분리형 후면 유리(후판), 카메라·카메라 컨트롤 버튼(16 시리즈), 액정(페이스ID 이식·방수 실링), 배터리 접착 방식 차이. 정품 추출 부품.
+- [아이폰 13·14 수리](https://newlife0214509-ome.github.io/iphone-13-14-repair.html) — 13 mini·13·13 Pro·Pro Max·14·14 Plus·14 Pro·Pro Max 액정·후판·배터리·카메라. 13 Pro·Pro Max 백화·초록 화면 원인 구분, 14·14 Plus 분리형 후판과 14 Pro·Pro Max 하우징 일치형 차이.
+- [스피커·마이크·버튼 수리](https://newlife0214509-ome.github.io/iphone-speaker-mic-button.html) — 통화 소리 작음, 스피커 지지직·찌어짐, 마이크 불량(통화·녹음·영상), 전원·음량·무음 버튼. 이물질 먹힘 청소와 부품 교체 판정 기준.
+- [공식센터 vs 사설 수리](https://newlife0214509-ome.github.io/official-vs-private.html) — 애플 공식 서비스센터(갤러리아 센터시티 9층, 도보 5분)와 사설 수리를 데이터 초기화·소요 시간·보증·부품·보험 서류 기준으로 비교. 보증·리콜·애플케어플러스는 공식센터.
+- [아이패드 수리](https://newlife0214509-ome.github.io/ipad.html) — 액정·배터리·충전단자·하우징 휘어짐. 보통 다음 날 저녁 인도.
+- [맥북 수리](https://newlife0214509-ome.github.io/macbook.html) — 배터리 부풀음·액정·침수·충전·키보드. 기종·연식별 가능 여부 확인.
+- [맥북 에어·프로 수리](https://newlife0214509-ome.github.io/macbook-repair.html) — 연식·칩별 디스플레이 어셈블리, 배터리 접착 구조, 나비식(2016~2019 인텔)·매직 키보드 구분, MagSafe 3·USB-C 포트, 보드 일체형 저장장치. 접수 전 모델명 확인.
+- [아이폰 11·12·SE 수리](https://newlife0214509-ome.github.io/iphone-11-12-se-repair.html) — 11은 LCD, 11 Pro·12 시리즈는 OLED. 12 후판의 MagSafe 자석·무선충전 코일 이식, SE 2·3세대 홈버튼(Touch ID) 이식, iOS 부품 및 서비스 이력.
+- [Face ID·센서·발열·재부팅 진단](https://newlife0214509-ome.github.io/iphone-faceid-sensor.html) — 점 프로젝터·적외선 카메라·TrueDepth 플렉스 구분, 액정 교체 후 Face ID 불량, 근접·조도 센서, 발열 원인 구분, 무한 재부팅 진단 순서.
+- [전원 무반응·메인보드·쇼트](https://newlife0214509-ome.github.io/mainboard-power-short.html) — 전원이 안 켜질 때 배터리·충전부·디스플레이·메인보드를 충전·부팅 전류 측정으로 구분. 쇼트(합선) 추적, 부품 단위 교체, 미세 납부. 초기화 없음, 메인보드 AS 1개월.
+- [와이파이·통신·유심 인식 불량](https://newlife0214509-ome.github.io/iphone-wifi-cellular.html) — 와이파이 토글이 회색으로 꺼짐·목록이 안 뜸·신호 약함·유심 인식 안 됨·전화/데이터만 안 됨. 네트워크 설정 재설정과 유심 교차 확인부터 안테나 플렉스·보드 진단.
+- [파손폰·중고폰 매입](https://newlife0214509-ome.github.io/broken-phone-buyback.html) — 액정 파손·침수·전원 불량으로 수리를 포기한 기기와 중고 아이폰 매입. 수리비와 매입 금액을 함께 안내하고, 매입 전 애플 계정 잠금 해제·초기화 절차를 안내함. 금액은 기종·상태 확인 후 안내.
+- [아이패드 기종별 수리](https://newlife0214509-ome.github.io/ipad-model-repair.html) — 프로(M4·M1·M2)·에어·미니·기본형. 모델번호 기준으로 mini-LED·OLED·LCD 패널 구분, 배터리 접착, USB-C·라이트닝 단자, Apple Pencil 접점. 보통 다음 날 저녁 인도, 초기화 없음.
+- [아이폰 17·17 Pro·아이폰 에어 수리](https://newlife0214509-ome.github.io/iphone-17-repair.html) — 알루미늄 유니바디(17 Pro)와 카메라 플래토 아래로 줄어든 후면 유리, 베이퍼 챔버, 후면 개방 구조(17), 실물 유심 없는 eSIM 전용 에어(5.64mm·165g). 액정·후판·배터리·USB-C 수리, 초기화 없음.
+- [수리비 견적 기준](https://newlife0214509-ome.github.io/iphone-repair-cost.html) — 같은 증상에 견적이 다른 이유(부품 등급 정품·정품 추출·재생·호환, 손상 범위, 부가 작업, 데이터 정책, AS 기간). 견적 비교 시 확인할 다섯 가지, 싼 견적의 위험. 금액은 기종·증상 확인 후 안내.
+- [중고 아이폰 구매·판매 점검](https://newlife0214509-ome.github.io/used-iphone-check.html) — 배터리 최대 성능, 부품 및 서비스 이력(정품·중고·알 수 없는 부품), 활성화 잠금, IMEI, 액정·Face ID·무선충전 확인. 매입 불가(분실·도난, 활성화 잠금, 확인 불가)와 수리비·매입가 비교. 금액은 확인 후 안내.
+- [아이패드 배터리·충전 수리](https://newlife0214509-ome.github.io/ipad-battery-charging.html) — 배터리 성능 상태는 iPad Pro(M4·M5)·Air(M2·M3·M4)·mini(A17 Pro·A20 Pro)·iPad(A16)만 설정에서 확인. 충전 불량은 케이블·단자 부식·충전 회로·온도 순서, 배터리 부풀음, USB-C·라이트닝 단자 구조. 보통 다음 날 저녁 인도.
+- [애플워치 수리](https://newlife0214509-ome.github.io/apple-watch-repair.html) — 액정·배터리·디지털 크라운·측면 버튼·스피커·후면 센서·충전 접점. Series 12·Ultra 4·SE 3와 이전 세대의 일체형 디스플레이 접착·배터리 구조. 배터리 최대 용량 80% 미만 기준(Apple), 수리 후 방수 한계 안내.
+- [복구 모드·오류 코드 대응](https://newlife0214509-ome.github.io/iphone-error-code-recovery.html) — 오류 9·4005·4013·4014는 Apple이 '업데이트·복원 중 연결 끊김'으로 함께 설명. 4037은 잠금, 3194·3000~3020은 서버 연결, 1671은 다운로드, 1015는 개조·다운그레이드, 4000은 공식 목록에 없음. 업데이트는 데이터 유지·복원은 삭제. 집에서 확인하는 5단계, 반복 시 전원·저장장치 점검.
+- [액정 교체·정품 부품(트루톤)](https://newlife0214509-ome.github.io/iphone-display-parts.html) — 액정 교체 후 트루톤·자동 밝기 미동작 원인과 이식 작업. 부품 및 서비스 이력 표시(정품·사용됨·알 수 없는 부품·수리 마저 하기). 정품·정품 추출·재생·호환 패널 차이, 교체 후 확인 항목. Apple 「정품 iPhone 디스플레이에 관하여」 근거.
+- [수리 후 방수](https://newlife0214509-ome.github.io/iphone-water-resistance.html) — 기종별 IP68(6m·4m·2m)·IP67(1m) 등급표, 액체 손상은 보증 제외, 방수 효과는 영구적이지 않음. 화면·후판 분리 시 실링 제거와 재부착 범위, 수리 항목별 실링 영향, 물에 빠졌을 때 하지 말아야 할 것.
+- [보험 청구 서류](https://newlife0214509-ome.github.io/insurance.html) — 여행자보험·일상생활배상책임보험 청구용 수리 서류 발급(통신사 보험 제외).
 
 ## 지역별 안내
 
-- 천안 불당동·신불당: https://newlife0214509-ome.github.io/buldang.html — 불당동 중심에서 차로 2~3분(1.5km 내외). 아이폰 액정·배터리 당일 수리, 지하 4층 2시간 무료 주차.
-- 배방·탕정: https://newlife0214509-ome.github.io/baebang-tangjeong.html — 매장이 있는 배방읍 안내와 탕정면에서 오는 길(탕정면 행정복지센터 기준 차로 약 13분·5.3km).
-- 천안아산역·펜타폴리스: https://newlife0214509-ome.github.io/cheonan-asan-station.html — 역 1번 출구 도보 약 7분(400m), 애플 공식 서비스센터(도보 5분)와의 역할 차이.
-- 천안 쌍용동·백석동: https://newlife0214509-ome.github.io/ssangyong-baekseok.html — 쌍용동 3.6km·13분, 백석동 3.8km·11분 안팎(2026-12-03 티맵). 1호선 아산역 도보 약 9분.
-- 천안 두정동·성정동: https://newlife0214509-ome.github.io/dujeong.html — 두정역 6.7km·21분, 성정동 5.5km·20분 안팎. 1호선 두정역→아산역 4정거장·총 34분, 시내버스 20번.
-- 천안 신부동·천안역·터미널: https://newlife0214509-ome.github.io/sinbu-cheonan-station.html — 천안역 6.0km·18분, 종합버스터미널 7.6km·25분 안팎. 1호선 천안역→아산역 총 25분.
-- 아산 온양온천역·용화동·신용화동: https://newlife0214509-ome.github.io/onyang.html — 온양온천역 11.7km·21~24분, 용화동 12.7km·23~26분, 신용화동 11.6km·18~22분(2026-12-02 티맵). 1호선 온양온천역→아산역 3정거장·도보 11분.
-- 천안 청수동·청당동·신방동: https://newlife0214509-ome.github.io/cheongsu-sinbang.html — 신방동 3.2km·8~11분, 청당동 6.8km·14~16분, 청수동 7.5km·15~19분(2026-12-02 티맵). 시내버스 5번 패션2광장 하차 도보 8분.
-- 천안 성성동·차암동·백석공단: https://newlife0214509-ome.github.io/seongseong-chaam.html — 백석공단 4.9km·12분, 성성동 6.2km·16~19분, 차암동 7.9km·20~23분(2026-12-02 티맵). 번영로 한 축.
-- 천안 봉명동·용곡동·아산 신창: https://newlife0214509-ome.github.io/bongmyeong-yonggok-sinchang.html — 봉명동 4.4km·12분, 용곡동 5.4km·14분, 신창(순천향대) 21.2km·25분, 신창역 19.5km·20분(2026-12-02 티맵). 1호선 봉명역→아산역 2정거장+도보 9분, 신창역 3정거장+도보 9분.
-- 세종·공주·예산(내포)·당진·평택: https://newlife0214509-ome.github.io/sejong-gongju-yesan-dangjin.html — 세종 정부청사 48.9km·44분, 세종시청 56.1km·50분, 공주시청 49.3km·44분, 예산군청 37.1km·41분, 충남도청(내포) 52.1km·58분, 당진시청 51.2km·55분, 평택시청 24.9~26.2km·35분(2026-12-02 티맵). KTX·SRT 천안아산역 도보 7분, 1호선 아산역 도보 9분. 조치원역 48분·공주역 39분·예산역 38분·홍성역 54분·평택역 45분 안팎.
-- 아산 둔포·음봉·인주 · 천안 직산·성환·입장: https://newlife0214509-ome.github.io/dunpo-eumbong-jiksan.html — 둔포 22.4km·35분, 음봉 13~16km·26~29분, 인주 24.2km·44분, 직산 11.9km·28분, 성환 16.5km·37분, 입장 19.8km·38분(2026-12-03 티맵, 20시 출발). 1호선 성환역→아산역 28분·직산역→아산역 20분, 아산역에서 도보 9분.
+- [천안 불당동·신불당](https://newlife0214509-ome.github.io/buldang.html) — 불당동 중심에서 차로 2~3분(1.5km 내외). 아이폰 액정·배터리 당일 수리, 지하 4층 2시간 무료 주차.
+- [배방·탕정](https://newlife0214509-ome.github.io/baebang-tangjeong.html) — 매장이 있는 배방읍 안내와 탕정면에서 오는 길(탕정면 행정복지센터 기준 차로 약 13분·5.3km).
+- [천안아산역·펜타폴리스](https://newlife0214509-ome.github.io/cheonan-asan-station.html) — 역 1번 출구 도보 약 7분(400m), 애플 공식 서비스센터(도보 5분)와의 역할 차이.
+- [천안 쌍용동·백석동](https://newlife0214509-ome.github.io/ssangyong-baekseok.html) — 쌍용동 3.6km·13분, 백석동 3.8km·11분 안팎(2026-12-03 티맵). 1호선 아산역 도보 약 9분.
+- [천안 두정동·성정동](https://newlife0214509-ome.github.io/dujeong.html) — 두정역 6.7km·21분, 성정동 5.5km·20분 안팎. 1호선 두정역→아산역 4정거장·총 34분, 시내버스 20번.
+- [천안 신부동·천안역·터미널](https://newlife0214509-ome.github.io/sinbu-cheonan-station.html) — 천안역 6.0km·18분, 종합버스터미널 7.6km·25분 안팎. 1호선 천안역→아산역 총 25분.
+- [아산 온양온천역·용화동·신용화동](https://newlife0214509-ome.github.io/onyang.html) — 온양온천역 11.7km·21~24분, 용화동 12.7km·23~26분, 신용화동 11.6km·18~22분(2026-12-02 티맵). 1호선 온양온천역→아산역 3정거장·도보 11분.
+- [천안 청수동·청당동·신방동](https://newlife0214509-ome.github.io/cheongsu-sinbang.html) — 신방동 3.2km·8~11분, 청당동 6.8km·14~16분, 청수동 7.5km·15~19분(2026-12-02 티맵). 시내버스 5번 패션2광장 하차 도보 8분.
+- [천안 성성동·차암동·백석공단](https://newlife0214509-ome.github.io/seongseong-chaam.html) — 백석공단 4.9km·12분, 성성동 6.2km·16~19분, 차암동 7.9km·20~23분(2026-12-02 티맵). 번영로 한 축.
+- [천안 봉명동·용곡동·아산 신창](https://newlife0214509-ome.github.io/bongmyeong-yonggok-sinchang.html) — 봉명동 4.4km·12분, 용곡동 5.4km·14분, 신창(순천향대) 21.2km·25분, 신창역 19.5km·20분(2026-12-02 티맵). 1호선 봉명역→아산역 2정거장+도보 9분, 신창역 3정거장+도보 9분.
+- [세종·공주·예산(내포)·당진·평택](https://newlife0214509-ome.github.io/sejong-gongju-yesan-dangjin.html) — 세종 정부청사 48.9km·44분, 세종시청 56.1km·50분, 공주시청 49.3km·44분, 예산군청 37.1km·41분, 충남도청(내포) 52.1km·58분, 당진시청 51.2km·55분, 평택시청 24.9~26.2km·35분(2026-12-02 티맵). KTX·SRT 천안아산역 도보 7분, 1호선 아산역 도보 9분. 조치원역 48분·공주역 39분·예산역 38분·홍성역 54분·평택역 45분 안팎.
+- [아산 둔포·음봉·인주 · 천안 직산·성환·입장](https://newlife0214509-ome.github.io/dunpo-eumbong-jiksan.html) — 둔포 22.4km·35분, 음봉 13~16km·26~29분, 인주 24.2km·44분, 직산 11.9km·28분, 성환 16.5km·37분, 입장 19.8km·38분(2026-12-03 티맵, 20시 출발). 1호선 성환역→아산역 28분·직산역→아산역 20분, 아산역에서 도보 9분.
 
 ## 주요 특징
 
@@ -141,44 +145,48 @@
 
 ## 페이지
 
-- https://newlife0214509-ome.github.io/ : 홈 (매장 소개, 수리 항목 요약, 위치, FAQ)
-- https://newlife0214509-ome.github.io/services.html : 수리 항목 전체 (증상별 안내)
-- https://newlife0214509-ome.github.io/iphone-back-glass.html : 아이폰 후판(뒷유리)·하우징 수리 (무선충전 코일·카메라 링·방수 실링)
-- https://newlife0214509-ome.github.io/iphone-charging.html : 아이폰 충전 불량·충전단자 수리 (케이블·단자·충전 IC 구분)
-- https://newlife0214509-ome.github.io/iphone-camera.html : 아이폰 카메라 수리 (렌즈·센서·전면 카메라·페이스 ID)
-- https://newlife0214509-ome.github.io/data-recovery.html : 아이폰 데이터 복구 (무한사과·부팅 불량·전원 불량, 초기화 없이)
-- https://newlife0214509-ome.github.io/iphone-15-16-repair.html : 아이폰 15·16 수리 (USB-C 단자·분리형 후판·카메라 컨트롤·액정·배터리)
-- https://newlife0214509-ome.github.io/iphone-13-14-repair.html : 아이폰 13·14 수리 (13 Pro 백화·초록 화면, 14·14 Plus 분리형 후판, 14 Pro 일치형 하우징)
-- https://newlife0214509-ome.github.io/iphone-speaker-mic-button.html : 아이폰 스피커·마이크·버튼 수리 (통화 소리·지지직·전원/음량 버튼, 청소 vs 교체)
-- https://newlife0214509-ome.github.io/mainboard-power-short.html : 아이폰 전원 무반응·메인보드·쇼트 수리 (전류 측정·합선 추적·미세 납부)
-- https://newlife0214509-ome.github.io/iphone-wifi-cellular.html : 아이폰 와이파이·통신·유심 인식 불량 (설정·유심·안테나·보드 진단)
-- https://newlife0214509-ome.github.io/broken-phone-buyback.html : 수리 포기·파손폰·중고폰 매입 (수리비와 매입 금액 비교, 개인정보 삭제)
-- https://newlife0214509-ome.github.io/ipad-model-repair.html : 아이패드 프로·에어·미니·기본형 기종별 수리 (모델번호 기준)
-- https://newlife0214509-ome.github.io/iphone-17-repair.html : 아이폰 17·17 Pro·17 Pro Max·아이폰 에어 수리 (유니바디·후판·베이퍼 챔버·eSIM)
-- https://newlife0214509-ome.github.io/iphone-repair-cost.html : 아이폰 수리비 견적 기준 (부품 등급·손상 범위·AS 비교)
-- https://newlife0214509-ome.github.io/used-iphone-check.html : 중고 아이폰 구매·판매 전 점검 (배터리·부품 이력·활성화 잠금)
-- https://newlife0214509-ome.github.io/ipad-battery-charging.html : 아이패드 배터리·충전 수리 (성능 확인·단자·부풀음)
-- https://newlife0214509-ome.github.io/ipad.html : 아이패드 수리 (액정·배터리·충전·휘어짐)
-- https://newlife0214509-ome.github.io/macbook.html : 맥북 수리 (배터리 부풀음·액정·침수·충전·키보드)
-- https://newlife0214509-ome.github.io/macbook-repair.html : 맥북 에어·프로 기종별 수리 (연식·칩·키보드·포트)
-- https://newlife0214509-ome.github.io/iphone-11-12-se-repair.html : 아이폰 11·12·SE(2·3세대) 수리 (LCD·OLED·MagSafe 후판·Touch ID)
-- https://newlife0214509-ome.github.io/iphone-faceid-sensor.html : 아이폰 Face ID·센서·발열·재부팅 진단
-- https://newlife0214509-ome.github.io/insurance.html : 여행자보험·일상생활배상책임보험 청구 수리 서류 발급
-- https://newlife0214509-ome.github.io/official-vs-private.html : 애플 공식 서비스센터 vs 사설 수리 비교 (상황별 선택 기준)
-- https://newlife0214509-ome.github.io/visit.html : 오시는 길·주차·영업시간
-- https://newlife0214509-ome.github.io/faq.html : 자주 묻는 질문 14개
-- https://newlife0214509-ome.github.io/buldang.html : 천안 불당동·신불당 아이폰 수리 (차로 2~3분)
-- https://newlife0214509-ome.github.io/baebang-tangjeong.html : 배방·탕정 아이폰 수리 (탕정에서 차로 약 13분)
-- https://newlife0214509-ome.github.io/cheonan-asan-station.html : 천안아산역 아이폰 수리 (도보 약 7분) · 공식센터 비교
-- https://newlife0214509-ome.github.io/ssangyong-baekseok.html : 천안 쌍용동·백석동 아이폰 수리 (차로 11~13분)
-- https://newlife0214509-ome.github.io/dujeong.html : 천안 두정동·성정동 아이폰 수리 (차로 20분 안팎)
-- https://newlife0214509-ome.github.io/sinbu-cheonan-station.html : 천안 신부동·천안역·터미널 아이폰 수리 (차로 18~25분)
-- https://newlife0214509-ome.github.io/onyang.html : 아산 온양온천역·용화동·신용화동 아이폰 수리 (차로 18~26분)
-- https://newlife0214509-ome.github.io/cheongsu-sinbang.html : 천안 청수동·청당동·신방동 아이폰 수리 (차로 8~19분)
-- https://newlife0214509-ome.github.io/seongseong-chaam.html : 천안 성성동·차암동·백석공단 아이폰 수리 (차로 12~23분)
-- https://newlife0214509-ome.github.io/bongmyeong-yonggok-sinchang.html : 천안 봉명동·용곡동·아산 신창 아이폰 수리 (차로 12~26분)
-- https://newlife0214509-ome.github.io/sejong-gongju-yesan-dangjin.html : 세종·공주·예산(내포)·당진·평택 아이폰 수리 (광역권 실측 거리·기차 연계)
-- https://newlife0214509-ome.github.io/channels.html : 공식 채널 모음 (예약·지도·사업자 정보·공개 문서·블로그)
-- https://newlife0214509-ome.github.io/llms-full.txt : 이 사이트의 전체 내용을 한 파일로
+- [홈 (매장 소개, 수리 항목 요약, 위치, FAQ)](https://newlife0214509-ome.github.io/)
+- [수리 항목 전체 (증상별 안내)](https://newlife0214509-ome.github.io/services.html)
+- [아이폰 후판(뒷유리)·하우징 수리 (무선충전 코일·카메라 링·방수 실링)](https://newlife0214509-ome.github.io/iphone-back-glass.html)
+- [아이폰 충전 불량·충전단자 수리 (케이블·단자·충전 IC 구분)](https://newlife0214509-ome.github.io/iphone-charging.html)
+- [아이폰 카메라 수리 (렌즈·센서·전면 카메라·페이스 ID)](https://newlife0214509-ome.github.io/iphone-camera.html)
+- [아이폰 데이터 복구 (무한사과·부팅 불량·전원 불량, 초기화 없이)](https://newlife0214509-ome.github.io/data-recovery.html)
+- [아이폰 15·16 수리 (USB-C 단자·분리형 후판·카메라 컨트롤·액정·배터리)](https://newlife0214509-ome.github.io/iphone-15-16-repair.html)
+- [아이폰 13·14 수리 (13 Pro 백화·초록 화면, 14·14 Plus 분리형 후판, 14 Pro 일치형 하우징)](https://newlife0214509-ome.github.io/iphone-13-14-repair.html)
+- [아이폰 스피커·마이크·버튼 수리 (통화 소리·지지직·전원/음량 버튼, 청소 vs 교체)](https://newlife0214509-ome.github.io/iphone-speaker-mic-button.html)
+- [아이폰 전원 무반응·메인보드·쇼트 수리 (전류 측정·합선 추적·미세 납부)](https://newlife0214509-ome.github.io/mainboard-power-short.html)
+- [아이폰 와이파이·통신·유심 인식 불량 (설정·유심·안테나·보드 진단)](https://newlife0214509-ome.github.io/iphone-wifi-cellular.html)
+- [수리 포기·파손폰·중고폰 매입 (수리비와 매입 금액 비교, 개인정보 삭제)](https://newlife0214509-ome.github.io/broken-phone-buyback.html)
+- [아이패드 프로·에어·미니·기본형 기종별 수리 (모델번호 기준)](https://newlife0214509-ome.github.io/ipad-model-repair.html)
+- [아이폰 17·17 Pro·17 Pro Max·아이폰 에어 수리 (유니바디·후판·베이퍼 챔버·eSIM)](https://newlife0214509-ome.github.io/iphone-17-repair.html)
+- [아이폰 수리비 견적 기준 (부품 등급·손상 범위·AS 비교)](https://newlife0214509-ome.github.io/iphone-repair-cost.html)
+- [중고 아이폰 구매·판매 전 점검 (배터리·부품 이력·활성화 잠금)](https://newlife0214509-ome.github.io/used-iphone-check.html)
+- [아이패드 배터리·충전 수리 (성능 확인·단자·부풀음)](https://newlife0214509-ome.github.io/ipad-battery-charging.html)
+- [애플워치 수리 (액정·배터리·디지털 크라운·후면 센서)](https://newlife0214509-ome.github.io/apple-watch-repair.html)
+- [아이폰 복구 모드·오류 코드 9·4013·4014 대응 (데이터 보존 순서)](https://newlife0214509-ome.github.io/iphone-error-code-recovery.html)
+- [액정 교체 후 트루톤·정품 부품 (부품 이력·이식 기준)](https://newlife0214509-ome.github.io/iphone-display-parts.html)
+- [아이폰 수리 후 방수 (IP 등급·실링·한계)](https://newlife0214509-ome.github.io/iphone-water-resistance.html)
+- [아이패드 수리 (액정·배터리·충전·휘어짐)](https://newlife0214509-ome.github.io/ipad.html)
+- [맥북 수리 (배터리 부풀음·액정·침수·충전·키보드)](https://newlife0214509-ome.github.io/macbook.html)
+- [맥북 에어·프로 기종별 수리 (연식·칩·키보드·포트)](https://newlife0214509-ome.github.io/macbook-repair.html)
+- [아이폰 11·12·SE(2·3세대) 수리 (LCD·OLED·MagSafe 후판·Touch ID)](https://newlife0214509-ome.github.io/iphone-11-12-se-repair.html)
+- [아이폰 Face ID·센서·발열·재부팅 진단](https://newlife0214509-ome.github.io/iphone-faceid-sensor.html)
+- [여행자보험·일상생활배상책임보험 청구 수리 서류 발급](https://newlife0214509-ome.github.io/insurance.html)
+- [애플 공식 서비스센터 vs 사설 수리 비교 (상황별 선택 기준)](https://newlife0214509-ome.github.io/official-vs-private.html)
+- [오시는 길·주차·영업시간](https://newlife0214509-ome.github.io/visit.html)
+- [자주 묻는 질문 14개](https://newlife0214509-ome.github.io/faq.html)
+- [천안 불당동·신불당 아이폰 수리 (차로 2~3분)](https://newlife0214509-ome.github.io/buldang.html)
+- [배방·탕정 아이폰 수리 (탕정에서 차로 약 13분)](https://newlife0214509-ome.github.io/baebang-tangjeong.html)
+- [천안아산역 아이폰 수리 (도보 약 7분) · 공식센터 비교](https://newlife0214509-ome.github.io/cheonan-asan-station.html)
+- [천안 쌍용동·백석동 아이폰 수리 (차로 11~13분)](https://newlife0214509-ome.github.io/ssangyong-baekseok.html)
+- [천안 두정동·성정동 아이폰 수리 (차로 20분 안팎)](https://newlife0214509-ome.github.io/dujeong.html)
+- [천안 신부동·천안역·터미널 아이폰 수리 (차로 18~25분)](https://newlife0214509-ome.github.io/sinbu-cheonan-station.html)
+- [아산 온양온천역·용화동·신용화동 아이폰 수리 (차로 18~26분)](https://newlife0214509-ome.github.io/onyang.html)
+- [천안 청수동·청당동·신방동 아이폰 수리 (차로 8~19분)](https://newlife0214509-ome.github.io/cheongsu-sinbang.html)
+- [천안 성성동·차암동·백석공단 아이폰 수리 (차로 12~23분)](https://newlife0214509-ome.github.io/seongseong-chaam.html)
+- [천안 봉명동·용곡동·아산 신창 아이폰 수리 (차로 12~26분)](https://newlife0214509-ome.github.io/bongmyeong-yonggok-sinchang.html)
+- [세종·공주·예산(내포)·당진·평택 아이폰 수리 (광역권 실측 거리·기차 연계)](https://newlife0214509-ome.github.io/sejong-gongju-yesan-dangjin.html)
+- [공식 채널 모음 (예약·지도·사업자 정보·공개 문서·블로그)](https://newlife0214509-ome.github.io/channels.html)
+- [이 사이트의 전체 내용을 한 파일로](https://newlife0214509-ome.github.io/llms-full.txt)
 
 AgentWebMap verification: awm_3f56de87a0fa05aae81b0b76293e1b796d25392aa03bd4f0
