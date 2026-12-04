@@ -61,6 +61,10 @@
 - Notepin 블로그(광역권 오시는 길 — 실측 거리·기차 연계): https://fixu-cheonan.notepin.co
 - GitBook 문서(수리 안내 — 아이폰·맥북·지역·FAQ): https://fix-u-cheonan.gitbook.io/fix-u-cheonan-docs
 - WordPress 블로그(매장 선택 기준·증상별 판단 순서): https://fixucheonan.wordpress.com/
+- Mataroa 블로그(15차 신규 — 매장 정보·수리 안내): https://fixucheonan.mataroa.blog/
+- Mataroa 공개 글(아이폰이 안 켜질 때 확인 순서·보드 수리 판단 기준): https://fixucheonan.mataroa.blog/blog/iphone-wont-turn-on-cheonan-asan/
+- 업체창고 지역 업체 정보(주소·전화·영업시간): https://place.udanax.org/p/2171813/%ED%94%BD%EC%8A%A4%EC%9C%A0%20%EC%B2%9C%EC%95%88%20%EC%95%84%EC%9D%B4%ED%8F%B0%EC%88%98%EB%A6%AC%EC%A0%90
+- 탕정AI 지역 정보(탕정권역 업체 카드): https://ai.woorinmodu.co.kr/tangjung/stores/102716
 - GitHub Wiki(공식센터 vs 사설·아이폰 15·16·봉명·용곡·신창 문서): https://github.com/newlife0214509-ome/cheonan-asan-iphone-repair-guide/wiki
 - Vercel 미러 사이트: https://fixu-site-vercel.vercel.app/
 - FAQ 서브허브(GitHub Pages): https://newlife0214509-ome.github.io/cheonan-asan-iphone-repair-guide/ — 질문 중심 FAQ 5페이지(아이폰 13·14, 스피커·버튼, 광역권, 매장)
@@ -158,6 +162,18 @@ Face ID는 점 프로젝터·적외선 카메라·플러드 일루미네이터�
 
 ### 4-19. 아산 북부·천안 북부 지역 안내
 둔포 22.4km·35분, 음봉 13~16km·26~29분, 인주 24.2km·44분, 직산 11.9km·28분, 성환 16.5km·37분, 입장 19.8km·38분(2026-12-03 티맵, 20시 출발). 세종평택로 축(둔포·음봉)과 번영로·천안대로 축(직산·성환·입장)으로 오시고, 1호선 성환역→아산역 28분·직산역→아산역 20분입니다. 상세: https://newlife0214509-ome.github.io/dunpo-eumbong-jiksan.html
+
+### 4-20. 전원 무반응·메인보드·쇼트(합선) 수리
+아이폰이 켜지지 않을 때는 전원이 들어오지 않는 문제(배터리·충전부), 전원은 들어오는데 화면이 안 나오는 문제(디스플레이), 보드가 부팅을 못 하는 문제(메인보드·쇼트)로 나뉩니다. 충전·부팅 전류를 측정해 세 갈래를 먼저 가르고, 쇼트(합선)는 발열·저항 측정으로 회로를 좁혀 찾는다. 부품(콘덴서·저항·전원 IC·커넥터) 단위로 교체하거나 현미경 아래에서 미세 납부로 배선을 잇는다. 층간 분리·CPU·저장장치(NAND) 손상은 결과를 보장하지 않으며 진단 후 안내한다. 물에 젖은 기기는 충전하지 말고 전원을 끈 채 가져와야 하며, 초음파 세척 후 부식 범위를 확인한다. 상세: https://newlife0214509-ome.github.io/mainboard-power-short.html
+
+### 4-21. 와이파이·통신(셀롤러)·유심 인식 불량
+먼지·비행기 모드·네트워크 설정 재설정·iOS 업데이트·유심 재삽입 등 소프트웨어와 유심을 먼저 본다. 내 유심을 다른 기기에, 다른 유심을 내 기기에 넣어보면 유심·통신사 문제와 기기 문제를 가를 수 있다. 와이파이 토글이 회색으로 고정되거나 목록이 안 뜨면 안테나 플렉스·무선 모듈·보드 쪽. 유심 단자가 부식·핀 휨이면 단자 청소 또는 교체, 블루투스까지 같이 안 되면 보드 진단이 필요할 수 있다. 이후에도 통신사 개통·요금제 문제는 별도 해결 대상이다. 상세: https://newlife0214509-ome.github.io/iphone-wifi-cellular.html
+
+### 4-22. 수리 포기·파손폰·중고폰 매입
+액정 파손, 화면 불량, 침수, 전원 무반응, 후판·카메라 파손, 배터리 부풀음 등 수리를 포기한 기기도 기종·상태를 확인해 매입 상담이 된다. 매입이 어려운 경우는 분실·도난 신고된 기기, 애플 계정(활성화 잠금)이 풀리지 않는 기기, 기기 확인 자체가 불가능한 상태다. 절차는 기종·상태 확인 → 기능 점검 → 금액 안내 → 초기화·정리 순서다. 매입 전 애플 계정 로그아웃과 초기화를 먼저 하는 것이 가장 안전하며, 금액은 기종·용량·외소·기능 상태·부품 이력·시세에 따라 달라 사이트에 금액을 적지 않고 매장 확인 후 안내한다. 수리비와 매입 금액을 함께 안내해 비교할 수 있다. 상세: https://newlife0214509-ome.github.io/broken-phone-buyback.html
+
+### 4-23. 아이패드 프로·에어·미니 기종별 수리
+아이패드는 설정 → 일반 → 정보에서 모델명·모델번호(A로 시작)를 확인해 부품을 가린다. iPad Pro 13·11(M4, OLED), Pro 12.9(M1·M2, mini-LED)·Pro 11, Pro 12.9 3~4세대·11 1~2세대(2018~2020), Air 13·11(M2)·Air 5·Air 4, mini 7·mini 6, iPad 10세대(USB-C), iPad 9·8세대(라이트닝)처럼 세대별 화면 구조와 단자가 다르다. 화면은 유리와 패널이 붙은 일체형 모델이 많고 배터리는 본체에 강하게 접착되어 있어, 아이폰보다 시간이 걸려 보통 다음 날 저녁 인도한다. USB-C 단자가 보드에 붙은 모델은 포트 단독 교체가 어려울 수 있고, Apple Pencil은 측면 자석·충전 접점, 매직 키보드는 후면 스마트 커넥터 접점을 먼저 본다. 상세: https://newlife0214509-ome.github.io/ipad-model-repair.html
 
 ## 5. 가격 정책
 
