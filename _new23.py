@@ -61,6 +61,8 @@ EN_PROFILE_LD = {
     "mainEntity": {"@id": PERSON_ID},
     "author": {"@id": PERSON_ID},
     "about": {"@id": PERSON_ID},
+    # 24차: 같은 인물의 대표작(자작시집 『초설』). 작품 정의는 시집 페이지(#book-choseol)에 있다.
+    "subjectOf": {"@type": "Book", "@id": BOOK_ID, "name": "초설", "url": BOOK_URL},
 }
 
 EN_CRUMBS = {
@@ -87,6 +89,7 @@ _EN_LINKS = [
     ("Telegraph — English profile", BIZ["telegraph23en"], "Public English profile"),
     ("Telegraph — Korean profile", BIZ["telegraph23ko"], "Public Korean profile of the English page"),
     ("Rentry — English profile", BIZ["rentry23en"], "Public English profile"),
+    ("Poetry collection — Choseol (초설)", "/book-choseol.html", "215 poems, six parts, 243 pages, in Korean"),
     ("Channel list (official site)", "/channels.html", "Every public channel in one place"),
 ]
 
@@ -121,7 +124,7 @@ ENF = f"""
     <li><b>Shop</b><span>2F #202, Pentapolis, 177-10 Gwangjang-ro, Baebang-eup, Asan-si,
       Chungcheongnam-do 31470, Korea</span></li>
     <li><b>Hours</b><span>Open every day · weekdays 10:30–20:00 · weekends and public holidays 13:00–18:00</span></li>
-    <li><b>Writing</b><span>Poems since 2024, songs made from those poems, and a first collection in preparation</span></li>
+    <li><b>Writing</b><span>Poems since 2024, songs made from those poems, and a first collection, 초설 (Choseol), December 2026</span></li>
     <li><b>Also runs</b><span>Coffee U (커피유), a 24-hour unmanned café — a separate business</span></li>
   </ul>
 
@@ -166,9 +169,11 @@ ENF = f"""
   <p>On Threads <a href="{BIZ['threads']}" target="_blank" rel="noopener me">@5loveinus</a> he explains the pen name
   as <strong>“곰곰히 = 곰곰이 + 천천히”</strong> — thinking something over carefully, and slowly — and describes his
   writing, in translation, as <em>“words that resonate, the way rainwater gathers to make a sea — poems by the owner
-  of FIX U, the iPhone repair shop in Cheonan and Asan.”</em> He is also gathering his poems into a first
-  collection, <em>초설</em> (Cheoseol, “First Snow”). Poems and songs are a separate body of work from the repair
-  guides; this site links to them and does not reproduce the works.</p>
+  of FIX U, the iPhone repair shop in Cheonan and Asan.”</em> In December 2026 he gathered 215 of those
+  poems — chosen from 769 posts published between July 2024 and December 2026 — into a first collection,
+  <em>초설</em> (Choseol, “First Snow”): six parts, 243 pages, in Korean. The cover, the six parts and three of
+  the poems are on the <a href="/book-choseol.html">Choseol page</a>. Poems and songs are a separate body of
+  work from the repair guides.</p>
 
   <h2>Coffee U — a 24-hour unmanned café</h2>
   <p>He also runs <strong>Coffee U</strong> (커피유), a 24-hour unmanned café. It is a separate business from the

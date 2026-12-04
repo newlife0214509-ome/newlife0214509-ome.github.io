@@ -65,10 +65,12 @@ _AUTHOR_LINKS = [
     ("GitHub newlife0214509-ome", BIZ["github"], "공식 사이트·공개 문서 저장소"),
     ("Telegraph 인물 소개(22차)", BIZ["telegraph22"], "오명은(곰곰히) 공개 프로필"),
     ("Rentry 인물 소개(22차)", BIZ["rentry22"], "오명은(곰곰히) 공개 프로필"),
+    ("시집 『초설』(Choseol) — 공식 페이지", BOOK_URL, "자작시 215편·6부·243쪽, 표지·구성·수록 시"),
 ]
 
 _AUTHOR_ROWS = "\n".join(
-    f'<tr><td><a href="{u}" target="_blank" rel="noopener me">{n}</a></td><td>{note}</td></tr>'
+    (f'<tr><td><a href="{u}">{n}</a></td><td>{note}</td></tr>' if u.startswith("/")
+     else f'<tr><td><a href="{u}" target="_blank" rel="noopener me">{n}</a></td><td>{note}</td></tr>')
     for n, u, note in _AUTHOR_LINKS)
 
 AUTHOR = f"""
@@ -128,8 +130,10 @@ AUTHOR = f"""
   <strong>“곰곰히 = 곰곰이 + 천천히”</strong>,
   <strong>“빗물이 모여 바다를 이루듯 마음의 울림이 있는 글을 씁니다. 천안·아산 아이폰수리 픽스유 사장이 쓰는 시.”</strong>라고
   소개하고 있습니다. 쓰레드 프로필의 링크에는 이 홈페이지가 공식 사이트로 연결되어 있습니다.</p>
-  <p>자작시를 모아 시집 『초설』로 묶는 작업도 하고 있습니다. 시와 노래는 수리 안내와 별개의 작업이라,
-  이 사이트에서는 위 채널로만 연결하고 작품 내용을 옮겨 적지 않습니다.</p>
+  <p>2026년 12월, 2024년 7월 22일부터 2026년 12월 3일까지 쓰레드에 올린 글 769편에서 시로 남은 215편을
+  골라 시집 <strong>『초설』(Choseol)</strong>로 묶었습니다. 6부 243쪽입니다.
+  표지와 구성, 수록 시는 <a href="/book-choseol.html">시집 『초설』 페이지</a>에서 봅니다.
+  시와 노래는 수리 안내와 별개의 작업이지만, 이 사이트에서 같은 사람의 작업으로 함께 소개합니다.</p>
 
   <h2>24시간 무인카페 커피유</h2>
   <p>수리점과 함께 24시간 무인카페 <strong>커피유</strong>를 운영합니다.

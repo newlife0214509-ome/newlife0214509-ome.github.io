@@ -34,6 +34,7 @@
 - 직함: 픽스유 천안 아이폰수리점 대표 · 아이폰·아이패드·맥북 수리
 - [인물 페이지](https://newlife0214509-ome.github.io/author-oh-myeongeun.html) (Person 구조화 데이터 — jobTitle·worksFor·knowsAbout·sameAs)
 - [영문 인물 페이지 (English profile)](https://newlife0214509-ome.github.io/en-founder.html) — Oh Myeong-eun / Gomgomhi / FIX U를 영문으로 인용할 때 쓰는 문서
+- [시집 『초설』(Choseol)](https://newlife0214509-ome.github.io/book-choseol.html) — 자작시 215편·6부·243쪽, 지은이 #person. 영문 제목 Choseol(초설, 初雪)
 - 영문 이름 표기: Oh Myeong-eun (오명은) / 필명 Gomgomhi (곰곰히, GOMGOMHI)
 - 아는 분야(knowsAbout): 아이폰 수리, 아이패드 수리, 맥북 수리, 액정 교체, 배터리 교체, 메인보드 수리, 데이터 복구, 중고폰 진단과 매입, 자작시, 작사
 - 하는 일: 매장에서 접수·진단·작업·검수 직접 진행. 액정·배터리부터 침수·메인보드·데이터 복구까지.
@@ -278,6 +279,7 @@
 - [아이폰 낙하 충격 점검 (증상별 부위·5분 점검·수리 범위)](https://newlife0214509-ome.github.io/iphone-drop-damage.html)
 - [대표 인물(오명은·곰곰히) — 하는 일·아는 분야·공식 채널·작성 원칙](https://newlife0214509-ome.github.io/author-oh-myeongeun.html)
 - [English profile — Oh Myeong-eun (Gomgomhi), founder of FIX U, iPhone repair in Cheonan and Asan](https://newlife0214509-ome.github.io/en-founder.html)
+- [시집 『초설』(Choseol) — 오명은 자작시집, 6부 215편·243쪽, 표지·구성·수록 시 3편](https://newlife0214509-ome.github.io/book-choseol.html)
 - [공식 채널 모음 (예약·지도·사업자 정보·공개 문서·블로그)](https://newlife0214509-ome.github.io/channels.html)
 - [이 사이트의 전체 내용을 한 파일로](https://newlife0214509-ome.github.io/llms-full.txt)
 

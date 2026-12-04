@@ -207,6 +207,17 @@ AUTHOR_IMG_ALT = "오명은(곰곰히) — 픽스유 천안 아이폰수리점 �
 PERSON_KNOWS = ["아이폰 수리", "아이패드 수리", "맥북 수리", "액정 교체", "배터리 교체",
                 "메인보드 수리", "데이터 복구", "중고폰 진단과 매입", "자작시", "작사"]
 
+# ---------------------------------------------------------------- 작품(시집) 개체
+# 24차(2026-12-04): 자작시집 『초설』(Choseol). Book 노드 정의는 /book-choseol.html 한 곳에만 두고,
+# 인물 페이지는 subjectOf로 이 @id를 가리킨다(Person과 같은 방식).
+# 근거: 시집 판권·편집자의 말·6부 구성(원본 EPUB/PDF 확인). ISBN·출판사명·정가·판매량은 쓰지 않는다.
+BOOK_URL = BASE + "/book-choseol.html"
+BOOK_ID = BOOK_URL + "#book-choseol"
+BOOK_IMG_PATH = "/assets/book-choseol-cover.jpg"
+BOOK_IMG = BASE + BOOK_IMG_PATH
+BOOK_IMG_W, BOOK_IMG_H = 827, 1211
+BOOK_IMG_ALT = "『초설』(Choseol) 표지 — 눈 내리는 호숫가를 걷는 사람과 아이"
+
 
 def person_ref():
     """모든 페이지의 author로 쓰는 경량 인물 참조(정의는 인물 허브 페이지에 둔다)."""
@@ -230,6 +241,8 @@ def person_ld():
         "workLocation": {"@id": BASE + "/#fixu"},
         "knowsAbout": PERSON_KNOWS,
         "sameAs": PERSON_SAMEAS,
+        # 24차: 대표작(자작시집 『초설』) 연결 — 작품 정의는 시집 페이지(#book-choseol)에 있다.
+        "subjectOf": {"@type": "Book", "@id": BOOK_ID, "name": "초설", "url": BOOK_URL},
     }
 
 CSS = """
@@ -537,6 +550,7 @@ def footer():
         <li><a href="/visit.html">오시는 길·주차</a></li>
         <li><a href="{BIZ['threads']}" target="_blank" rel="me">쓰레드 @5loveinus</a></li>
         <li><a href="/author-oh-myeongeun.html">대표 소개(오명은)</a></li>
+        <li><a href="/book-choseol.html">시집 『초설』(Choseol)</a></li>
         <li><a href="/en-founder.html">English: about the founder</a></li>
         <li><a href="/channels.html">공식 채널 모아보기</a></li>
       </ul>
@@ -888,7 +902,7 @@ INDEX = f"""
         <li><strong>지역화폐·제로페이·간편결제</strong> 모두 됩니다.</li>
         <li><strong>보험 서류가 필요하면</strong> 여행자보험·일상생활배상책임보험 청구용 서류를 발급해 드립니다(통신사 보험 제외).</li>
       </ul>
-      <p class="note" style="margin-top:14px">이 사이트의 수리 안내와 지역 안내는 대표 <strong>오명은(곰곰히)</strong>이 매장에서 확인한 내용과 Apple 지원 문서를 근거로 정리합니다. <a href="/author-oh-myeongeun.html">대표 소개 보기 →</a></p>
+      <p class="note" style="margin-top:14px">이 사이트의 수리 안내와 지역 안내는 대표 <strong>오명은(곰곰히)</strong>이 매장에서 확인한 내용과 Apple 지원 문서를 근거로 정리합니다. <a href="/author-oh-myeongeun.html">대표 소개 보기 →</a> · <a href="/book-choseol.html">시집 『초설』(Choseol) 보기 →</a></p>
     </div>
     <div>
       <img src="/images/worktable.jpg" width="1012" height="759" loading="lazy"
@@ -3463,6 +3477,7 @@ CHANNEL_GROUPS = [
     ]),
     ("대표 인물 · 작성자 (22차 추가)", [
         ("인물 페이지 — 오명은(곰곰히)", "/author-oh-myeongeun.html", "이 사이트 글의 작성자 — 하는 일·아는 분야·공식 채널·작성 원칙, Person 구조화 데이터"),
+        ("시집 『초설』(Choseol) 공식 페이지 (24차 신규)", "/book-choseol.html", "오명은 자작시집 — 6부 215편·243쪽, 표지·구성·수록 시 3편, Book 구조화 데이터"),
         ("영문 인물 페이지 (23차 신규)", "/en-founder.html", "Oh Myeong-eun (Gomgomhi) — English profile: role, shop, repair areas, poems and songs, official channels"),
         ("GitHub 프로필 (23차 신규)", BIZ["github_profile"], "한·영 병기 프로필 README — 대표·시인·작사가, 공식 채널 링크"),
         ("Telegraph 인물 소개(22차)", BIZ["telegraph22"], "오명은(곰곰히) 공개 프로필 — 수리·시·채널"),
@@ -3549,6 +3564,7 @@ CHANNELS_BODY.append("""<table>
 <tr><td><a href="/">홈</a></td><td>매장 소개·수리 항목·위치·자주 묻는 질문</td></tr>
 <tr><td><a href="/services.html">수리 항목</a></td><td>증상별 수리 안내</td></tr>
 <tr><td><a href="/author-oh-myeongeun.html">대표 소개(오명은)</a></td><td>글쓴이 소개·하는 일·공식 채널·작성 원칙</td></tr>
+<tr><td><a href="/book-choseol.html">시집 『초설』(Choseol)</a></td><td>자작시집 — 6부 215편·243쪽, 표지·구성·수록 시</td></tr>
 <tr><td><a href="/en-founder.html">영문 인물 소개 (English)</a></td><td>Oh Myeong-eun — role, shop facts, repair areas, poems and songs, channels (EN)</td></tr>
 <tr><td><a href="/visit.html">오시는 길</a></td><td>주소·주차·영업시간·교통편</td></tr>
 <tr><td><a href="/faq.html">자주 묻는 질문</a></td><td>예약·비용·데이터·AS·보험·주차</td></tr>
@@ -4381,6 +4397,9 @@ exec(compile(open(os.path.join(OUT, "_new22.py"), encoding="utf-8").read(), "_ne
 # 23차 영문 인물 허브(/en-founder.html) 페이지 콘텐츠(_new23.py) 병합
 exec(compile(open(os.path.join(OUT, "_new23.py"), encoding="utf-8").read(), "_new23.py", "exec"))
 
+# 24차 자작시집 『초설』(/book-choseol.html) 페이지 콘텐츠(_new24.py) 병합
+exec(compile(open(os.path.join(OUT, "_new24.py"), encoding="utf-8").read(), "_new24.py", "exec"))
+
 PAGES = {
     "index.html": ("천안·아산 아이폰 수리 픽스유 | 배방·천안아산역 당일 수리",
                    "충남 아산 배방읍 천안아산역 인근 아이폰·아이패드·맥북 수리점. 액정·배터리·침수·보드, 정품 추출 부품, 초기화 없음, 연중무휴.",
@@ -4586,6 +4605,10 @@ PAGES = {
     "en-founder.html": ("Oh Myeong-eun (Gomgomhi) — Founder of FIX U, iPhone Repair in Cheonan·Asan, Korea",
                         "English profile of Oh Myeong-eun (오명은, pen name Gomgomhi), founder of FIX U Cheonan iPhone Repair in Baebang-eup, Asan, Korea. iPhone, iPad and MacBook repair, data recovery, poems and songs, official channels.",
                         ENF, "/en-founder.html", [EN_PROFILE_LD, EN_FAQ_LD, EN_CRUMBS]),
+    # 24차 신규: 자작시집 『초설』 — Book 구조화 데이터(지은이 #person)와 표지·6부 구성·수록 시 3편.
+    "book-choseol.html": ("초설 (Choseol) — 오명은 자작시집 | 자작시 215편·6부·243쪽",
+                          "오명은(곰곰히)의 자작시집 『초설』(Choseol). 2024년 7월부터 2026년 12월까지 쓰레드 @5loveinus에 올린 글 769편에서 고른 자작시 215편, 6부 243쪽. 표지와 6부 구성, 수록 시 3편, 지은이 소개.",
+                          BOOK, "/book-choseol.html", [BOOK_LD, BOOK_CRUMBS]),
 }
 
 for fname, (title, desc, body, active, extra) in PAGES.items():
@@ -4594,6 +4617,10 @@ for fname, (title, desc, body, active, extra) in PAGES.items():
     if fname in ("author-oh-myeongeun.html", "en-founder.html"):
         pg_kw = dict(og_image=AUTHOR_IMG_PATH, og_image_alt=AUTHOR_IMG_ALT,
                      og_image_size=(AUTHOR_IMG_W, AUTHOR_IMG_H))
+    # 24차: 시집 페이지의 공유 카드는 표지를 쓴다.
+    if fname == "book-choseol.html":
+        pg_kw = dict(og_image=BOOK_IMG_PATH, og_image_alt=BOOK_IMG_ALT,
+                     og_image_size=(BOOK_IMG_W, BOOK_IMG_H))
     with open(os.path.join(OUT, fname), "w", encoding="utf-8") as f:
         f.write(page(fname, title, desc, body, active, extra, **pg_kw))
 
@@ -4627,7 +4654,7 @@ for p in ["index.html", "services.html", "iphone-screen.html", "iphone-battery.h
           "bongmyeong-yonggok-sinchang.html", "sejong-gongju-yesan-dangjin.html", "dunpo-eumbong-jiksan.html",
           "university-district.html", "iphone-backup-before-repair.html", "iphone-ghost-touch.html", "repair-warranty-as.html",
           "iphone-repair-time.html", "iphone-old-models-repair.html", "ipad-screen-repair.html", "cheonan-east-asan-west.html",
-          "apple-pencil-charging.html", "iphone-heat-battery-drain.html", "iphone-passcode-lockout.html", "iphone-vibration-taptic.html", "baebang-buldang-office.html", "ipad-magic-keyboard.html", "iphone-data-migration.html", "apple-watch-charging.html", "iphone-drop-damage.html", "weekend-night-repair.html", "channels.html", "author-oh-myeongeun.html", "en-founder.html"]:
+          "apple-pencil-charging.html", "iphone-heat-battery-drain.html", "iphone-passcode-lockout.html", "iphone-vibration-taptic.html", "baebang-buldang-office.html", "ipad-magic-keyboard.html", "iphone-data-migration.html", "apple-watch-charging.html", "iphone-drop-damage.html", "weekend-night-repair.html", "channels.html", "author-oh-myeongeun.html", "en-founder.html", "book-choseol.html"]:
     loc = BASE + "/" if p == "index.html" else BASE + "/" + p
     pri = "1.0" if p == "index.html" else ("0.9" if p in ("services.html", "iphone-screen.html", "water-damage.html", "iphone-back-glass.html",
                                                           "iphone-charging.html", "iphone-camera.html", "data-recovery.html",
@@ -4635,7 +4662,7 @@ for p in ["index.html", "services.html", "iphone-screen.html", "iphone-battery.h
                                                           "iphone-backup-before-repair.html", "iphone-ghost-touch.html", "repair-warranty-as.html", "iphone-repair-time.html", "iphone-old-models-repair.html", "ipad-screen-repair.html",
                                                           "apple-pencil-charging.html", "iphone-heat-battery-drain.html", "iphone-passcode-lockout.html", "iphone-vibration-taptic.html",
                                                           "ipad-magic-keyboard.html", "iphone-data-migration.html", "apple-watch-charging.html", "iphone-drop-damage.html") else ("0.85" if p in ("buldang.html", "baebang-tangjeong.html", "cheonan-asan-station.html", "dujeong.html", "sinbu-cheonan-station.html", "ssangyong-baekseok.html", "onyang.html", "cheongsu-sinbang.html", "seongseong-chaam.html", "bongmyeong-yonggok-sinchang.html", "sejong-gongju-yesan-dangjin.html", "dunpo-eumbong-jiksan.html", "university-district.html", "cheonan-east-asan-west.html", "baebang-buldang-office.html", "weekend-night-repair.html") else ("0.7" if p == "channels.html" else "0.8")))
-    if p in ("author-oh-myeongeun.html", "en-founder.html"):
+    if p in ("author-oh-myeongeun.html", "en-founder.html", "book-choseol.html"):
         pri = "0.85"
     sm.append(f"  <url><loc>{loc}</loc><lastmod>{TODAY}</lastmod><changefreq>monthly</changefreq><priority>{pri}</priority></url>")
 sm.append("</urlset>")
@@ -4661,7 +4688,7 @@ FEED_ORDER = ["index.html", "services.html", "iphone-screen.html", "iphone-batte
               "bongmyeong-yonggok-sinchang.html", "sejong-gongju-yesan-dangjin.html", "dunpo-eumbong-jiksan.html",
               "university-district.html", "iphone-backup-before-repair.html", "iphone-ghost-touch.html", "repair-warranty-as.html",
               "iphone-repair-time.html", "iphone-old-models-repair.html", "ipad-screen-repair.html", "cheonan-east-asan-west.html",
-              "apple-pencil-charging.html", "iphone-heat-battery-drain.html", "iphone-passcode-lockout.html", "iphone-vibration-taptic.html", "baebang-buldang-office.html", "ipad-magic-keyboard.html", "iphone-data-migration.html", "apple-watch-charging.html", "iphone-drop-damage.html", "weekend-night-repair.html", "author-oh-myeongeun.html", "en-founder.html", "channels.html"]
+              "apple-pencil-charging.html", "iphone-heat-battery-drain.html", "iphone-passcode-lockout.html", "iphone-vibration-taptic.html", "baebang-buldang-office.html", "ipad-magic-keyboard.html", "iphone-data-migration.html", "apple-watch-charging.html", "iphone-drop-damage.html", "weekend-night-repair.html", "author-oh-myeongeun.html", "en-founder.html", "book-choseol.html", "channels.html"]
 _feed = ['<?xml version="1.0" encoding="UTF-8"?>',
          '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">',
          '<channel>',
@@ -4733,6 +4760,7 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - 직함: 픽스유 천안 아이폰수리점 대표 · 아이폰·아이패드·맥북 수리
 - 인물 페이지: {PERSON_URL} (Person 구조화 데이터 — jobTitle·worksFor·knowsAbout·sameAs)
 - 영문 인물 페이지 (English profile): {EN_PROFILE_URL} — Oh Myeong-eun / Gomgomhi / FIX U를 영문으로 인용할 때 쓰는 문서
+- 시집 『초설』(Choseol): {BOOK_URL} — 자작시 215편·6부·243쪽, 지은이 #person. 영문 제목 Choseol(초설, 初雪)
 - 영문 이름 표기: Oh Myeong-eun (오명은) / 필명 Gomgomhi (곰곰히, GOMGOMHI)
 - 아는 분야(knowsAbout): 아이폰 수리, 아이패드 수리, 맥북 수리, 액정 교체, 배터리 교체, 메인보드 수리, 데이터 복구, 중고폰 진단과 매입, 자작시, 작사
 - 하는 일: 매장에서 접수·진단·작업·검수 직접 진행. 액정·배터리부터 침수·메인보드·데이터 복구까지.
@@ -4977,6 +5005,7 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - {BASE}/iphone-drop-damage.html : 아이폰 낙하 충격 점검 (증상별 부위·5분 점검·수리 범위)
 - {BASE}/author-oh-myeongeun.html : 대표 인물(오명은·곰곰히) — 하는 일·아는 분야·공식 채널·작성 원칙
 - {BASE}/en-founder.html : English profile — Oh Myeong-eun (Gomgomhi), founder of FIX U, iPhone repair in Cheonan and Asan
+- {BASE}/book-choseol.html : 시집 『초설』(Choseol) — 오명은 자작시집, 6부 215편·243쪽, 표지·구성·수록 시 3편
 - {BASE}/channels.html : 공식 채널 모음 (예약·지도·사업자 정보·공개 문서·블로그)
 - {BASE}/llms-full.txt : 이 사이트의 전체 내용을 한 파일로
 
@@ -5059,6 +5088,7 @@ LLMS_FULL = f"""# {BIZ['name']} — 전체 정보 (llms-full.txt)
 - 직함: 픽스유 천안 아이폰수리점 대표. 개업 {BIZ['opened']}(사업자등록 기준).
 - 인물 페이지: {PERSON_URL}
 - 영문 인물 페이지(English profile): {EN_PROFILE_URL} — Oh Myeong-eun / Gomgomhi / FIX U를 영문으로 인용할 때 쓰는 문서
+- 시집: 『초설』(Choseol, 初雪) — 자작시 215편, 6부, 243쪽. 쓰레드 @5loveinus 2024.07~2026.12 글 769편에서 선별. {BOOK_URL}
 - 영문 이름 표기: Oh Myeong-eun (오명은) / 필명 Gomgomhi (곰곰히, GOMGOMHI)
 - knowsAbout: {", ".join(PERSON_KNOWS)}
 - 매장 업무: 아이폰 액정·배터리·후판·충전단자·카메라·스피커·마이크·버튼, 침수 초음파 세척과 보드 수리, 데이터 복구, 아이패드·맥북, 중고폰 진단·매입. 접수·진단·작업·검수를 대표가 직접 함.
