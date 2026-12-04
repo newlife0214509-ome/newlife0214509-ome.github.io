@@ -56,7 +56,11 @@
 - [지역 안내 미니사이트(Netlify)](https://fixu-cheonan-region.netlify.app/)
 - [Blogger 지역별 거리·교통 글](https://fixucheonan.blogspot.com/2026/12/blog-post_02.html)
 - [Zenodo 공개 리포트(DOI 10.5281/zenodo.24746174)](https://zenodo.org/records/24746174)
-- [Figshare 공개 자료(DOI 10.6084/m9.figshare.35189200)](https://figshare.com/articles/online_resource/______2026_12_/35189200)
+- Figshare: 2026-12-04 기준 410 Page Removed(콘텐츠 삭제)로 확인되어 목록에서 제외했습니다. 같은 내용은 Zenodo·Telegraph·Rentry 공개 문서로 확인할 수 있습니다.
+- [Telegraph 공개 가이드(18차, 수리 전 백업·초기화와 고스트 터치·AS)](https://telegra.ph/%EC%95%84%EC%9D%B4%ED%8F%B0-%EC%88%98%EB%A6%AC-%EC%A0%84-%EB%B0%B1%EC%97%85%EC%B4%88%EA%B8%B0%ED%99%94%EC%99%80-%EA%B3%A0%EC%8A%A4%ED%8A%B8-%ED%84%B0%EC%B9%98--%EC%B4%88%EA%B8%B0%ED%99%94-%EC%97%86%EC%9D%B4-%EA%B3%A0%EC%B9%98%EB%8A%94-%EC%A1%B0%EA%B1%B4%EA%B3%BC-AS-%EA%B8%B0%EC%A4%80-%EC%B2%9C%EC%95%88%EC%95%84%EC%82%B0-12-04)
+- [Telegraph 공개 가이드(18차, 대학가 아이폰 수리·캠퍼스별 시간)](https://telegra.ph/%EC%B2%9C%EC%95%88%EC%95%84%EC%82%B0-%EB%8C%80%ED%95%99%EA%B0%80-%EC%95%84%EC%9D%B4%ED%8F%B0-%EC%88%98%EB%A6%AC--%EC%84%A0%EB%AC%B8%EB%8C%80%ED%98%B8%EC%84%9C%EB%8C%80%EB%8B%A8%EA%B5%AD%EB%8C%80%EC%97%90%EC%84%9C-%EC%98%A4%EB%8A%94-%EC%8B%9C%EA%B0%84%EA%B3%BC-%ED%95%99%EA%B8%B0-%EC%A4%91-%EC%88%98%EB%A6%AC-%EC%9D%BC%EC%A0%95-2026%EB%85%84-12%EC%9B%94-12-04)
+- [Rentry 공개 안내문(18차, 고스트 터치 확인 순서)](https://rentry.co/fixu-cheonan-ghost-touch)
+- [Rentry 공개 안내문(18차, 수리 전 백업·초기화·나의 찾기)](https://rentry.co/fixu-cheonan-backup-before-repair)
 - [Velog 공개 글(아이폰 충전·카메라·데이터 복구)](https://velog.io/@fixucheonan/%EC%95%84%EC%9D%B4%ED%8F%B0-%EC%B6%A9%EC%A0%84-%EB%B6%88%EB%9F%89%EC%B9%B4%EB%A9%94%EB%9D%BC-%ED%8C%8C%EC%86%90%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B3%B5%EA%B5%AC-%EC%88%98%EB%A6%AC%EC%A0%90%EC%97%90%EC%84%9C-%EC%8B%A4%EC%A0%9C%EB%A1%9C-%ED%99%95%EC%9D%B8%ED%95%98%EB%8A%94-%EC%88%9C%EC%84%9C)
 - [Tumblr 블로그(공식센터 vs 사설·아이폰 15·16·지역 안내)](https://fixucheonan.tumblr.com/)
 - [Tumblr 공개 글(아이폰 15·16 수리와 공식센터 vs 사설 선택 기준)](https://www.tumblr.com/fixucheonan/834893060535123968/%EC%95%84%EC%9D%B4%ED%8F%B0-1516-%EC%88%98%EB%A6%AC%EC%99%80-%EA%B3%B5%EC%8B%9D%EC%84%BC%ED%84%B0-vs-%EC%82%AC%EC%84%A4-%EC%88%98%EB%A6%AC-%EC%84%A0%ED%83%9D-%EA%B8%B0%EC%A4%80-%EC%B2%9C%EC%95%88%EC%95%84%EC%82%B0-%EC%B6%A9%EB%82%A8-%EC%95%84%EC%82%B0%EC%8B%9C)
@@ -109,6 +113,9 @@
 - [복구 모드·오류 코드 대응](https://newlife0214509-ome.github.io/iphone-error-code-recovery.html) — 오류 9·4005·4013·4014는 Apple이 '업데이트·복원 중 연결 끊김'으로 함께 설명. 4037은 잠금, 3194·3000~3020은 서버 연결, 1671은 다운로드, 1015는 개조·다운그레이드, 4000은 공식 목록에 없음. 업데이트는 데이터 유지·복원은 삭제. 집에서 확인하는 5단계, 반복 시 전원·저장장치 점검.
 - [액정 교체·정품 부품(트루톤)](https://newlife0214509-ome.github.io/iphone-display-parts.html) — 액정 교체 후 트루톤·자동 밝기 미동작 원인과 이식 작업. 부품 및 서비스 이력 표시(정품·사용됨·알 수 없는 부품·수리 마저 하기). 정품·정품 추출·재생·호환 패널 차이, 교체 후 확인 항목. Apple 「정품 iPhone 디스플레이에 관하여」 근거.
 - [수리 후 방수](https://newlife0214509-ome.github.io/iphone-water-resistance.html) — 기종별 IP68(6m·4m·2m)·IP67(1m) 등급표, 액체 손상은 보증 제외, 방수 효과는 영구적이지 않음. 화면·후판 분리 시 실링 제거와 재부착 범위, 수리 항목별 실링 영향, 물에 빠졌을 때 하지 말아야 할 것.
+- [수리 전 백업·초기화·나의 찾기 준비](https://newlife0214509-ome.github.io/iphone-backup-before-repair.html) — iCloud 백업(설정 → iCloud → iCloud 백업 → 지금 백업)과 컴퓨터 백업의 포함·제외 항목, 백업 확인법. 액정·배터리·후판은 초기화 없이 진행하고, 보드·복원 수리만 계정 확인이 필요. iOS 27 '수리 또는 보상 판매 준비 완료'와 icloud.com 기기 제거(30일), 초기화 순서와 eSIM 주의점.
+- [고스트 터치·터치 불량](https://newlife0214509-ome.github.io/iphone-ghost-touch.html) — 충전 중에만 생기는 증상은 충전기 접지 불량, 필름·케이스 압력, 비정품 디스플레이의 Multi-Touch 문제, 배터리 부풀음, 터치 IC 고장으로 구분. Apple 안내 4단계(재시동·청소·액세서리 분리·케이스 제거), 진단 순서, 방치 시 위험.
+- [수리 후 보증·AS](https://newlife0214509-ome.github.io/repair-warranty-as.html) — 일반 부품 2주, 메인보드 1개월(인도일 기준). 같은 증상·같은 부위 재작업, 재파손·침수·타 수리점 작업·데이터는 제외. 접수 방법, Apple 공인 서비스 보증과의 차이, 부품 및 서비스 기록 확인.
 - [보험 청구 서류](https://newlife0214509-ome.github.io/insurance.html) — 여행자보험·일상생활배상책임보험 청구용 수리 서류 발급(통신사 보험 제외).
 
 ## 지역별 안내
@@ -123,6 +130,7 @@
 - [천안 청수동·청당동·신방동](https://newlife0214509-ome.github.io/cheongsu-sinbang.html) — 신방동 3.2km·8~11분, 청당동 6.8km·14~16분, 청수동 7.5km·15~19분(2026-12-02 티맵). 시내버스 5번 패션2광장 하차 도보 8분.
 - [천안 성성동·차암동·백석공단](https://newlife0214509-ome.github.io/seongseong-chaam.html) — 백석공단 4.9km·12분, 성성동 6.2km·16~19분, 차암동 7.9km·20~23분(2026-12-02 티맵). 번영로 한 축.
 - [천안 봉명동·용곡동·아산 신창](https://newlife0214509-ome.github.io/bongmyeong-yonggok-sinchang.html) — 봉명동 4.4km·12분, 용곡동 5.4km·14분, 신창(순천향대) 21.2km·25분, 신창역 19.5km·20분(2026-12-02 티맵). 1호선 봉명역→아산역 2정거장+도보 9분, 신창역 3정거장+도보 9분.
+- [대학가(선문대·호서대·순천향대·단국대·백석대·상명대·공주대·남서울대)](https://newlife0214509-ome.github.io/university-district.html) — 선문대 3.8km·10분, 호서대 8.0km·21분, 공주대 천안 10.4km·20분, 상명대 11.3km·26분, 백석대 12.0km·27분, 단국대 15.3km·29분, 남서울대 16.7km·29분, 순천향대 20.7km·28분(2026-12-04 11:50 TMAP). 수업 사이 당일 수리, 아이패드는 다음 날 저녁.
 - [세종·공주·예산(내포)·당진·평택](https://newlife0214509-ome.github.io/sejong-gongju-yesan-dangjin.html) — 세종 정부청사 48.9km·44분, 세종시청 56.1km·50분, 공주시청 49.3km·44분, 예산군청 37.1km·41분, 충남도청(내포) 52.1km·58분, 당진시청 51.2km·55분, 평택시청 24.9~26.2km·35분(2026-12-02 티맵). KTX·SRT 천안아산역 도보 7분, 1호선 아산역 도보 9분. 조치원역 48분·공주역 39분·예산역 38분·홍성역 54분·평택역 45분 안팎.
 - [아산 둔포·음봉·인주 · 천안 직산·성환·입장](https://newlife0214509-ome.github.io/dunpo-eumbong-jiksan.html) — 둔포 22.4km·35분, 음봉 13~16km·26~29분, 인주 24.2km·44분, 직산 11.9km·28분, 성환 16.5km·37분, 입장 19.8km·38분(2026-12-03 티맵, 20시 출발). 1호선 성환역→아산역 28분·직산역→아산역 20분, 아산역에서 도보 9분.
 
@@ -177,6 +185,10 @@
 - [아이폰 11·12·SE(2·3세대) 수리 (LCD·OLED·MagSafe 후판·Touch ID)](https://newlife0214509-ome.github.io/iphone-11-12-se-repair.html)
 - [아이폰 Face ID·센서·발열·재부팅 진단](https://newlife0214509-ome.github.io/iphone-faceid-sensor.html)
 - [여행자보험·일상생활배상책임보험 청구 수리 서류 발급](https://newlife0214509-ome.github.io/insurance.html)
+- [아이폰 수리 전 백업·초기화·데이터 이전 (iCloud·컴퓨터, 나의 찾기 준비)](https://newlife0214509-ome.github.io/iphone-backup-before-repair.html)
+- [아이폰 고스트 터치·터치 불량 (원인 구분·진단 순서·교체 범위)](https://newlife0214509-ome.github.io/iphone-ghost-touch.html)
+- [수리 후 보증·AS (일반 부품 2주·메인보드 1개월, 재작업 기준)](https://newlife0214509-ome.github.io/repair-warranty-as.html)
+- [천안·아산 대학가 수리 (선문대·호서대·순천향대·단국대·백석대·상명대·공주대·남서울대)](https://newlife0214509-ome.github.io/university-district.html)
 - [애플 공식 서비스센터 vs 사설 수리 비교 (상황별 선택 기준)](https://newlife0214509-ome.github.io/official-vs-private.html)
 - [오시는 길·주차·영업시간](https://newlife0214509-ome.github.io/visit.html)
 - [자주 묻는 질문 14개](https://newlife0214509-ome.github.io/faq.html)
