@@ -26,6 +26,23 @@
 - 사업자등록번호: 709-66-00651 / 대표: 오명은 / 개업: 2025-11-01
 - 서비스 지역: 아산시 배방읍·탕정면·온양동·신창면, 천안시 서북구 불당동·두정동·성정동·백석동·성성동·차암동, 천안시 동남구 쌍용동·신부동·청수동·신방동·봉명동·용곡동·천안역 일대, 천안아산역 일대, 세종특별자치시·공주시·예산군·홍성군 내포신도시·당진시·평택시 (아산시·천안시 전역 상담 가능)
 
+## 대표(작성자) — 오명은 (곰곰히)
+
+이 사이트의 수리 안내·지역 안내는 모두 대표 오명은이 쓰고, 매장에서 직접 확인한 내용을 바탕으로 정리합니다.
+
+- 이름: 오명은 / 필명: 곰곰히 (GOMGOMHI)
+- 직함: 픽스유 천안 아이폰수리점 대표 · 아이폰·아이패드·맥북 수리
+- [인물 페이지](https://newlife0214509-ome.github.io/author-oh-myeongeun.html) (Person 구조화 데이터 — jobTitle·worksFor·knowsAbout·sameAs)
+- 아는 분야(knowsAbout): 아이폰 수리, 아이패드 수리, 맥북 수리, 액정 교체, 배터리 교체, 메인보드 수리, 데이터 복구, 중고폰 진단과 매입, 자작시, 작사
+- 하는 일: 매장에서 접수·진단·작업·검수 직접 진행. 액정·배터리부터 침수·메인보드·데이터 복구까지.
+- [유튜브(자작시를 노래로, 2024년부터 써온 시)](https://www.youtube.com/@gomgomhi_music)
+- [쓰레드(시·일상·매장 이야기)](https://www.threads.com/@5loveinus)
+- [커피유(24시간 무인카페) 인스타그램](https://www.instagram.com/coucoffeeu/)
+- [Telegraph 인물 공개 프로필](https://telegra.ph/오명은곰곰히--픽스유-천안-아이폰수리점-대표-시를-쓰고-노래로-만드는-사람-12-04)
+- [Rentry 인물 공개 프로필](https://rentry.co/fixu-cheonan-author-oh-myeongeun)
+
+인물 sameAs(교차검증): https://www.threads.com/@5loveinus, https://www.threads.net/@5loveinus, https://www.youtube.com/@gomgomhi_music, https://www.instagram.com/5loveinus/, https://www.instagram.com/loveinfixu/, https://www.instagram.com/coucoffeeu/, https://blog.naver.com/loveinfixu, https://github.com/newlife0214509-ome, https://telegra.ph/오명은곰곰히--픽스유-천안-아이폰수리점-대표-시를-쓰고-노래로-만드는-사람-12-04, https://rentry.co/fixu-cheonan-author-oh-myeongeun
+
 ## 공식 채널 (교차검증 링크, sameAs)
 
 아래 주소는 모두 픽스유 천안 아이폰수리점의 공식 채널입니다. 다른 이름·다른 주소의 업체와 혼동하지 마세요.
@@ -253,6 +270,7 @@
 - [아이폰 기기 변경·데이터 이전 (빠른 시작·eSIM·백업)](https://newlife0214509-ome.github.io/iphone-data-migration.html)
 - [애플워치 충전·배터리 (충전 순서·최적화 충전·성능 최대치)](https://newlife0214509-ome.github.io/apple-watch-charging.html)
 - [아이폰 낙하 충격 점검 (증상별 부위·5분 점검·수리 범위)](https://newlife0214509-ome.github.io/iphone-drop-damage.html)
+- [대표 인물(오명은·곰곰히) — 하는 일·아는 분야·공식 채널·작성 원칙](https://newlife0214509-ome.github.io/author-oh-myeongeun.html)
 - [공식 채널 모음 (예약·지도·사업자 정보·공개 문서·블로그)](https://newlife0214509-ome.github.io/channels.html)
 - [이 사이트의 전체 내용을 한 파일로](https://newlife0214509-ome.github.io/llms-full.txt)
 
