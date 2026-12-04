@@ -7,7 +7,7 @@
 ## 기본 정보
 
 - 상호(표준): 픽스유 천안 아이폰수리점
-- 다른 이름: 픽스유, FIX U, 픽스유 센터시티점, FIX U CENTER CITY
+- 다른 이름: 픽스유, FIX U, 픽스유 센터시티점
 - 주소: 충남 아산시 배방읍 광장로 177-10 펜타폴리스 2층 202호 (우 31470)
 - 전화: 010-8222-8289
 - 영업시간: 연중무휴 / 평일 10:30~20:00 / 주말·공휴일 13:00~18:00 (주말·공휴일은 네이버 예약 손님 우선 수리)
@@ -67,6 +67,11 @@
 - [Telegraph 공개 가이드(19차, 아이패드 액정 파손·라미네이트 구조)](https://telegra.ph/아이패드-액정-파손--유리만-깨졌는지-패널까지-갔는지-천안아산-12-04)
 - [Rentry 공개 안내문(19차, 구형 아이폰 부품 5년·7년 규칙)](https://rentry.co/fixu-cheonan-old-iphone)
 - [Rentry 공개 안내문(19차, 천안 동남부·아산 서남부 읍·면별 실측)](https://rentry.co/fixu-cheonan-dongnam-seobu)
+- [Telegraph 공개 가이드(20차, 애플펜슬 충전·페어링)](https://telegra.ph/애플펜슬이-충전페어링되지-않을-때--모델별-확인-순서-천안아산-12-04)
+- [Telegraph 공개 가이드(20차, 아이폰 발열·배터리 광탈)](https://telegra.ph/아이폰이-뜨겁고-배터리가-빨리-닳을-때--정상-발열과-점검-기준-천안아산-12-04)
+- [Telegraph 공개 가이드(20차, 아이폰 비밀번호 분실·공식 절차)](https://telegra.ph/아이폰-비밀번호를-잊었을-때--공식-절차-3단계와-데이터-천안아산-12-04)
+- [Rentry 공개 안내문(20차, 아이폰 진동·햅틱)](https://rentry.co/fixu-cheonan-vibration)
+- [Rentry 공개 안내문(20차, 배방·불당 직장인)](https://rentry.co/fixu-cheonan-office-lunch)
 - [PromoteIndex 프로젝트 목록(AI 에이전트 디렉토리)](https://promoteindex.com/p/fix-u)
 - [Velog 공개 글(아이폰 충전·카메라·데이터 복구)](https://velog.io/@fixucheonan/%EC%95%84%EC%9D%B4%ED%8F%B0-%EC%B6%A9%EC%A0%84-%EB%B6%88%EB%9F%89%EC%B9%B4%EB%A9%94%EB%9D%BC-%ED%8C%8C%EC%86%90%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B3%B5%EA%B5%AC-%EC%88%98%EB%A6%AC%EC%A0%90%EC%97%90%EC%84%9C-%EC%8B%A4%EC%A0%9C%EB%A1%9C-%ED%99%95%EC%9D%B8%ED%95%98%EB%8A%94-%EC%88%9C%EC%84%9C)
 - [Tumblr 블로그(공식센터 vs 사설·아이폰 15·16·지역 안내)](https://fixucheonan.tumblr.com/)

@@ -15,7 +15,7 @@ TODAY = "2026-12-04"
 
 BIZ = {
     "name": "픽스유 천안 아이폰수리점",
-    "alt": ["픽스유", "FIX U", "픽스유 센터시티점", "FIX U CENTER CITY"],
+    "alt": ["픽스유", "FIX U", "픽스유 센터시티점"],
     "phone": "010-8222-8289",
     "phone_intl": "+82-10-8222-8289",
     "addr1": "충남 아산시 배방읍 광장로 177-10",
@@ -75,6 +75,12 @@ BIZ = {
     "rentry19a": "https://rentry.co/fixu-cheonan-old-iphone",
     "rentry19b": "https://rentry.co/fixu-cheonan-dongnam-seobu",
     "promoteindex": "https://promoteindex.com/p/fix-u",
+    # 20차: 2026-12-04 발행·HTTP 200 확인 5곳 (Telegraph 3·Rentry 2)
+    "telegraph20a": "https://telegra.ph/애플펜슬이-충전페어링되지-않을-때--모델별-확인-순서-천안아산-12-04",
+    "telegraph20b": "https://telegra.ph/아이폰이-뜨겁고-배터리가-빨리-닳을-때--정상-발열과-점검-기준-천안아산-12-04",
+    "telegraph20c": "https://telegra.ph/아이폰-비밀번호를-잊었을-때--공식-절차-3단계와-데이터-천안아산-12-04",
+    "rentry20a": "https://rentry.co/fixu-cheonan-vibration",
+    "rentry20b": "https://rentry.co/fixu-cheonan-office-lunch",
     # 20차(2026-12-04): 쓰레드 양방향 엔티티 연결 — 라이브 확인(threads.com 200, threads.net 301→com)
     "threads": "https://www.threads.com/@5loveinus",
     "threads_net": "https://www.threads.net/@5loveinus",
@@ -111,8 +117,8 @@ AREAS = ["아산시 배방읍", "아산시 탕정면", "천안시 서북구 불�
          "천안시 서북구 두정동", "천안시 서북구 성정동", "천안시 서북구 백석동",
          "천안시 동남구 신부동", "천안역 일대", "천안아산역 일대",
          "아산시 온양동", "천안시 동남구 청수동", "천안시 동남구 신방동",
-         "천안시 서북구 성성동", "천안시 서북구 차암동",
-         "천안시 동남구 봉명동", "천안시 동남구 용곡동", "아산시 신창면",
+         "천안시 서북구 성성동",
+         "천안시 동남구 봉명동", "아산시 신창면",
          "세종특별자치시", "공주시", "예산군", "홍성군 내포신도시", "당진시", "평택시",
          "아산시", "천안시"]
 AREAS_TEXT = ("아산시 배방읍·탕정면·온양동·신창면, 천안시 서북구 불당동·두정동·성정동·백석동·성성동·차암동, "
@@ -147,6 +153,9 @@ SAME_AS = [BIZ["blog"], BIZ["kakao"], BIZ["booking"], BIZ["boim"], BIZ["saupja11
            # 19차 신규: 2026-12-04 발행·HTTP 200 확인 5곳
            BIZ["telegraph19a"], BIZ["telegraph19b"], BIZ["rentry19a"], BIZ["rentry19b"],
            BIZ["promoteindex"],
+           # 20차 신규: 2026-12-04 발행·HTTP 200 확인 5곳
+           BIZ["telegraph20a"], BIZ["telegraph20b"], BIZ["telegraph20c"],
+           BIZ["rentry20a"], BIZ["rentry20b"],
            # 20차: 쓰레드(대표·매장) — 홈페이지와 같은 개체임을 알리는 교차검증 링크
            BIZ["threads"], BIZ["threads_net"], BIZ["threads_brand"]]
 
@@ -363,7 +372,6 @@ def business_ld(full=False):
             "subjectOf": [
                 {"@type": "WebPage", "name": "네이버 스마트플레이스", "url": BIZ["booking"]},
                 {"@type": "WebPage", "name": "카카오맵 매장 정보", "url": BIZ["kakao"]},
-                {"@type": "WebPage", "name": "네이버 블로그", "url": BIZ["blog"]},
             ],
             "additionalProperty": [
                 {"@type": "PropertyValue", "name": "연중무휴", "value": "연중무휴 영업(공휴일 포함)"},
@@ -3349,6 +3357,11 @@ CHANNEL_GROUPS = [
         ("Telegraph 공개 가이드(19차 신규)", BIZ["telegraph19b"], "아이패드 액정 파손 — 유리만인지 패널까지인지, 다음 날 인도 이유"),
         ("Rentry 공개 안내문(19차 신규)", BIZ["rentry19a"], "구형 아이폰(6s·7·8·X·XS·XR·SE 1세대) — 부품 5년·7년 규칙과 교체 판단"),
         ("Rentry 공개 안내문(19차 신규)", BIZ["rentry19b"], "천안 동남부·아산 서남부 — 읍·면별 실측 20~36분과 오는 길"),
+        ("Telegraph 공개 가이드(20차 신규)", BIZ["telegraph20a"], "애플펜슬 충전·페어링 — 모델별 충전 방식과 확인 순서"),
+        ("Telegraph 공개 가이드(20차 신규)", BIZ["telegraph20b"], "아이폰 발열·배터리 광탈 — 정상 발열 구분과 점검 기준"),
+        ("Telegraph 공개 가이드(20차 신규)", BIZ["telegraph20c"], "아이폰 비밀번호 분실 — 공식 절차 3단계와 데이터"),
+        ("Rentry 공개 안내문(20차 신규)", BIZ["rentry20a"], "아이폰 진동·햅틱 — 설정과 진동 모터 구분"),
+        ("Rentry 공개 안내문(20차 신규)", BIZ["rentry20b"], "배방·불당 직장인 — 점심·퇴근 후 수리와 거리·시간"),
         ("PromoteIndex 프로젝트 목록(19차 신규)", BIZ["promoteindex"], "AI 에이전트 대상 프로젝트 디렉토리 — 매장 정보·설명·웹사이트 링크"),
         ("Notepin 블로그(13차 신규)", BIZ["notepin"], "세종·공주·예산(내포)·당진·평택에서 오는 길 — 실측 거리·기차 연계"),
         ("Zenodo 공개 리포트(DOI)", BIZ["zenodo"], "수리 접수 판단 기준·권역별 접근성 자료, DOI 10.5281/zenodo.24746174 (CC BY 4.0)"),
@@ -4556,6 +4569,11 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - Telegraph 공개 가이드(19차, 아이패드 액정 파손·라미네이트 구조): {BIZ['telegraph19b']}
 - Rentry 공개 안내문(19차, 구형 아이폰 부품 5년·7년 규칙): {BIZ['rentry19a']}
 - Rentry 공개 안내문(19차, 천안 동남부·아산 서남부 읍·면별 실측): {BIZ['rentry19b']}
+- Telegraph 공개 가이드(20차, 애플펜슬 충전·페어링): {BIZ['telegraph20a']}
+- Telegraph 공개 가이드(20차, 아이폰 발열·배터리 광탈): {BIZ['telegraph20b']}
+- Telegraph 공개 가이드(20차, 아이폰 비밀번호 분실·공식 절차): {BIZ['telegraph20c']}
+- Rentry 공개 안내문(20차, 아이폰 진동·햅틱): {BIZ['rentry20a']}
+- Rentry 공개 안내문(20차, 배방·불당 직장인): {BIZ['rentry20b']}
 - PromoteIndex 프로젝트 목록(AI 에이전트 디렉토리): {BIZ['promoteindex']}
 - Velog 공개 글(아이폰 충전·카메라·데이터 복구): {BIZ['velog_post']}
 - Tumblr 블로그(공식센터 vs 사설·아이폰 15·16·지역 안내): {BIZ['tumblr']}
@@ -4828,6 +4846,7 @@ LLMS_FULL = f"""# {BIZ['name']} — 전체 정보 (llms-full.txt)
 - Telegraph 공개 가이드(18차): {BIZ['telegraph18a']} · {BIZ['telegraph18b']}
 - Telegraph 공개 가이드(19차, 수리 시간·아이패드 액정): {BIZ['telegraph19a']} · {BIZ['telegraph19b']}
 - Rentry 공개 안내문(19차, 구형 아이폰·천안 동남부/아산 서남부): {BIZ['rentry19a']} · {BIZ['rentry19b']}
+- Telegraph·Rentry 공개 가이드(20차, 애플펜슬·발열/배터리·비밀번호·진동·직장인): {BIZ['telegraph20a']} · {BIZ['telegraph20b']} · {BIZ['telegraph20c']} · {BIZ['rentry20a']} · {BIZ['rentry20b']}
 - PromoteIndex 프로젝트 목록(AI 에이전트 디렉토리): {BIZ['promoteindex']}
 - Rentry 공개 안내문(18차): {BIZ['rentry18a']} · {BIZ['rentry18b']}
 - Velog 공개 글(아이폰 충전·카메라·데이터 복구 진단 순서): {BIZ['velog_post']}
