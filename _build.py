@@ -89,6 +89,11 @@ BIZ = {
     # 22차: 2026-12-04 발행한 인물(오명은·곰곰히) 공개 소개 문서
     "telegraph22": "https://telegra.ph/오명은곰곰히--픽스유-천안-아이폰수리점-대표-시를-쓰고-노래로-만드는-사람-12-04",
     "rentry22": "https://rentry.co/fixu-cheonan-author-oh-myeongeun",
+    # 23차: 2026-12-04 발행·HTTP 200 확인 — 영문·국문 인물 공개 프로필 3건 + GitHub 프로필 저장소
+    "telegraph23en": "https://telegra.ph/Oh-Myeong-eun-Gomgomhi--Founder-of-FIX-U-iPhone-Repair-in-Cheonan-and-Asan-Korea-12-04",
+    "telegraph23ko": "https://telegra.ph/오명은곰곰히--픽스유-천안-아이폰수리점-대표-영문-프로필과-공개-채널-정리-12-04",
+    "rentry23en": "https://rentry.co/fixu-cheonan-author-oh-myeongeun-en",
+    "github_profile": "https://github.com/newlife0214509-ome/newlife0214509-ome",
     "telegraph21a": "https://telegra.ph/아이패드-매직-키보드스마트-커넥터가-안-될-때--호환접점교차-확인-천안아산-12-04",
     "telegraph21b": "https://telegra.ph/아이폰-기기-변경데이터-이전--빠른-시작eSIM옮겨지지-않는-것-천안아산-12-04",
     "telegraph21c": "https://telegra.ph/주말일요일공휴일에-아이폰-수리--연중무휴와-시간대별-인도-천안아산-12-04",
@@ -184,11 +189,15 @@ INDEXNOW_KEY = "3a4fff75086ce7e07d03b070d5f614f3"
 # 22차(2026-12-04): 오명은(곰곰히) 인물 엔티티. 사이트 전체의 author·founder가 이 #person 하나를 가리킨다.
 # 실재가 확인된 채널만 넣는다(2026-12-04 확인: 쓰레드 bio·링크 5개, YouTube 채널 소개, Instagram 3종 프로필).
 PERSON_URL = BASE + "/author-oh-myeongeun.html"
+# 23차(2026-12-04): 같은 인물의 영문 프로필 허브. 한국어 인물 페이지와 hreflang으로 서로를 가리킨다.
+EN_PROFILE_URL = BASE + "/en-founder.html"
 PERSON_ID = BASE + "/#person"
 PERSON_SAMEAS = [BIZ["threads"], BIZ["threads_net"], BIZ["youtube"],
                  BIZ["insta_rep"], BIZ["insta_fixu"], BIZ["insta_cou"],
-                 BIZ["blog"], BIZ["github"],
-                 BIZ["telegraph22"], BIZ["rentry22"]]
+                 BIZ["blog"], BIZ["github"], BIZ["github_profile"],
+                 BIZ["telegraph22"], BIZ["rentry22"],
+                 # 23차: 영문·국문 인물 공개 프로필 3건 (2026-12-04 발행·HTTP 200 확인)
+                 BIZ["telegraph23en"], BIZ["telegraph23ko"], BIZ["rentry23en"]]
 # 22차 보강(2026-12-04): 대표가 직접 보낸 증명사진을 인물 사진으로 쓴다.
 # 배포본은 assets/author-oh-myeongeun.jpg 한 장(413×531, EXIF·ICC 제거, 53KB)뿐이다.
 AUTHOR_IMG_PATH = "/assets/author-oh-myeongeun.jpg"
@@ -210,7 +219,7 @@ def person_ld():
         "@type": "Person",
         "@id": PERSON_ID,
         "name": "오명은",
-        "alternateName": ["곰곰히", "GOMGOMHI"],
+        "alternateName": ["곰곰히", "GOMGOMHI", "Oh Myeong-eun", "Oh Myeongeun"],
         "url": PERSON_URL,
         "description": ("충남 아산시 배방읍에서 아이폰·아이패드·맥북 수리점 픽스유 천안 아이폰수리점을 운영하는 대표. "
                         "매장에서 수리를 직접 진단하고, 곰곰히라는 필명으로 시를 쓰고 그 시로 노래를 만든다."),
@@ -528,6 +537,7 @@ def footer():
         <li><a href="/visit.html">오시는 길·주차</a></li>
         <li><a href="{BIZ['threads']}" target="_blank" rel="me">쓰레드 @5loveinus</a></li>
         <li><a href="/author-oh-myeongeun.html">대표 소개(오명은)</a></li>
+        <li><a href="/en-founder.html">English: about the founder</a></li>
         <li><a href="/channels.html">공식 채널 모아보기</a></li>
       </ul>
     </div>
@@ -583,8 +593,17 @@ def page(path, title, desc, body, active, extra_ld=None, og_image="/images/og-fi
             "author": person_ref(),
         })
     blocks = graph_ld(head_nodes + extras)
+    # 23차: 한국어 인물 페이지 ↔ 영문 인물 페이지를 hreflang으로 묶는다(두 페이지에만 넣어 나머지 <head> 상한을 지킨다).
+    lang = "en" if path == "en-founder.html" else "ko"
+    og_locale = "en_US" if lang == "en" else "ko_KR"
+    alt_links = ""
+    if path in ("author-oh-myeongeun.html", "en-founder.html"):
+        _ko = f'<link rel="alternate" hreflang="ko" href="{PERSON_URL}">\n'
+        _en = f'<link rel="alternate" hreflang="en" href="{EN_PROFILE_URL}">\n'
+        _xd = f'<link rel="alternate" hreflang="x-default" href="{PERSON_URL}">\n'
+        alt_links = (_en + _ko + _xd) if lang == "en" else (_ko + _en + _xd)
     return f"""<!DOCTYPE html>
-<html lang="ko">
+<html lang="{lang}">
 <head>
 <meta charset="utf-8">
 <meta name="naver-site-verification" content="e2c8c50f26d2cc87e76d83005b07d8d50dc9e3f7" />
@@ -592,13 +611,13 @@ def page(path, title, desc, body, active, extra_ld=None, og_image="/images/og-fi
 <title>{title}</title>
 <meta name="description" content="{desc}">
 <link rel="canonical" href="{url}">
-<link rel="alternate" type="application/rss+xml" title="{BIZ['name']} RSS" href="{BASE}/feed.xml">
+{alt_links}<link rel="alternate" type="application/rss+xml" title="{BIZ['name']} RSS" href="{BASE}/feed.xml">
 <link rel="me" href="{BIZ['threads']}">
 <link rel="me" href="{BIZ['threads_net']}">
 <link rel="author" href="/author-oh-myeongeun.html">
 <meta name="robots" content="{robots}">
 <meta property="og:type" content="website">
-<meta property="og:locale" content="ko_KR">
+<meta property="og:locale" content="{og_locale}">
 <meta property="og:site_name" content="{BIZ['name']}">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
@@ -3444,8 +3463,13 @@ CHANNEL_GROUPS = [
     ]),
     ("대표 인물 · 작성자 (22차 추가)", [
         ("인물 페이지 — 오명은(곰곰히)", "/author-oh-myeongeun.html", "이 사이트 글의 작성자 — 하는 일·아는 분야·공식 채널·작성 원칙, Person 구조화 데이터"),
+        ("영문 인물 페이지 (23차 신규)", "/en-founder.html", "Oh Myeong-eun (Gomgomhi) — English profile: role, shop, repair areas, poems and songs, official channels"),
+        ("GitHub 프로필 (23차 신규)", BIZ["github_profile"], "한·영 병기 프로필 README — 대표·시인·작사가, 공식 채널 링크"),
         ("Telegraph 인물 소개(22차)", BIZ["telegraph22"], "오명은(곰곰히) 공개 프로필 — 수리·시·채널"),
         ("Rentry 인물 소개(22차)", BIZ["rentry22"], "오명은(곰곰히) 공개 프로필 — 수리·시·채널"),
+        ("Telegraph 영문 프로필(23차 신규)", BIZ["telegraph23en"], "Oh Myeong-eun — Founder of FIX U, iPhone repair in Cheonan and Asan (English)"),
+        ("Telegraph 국문 프로필(23차 신규)", BIZ["telegraph23ko"], "오명은(곰곰히) — 영문 프로필과 공개 채널 정리(국문)"),
+        ("Rentry 영문 프로필(23차 신규)", BIZ["rentry23en"], "Oh Myeong-eun (Gomgomhi) — English profile with shop facts and channels"),
     ]),
     ("소셜·영상 채널 (21차 추가)", [
         ("인스타그램 @loveinfixu (매장)", BIZ["insta_fixu"], "픽스유 FIXU 매장 계정 — 수리 안내·매장 소식, 네이버 블로그(loveinfixu) 연결"),
@@ -3525,6 +3549,7 @@ CHANNELS_BODY.append("""<table>
 <tr><td><a href="/">홈</a></td><td>매장 소개·수리 항목·위치·자주 묻는 질문</td></tr>
 <tr><td><a href="/services.html">수리 항목</a></td><td>증상별 수리 안내</td></tr>
 <tr><td><a href="/author-oh-myeongeun.html">대표 소개(오명은)</a></td><td>글쓴이 소개·하는 일·공식 채널·작성 원칙</td></tr>
+<tr><td><a href="/en-founder.html">영문 인물 소개 (English)</a></td><td>Oh Myeong-eun — role, shop facts, repair areas, poems and songs, channels (EN)</td></tr>
 <tr><td><a href="/visit.html">오시는 길</a></td><td>주소·주차·영업시간·교통편</td></tr>
 <tr><td><a href="/faq.html">자주 묻는 질문</a></td><td>예약·비용·데이터·AS·보험·주차</td></tr>
 <tr><td><a href="/feed.xml">RSS 피드</a></td><td>새 안내 페이지 구독</td></tr>
@@ -4353,6 +4378,9 @@ exec(compile(open(os.path.join(OUT, "_new21.py"), encoding="utf-8").read(), "_ne
 # 22차 인물 허브(오명은·곰곰히) 페이지 콘텐츠(_new22.py) 병합
 exec(compile(open(os.path.join(OUT, "_new22.py"), encoding="utf-8").read(), "_new22.py", "exec"))
 
+# 23차 영문 인물 허브(/en-founder.html) 페이지 콘텐츠(_new23.py) 병합
+exec(compile(open(os.path.join(OUT, "_new23.py"), encoding="utf-8").read(), "_new23.py", "exec"))
+
 PAGES = {
     "index.html": ("천안·아산 아이폰 수리 픽스유 | 배방·천안아산역 당일 수리",
                    "충남 아산 배방읍 천안아산역 인근 아이폰·아이패드·맥북 수리점. 액정·배터리·침수·보드, 정품 추출 부품, 초기화 없음, 연중무휴.",
@@ -4554,12 +4582,16 @@ PAGES = {
     "author-oh-myeongeun.html": ("오명은(곰곰히) — 픽스유 천안 아이폰수리점 대표 | 자작시·공식 채널 소개",
                                  "충남 아산시 배방읍 픽스유 천안 아이폰수리점을 운영하는 오명은(곰곰히) 소개. 아이폰·아이패드·맥북 수리와 메인보드·데이터 복구, 중고폰 진단, 시를 쓰고 노래로 만드는 유튜브 채널과 공식 채널 주소.",
                                  AUTHOR, "/author-oh-myeongeun.html", [PROFILE_LD, person_ld(), AUTHOR_FAQ_LD, crumbs("대표 소개", "author-oh-myeongeun.html")]),
+    # 23차 신규: 영문 인물 허브 — 글로벌 AI·검색이 Oh Myeong-eun / Gomgomhi / FIX U를 정확히 인용하게 한다.
+    "en-founder.html": ("Oh Myeong-eun (Gomgomhi) — Founder of FIX U, iPhone Repair in Cheonan·Asan, Korea",
+                        "English profile of Oh Myeong-eun (오명은, pen name Gomgomhi), founder of FIX U Cheonan iPhone Repair in Baebang-eup, Asan, Korea. iPhone, iPad and MacBook repair, data recovery, poems and songs, official channels.",
+                        ENF, "/en-founder.html", [EN_PROFILE_LD, EN_FAQ_LD, EN_CRUMBS]),
 }
 
 for fname, (title, desc, body, active, extra) in PAGES.items():
     # 22차 보강: 인물 페이지의 공유 카드·구조화 이미지는 대표 사진을 쓴다.
     pg_kw = {}
-    if fname == "author-oh-myeongeun.html":
+    if fname in ("author-oh-myeongeun.html", "en-founder.html"):
         pg_kw = dict(og_image=AUTHOR_IMG_PATH, og_image_alt=AUTHOR_IMG_ALT,
                      og_image_size=(AUTHOR_IMG_W, AUTHOR_IMG_H))
     with open(os.path.join(OUT, fname), "w", encoding="utf-8") as f:
@@ -4595,7 +4627,7 @@ for p in ["index.html", "services.html", "iphone-screen.html", "iphone-battery.h
           "bongmyeong-yonggok-sinchang.html", "sejong-gongju-yesan-dangjin.html", "dunpo-eumbong-jiksan.html",
           "university-district.html", "iphone-backup-before-repair.html", "iphone-ghost-touch.html", "repair-warranty-as.html",
           "iphone-repair-time.html", "iphone-old-models-repair.html", "ipad-screen-repair.html", "cheonan-east-asan-west.html",
-          "apple-pencil-charging.html", "iphone-heat-battery-drain.html", "iphone-passcode-lockout.html", "iphone-vibration-taptic.html", "baebang-buldang-office.html", "ipad-magic-keyboard.html", "iphone-data-migration.html", "apple-watch-charging.html", "iphone-drop-damage.html", "weekend-night-repair.html", "channels.html", "author-oh-myeongeun.html"]:
+          "apple-pencil-charging.html", "iphone-heat-battery-drain.html", "iphone-passcode-lockout.html", "iphone-vibration-taptic.html", "baebang-buldang-office.html", "ipad-magic-keyboard.html", "iphone-data-migration.html", "apple-watch-charging.html", "iphone-drop-damage.html", "weekend-night-repair.html", "channels.html", "author-oh-myeongeun.html", "en-founder.html"]:
     loc = BASE + "/" if p == "index.html" else BASE + "/" + p
     pri = "1.0" if p == "index.html" else ("0.9" if p in ("services.html", "iphone-screen.html", "water-damage.html", "iphone-back-glass.html",
                                                           "iphone-charging.html", "iphone-camera.html", "data-recovery.html",
@@ -4603,7 +4635,7 @@ for p in ["index.html", "services.html", "iphone-screen.html", "iphone-battery.h
                                                           "iphone-backup-before-repair.html", "iphone-ghost-touch.html", "repair-warranty-as.html", "iphone-repair-time.html", "iphone-old-models-repair.html", "ipad-screen-repair.html",
                                                           "apple-pencil-charging.html", "iphone-heat-battery-drain.html", "iphone-passcode-lockout.html", "iphone-vibration-taptic.html",
                                                           "ipad-magic-keyboard.html", "iphone-data-migration.html", "apple-watch-charging.html", "iphone-drop-damage.html") else ("0.85" if p in ("buldang.html", "baebang-tangjeong.html", "cheonan-asan-station.html", "dujeong.html", "sinbu-cheonan-station.html", "ssangyong-baekseok.html", "onyang.html", "cheongsu-sinbang.html", "seongseong-chaam.html", "bongmyeong-yonggok-sinchang.html", "sejong-gongju-yesan-dangjin.html", "dunpo-eumbong-jiksan.html", "university-district.html", "cheonan-east-asan-west.html", "baebang-buldang-office.html", "weekend-night-repair.html") else ("0.7" if p == "channels.html" else "0.8")))
-    if p == "author-oh-myeongeun.html":
+    if p in ("author-oh-myeongeun.html", "en-founder.html"):
         pri = "0.85"
     sm.append(f"  <url><loc>{loc}</loc><lastmod>{TODAY}</lastmod><changefreq>monthly</changefreq><priority>{pri}</priority></url>")
 sm.append("</urlset>")
@@ -4629,7 +4661,7 @@ FEED_ORDER = ["index.html", "services.html", "iphone-screen.html", "iphone-batte
               "bongmyeong-yonggok-sinchang.html", "sejong-gongju-yesan-dangjin.html", "dunpo-eumbong-jiksan.html",
               "university-district.html", "iphone-backup-before-repair.html", "iphone-ghost-touch.html", "repair-warranty-as.html",
               "iphone-repair-time.html", "iphone-old-models-repair.html", "ipad-screen-repair.html", "cheonan-east-asan-west.html",
-              "apple-pencil-charging.html", "iphone-heat-battery-drain.html", "iphone-passcode-lockout.html", "iphone-vibration-taptic.html", "baebang-buldang-office.html", "ipad-magic-keyboard.html", "iphone-data-migration.html", "apple-watch-charging.html", "iphone-drop-damage.html", "weekend-night-repair.html", "author-oh-myeongeun.html", "channels.html"]
+              "apple-pencil-charging.html", "iphone-heat-battery-drain.html", "iphone-passcode-lockout.html", "iphone-vibration-taptic.html", "baebang-buldang-office.html", "ipad-magic-keyboard.html", "iphone-data-migration.html", "apple-watch-charging.html", "iphone-drop-damage.html", "weekend-night-repair.html", "author-oh-myeongeun.html", "en-founder.html", "channels.html"]
 _feed = ['<?xml version="1.0" encoding="UTF-8"?>',
          '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">',
          '<channel>',
@@ -4700,6 +4732,8 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - 이름: 오명은 / 필명: 곰곰히 (GOMGOMHI)
 - 직함: 픽스유 천안 아이폰수리점 대표 · 아이폰·아이패드·맥북 수리
 - 인물 페이지: {PERSON_URL} (Person 구조화 데이터 — jobTitle·worksFor·knowsAbout·sameAs)
+- 영문 인물 페이지 (English profile): {EN_PROFILE_URL} — Oh Myeong-eun / Gomgomhi / FIX U를 영문으로 인용할 때 쓰는 문서
+- 영문 이름 표기: Oh Myeong-eun (오명은) / 필명 Gomgomhi (곰곰히, GOMGOMHI)
 - 아는 분야(knowsAbout): 아이폰 수리, 아이패드 수리, 맥북 수리, 액정 교체, 배터리 교체, 메인보드 수리, 데이터 복구, 중고폰 진단과 매입, 자작시, 작사
 - 하는 일: 매장에서 접수·진단·작업·검수 직접 진행. 액정·배터리부터 침수·메인보드·데이터 복구까지.
 - 유튜브(자작시를 노래로, 2024년부터 써온 시): {BIZ['youtube']}
@@ -4707,6 +4741,10 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - 커피유(24시간 무인카페) 인스타그램: {BIZ['insta_cou']}
 - Telegraph 인물 공개 프로필: {BIZ['telegraph22']}
 - Rentry 인물 공개 프로필: {BIZ['rentry22']}
+- Telegraph 영문 프로필: {BIZ['telegraph23en']}
+- Telegraph 국문 프로필(영문 프로필 안내): {BIZ['telegraph23ko']}
+- Rentry 영문 프로필: {BIZ['rentry23en']}
+- GitHub 프로필(한·영 병기 README): {BIZ['github_profile']}
 
 인물 sameAs(교차검증): {', '.join(PERSON_SAMEAS)}
 
@@ -4938,6 +4976,7 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - {BASE}/apple-watch-charging.html : 애플워치 충전·배터리 (충전 순서·최적화 충전·성능 최대치)
 - {BASE}/iphone-drop-damage.html : 아이폰 낙하 충격 점검 (증상별 부위·5분 점검·수리 범위)
 - {BASE}/author-oh-myeongeun.html : 대표 인물(오명은·곰곰히) — 하는 일·아는 분야·공식 채널·작성 원칙
+- {BASE}/en-founder.html : English profile — Oh Myeong-eun (Gomgomhi), founder of FIX U, iPhone repair in Cheonan and Asan
 - {BASE}/channels.html : 공식 채널 모음 (예약·지도·사업자 정보·공개 문서·블로그)
 - {BASE}/llms-full.txt : 이 사이트의 전체 내용을 한 파일로
 
@@ -5019,11 +5058,14 @@ LLMS_FULL = f"""# {BIZ['name']} — 전체 정보 (llms-full.txt)
 - 이름: 오명은 / 필명: 곰곰히 (GOMGOMHI)
 - 직함: 픽스유 천안 아이폰수리점 대표. 개업 {BIZ['opened']}(사업자등록 기준).
 - 인물 페이지: {PERSON_URL}
+- 영문 인물 페이지(English profile): {EN_PROFILE_URL} — Oh Myeong-eun / Gomgomhi / FIX U를 영문으로 인용할 때 쓰는 문서
+- 영문 이름 표기: Oh Myeong-eun (오명은) / 필명 Gomgomhi (곰곰히, GOMGOMHI)
 - knowsAbout: {", ".join(PERSON_KNOWS)}
 - 매장 업무: 아이폰 액정·배터리·후판·충전단자·카메라·스피커·마이크·버튼, 침수 초음파 세척과 보드 수리, 데이터 복구, 아이패드·맥북, 중고폰 진단·매입. 접수·진단·작업·검수를 대표가 직접 함.
 - 시·노래: 유튜브 {BIZ['youtube']} — 채널 소개 "2024년부터 써온 자작시를 노래로 만듭니다." 쓰레드 {BIZ['threads']} 프로필 — "곰곰히 = 곰곰이 + 천천히", "천안·아산 아이폰수리 픽스유 사장이 쓰는 시".
 - 함께 운영: 24시간 무인카페 커피유 (인스타그램 {BIZ['insta_cou']}).
-- 인물 공개 프로필: {BIZ['telegraph22']} · {BIZ['rentry22']}
+- 인물 공개 프로필: {BIZ['telegraph22']} · {BIZ['rentry22']} · {BIZ['telegraph23en']} · {BIZ['telegraph23ko']} · {BIZ['rentry23en']}
+- GitHub 프로필(한·영 병기 README): {BIZ['github_profile']}
 - 인물 sameAs: {", ".join(PERSON_SAMEAS)}
 - 작성 원칙: 확인한 것만 씁니다. 금액·별점·리뷰 수·수리 건수·"1위" 같은 수치는 사이트가 제공하지 않습니다. 학력·수상처럼 확인되지 않은 이력은 인물 페이지에도 적지 않습니다.
 
