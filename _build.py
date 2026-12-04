@@ -654,7 +654,7 @@ def page(path, title, desc, body, active, extra_ld=None, og_image="/images/og-fi
 <meta name="geo.position" content="{BIZ['lat']};{BIZ['lng']}">
 <link rel="icon" href="/images/fixu-logo.jpg">
 <link rel="apple-touch-icon" href="/images/fixu-logo.jpg">
-<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/style.css?v=20261204a">
 {blocks}
 </head>
 <body>
