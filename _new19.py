@@ -229,7 +229,7 @@ IPS_SEC = [
 
     ("수리 후 확인하는 것", """<ul class="check">
     <li><strong>터치 전역</strong> — 화면 네 모서리와 가장자리까지 눌러 반응을 확인합니다. 가장자리 무반응은 접착·터치층 문제의 신호입니다.</li>
-    <li><strong>Apple Pencil</strong> — 필기·기울기·측면 자석 충전과 페어링을 확인합니다. 필기만 안 되면 패널이 아니라 접점 문제일 수 있습니다.</li>
+    <li><strong>Apple Pencil</strong> — 필기·기울기·측면 자석 충전과 페어링을 확인합니다. 필기만 안 되면 패널이 아니라 접점 문제일 수 있습니다 — <a href="/apple-pencil-charging.html">애플펜슬 충전·인식 불량</a>.</li>
     <li><strong>화면 밝기·색</strong> — 자동 밝기와 트루톤, 최대 밝기, 색 균일도를 봅니다. 패널 등급에 따라 차이가 날 수 있습니다.</li>
     <li><strong>전면 카메라·센서</strong> — 화상 통화와 자동 잠금 해제 동작을 확인합니다.</li>
     <li><strong>충전·스피커</strong> — 충전 인식과 좌우 스피커 소리를 확인합니다.</li>

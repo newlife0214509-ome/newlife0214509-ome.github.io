@@ -727,6 +727,26 @@ INDEX = f"""
         <h3>천안 동남부·아산 서남부</h3>
         <p>목천 31분·병천 33분·풍세 20분·송악 24분·염치 23분·도고 36분 실측.</p>
         <span class="more">자세히 →</span></a>
+      <a class="card" href="/apple-pencil-charging.html">
+        <h3>애플펜슬 충전·인식</h3>
+        <p>붙여도 충전이 안 되고 필압이 사라질 때. 모델별 충전 방식과 접점·페어링 순서.</p>
+        <span class="more">자세히 →</span></a>
+      <a class="card" href="/iphone-heat-battery-drain.html">
+        <h3>발열·배터리 광탈</h3>
+        <p>가만히 둬도 뜨거울 때. 정상 발열 구분과 설정·배터리·충전 회로 점검 순서.</p>
+        <span class="more">자세히 →</span></a>
+      <a class="card" href="/iphone-passcode-lockout.html">
+        <h3>비밀번호 분실·잠금</h3>
+        <p>암호를 잊었을 때 공식 절차 3단계와, 데이터를 살릴 수 있는 경우.</p>
+        <span class="more">자세히 →</span></a>
+      <a class="card" href="/iphone-vibration-taptic.html">
+        <h3>진동·햅틱 안 올 때</h3>
+        <p>전화·문자 진동이 없을 때. 설정인지 진동 모터인지 구분합니다.</p>
+        <span class="more">자세히 →</span></a>
+      <a class="card" href="/baebang-buldang-office.html">
+        <h3>배방·불당 직장인</h3>
+        <p>점심에 맡기고 퇴근길에 찾기. 평일 20:00까지, 불당 2~3분.</p>
+        <span class="more">자세히 →</span></a>
     </div>
   </div>
 </section>
@@ -947,6 +967,11 @@ SERVICES = f"""
     <tr><td>구형 아이폰(6s·7·8·X)을 고칠지 바꿀지 고민</td><td>부품 공급 기간(5년·최대 7년)과 수리·교체·매입 비교</td><td><a href="/iphone-old-models-repair.html">구형 아이폰 수리</a></td></tr>
     <tr><td>아이패드 액정이 깨졌음</td><td>유리만·패널·터치 불량 구분과 모델번호</td><td><a href="/ipad-screen-repair.html">아이패드 액정 파손</a></td></tr>
     <tr><td>목천·병천·풍세·송악·염치·도고에서 오는 길</td><td>읍·면별 실측 거리·시간과 대리 접수</td><td><a href="/cheonan-east-asan-west.html">천안 동남부·아산 서남부</a></td></tr>
+    <tr><td>애플펜슬이 충전·인식이 안 됨</td><td>펜슬 모델·호환 아이패드, 접점·페어링, 액정 교체 이후 여부</td><td><a href="/apple-pencil-charging.html">애플펜슬 충전·인식</a></td></tr>
+    <tr><td>가만히 둬도 뜨겁고 배터리가 빨리 닮</td><td>정상 발열인지, 앱·배터리·충전 회로 중 어디인지</td><td><a href="/iphone-heat-battery-drain.html">발열·배터리 광탈</a></td></tr>
+    <tr><td>비밀번호를 잊었거나 화면이 잠겨 있음</td><td>이전 암호 사용 가능 여부, 백업 여부, 화면 파손 여부</td><td><a href="/iphone-passcode-lockout.html">비밀번호 분실·잠금</a></td></tr>
+    <tr><td>전화·문자 진동이 안 오거나 약함</td><td>설정(무음 모드 햅틱·패턴)인지 진동 모터인지</td><td><a href="/iphone-vibration-taptic.html">진동·햅틱 점검</a></td></tr>
+    <tr><td>점심·퇴근 후에 맡기고 싶음</td><td>가능한 시간대와 불당·백석·성성에서의 거리</td><td><a href="/baebang-buldang-office.html">배방·불당 직장인 안내</a></td></tr>
     <tr><td>보험 청구용 서류가 필요함</td><td>보험사가 요구하는 서류 목록</td><td><a href="/insurance.html">보험 서류 발급</a></td></tr>
   </table>
 
@@ -1024,6 +1049,16 @@ SERVICES = f"""
       <p>유리만 균열·패널 손상·터치 불량 구분. 라미네이트 구조와 다음 날 인도 이유.</p></a>
     <a class="card" href="/cheonan-east-asan-west.html"><h3>천안 동남부·아산 서남부</h3>
       <p>목천·병천·풍세·송악·염치·도고에서 오는 길. 읍·면별 실측 20~36분.</p></a>
+    <a class="card" href="/apple-pencil-charging.html"><h3>애플펜슬 충전·인식</h3>
+      <p>모델별 충전·페어링 방식, 필기 끊김·필압, 아이패드 액정 교체 후 펜슬 문제를 교차 확인으로 가립니다.</p></a>
+    <a class="card" href="/iphone-heat-battery-drain.html"><h3>발열·배터리 광탈</h3>
+      <p>정상 발열과 점검이 필요한 발열 구분, 작동 온도, 앱 사용량·배터리 성능·충전 회로 확인 순서.</p></a>
+    <a class="card" href="/iphone-passcode-lockout.html"><h3>비밀번호 분실·잠금</h3>
+      <p>72시간 이전 암호 → 기기 재설정 → 컴퓨터 복원. 초기화 전에 백업으로 데이터를 살리는 경우까지.</p></a>
+    <a class="card" href="/iphone-vibration-taptic.html"><h3>진동·햅틱 점검</h3>
+      <p>무음 모드 햅틱·진동 패턴 설정과 진동 모터·커넥터 중 원인을 구분합니다.</p></a>
+    <a class="card" href="/baebang-buldang-office.html"><h3>배방·불당 직장인</h3>
+      <p>점심에 맡기고 퇴근길에 찾기. 평일 20:00, 불당 2~3분·신방 8~11분·백석 11분.</p></a>
     <a class="card" href="/insurance.html"><h3>보험 청구 서류</h3>
       <p>여행자보험·일상생활배상책임보험 청구에 필요한 수리 서류를 발급합니다(통신사 보험 제외).</p><span class="more">자세히 →</span></a>
   </div>
@@ -1038,6 +1073,7 @@ SERVICES = f"""
     <tr><td><a href="/cheonan-asan-station.html">천안아산역</a> · <a href="/sejong-gongju-yesan-dangjin.html">세종·공주·예산(내포)·당진·평택</a></td><td>KTX·SRT 역에서 도보 7분. 광역권은 차로 35~58분 안팎</td></tr>
     <tr><td><a href="/dunpo-eumbong-jiksan.html">아산 둔포·음봉·인주 · 천안 직산·성환·입장</a></td><td>북부권역. 차로 26~44분 안팎, 1호선 성환·직산역에서 아산역 한 번에</td></tr>
     <tr><td><a href="/cheonan-east-asan-west.html">천안 목천·병천·풍세 · 아산 송악·염치·도고</a></td><td>동남부·서남부 외곽. 차로 20~36분 안팎, 남부대로·취암산터널 축</td></tr>
+    <tr><td><a href="/baebang-buldang-office.html">배방·불당 직장인(점심·퇴근 후)</a></td><td>불당 2~3분·신방 8~11분·백석 11분. 평일 20:00까지, 맡기고 찾기</td></tr>
   </table>
 
   <h2>비용과 시간은 이렇게 안내합니다</h2>
@@ -1165,7 +1201,7 @@ BATTERY_SEC = [
     <li><strong>정품 추출 부품</strong>을 기본으로 사용합니다. 어떤 부품인지 상담 때 말씀드립니다.</li>
     <li>부풀어 오른 배터리는 화면과 보드를 밀어내 손상시킬 수 있어, 발견하면 사용을 멈추고 바로 오시는 편이 좋습니다.</li>
     <li>수리를 위해 기기를 초기화하지 않습니다. 배터리 교체는 데이터와 무관하게 진행됩니다.</li>
-    <li>교체 후 충전·발열·성능 표시를 확인해 인도합니다.</li></ul>"""),
+    <li>교체 후 충전·발열·성능 표시를 확인해 인도합니다. 교체 뒤에도 발열이 계속되면 <a href="/iphone-heat-battery-drain.html">발열·배터리 광탈 진단</a>에서 원인을 더 봅니다.</li></ul>"""),
     ("시간과 AS", """<div class="kv">
     <div><b>당일</b><span>아이폰 대부분</span></div>
     <div><b>2주</b><span>일반 부품 AS</span></div>
@@ -1922,7 +1958,8 @@ SPK_SEC = [
     <div><b>초기화 없음</b><span>데이터 보존</span></div>
     </div>
     <p>스피커·마이크·버튼은 부품 재고가 있으면 대부분 당일 작업합니다. 물에 젖은 뒤 부식이 있거나 보드 접점까지 손상됐다면
-    세척·보드 작업이 더해져 시간이 늘어날 수 있고, 그때는 접수 전에 알려드립니다. 수리 후 방수·방진 성능은 제조사 기준을 보장하지 않습니다.</p>"""),
+    세척·보드 작업이 더해져 시간이 늘어날 수 있고, 그때는 접수 전에 알려드립니다. 수리 후 방수·방진 성능은 제조사 기준을 보장하지 않습니다.
+    진동이 함께 오지 않거나 약해졌다면 <a href="/iphone-vibration-taptic.html">진동·햅틱 점검</a>에서 모터·커넥터 상태를 확인합니다.</p>"""),
 ]
 SPK_FAQ = [
     ("스피커 소리가 작아졌는데 청소만으로 되나요?",
@@ -2582,6 +2619,8 @@ REGION_SIBLINGS = {
                                          "세종 44분, 공주 44분, 예산 41분, 내포 58분, 당진 55분, 평택 35분 안팎."),
     "dunpo-eumbong-jiksan.html": ("dunpo-eumbong-jiksan.html", "둔포·음봉·인주·직산·성환·입장",
                                   "북부권역. 둔포 35분, 음봉 26~29분, 인주 44분, 직산 28분, 성환 37분, 입장 38분 안팎."),
+    "baebang-buldang-office.html": ("baebang-buldang-office.html", "배방·불당 직장인 점심·퇴근 후",
+                                    "불당 2~3분·신방 8~11분·백석 11분. 점심에 맡기고 퇴근길에 찾기."),
 }
 
 
@@ -2613,7 +2652,8 @@ BULDANG_SEC = [
 <div><b>주말·공휴일</b><span>13:00 ~ 18:00</span></div>
 <div><b>주차</b><span>지하 4층까지 2시간 무료</span></div>
 </div>
-<p>연중무휴로 문을 엽니다. 주말·공휴일은 네이버 예약 손님을 우선 수리하므로, 퇴근 후나 주말에 오실 때는 <a href="{BIZ['booking']}" target="_blank" rel="noopener">네이버 예약</a>으로 기종과 증상을 미리 알려주시면 대기 시간이 줄어듭니다.</p>"""),
+<p>연중무휴로 문을 엽니다. 주말·공휴일은 네이버 예약 손님을 우선 수리하므로, 퇴근 후나 주말에 오실 때는 <a href="{BIZ['booking']}" target="_blank" rel="noopener">네이버 예약</a>으로 기종과 증상을 미리 알려주시면 대기 시간이 줄어듭니다.
+    점심시간에 맡기고 퇴근길에 찾는 일정은 <a href="/baebang-buldang-office.html">배방·불당 직장인 안내</a>에 정리했습니다.</p>"""),
 ]
 BULDANG_FAQ = [
     ("불당동에서 차로 얼마나 걸리나요?",
@@ -2655,6 +2695,7 @@ BT_SEC = [
 <li><strong>배터리·충전</strong> — 하루 종일 쓰는 분이 많아 배터리 성능 저하와 충전단자 문제가 함께 옵니다. <a href="/iphone-battery.html">배터리 교체 안내</a></li>
 <li><strong>침수·메인보드</strong> — 물에 빠뜨린 뒤 전원이 안 켜지는 경우. 초음파 세척과 전류 측정으로 상태를 봅니다. <a href="/water-damage.html">침수 수리 안내</a></li>
 <li><strong>아이패드·맥북</strong> — 학습·업무용 기기. 모델 확인 후 가능 여부와 시간을 안내합니다. <a href="/ipad.html">아이패드</a> · <a href="/macbook.html">맥북</a></li>
+<li><strong>점심·퇴근 후 방문</strong> — 맡기고 찾는 일정과 불당·백석·성성에서의 거리는 <a href="/baebang-buldang-office.html">배방·불당 직장인 안내</a>에 정리했습니다.</li>
 </ul>"""),
 ]
 BT_FAQ = [
@@ -4159,6 +4200,9 @@ exec(compile(open(os.path.join(OUT, "_new18.py"), encoding="utf-8").read(), "_ne
 # 19차 신규 4종 페이지 콘텐츠(_new19.py) 병합
 exec(compile(open(os.path.join(OUT, "_new19.py"), encoding="utf-8").read(), "_new19.py", "exec"))
 
+# 20차 신규 5종 페이지 콘텐츠(_new20.py) 병합
+exec(compile(open(os.path.join(OUT, "_new20.py"), encoding="utf-8").read(), "_new20.py", "exec"))
+
 PAGES = {
     "index.html": ("천안·아산 아이폰 수리 픽스유 | 배방·천안아산역 당일 수리",
                    "충남 아산 배방읍 천안아산역 인근 아이폰·아이패드·맥북 수리점. 액정·배터리·침수·보드, 정품 추출 부품, 초기화 없음, 연중무휴.",
@@ -4324,6 +4368,22 @@ PAGES = {
     "cheonan-east-asan-west.html": ("천안 목천·병천·풍세 · 아산 송악·염치·도고 아이폰 수리 | 실측 20~36분 — 픽스유",
                                      "풍세 13.8km·20분, 염치 14.1km·23분, 목천 17.5km·31분, 송악 18.5km·24분, 병천 21.2km·33분, 도고 26.6km·36분(2026-12-04 TMAP 실시간). 각 읍·면 행정복지센터 기준 실측 시간과 오는 길, 대리 접수, 일정 잡는 방법.",
                                      ESW, "/cheonan-east-asan-west.html", region_service_ld(ESW_AREAS, "cheonan-east-asan-west.html", "천안 동남부·아산 서남부 아이폰 수리", ESW_FAQ, "천안 목천·병천·풍세 · 아산 송악·염치·도고 아이폰 수리", "풍세 13.8km·20분, 염치 14.1km·23분, 목천 17.5km·31분, 송악 18.5km·24분, 병천 21.2km·33분, 도고 26.6km·36분(2026-12-04 TMAP 실시간). 아이폰 액정·배터리는 부품이 있으면 당일, 아이패드는 다음 날 저녁, 초기화 없음, 주차 2시간 무료.")),
+    # 20차 신규 5종
+    "apple-pencil-charging.html": ("애플펜슬 충전·인식 불량 아산·천안 | 아이패드 펜슬 안 될 때 — 픽스유",
+                                   "애플펜슬이 충전되지 않거나 페어링·필압이 안 될 때. 모델별 충전 방식과 호환 아이패드, Apple 안내 페어링 순서, 액정 교체 후 필기 문제까지. 접점 청소와 교체 판단 기준.",
+                                   AP, "/apple-pencil-charging.html", svc_ld("애플펜슬 충전·페어링·필압 점검", "애플펜슬(1세대·2세대·USB-C·Pro) 충전·페어링·필압 불량 점검. 모델별 충전 방식과 호환 아이패드, Apple 안내 페어링 순서(재시동·이 기기 지우기·1분 대기·케이스 제거), 액정 교체 후 페어링·필기 검수, 접점 청소와 교체 판단.", AP_FAQ) + [crumbs("애플펜슬 충전·인식 불량", "apple-pencil-charging.html")]),
+    "iphone-heat-battery-drain.html": ("아이폰 발열·배터리 광탈 아산·천안 | 정상 발열 구분과 점검 순서 — 픽스유",
+                                        "아이폰이 뜨거워지고 배터리가 빨리 닳을 때. Apple 작동 온도(0~35°C)와 정상 발열 상황, 설정 → 배터리 사용량·백그라운드 앱 새로 고침 확인, 배터리 성능과 갑작스러운 꺼짐, 충전할 때만 뜨거운 경우와 점검이 필요한 신호를 순서대로 정리했습니다.",
+                                        HT, "/iphone-heat-battery-drain.html", svc_ld("아이폰 발열·배터리 소모 진단", "아이폰 발열·배터리 광탈 진단. Apple 작동 온도 0~35°C·보관 -20~45°C, 정상 발열과 이상 발열 구분, 설정 → 배터리 사용량·백그라운드 앱 새로 고침·저전력 모드, 배터리 성능 500·1,000 사이클 80%, 충전 중 발열과 충전 회로 점검. 금액은 기종·증상 확인 후 안내.", HT_FAQ) + [crumbs("발열·배터리 광탈 진단", "iphone-heat-battery-drain.html")]),
+    "iphone-passcode-lockout.html": ("아이폰 비밀번호 분실·화면 잠금 아산·천안 | 공식 절차와 데이터 — 픽스유",
+                                      "아이폰 비밀번호를 잊었을 때 Apple이 안내하는 공식 절차를 순서대로 정리했습니다. 72시간 이내 이전 암호, 기기에서 재설정, 컴퓨터 복원, 초기화 전 백업 확인. 화면 파손 시 초기화 없이 액정 수리 후 입력하는 방법까지.",
+                                      PW, "/iphone-passcode-lockout.html", svc_ld("아이폰 암호 분실·잠금 대응 안내", "아이폰 암호 분실·화면 잠금 대응. 72시간 이내 이전 암호, 기기에서 재설정, 컴퓨터 복원, 초기화 전 백업 확인, 화면 파손 시 초기화 없이 액정 수리 후 입력, 잠금 우회·타인 기기 해제는 하지 않음.", PW_FAQ) + [crumbs("비밀번호 분실·화면 잠금", "iphone-passcode-lockout.html")]),
+    "iphone-vibration-taptic.html": ("아이폰 진동·햅틱 안 올 때 아산·천안 | 설정·진동 모터 구분 — 픽스유",
+                                      "아이폰 전화·문자 진동이 안 오거나 약해지고, 계속 울릴 때. 무음 모드 햅틱·진동 패턴·시스템 햅틱·집중 모드 설정부터 진동 모터(Taptic Engine)와 커넥터, 낙하·침수 뒤 증상까지 순서대로 구분합니다. 설정으로 끝나는 경우와 교체가 필요한 경우를 나눠 안내합니다.",
+                                      VB, "/iphone-vibration-taptic.html", svc_ld("아이폰 진동·햅틱 점검·수리", "아이폰 진동·햅틱 불량 점검. 무음 모드 햅틱·진동 패턴·시스템 햅틱·집중 모드 설정 확인, 진동 모터(Taptic Engine)와 커넥터·고정 상태, 낙하·침수 뒤 증상, 교체 후 진동 세기·통화 알림·무음 스위치 검수, 수리 후 방수 한계. 금액은 기종·증상 확인 후 안내.", VB_FAQ) + [crumbs("진동·햅틱 점검", "iphone-vibration-taptic.html")]),
+    "baebang-buldang-office.html": ("배방·불당 직장인 점심·퇴근 후 아이폰 수리 | 맡기고 찾기 — 픽스유",
+                                     "배방읍과 천안 불당·백석·성성에서 일하는 분들을 위한 안내. 점심시간에 맡기고 퇴근길에 찾는 일정, 평일 20:00·주말 13:00~18:00 운영, 불당 2~3분·신방 8~11분·백석 11분·성성 16~19분(2026-12 TMAP), 지하 4층 2시간 무료 주차, 동료 기기 대리 접수까지.",
+                                     OFFICE, "/baebang-buldang-office.html", region_service_ld(OFFICE_AREAS, "baebang-buldang-office.html", "배방·불당 직장인 아이폰 수리", OFFICE_FAQ, "배방·불당 직장인 점심·퇴근 후 아이폰 수리", "배방읍·천안 불당·백석·성성 직장인 안내. 점심시간 수리, 평일 20:00·주말 13:00~18:00, 불당 2~3분·신방 8~11분·백석 11분·성성 16~19분(2026-12 TMAP), 지하 4층 2시간 무료 주차, 동료 기기 대리 접수. 아이폰 대부분 당일, 초기화 없음.")),
 }
 
 for fname, (title, desc, body, active, extra) in PAGES.items():
@@ -4359,12 +4419,14 @@ for p in ["index.html", "services.html", "iphone-screen.html", "iphone-battery.h
           "onyang.html", "cheongsu-sinbang.html", "seongseong-chaam.html",
           "bongmyeong-yonggok-sinchang.html", "sejong-gongju-yesan-dangjin.html", "dunpo-eumbong-jiksan.html",
           "university-district.html", "iphone-backup-before-repair.html", "iphone-ghost-touch.html", "repair-warranty-as.html",
-          "iphone-repair-time.html", "iphone-old-models-repair.html", "ipad-screen-repair.html", "cheonan-east-asan-west.html", "channels.html"]:
+          "iphone-repair-time.html", "iphone-old-models-repair.html", "ipad-screen-repair.html", "cheonan-east-asan-west.html",
+          "apple-pencil-charging.html", "iphone-heat-battery-drain.html", "iphone-passcode-lockout.html", "iphone-vibration-taptic.html", "baebang-buldang-office.html", "channels.html"]:
     loc = BASE + "/" if p == "index.html" else BASE + "/" + p
     pri = "1.0" if p == "index.html" else ("0.9" if p in ("services.html", "iphone-screen.html", "water-damage.html", "iphone-back-glass.html",
                                                           "iphone-charging.html", "iphone-camera.html", "data-recovery.html",
                                                           "iphone-15-16-repair.html", "iphone-13-14-repair.html", "iphone-speaker-mic-button.html", "official-vs-private.html", "macbook-repair.html", "iphone-11-12-se-repair.html", "iphone-faceid-sensor.html", "mainboard-power-short.html", "iphone-wifi-cellular.html", "broken-phone-buyback.html", "ipad-model-repair.html", "iphone-17-repair.html", "iphone-repair-cost.html", "used-iphone-check.html", "ipad-battery-charging.html", "apple-watch-repair.html", "iphone-error-code-recovery.html", "iphone-display-parts.html", "iphone-water-resistance.html",
-                                                          "iphone-backup-before-repair.html", "iphone-ghost-touch.html", "repair-warranty-as.html", "iphone-repair-time.html", "iphone-old-models-repair.html", "ipad-screen-repair.html") else ("0.85" if p in ("buldang.html", "baebang-tangjeong.html", "cheonan-asan-station.html", "dujeong.html", "sinbu-cheonan-station.html", "ssangyong-baekseok.html", "onyang.html", "cheongsu-sinbang.html", "seongseong-chaam.html", "bongmyeong-yonggok-sinchang.html", "sejong-gongju-yesan-dangjin.html", "dunpo-eumbong-jiksan.html", "university-district.html", "cheonan-east-asan-west.html") else ("0.7" if p == "channels.html" else "0.8")))
+                                                          "iphone-backup-before-repair.html", "iphone-ghost-touch.html", "repair-warranty-as.html", "iphone-repair-time.html", "iphone-old-models-repair.html", "ipad-screen-repair.html",
+                                                          "apple-pencil-charging.html", "iphone-heat-battery-drain.html", "iphone-passcode-lockout.html", "iphone-vibration-taptic.html") else ("0.85" if p in ("buldang.html", "baebang-tangjeong.html", "cheonan-asan-station.html", "dujeong.html", "sinbu-cheonan-station.html", "ssangyong-baekseok.html", "onyang.html", "cheongsu-sinbang.html", "seongseong-chaam.html", "bongmyeong-yonggok-sinchang.html", "sejong-gongju-yesan-dangjin.html", "dunpo-eumbong-jiksan.html", "university-district.html", "cheonan-east-asan-west.html", "baebang-buldang-office.html") else ("0.7" if p == "channels.html" else "0.8")))
     sm.append(f"  <url><loc>{loc}</loc><lastmod>{TODAY}</lastmod><changefreq>monthly</changefreq><priority>{pri}</priority></url>")
 sm.append("</urlset>")
 with open(os.path.join(OUT, "sitemap.xml"), "w", encoding="utf-8") as f:
@@ -4388,7 +4450,8 @@ FEED_ORDER = ["index.html", "services.html", "iphone-screen.html", "iphone-batte
               "onyang.html", "cheongsu-sinbang.html", "seongseong-chaam.html",
               "bongmyeong-yonggok-sinchang.html", "sejong-gongju-yesan-dangjin.html", "dunpo-eumbong-jiksan.html",
               "university-district.html", "iphone-backup-before-repair.html", "iphone-ghost-touch.html", "repair-warranty-as.html",
-              "iphone-repair-time.html", "iphone-old-models-repair.html", "ipad-screen-repair.html", "cheonan-east-asan-west.html", "channels.html"]
+              "iphone-repair-time.html", "iphone-old-models-repair.html", "ipad-screen-repair.html", "cheonan-east-asan-west.html",
+              "apple-pencil-charging.html", "iphone-heat-battery-drain.html", "iphone-passcode-lockout.html", "iphone-vibration-taptic.html", "baebang-buldang-office.html", "channels.html"]
 _feed = ['<?xml version="1.0" encoding="UTF-8"?>',
          '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">',
          '<channel>',
@@ -4552,6 +4615,10 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - 수리 시간·진행 흐름: {BASE}/iphone-repair-time.html — 접수→진단→견적→작업→검수 5단계. 액정·배터리·후판·충전단자는 부품이 있으면 당일, 아이패드는 다음 날 저녁, 보드·침수·데이터 복구는 진단 후 일정 안내. 부품 주문·경화·관찰처럼 기다려야 하는 단계와 대기 시간을 줄이는 준비(예약·기종·증상 사전 통보·백업). 금액·시간은 기종·증상 확인 후 안내.
 - 구형 아이폰 수리: {BASE}/iphone-old-models-repair.html — 6s·7·8·X·XS·XR·SE 1세대. Apple 부품 공급은 마지막 판매 후 최소 5년·최대 7년이고 단종(7년 초과) 후에는 하드웨어 서비스와 부품 주문이 중단됨(Apple 지원 102772). LCD·OLED·후판·홈버튼 구조 차이, 정품 추출·재생·호환 부품 구분, 배터리·액정·충전단자 증상, 수리·교체·매입 판단 기준. 금액은 기종·증상 확인 후 안내.
 - 아이패드 액정 파손·교체: {BASE}/ipad-screen-repair.html — 유리만 균열·패널 손상(멍·번짐·줄)·터치 불량·화면 들뜸(배터리 부풀음 의심) 구분. 라미네이트(에어·프로·미니에서 흔함 — 화면 어셈블리 교체)와 비라미네이트(기본형 — 유리만 교체 가능하나 머지·기포 위험) 구조 차이, 모델번호 확인, 접착·경화 때문에 보통 다음 날 저녁 인도, Apple Pencil·터치 전역·밝기 검수. 금액은 모델·증상 확인 후 안내.
+- 애플펜슬 충전·인식 불량: {BASE}/apple-pencil-charging.html — 1세대·2세대·USB-C·Pro별 충전·페어링 방식과 호환 아이패드(iPad 10세대·A16은 USB-C 어댑터 필요). Apple 지원 108788 안내 순서(재시동→Bluetooth→이 기기 지우기→1분 대기→케이스 제거), 필기 끊김·필압·액정 교체 후 페어링 문제, 접점 청소와 교체 판단. 아이패드는 보통 다음 날 저녁 인도.
+- 아이폰 발열·배터리 광탈: {BASE}/iphone-heat-battery-drain.html — Apple 작동 온도 0~35°C·보관 -20~45°C·이상적 16~22°C, 정상 발열(설정·복원·업데이트·무선충전·게임·스트리밍)과 점검이 필요한 발열 구분, 설정 → 배터리 사용량·백그라운드 앱 새로 고침·위치 서비스·저전력 모드, 배터리 500·1,000 사이클 80%, 충전 중 발열과 충전 회로 점검. 금액은 기종·증상 확인 후 안내.
+- 아이폰 비밀번호 분실·화면 잠금: {BASE}/iphone-passcode-lockout.html — Apple 공식 경로(변경 후 72시간 이내 이전 암호(iOS 17+) → 기기에서 재설정(iOS 15.2+) → 컴퓨터 복원, 최대 60분)이며 뒤 두 방법은 데이터를 지운다. '암호를 잊어버렸습니까?'는 잠김·네트워크·Apple 계정 로그인·나의 찾기 조건을 모두 갖출 때 표시. 초기화 전 iCloud·컴퓨터 백업 확인, 화면 파손 시 초기화 없이 액정 수리 후 입력. 잠금 우회·타인 기기 해제는 하지 않는다.
+- 아이폰 진동·햅틱: {BASE}/iphone-vibration-taptic.html — 무음 모드 햅틱·진동 패턴·시스템 햅틱·집중 모드·앱 알림 설정부터 확인하고, 진동 모터(Taptic Engine)와 커넥터·고정 상태, 낙하·침수 뒤 증상, 교체 후 진동 세기·통화 알림·무음 스위치 검수. 설정으로 끝나는 경우와 교체가 필요한 경우를 나눠 안내.
 - 보험 청구 서류: {BASE}/insurance.html — 여행자보험·일상생활배상책임보험 청구용 수리 서류 발급(통신사 보험 제외).
 
 ## 지역별 안내
@@ -4570,6 +4637,7 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - 세종·공주·예산(내포)·당진·평택: {BASE}/sejong-gongju-yesan-dangjin.html — 세종 정부청사 48.9km·44분, 세종시청 56.1km·50분, 공주시청 49.3km·44분, 예산군청 37.1km·41분, 충남도청(내포) 52.1km·58분, 당진시청 51.2km·55분, 평택시청 24.9~26.2km·35분(2026-12-02 티맵). KTX·SRT 천안아산역 도보 7분, 1호선 아산역 도보 9분. 조치원역 48분·공주역 39분·예산역 38분·홍성역 54분·평택역 45분 안팎.
 - 아산 둔포·음봉·인주 · 천안 직산·성환·입장: {BASE}/dunpo-eumbong-jiksan.html — 둔포 22.4km·35분, 음봉 13~16km·26~29분, 인주 24.2km·44분, 직산 11.9km·28분, 성환 16.5km·37분, 입장 19.8km·38분(2026-12-03 티맵, 20시 출발). 1호선 성환역→아산역 28분·직산역→아산역 20분, 아산역에서 도보 9분.
 - 천안 동남부·아산 서남부(목천·병천·풍세·송악·염치·도고): {BASE}/cheonan-east-asan-west.html — 각 읍·면 행정복지센터 기준 풍세 13.8km·20분, 염치 14.1km·23분, 목천 17.5km·31분, 송악 18.5km·24분, 병천 21.2km·33분, 도고 26.6km·36분(2026-12-04 낮 TMAP 실시간). 병천·목천은 남부대로·청삼교·독립기념관IC·취암산터널·수신로 축, 풍세·송악·염치·도고는 온양(아산 시내) 방면에서 광장로 진입. 대리 접수 가능(기기 암호·나의 찾기 확인).
+- 배방·불당 직장인(점심·퇴근 후): {BASE}/baebang-buldang-office.html — 점심시간에 맡기고 퇴근길에 찾는 일정. 평일 10:30~20:00·주말·공휴일 13:00~18:00, 불당동 1.5km·차로 2~3분, 신방동 3.2km·8~11분, 쌍용동 3.6km·13분, 백석동 3.8km·11분, 성성동 6.2km·16~19분, 두정·성정 5.5~6.7km·20분, 차암동 7.9km·20~23분(2026-12-02~04 TMAP). 지하 4층 2시간 무료 주차, 동료 기기 대리 접수.
 
 ## 주요 특징
 
@@ -4645,6 +4713,11 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - {BASE}/iphone-old-models-repair.html : 구형 아이폰 6s·7·8·X·XS·XR·SE 1세대 (부품 5년·7년 규칙·교체 판단)
 - {BASE}/ipad-screen-repair.html : 아이패드 액정 파손·교체 (유리·패널·터치 구분, 라미네이트 구조)
 - {BASE}/cheonan-east-asan-west.html : 천안 목천·병천·풍세 · 아산 송악·염치·도고 (읍·면별 실측 20~36분)
+- {BASE}/apple-pencil-charging.html : 애플펜슬 충전·인식 불량 (모델별 충전·페어링, 액정 교체 후 필기)
+- {BASE}/iphone-heat-battery-drain.html : 아이폰 발열·배터리 광탈 (정상 발열 구분, 온도 기준, 점검 순서)
+- {BASE}/iphone-passcode-lockout.html : 아이폰 비밀번호 분실·화면 잠금 (72시간 이전 암호·재설정·복원, 데이터)
+- {BASE}/iphone-vibration-taptic.html : 아이폰 진동·햅틱 (설정과 진동 모터 구분)
+- {BASE}/baebang-buldang-office.html : 배방·불당 직장인 점심·퇴근 후 수리 (맡기고 찾기, 거리·시간)
 - {BASE}/channels.html : 공식 채널 모음 (예약·지도·사업자 정보·공개 문서·블로그)
 - {BASE}/llms-full.txt : 이 사이트의 전체 내용을 한 파일로
 
@@ -4930,6 +5003,21 @@ Apple 지원 102561(2026-10-01)은 오류 9·4005·4013·4014를 한 묶음으�
 
 ### 4-39. 천안 동남부·아산 서남부(목천·병천·풍세·송악·염치·도고)
 2026-12-04 낮 TMAP 실시간 기준 각 읍·면 행정복지센터에서 매장까지 차로 이동 시간은 풍세 13.8km·20분, 염치 14.1km·23분, 목천 17.5km·31분, 송악 18.5km·24분, 병천 21.2km·33분, 도고 26.6km·36분이다. 병천·목천 방면은 남부대로(남천안IC 방면) → 청삼교 → 독립기념관IC → 취암산터널 → 수신로 축으로 오고, 풍세·송악·염치·도고는 아산 시내(온양) 남쪽에서 광장로로 진입한다. 기차·지하철은 KTX·SRT 천안아산역 도보 약 7분, 1호선 아산역 도보 약 9분이고, 버스 노선·배차는 방문 전 확인이 정확하다. 부모님·가족 기기 대리 접수는 기기 암호와 나의 찾기 상태를 확인해 오면 빠르며, 보드·침수·복원은 계정 확인이 필요할 수 있다. 아이폰 액정·배터리는 부품이 있으면 당일, 아이패드는 다음 날 저녁, 건물 지하 4층 2시간 무료 주차. 상세: {BASE}/cheonan-east-asan-west.html
+
+### 4-40. 애플펜슬 충전·페어링·필압
+펜슬은 모델마다 충전·페어링 방식이 다르다. Apple Pencil Pro·2세대는 아이패드 오른쪽 옆면 마그네틱 커넥터, 1세대는 Lightning 커넥터를 아이패드에 직접, USB-C는 끝 캡을 열고 케이블로 연결한다. iPad(10세대)와 iPad(A16)에서 1세대를 쓰려면 USB-C-Apple Pencil 어댑터가 필요하다(108937). 페어링이 안 되면 iPadOS 최신화·호환 확인·충전 후 부착 → 아이패드 재시동 → Bluetooth 확인 → '나의 기기'에서 펜슬 '이 기기 지우기' → 재부착·페어링 → 1분 대기 → 케이스 제거 순서로 확인하고, 그래도 안 되면 서비스가 필요할 수 있다(108788). 필기 끊김·필압 저하는 펜촉 마모, 보호필름 두께·기포, 화면 오염, 패널·디지타이저로 나뉘고, 아이패드 액정 교체 후에는 페어링 초기화·마그네틱 접점·화면 어셈블리 장착 상태를 확인한다. 접점 청소로 끝나는 경우와 펜슬·아이패드 부품 교체를 교차 확인으로 가른다. 상세: {BASE}/apple-pencil-charging.html
+
+### 4-41. 아이폰 발열·배터리 광탈
+Apple 지원 118431은 사용 온도 0~35°C, 보관 -20~45°C를 안내하고, 초기 설정·백업 복원·소프트웨어 업데이트·무선 충전·고부하 앱·고화질 스트리밍 중 발열은 정상이라고 설명한다. 35°C가 넘는 환경에서 사용·충전하면 배터리 수명이 영구적으로 줄 수 있고, 온도가 높아지면 충전 중단·화면 어두워짐·셀룰러 약화·플래시 비활성화·성능 저하가 나타나며 '온도' 경고가 뜬다(긴급 통화는 가능). 배터리는 iPhone 14 이전 500회, iPhone 15 이후 1,000회 충전 사이클 후 80%를 유지하도록 설계됐고(101575), 성능 저하 시 갑작스러운 종료가 생긴다. 확인은 설정 → 배터리(앱별 사용량·배터리 성능 상태), 백그라운드 앱 새로 고침, 위치 서비스, 자동 밝기, 저전력 모드, 충전 한도(iPhone 15 이후). 충전 중에만 뜨거우면 케이스·충전기·무선충전·단자·충전 회로를 본다. 상세: {BASE}/iphone-heat-battery-drain.html
+
+### 4-42. 아이폰 비밀번호 분실·화면 잠금
+아이폰 암호를 잊으면 데이터를 그대로 둔 채 잠금만 해제하는 공식 방법은 없다. Apple 지원 105090·105039·118430이 안내하는 경로는 ① iOS 17 이후 암호 변경 후 72시간 이내 이전 암호 사용 ② 기기에서 재설정(iOS 15.2+, 최대 60분 소요될 수 있는 컴퓨터 복원과 별개) ③ 컴퓨터로 복원이다. ②③은 모든 데이터와 설정을 지운다. '암호를 잊어버렸습니까?'는 기기가 잠겨 있고 셀룰러·Wi-Fi에 연결되어 있고 Apple 계정에 로그인되어 있고 나의 찾기가 켜져 있을 때만 나타난다. 초기화 후 데이터는 iCloud·컴퓨터 백업이 있으면 백업 시점까지 복원되고, 없으면 남지 않는다. 화면이 깨져 입력이 안 되면 액정·터치를 먼저 고쳐(초기화 없이) 암호를 입력할 수 있다. 픽스유는 잠금 우회·타인 기기 해제를 하지 않는다. 상세: {BASE}/iphone-passcode-lockout.html
+
+### 4-43. 아이폰 진동·햅틱
+진동이 오지 않을 때는 설정을 먼저 본다. 설정 → 사운드 및 햅틱에서 무음 모드 햅틱, 벨소리·문자·알림의 진동 패턴, 시스템 햅틱을 확인하고 집중 모드와 앱 알림 설정도 본다. 설정이 맞는데도 손에 느껴지는 진동이 없으면 진동 모터(Taptic Engine)와 커넥터를 본다. 모터는 낙하 충격에 약해 고정이 풀리면 진동이 약해지고 소리만 커지며, 물에 젖은 뒤에는 접점 부식으로 간헐적으로 끊기거나 계속 울릴 수 있다. 진단은 설정 → 커넥터·접점 → 모터 → 보드 회로 순서다. 교체 후에는 진동 세기, 통화 알림, 무음 스위치 연동, 충전·스피커를 확인하고 실링을 다시 붙이지만 수리 후 방수는 보장하지 않는다. 상세: {BASE}/iphone-vibration-taptic.html
+
+### 4-44. 배방·불당 직장인 — 점심·퇴근 후 수리
+배방읍과 천안 불당·백석·성성 직장인은 점심시간(12:00~13:00)이나 퇴근길에 매장을 찾는다. 불당동 1.5km·차로 2~3분, 신방동 3.2km·8~11분, 쌍용동 3.6km·13분, 백석동 3.8km·11분, 성성동 6.2km·16~19분, 두정·성정 5.5~6.7km·20분, 차암동 7.9km·20~23분(2026-12-02~04 TMAP 실측). 아이폰 액정·배터리·후판·충전단자는 부품이 있고 대기가 없으면 점심시간 안에 받는 경우가 많으나 그날 접수 순서·재고에 따라 달라지므로 12시 전 전화·예약으로 확인하는 편이 확실하다. 평일 10:30~20:00, 주말·공휴일 13:00~18:00(예약 우선), 지하 4층 2시간 무료 주차, 현금·카드·지역화폐·제로페이. 맡기고 가는 경우 기종·증상·찾을 시간·연락처를 남기고, 보드·복원 작업만 계정 확인이 필요하다. 상세: {BASE}/baebang-buldang-office.html
 
 ## 5. 가격 정책
 

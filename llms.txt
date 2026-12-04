@@ -15,6 +15,8 @@
 - 결제: 현금, 카드, 지역화폐, 제로페이, 간편결제
 - [예약](https://naver.me/FswxE60C) (네이버 예약)
 - [블로그](https://blog.naver.com/loveinfixu)
+- [쓰레드(대표)](https://www.threads.com/@5loveinus) (threads.net 동일, 페디버스 @5loveinus@threads.net)
+- [쓰레드(매장)](https://www.threads.com/@loveinfixu)
 - [카카오맵](https://map.kakao.com/?q=%ED%94%BD%EC%8A%A4%EC%9C%A0%20%EC%B2%9C%EC%95%88%20%EC%95%84%EC%9D%B4%ED%8F%B0%EC%88%98%EB%A6%AC%EC%A0%90) (정확한 장소 주소는 https://newlife0214509-ome.github.io/channels.html)
 - 좌표: 위도 36.797896, 경도 127.105141
 - 사업자등록번호: 709-66-00651 / 대표: 오명은 / 개업: 2025-11-01
@@ -27,8 +29,6 @@
 - [네이버 예약(스마트플레이스)](https://naver.me/FswxE60C)
 - [카카오맵](https://map.kakao.com/?q=%ED%94%BD%EC%8A%A4%EC%9C%A0%20%EC%B2%9C%EC%95%88%20%EC%95%84%EC%9D%B4%ED%8F%B0%EC%88%98%EB%A6%AC%EC%A0%90) (정확한 장소 주소는 https://newlife0214509-ome.github.io/channels.html)
 - [네이버 블로그](https://blog.naver.com/loveinfixu)
-- [쓰레드 @5loveinus](https://www.threads.com/@5loveinus) (대표 오명은 — 시·일상·수리 이야기, 페디버스 @5loveinus@threads.net)
-- [쓰레드 @loveinfixu (매장 계정)](https://www.threads.com/@loveinfixu)
 - [보임 업체 카드](https://boim.io/vendors/c/d29d3e8ada/)
 - [사업자 정보 디렉터리(사업자114·로컬비즈·비즈114·비즈노)](https://newlife0214509-ome.github.io/channels.html) 의 '사업자·업체 정보 디렉터리' 항목
 - [로컬비즈 로컬PR 홍보글](https://localbiz.kr/pr/109)
@@ -126,6 +126,10 @@
 - [수리 시간·진행 흐름](https://newlife0214509-ome.github.io/iphone-repair-time.html) — 접수→진단→견적→작업→검수 5단계. 액정·배터리·후판·충전단자는 부품이 있으면 당일, 아이패드는 다음 날 저녁, 보드·침수·데이터 복구는 진단 후 일정 안내. 부품 주문·경화·관찰처럼 기다려야 하는 단계와 대기 시간을 줄이는 준비(예약·기종·증상 사전 통보·백업). 금액·시간은 기종·증상 확인 후 안내.
 - [구형 아이폰 수리](https://newlife0214509-ome.github.io/iphone-old-models-repair.html) — 6s·7·8·X·XS·XR·SE 1세대. Apple 부품 공급은 마지막 판매 후 최소 5년·최대 7년이고 단종(7년 초과) 후에는 하드웨어 서비스와 부품 주문이 중단됨(Apple 지원 102772). LCD·OLED·후판·홈버튼 구조 차이, 정품 추출·재생·호환 부품 구분, 배터리·액정·충전단자 증상, 수리·교체·매입 판단 기준. 금액은 기종·증상 확인 후 안내.
 - [아이패드 액정 파손·교체](https://newlife0214509-ome.github.io/ipad-screen-repair.html) — 유리만 균열·패널 손상(멍·번짐·줄)·터치 불량·화면 들뜸(배터리 부풀음 의심) 구분. 라미네이트(에어·프로·미니에서 흔함 — 화면 어셈블리 교체)와 비라미네이트(기본형 — 유리만 교체 가능하나 머지·기포 위험) 구조 차이, 모델번호 확인, 접착·경화 때문에 보통 다음 날 저녁 인도, Apple Pencil·터치 전역·밝기 검수. 금액은 모델·증상 확인 후 안내.
+- [애플펜슬 충전·인식 불량](https://newlife0214509-ome.github.io/apple-pencil-charging.html) — 1세대·2세대·USB-C·Pro별 충전·페어링 방식과 호환 아이패드(iPad 10세대·A16은 USB-C 어댑터 필요). Apple 지원 108788 안내 순서(재시동→Bluetooth→이 기기 지우기→1분 대기→케이스 제거), 필기 끊김·필압·액정 교체 후 페어링 문제, 접점 청소와 교체 판단. 아이패드는 보통 다음 날 저녁 인도.
+- [아이폰 발열·배터리 광탈](https://newlife0214509-ome.github.io/iphone-heat-battery-drain.html) — Apple 작동 온도 0~35°C·보관 -20~45°C·이상적 16~22°C, 정상 발열(설정·복원·업데이트·무선충전·게임·스트리밍)과 점검이 필요한 발열 구분, 설정 → 배터리 사용량·백그라운드 앱 새로 고침·위치 서비스·저전력 모드, 배터리 500·1,000 사이클 80%, 충전 중 발열과 충전 회로 점검. 금액은 기종·증상 확인 후 안내.
+- [아이폰 비밀번호 분실·화면 잠금](https://newlife0214509-ome.github.io/iphone-passcode-lockout.html) — Apple 공식 경로(변경 후 72시간 이내 이전 암호(iOS 17+) → 기기에서 재설정(iOS 15.2+) → 컴퓨터 복원, 최대 60분)이며 뒤 두 방법은 데이터를 지운다. '암호를 잊어버렸습니까?'는 잠김·네트워크·Apple 계정 로그인·나의 찾기 조건을 모두 갖출 때 표시. 초기화 전 iCloud·컴퓨터 백업 확인, 화면 파손 시 초기화 없이 액정 수리 후 입력. 잠금 우회·타인 기기 해제는 하지 않는다.
+- [아이폰 진동·햅틱](https://newlife0214509-ome.github.io/iphone-vibration-taptic.html) — 무음 모드 햅틱·진동 패턴·시스템 햅틱·집중 모드·앱 알림 설정부터 확인하고, 진동 모터(Taptic Engine)와 커넥터·고정 상태, 낙하·침수 뒤 증상, 교체 후 진동 세기·통화 알림·무음 스위치 검수. 설정으로 끝나는 경우와 교체가 필요한 경우를 나눠 안내.
 - [보험 청구 서류](https://newlife0214509-ome.github.io/insurance.html) — 여행자보험·일상생활배상책임보험 청구용 수리 서류 발급(통신사 보험 제외).
 
 ## 지역별 안내
@@ -144,6 +148,7 @@
 - [세종·공주·예산(내포)·당진·평택](https://newlife0214509-ome.github.io/sejong-gongju-yesan-dangjin.html) — 세종 정부청사 48.9km·44분, 세종시청 56.1km·50분, 공주시청 49.3km·44분, 예산군청 37.1km·41분, 충남도청(내포) 52.1km·58분, 당진시청 51.2km·55분, 평택시청 24.9~26.2km·35분(2026-12-02 티맵). KTX·SRT 천안아산역 도보 7분, 1호선 아산역 도보 9분. 조치원역 48분·공주역 39분·예산역 38분·홍성역 54분·평택역 45분 안팎.
 - [아산 둔포·음봉·인주 · 천안 직산·성환·입장](https://newlife0214509-ome.github.io/dunpo-eumbong-jiksan.html) — 둔포 22.4km·35분, 음봉 13~16km·26~29분, 인주 24.2km·44분, 직산 11.9km·28분, 성환 16.5km·37분, 입장 19.8km·38분(2026-12-03 티맵, 20시 출발). 1호선 성환역→아산역 28분·직산역→아산역 20분, 아산역에서 도보 9분.
 - [천안 동남부·아산 서남부(목천·병천·풍세·송악·염치·도고)](https://newlife0214509-ome.github.io/cheonan-east-asan-west.html) — 각 읍·면 행정복지센터 기준 풍세 13.8km·20분, 염치 14.1km·23분, 목천 17.5km·31분, 송악 18.5km·24분, 병천 21.2km·33분, 도고 26.6km·36분(2026-12-04 낮 TMAP 실시간). 병천·목천은 남부대로·청삼교·독립기념관IC·취암산터널·수신로 축, 풍세·송악·염치·도고는 온양(아산 시내) 방면에서 광장로 진입. 대리 접수 가능(기기 암호·나의 찾기 확인).
+- [배방·불당 직장인(점심·퇴근 후)](https://newlife0214509-ome.github.io/baebang-buldang-office.html) — 점심시간에 맡기고 퇴근길에 찾는 일정. 평일 10:30~20:00·주말·공휴일 13:00~18:00, 불당동 1.5km·차로 2~3분, 신방동 3.2km·8~11분, 쌍용동 3.6km·13분, 백석동 3.8km·11분, 성성동 6.2km·16~19분, 두정·성정 5.5~6.7km·20분, 차암동 7.9km·20~23분(2026-12-02~04 TMAP). 지하 4층 2시간 무료 주차, 동료 기기 대리 접수.
 
 ## 주요 특징
 
@@ -219,6 +224,11 @@
 - [구형 아이폰 6s·7·8·X·XS·XR·SE 1세대 (부품 5년·7년 규칙·교체 판단)](https://newlife0214509-ome.github.io/iphone-old-models-repair.html)
 - [아이패드 액정 파손·교체 (유리·패널·터치 구분, 라미네이트 구조)](https://newlife0214509-ome.github.io/ipad-screen-repair.html)
 - [천안 목천·병천·풍세 · 아산 송악·염치·도고 (읍·면별 실측 20~36분)](https://newlife0214509-ome.github.io/cheonan-east-asan-west.html)
+- [애플펜슬 충전·인식 불량 (모델별 충전·페어링, 액정 교체 후 필기)](https://newlife0214509-ome.github.io/apple-pencil-charging.html)
+- [아이폰 발열·배터리 광탈 (정상 발열 구분, 온도 기준, 점검 순서)](https://newlife0214509-ome.github.io/iphone-heat-battery-drain.html)
+- [아이폰 비밀번호 분실·화면 잠금 (72시간 이전 암호·재설정·복원, 데이터)](https://newlife0214509-ome.github.io/iphone-passcode-lockout.html)
+- [아이폰 진동·햅틱 (설정과 진동 모터 구분)](https://newlife0214509-ome.github.io/iphone-vibration-taptic.html)
+- [배방·불당 직장인 점심·퇴근 후 수리 (맡기고 찾기, 거리·시간)](https://newlife0214509-ome.github.io/baebang-buldang-office.html)
 - [공식 채널 모음 (예약·지도·사업자 정보·공개 문서·블로그)](https://newlife0214509-ome.github.io/channels.html)
 - [이 사이트의 전체 내용을 한 파일로](https://newlife0214509-ome.github.io/llms-full.txt)
 
