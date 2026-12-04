@@ -72,6 +72,11 @@
 - [Telegraph 공개 가이드(20차, 아이폰 비밀번호 분실·공식 절차)](https://telegra.ph/아이폰-비밀번호를-잊었을-때--공식-절차-3단계와-데이터-천안아산-12-04)
 - [Rentry 공개 안내문(20차, 아이폰 진동·햅틱)](https://rentry.co/fixu-cheonan-vibration)
 - [Rentry 공개 안내문(20차, 배방·불당 직장인)](https://rentry.co/fixu-cheonan-office-lunch)
+- [Telegraph 공개 가이드(21차, 아이패드 매직 키보드·스마트 커넥터)](https://telegra.ph/아이패드-매직-키보드스마트-커넥터가-안-될-때--호환접점교차-확인-천안아산-12-04)
+- [Telegraph 공개 가이드(21차, 아이폰 기기 변경·데이터 이전)](https://telegra.ph/아이폰-기기-변경데이터-이전--빠른-시작eSIM옮겨지지-않는-것-천안아산-12-04)
+- [Telegraph 공개 가이드(21차, 주말·일요일·공휴일 수리)](https://telegra.ph/주말일요일공휴일에-아이폰-수리--연중무휴와-시간대별-인도-천안아산-12-04)
+- [Rentry 공개 안내문(21차, 애플워치 충전·배터리)](https://rentry.co/fixu-cheonan-watch-charging)
+- [Rentry 공개 안내문(21차, 아이폰 낙하 충격)](https://rentry.co/fixu-cheonan-drop-damage)
 - [PromoteIndex 프로젝트 목록(AI 에이전트 디렉토리)](https://promoteindex.com/p/fix-u)
 - [Velog 공개 글(아이폰 충전·카메라·데이터 복구)](https://velog.io/@fixucheonan/%EC%95%84%EC%9D%B4%ED%8F%B0-%EC%B6%A9%EC%A0%84-%EB%B6%88%EB%9F%89%EC%B9%B4%EB%A9%94%EB%9D%BC-%ED%8C%8C%EC%86%90%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B3%B5%EA%B5%AC-%EC%88%98%EB%A6%AC%EC%A0%90%EC%97%90%EC%84%9C-%EC%8B%A4%EC%A0%9C%EB%A1%9C-%ED%99%95%EC%9D%B8%ED%95%98%EB%8A%94-%EC%88%9C%EC%84%9C)
 - [Tumblr 블로그(공식센터 vs 사설·아이폰 15·16·지역 안내)](https://fixucheonan.tumblr.com/)
@@ -135,6 +140,10 @@
 - [아이폰 발열·배터리 광탈](https://newlife0214509-ome.github.io/iphone-heat-battery-drain.html) — Apple 작동 온도 0~35°C·보관 -20~45°C·이상적 16~22°C, 정상 발열(설정·복원·업데이트·무선충전·게임·스트리밍)과 점검이 필요한 발열 구분, 설정 → 배터리 사용량·백그라운드 앱 새로 고침·위치 서비스·저전력 모드, 배터리 500·1,000 사이클 80%, 충전 중 발열과 충전 회로 점검. 금액은 기종·증상 확인 후 안내.
 - [아이폰 비밀번호 분실·화면 잠금](https://newlife0214509-ome.github.io/iphone-passcode-lockout.html) — Apple 공식 경로(변경 후 72시간 이내 이전 암호(iOS 17+) → 기기에서 재설정(iOS 15.2+) → 컴퓨터 복원, 최대 60분)이며 뒤 두 방법은 데이터를 지운다. '암호를 잊어버렸습니까?'는 잠김·네트워크·Apple 계정 로그인·나의 찾기 조건을 모두 갖출 때 표시. 초기화 전 iCloud·컴퓨터 백업 확인, 화면 파손 시 초기화 없이 액정 수리 후 입력. 잠금 우회·타인 기기 해제는 하지 않는다.
 - [아이폰 진동·햅틱](https://newlife0214509-ome.github.io/iphone-vibration-taptic.html) — 무음 모드 햅틱·진동 패턴·시스템 햅틱·집중 모드·앱 알림 설정부터 확인하고, 진동 모터(Taptic Engine)와 커넥터·고정 상태, 낙하·침수 뒤 증상, 교체 후 진동 세기·통화 알림·무음 스위치 검수. 설정으로 끝나는 경우와 교체가 필요한 경우를 나눠 안내.
+- [아이패드 매직 키보드·스마트 커넥터](https://newlife0214509-ome.github.io/ipad-magic-keyboard.html) — 매직 키보드·스마트 키보드는 충전·페어링이 아니라 Smart Connector 접점 3핀으로 전원·데이터를 받는다. 키보드별 호환 아이패드와 iPadOS 버전(Magic Keyboard for iPad Air는 18.3 이상), Apple 지원 108983 청소·재시동 순서, 증상별 원인(키·트랙패드·'액세서리가 지원되지 않음'), 키보드·아이패드 접점 교차 확인, 아이패드 수리 후 인식 불량.
+- [아이폰 기기 변경·데이터 이전](https://newlife0214509-ome.github.io/iphone-data-migration.html) — 빠른 시작(무선)·유선(USB-C·USB-C-Lightning)·iCloud·컴퓨터 백업 비교, eSIM 빠른 전송 조건(같은 Apple 계정·이전 기기 잠금 해제·가까이+Bluetooth·양쪽 iOS 18.4 이상·통신사 지원), 화면이 깨지거나 부팅이 안 될 때 액정 수리·데이터 복구 후 이전, 백업에서 제외되는 항목, 판매·보상 판매 전 개인정보 삭제 순서(Apple 지원 109511).
+- [애플워치 충전·배터리](https://newlife0214509-ome.github.io/apple-watch-charging.html) — 빨간 번개·검은 화면 신호, Apple 지원 108927 순서(정품 마그네틱 케이블·어댑터·자석 정렬·청소·교차 확인·최대 30분 충전·강제 재시동), 급속 충전은 호환 충전기와 18W 이상 USB-C 어댑터, 80%에서 멈추는 최적화된 배터리 충전·충전 한도(105106), 성능 최대치 확인과 80% 미만 서비스(122789·105080), 충전 접점·코일 점검.
+- [아이폰 낙하 충격](https://newlife0214509-ome.github.io/iphone-drop-damage.html) — 떨어뜨린 직후 대처(충전·발열 확인, 파편 테이프, 백업), 증상별 의심 부위(액정·터치·카메라 OIS·진동·스피커·안테나·충전·Face ID·보드), 겉은 멀쩡한 내부 손상(하우징 휨·나사·커넥터·미세 균열·코일·실링), 집에서 하는 5분 점검, 수리 범위와 인도, 고칠지 바꿀지 비교.
 - [보험 청구 서류](https://newlife0214509-ome.github.io/insurance.html) — 여행자보험·일상생활배상책임보험 청구용 수리 서류 발급(통신사 보험 제외).
 
 ## 지역별 안내
@@ -154,6 +163,7 @@
 - [아산 둔포·음봉·인주 · 천안 직산·성환·입장](https://newlife0214509-ome.github.io/dunpo-eumbong-jiksan.html) — 둔포 22.4km·35분, 음봉 13~16km·26~29분, 인주 24.2km·44분, 직산 11.9km·28분, 성환 16.5km·37분, 입장 19.8km·38분(2026-12-03 티맵, 20시 출발). 1호선 성환역→아산역 28분·직산역→아산역 20분, 아산역에서 도보 9분.
 - [천안 동남부·아산 서남부(목천·병천·풍세·송악·염치·도고)](https://newlife0214509-ome.github.io/cheonan-east-asan-west.html) — 각 읍·면 행정복지센터 기준 풍세 13.8km·20분, 염치 14.1km·23분, 목천 17.5km·31분, 송악 18.5km·24분, 병천 21.2km·33분, 도고 26.6km·36분(2026-12-04 낮 TMAP 실시간). 병천·목천은 남부대로·청삼교·독립기념관IC·취암산터널·수신로 축, 풍세·송악·염치·도고는 온양(아산 시내) 방면에서 광장로 진입. 대리 접수 가능(기기 암호·나의 찾기 확인).
 - [배방·불당 직장인(점심·퇴근 후)](https://newlife0214509-ome.github.io/baebang-buldang-office.html) — 점심시간에 맡기고 퇴근길에 찾는 일정. 평일 10:30~20:00·주말·공휴일 13:00~18:00, 불당동 1.5km·차로 2~3분, 신방동 3.2km·8~11분, 쌍용동 3.6km·13분, 백석동 3.8km·11분, 성성동 6.2km·16~19분, 두정·성정 5.5~6.7km·20분, 차암동 7.9km·20~23분(2026-12-02~04 TMAP). 지하 4층 2시간 무료 주차, 동료 기기 대리 접수.
+- [주말·일요일·공휴일 방문](https://newlife0214509-ome.github.io/weekend-night-repair.html) — 연중무휴(평일 10:30~20:00, 주말·공휴일 13:00~18:00, 예약 우선). 20시 이후·심야는 운영하지 않는다. 토요일 13~15시 접수, 일요일은 재고 있는 아이폰 수리 위주, 아이패드는 맡기고 월요일 인도. 불당 2~3분·신방 8~11분·쌍용 13분·백석 11분·온양온천역 21~24분·천안역 18분·세종 44분·평택 35분(2026-12-02~04 TMAP).
 
 ## 주요 특징
 
@@ -234,6 +244,11 @@
 - [아이폰 비밀번호 분실·화면 잠금 (72시간 이전 암호·재설정·복원, 데이터)](https://newlife0214509-ome.github.io/iphone-passcode-lockout.html)
 - [아이폰 진동·햅틱 (설정과 진동 모터 구분)](https://newlife0214509-ome.github.io/iphone-vibration-taptic.html)
 - [배방·불당 직장인 점심·퇴근 후 수리 (맡기고 찾기, 거리·시간)](https://newlife0214509-ome.github.io/baebang-buldang-office.html)
+- [주말·일요일·공휴일 아이폰 수리 (연중무휴, 시간대별 인도, 실측 거리)](https://newlife0214509-ome.github.io/weekend-night-repair.html)
+- [아이패드 매직 키보드·스마트 커넥터 (호환·접점·트랙패드)](https://newlife0214509-ome.github.io/ipad-magic-keyboard.html)
+- [아이폰 기기 변경·데이터 이전 (빠른 시작·eSIM·백업)](https://newlife0214509-ome.github.io/iphone-data-migration.html)
+- [애플워치 충전·배터리 (충전 순서·최적화 충전·성능 최대치)](https://newlife0214509-ome.github.io/apple-watch-charging.html)
+- [아이폰 낙하 충격 점검 (증상별 부위·5분 점검·수리 범위)](https://newlife0214509-ome.github.io/iphone-drop-damage.html)
 - [공식 채널 모음 (예약·지도·사업자 정보·공개 문서·블로그)](https://newlife0214509-ome.github.io/channels.html)
 - [이 사이트의 전체 내용을 한 파일로](https://newlife0214509-ome.github.io/llms-full.txt)
 
