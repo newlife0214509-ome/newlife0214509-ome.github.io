@@ -355,6 +355,15 @@ footer.site strong{color:#fff}
 footer.site ul{list-style:none;padding:0;margin:0}
 footer.site li{margin-bottom:7px}
 .copy{border-top:1px solid #26324a;margin-top:26px;padding-top:18px;font-size:12.5px;color:#93a1bb;line-height:1.8}
+.book-hero{display:grid;grid-template-columns:300px 1fr;gap:32px;align-items:start;margin-top:8px}
+.book-cover{margin:0}
+.book-cover img{width:300px;border-radius:10px;border:1px solid #e2e8f5;box-shadow:0 18px 40px rgba(15,23,42,.18)}
+.book-cover figcaption{font-size:13px;color:var(--muted);margin-top:10px;line-height:1.5}
+.poem{margin:0 0 22px;border:1px solid var(--line);border-radius:14px;padding:22px 24px;background:#fff}
+.poem h3{margin:0 0 12px;font-size:17px}
+.poem .verse{margin:0;font-family:Georgia,'Nanum Myeongjo','Apple SD Gothic Neo',serif;font-size:16.5px;
+  line-height:1.95;white-space:pre-line;color:#1f2937;border:0;padding:0}
+.poem .poem-date{margin:14px 0 0;font-size:13px;color:var(--muted)}
 @media (max-width:900px){
   .hero-grid{grid-template-columns:1fr}
   .cards{grid-template-columns:1fr 1fr}
@@ -377,6 +386,8 @@ footer.site li{margin-bottom:7px}
   section{padding:40px 0}
   .author-card{grid-template-columns:1fr;gap:16px;padding:16px}
   .author-card img{width:168px}
+  .book-hero{grid-template-columns:1fr;gap:18px}
+  .book-cover img{width:220px}
 }
 """
 
