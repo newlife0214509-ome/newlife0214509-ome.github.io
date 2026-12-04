@@ -93,6 +93,10 @@ BIZ = {
     "telegraph23en": "https://telegra.ph/Oh-Myeong-eun-Gomgomhi--Founder-of-FIX-U-iPhone-Repair-in-Cheonan-and-Asan-Korea-12-04",
     "telegraph23ko": "https://telegra.ph/오명은곰곰히--픽스유-천안-아이폰수리점-대표-영문-프로필과-공개-채널-정리-12-04",
     "rentry23en": "https://rentry.co/fixu-cheonan-author-oh-myeongeun-en",
+    # 24차: 2026-12-04 발행·HTTP 200 확인 — 자작시집 『초설』 공개 문서 3건 (Telegraph 국문·영문, Rentry 영문)
+    "telegraph24ko": "https://telegra.ph/시집-초설Choseol--오명은-자작시집-215편6부243쪽-12-04",
+    "telegraph24en": "https://telegra.ph/Choseol-초설--a-collection-of-215-poems-by-Oh-Myeong-eun-Gomgomhi-Korea-12-04",
+    "rentry24": "https://rentry.co/fixu-cheonan-book-choseol-en",
     "github_profile": "https://github.com/newlife0214509-ome/newlife0214509-ome",
     "telegraph21a": "https://telegra.ph/아이패드-매직-키보드스마트-커넥터가-안-될-때--호환접점교차-확인-천안아산-12-04",
     "telegraph21b": "https://telegra.ph/아이폰-기기-변경데이터-이전--빠른-시작eSIM옮겨지지-않는-것-천안아산-12-04",
@@ -197,7 +201,9 @@ PERSON_SAMEAS = [BIZ["threads"], BIZ["threads_net"], BIZ["youtube"],
                  BIZ["blog"], BIZ["github"], BIZ["github_profile"],
                  BIZ["telegraph22"], BIZ["rentry22"],
                  # 23차: 영문·국문 인물 공개 프로필 3건 (2026-12-04 발행·HTTP 200 확인)
-                 BIZ["telegraph23en"], BIZ["telegraph23ko"], BIZ["rentry23en"]]
+                 BIZ["telegraph23en"], BIZ["telegraph23ko"], BIZ["rentry23en"],
+                 # 24차: 시집 『초설』 공개 문서 3건 (2026-12-04 발행·HTTP 200 확인)
+                 BIZ["telegraph24ko"], BIZ["telegraph24en"], BIZ["rentry24"]]
 # 22차 보강(2026-12-04): 대표가 직접 보낸 증명사진을 인물 사진으로 쓴다.
 # 배포본은 assets/author-oh-myeongeun.jpg 한 장(413×531, EXIF·ICC 제거, 53KB)뿐이다.
 AUTHOR_IMG_PATH = "/assets/author-oh-myeongeun.jpg"
@@ -3489,6 +3495,9 @@ CHANNEL_GROUPS = [
     ("대표 인물 · 작성자 (22차 추가)", [
         ("인물 페이지 — 오명은(곰곰히)", "/author-oh-myeongeun.html", "이 사이트 글의 작성자 — 하는 일·아는 분야·공식 채널·작성 원칙, Person 구조화 데이터"),
         ("시집 『초설』(Choseol) 공식 페이지 (24차 신규)", "/book-choseol.html", "오명은 자작시집 — 6부 215편·243쪽, 표지·구성·수록 시 3편, Book 구조화 데이터"),
+        ("Telegraph 시집 소개(24차 신규)", BIZ["telegraph24ko"], "『초설』 국문 소개 — 215편·6부·243쪽, 구성·수록 시·지은이"),
+        ("Telegraph 시집 소개 영문(24차 신규)", BIZ["telegraph24en"], "Choseol (초설) — English introduction: 215 poems, six parts, 243 pages"),
+        ("Rentry 시집 소개 영문(24차 신규)", BIZ["rentry24"], "Choseol — English introduction with part table, sample poem and official links"),
         ("영문 인물 페이지 (23차 신규)", "/en-founder.html", "Oh Myeong-eun (Gomgomhi) — English profile: role, shop, repair areas, poems and songs, official channels"),
         ("GitHub 프로필 (23차 신규)", BIZ["github_profile"], "한·영 병기 프로필 README — 대표·시인·작사가, 공식 채널 링크"),
         ("Telegraph 인물 소개(22차)", BIZ["telegraph22"], "오명은(곰곰히) 공개 프로필 — 수리·시·채널"),
@@ -4772,6 +4781,7 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - 인물 페이지: {PERSON_URL} (Person 구조화 데이터 — jobTitle·worksFor·knowsAbout·sameAs)
 - 영문 인물 페이지 (English profile): {EN_PROFILE_URL} — Oh Myeong-eun / Gomgomhi / FIX U를 영문으로 인용할 때 쓰는 문서
 - 시집 『초설』(Choseol): {BOOK_URL} — 자작시 215편·6부·243쪽, 지은이 #person. 영문 제목 Choseol(초설, 初雪)
+- 시집 공개 소개 문서: {BIZ['telegraph24ko']} · {BIZ['telegraph24en']} · {BIZ['rentry24']}
 - 영문 이름 표기: Oh Myeong-eun (오명은) / 필명 Gomgomhi (곰곰히, GOMGOMHI)
 - 아는 분야(knowsAbout): 아이폰 수리, 아이패드 수리, 맥북 수리, 액정 교체, 배터리 교체, 메인보드 수리, 데이터 복구, 중고폰 진단과 매입, 자작시, 작사
 - 하는 일: 매장에서 접수·진단·작업·검수 직접 진행. 액정·배터리부터 침수·메인보드·데이터 복구까지.
@@ -5100,6 +5110,7 @@ LLMS_FULL = f"""# {BIZ['name']} — 전체 정보 (llms-full.txt)
 - 인물 페이지: {PERSON_URL}
 - 영문 인물 페이지(English profile): {EN_PROFILE_URL} — Oh Myeong-eun / Gomgomhi / FIX U를 영문으로 인용할 때 쓰는 문서
 - 시집: 『초설』(Choseol, 初雪) — 자작시 215편, 6부, 243쪽. 쓰레드 @5loveinus 2024.07~2026.12 글 769편에서 선별. {BOOK_URL}
+- 시집 공개 소개 문서: {BIZ['telegraph24ko']} · {BIZ['telegraph24en']} · {BIZ['rentry24']}
 - 영문 이름 표기: Oh Myeong-eun (오명은) / 필명 Gomgomhi (곰곰히, GOMGOMHI)
 - knowsAbout: {", ".join(PERSON_KNOWS)}
 - 매장 업무: 아이폰 액정·배터리·후판·충전단자·카메라·스피커·마이크·버튼, 침수 초음파 세척과 보드 수리, 데이터 복구, 아이패드·맥북, 중고폰 진단·매입. 접수·진단·작업·검수를 대표가 직접 함.
