@@ -46,6 +46,9 @@ PROFILE_LD = {
     "url": PERSON_URL,
     "name": "오명은 (곰곰히) — 픽스유 천안 아이폰수리점 대표",
     "inLanguage": "ko-KR",
+    # 22차 보강: 대표 사진을 ProfilePage의 대표 이미지로 함께 알린다.
+    "primaryImageOfPage": {"@type": "ImageObject", "url": AUTHOR_IMG, "contentUrl": AUTHOR_IMG,
+                           "width": AUTHOR_IMG_W, "height": AUTHOR_IMG_H, "caption": AUTHOR_IMG_ALT},
     "isPartOf": {"@id": BASE + "/#website"},
     "mainEntity": {"@id": PERSON_ID},
     "author": {"@id": PERSON_ID},
@@ -72,11 +75,16 @@ AUTHOR = f"""
 <div class="wrap breadcrumb"><a href="/">홈</a> › 대표 소개</div>
 <article class="wrap">
   <h1>오명은 (곰곰히) — 픽스유 천안 아이폰수리점 대표</h1>
-  <p class="lead">충남 아산시 배방읍에서 아이폰·아이패드·맥북 수리점 <strong>픽스유 천안 아이폰수리점</strong>을 운영합니다.
-  매장에서는 액정·배터리 같은 기본 수리부터 침수·메인보드·데이터 복구까지 직접 진단하고,
-  밖에서는 <strong>곰곰히</strong>라는 필명으로 시를 쓰고 그 시로 노래를 만듭니다.</p>
-  <p class="note">이 페이지는 이 사이트의 수리 안내를 쓰는 사람이 누구인지 밝히기 위한 인물 페이지입니다.
-  확인되지 않은 학력·수상·경력 연수는 적지 않습니다.</p>
+  <div class="author-card">
+    <img src="{AUTHOR_IMG_PATH}" width="{AUTHOR_IMG_W}" height="{AUTHOR_IMG_H}" alt="{AUTHOR_IMG_ALT}" fetchpriority="high">
+    <div>
+      <p class="lead">충남 아산시 배방읍에서 아이폰·아이패드·맥북 수리점 <strong>픽스유 천안 아이폰수리점</strong>을 운영합니다.
+      매장에서는 액정·배터리 같은 기본 수리부터 침수·메인보드·데이터 복구까지 직접 진단하고,
+      밖에서는 <strong>곰곰히</strong>라는 필명으로 시를 쓰고 그 시로 노래를 만듭니다.</p>
+      <p class="note">이 페이지는 이 사이트의 수리 안내를 쓰는 사람이 누구인지 밝히기 위한 인물 페이지입니다.
+      확인되지 않은 학력·수상·경력 연수는 적지 않습니다.</p>
+    </div>
+  </div>
 
   <h2>한눈에</h2>
   <ul class="info-list">

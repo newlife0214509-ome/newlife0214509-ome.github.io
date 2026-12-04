@@ -189,6 +189,12 @@ PERSON_SAMEAS = [BIZ["threads"], BIZ["threads_net"], BIZ["youtube"],
                  BIZ["insta_rep"], BIZ["insta_fixu"], BIZ["insta_cou"],
                  BIZ["blog"], BIZ["github"],
                  BIZ["telegraph22"], BIZ["rentry22"]]
+# 22차 보강(2026-12-04): 대표가 직접 보낸 증명사진을 인물 사진으로 쓴다.
+# 배포본은 assets/author-oh-myeongeun.jpg 한 장(413×531, EXIF·ICC 제거, 53KB)뿐이다.
+AUTHOR_IMG_PATH = "/assets/author-oh-myeongeun.jpg"
+AUTHOR_IMG = BASE + AUTHOR_IMG_PATH
+AUTHOR_IMG_W, AUTHOR_IMG_H = 413, 531
+AUTHOR_IMG_ALT = "오명은(곰곰히) — 픽스유 천안 아이폰수리점 대표 프로필 사진"
 PERSON_KNOWS = ["아이폰 수리", "아이패드 수리", "맥북 수리", "액정 교체", "배터리 교체",
                 "메인보드 수리", "데이터 복구", "중고폰 진단과 매입", "자작시", "작사"]
 
@@ -208,6 +214,8 @@ def person_ld():
         "url": PERSON_URL,
         "description": ("충남 아산시 배방읍에서 아이폰·아이패드·맥북 수리점 픽스유 천안 아이폰수리점을 운영하는 대표. "
                         "매장에서 수리를 직접 진단하고, 곰곰히라는 필명으로 시를 쓰고 그 시로 노래를 만든다."),
+        "image": {"@type": "ImageObject", "url": AUTHOR_IMG, "contentUrl": AUTHOR_IMG,
+                  "width": AUTHOR_IMG_W, "height": AUTHOR_IMG_H, "caption": AUTHOR_IMG_ALT},
         "jobTitle": "대표 · 아이폰·아이패드·맥북 수리",
         "worksFor": {"@id": BASE + "/#fixu"},
         "workLocation": {"@id": BASE + "/#fixu"},
@@ -301,6 +309,11 @@ th{background:var(--soft);font-weight:700}
 .cta p{color:#dbe7ff;margin:0 0 20px}
 .cta .btn.ghost{background:#fff;color:var(--blue);border-color:#fff;font-weight:800}
 .note{font-size:14px;color:var(--muted);background:#fffdf3;border:1px solid #f3e3a3;border-radius:10px;padding:14px 16px}
+.author-card{display:grid;grid-template-columns:200px 1fr;gap:24px;align-items:start;border:1px solid var(--line);
+  border-radius:16px;background:var(--soft);padding:20px;margin:0 0 26px}
+.author-card img{width:200px;height:auto;border-radius:12px;border:1px solid #e2e8f5;background:#fff}
+.author-card .lead{margin:0 0 12px;color:#374151}
+.author-card .note{margin:0;background:#fff}
 .breadcrumb{font-size:13.5px;color:var(--muted);padding:16px 0 0}
 .breadcrumb a{color:var(--muted)}
 article{padding:26px 0 54px}
@@ -340,6 +353,8 @@ footer.site li{margin-bottom:7px}
   .hd .call{margin-left:auto}
   .hero{padding-top:26px}
   section{padding:40px 0}
+  .author-card{grid-template-columns:1fr;gap:16px;padding:16px}
+  .author-card img{width:168px}
 }
 """
 
@@ -534,8 +549,20 @@ def graph_ld(nodes):
     return ld({"@context": "https://schema.org", "@graph": graph})
 
 
-def page(path, title, desc, body, active, extra_ld=None, og_image="/images/og-fixu.jpg", robots="index,follow", page_ld=True):
+def page(path, title, desc, body, active, extra_ld=None, og_image="/images/og-fixu.jpg", robots="index,follow", page_ld=True,
+         og_image_alt="", og_image_size=None):
     url = BASE + ("/" if path == "index.html" else "/" + path)
+    # 공유 카드 보강(2026-12-04): og:image를 페이지별로 바꾼 경우에만 그 이미지의 alt·크기와
+    # twitter:image를 덧붙인다. 나머지 페이지는 <head> 상한(9.3KB)을 지키려고 기존 그대로 둔다.
+    og_extra = ""
+    if og_image_alt:
+        _w, _h = og_image_size or (0, 0)
+        og_extra = f'<meta property="og:image:alt" content="{og_image_alt}">\n'
+        if _w and _h:
+            og_extra += (f'<meta property="og:image:width" content="{_w}">\n'
+                         f'<meta property="og:image:height" content="{_h}">\n')
+        og_extra += f'<meta name="twitter:image" content="{BASE}{og_image}">\n'
+        og_extra += f'<meta name="twitter:image:alt" content="{og_image_alt}">\n'
     hub = path in HUBS
     # 지역 페이지처럼 페이지별 LocalBusiness 노드를 직접 주는 경우 기본 노드를 중복 출력하지 않는다.
     extra = list(extra_ld or [])
@@ -577,7 +604,7 @@ def page(path, title, desc, body, active, extra_ld=None, og_image="/images/og-fi
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="{url}">
 <meta property="og:image" content="{BASE}{og_image}">
-<meta name="twitter:card" content="summary_large_image">
+{og_extra}<meta name="twitter:card" content="summary_large_image">
 <meta name="geo.region" content="KR-44">
 <meta name="geo.placename" content="아산시 배방읍">
 <meta name="geo.position" content="{BIZ['lat']};{BIZ['lng']}">
@@ -4530,8 +4557,13 @@ PAGES = {
 }
 
 for fname, (title, desc, body, active, extra) in PAGES.items():
+    # 22차 보강: 인물 페이지의 공유 카드·구조화 이미지는 대표 사진을 쓴다.
+    pg_kw = {}
+    if fname == "author-oh-myeongeun.html":
+        pg_kw = dict(og_image=AUTHOR_IMG_PATH, og_image_alt=AUTHOR_IMG_ALT,
+                     og_image_size=(AUTHOR_IMG_W, AUTHOR_IMG_H))
     with open(os.path.join(OUT, fname), "w", encoding="utf-8") as f:
-        f.write(page(fname, title, desc, body, active, extra))
+        f.write(page(fname, title, desc, body, active, extra, **pg_kw))
 
 with open(os.path.join(OUT, "404.html"), "w", encoding="utf-8") as f:
     f.write(page("404.html", "페이지를 찾을 수 없습니다 — " + BIZ["name"], "찾으시는 페이지가 없습니다. 픽스유 천안 아이폰수리점(충남 아산시 배방읍 광장로 177-10)의 수리 항목·오시는 길·자주 묻는 질문은 홈에서 확인하실 수 있습니다.", NF, "", robots="noindex,follow"))
