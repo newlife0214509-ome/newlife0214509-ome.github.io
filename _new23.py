@@ -89,7 +89,7 @@ _EN_LINKS = [
     ("Telegraph — English profile", BIZ["telegraph23en"], "Public English profile"),
     ("Telegraph — Korean profile", BIZ["telegraph23ko"], "Public Korean profile of the English page"),
     ("Rentry — English profile", BIZ["rentry23en"], "Public English profile"),
-    ("Poetry collection — Choseol (초설)", "/book-choseol.html", "215 poems, six parts, 243 pages, in Korean"),
+    ("Poetry collection — Choseol (초설)", "/book-choseol.html", "132 poems, six parts, 160 pages, in Korean — and the English edition, CHOSEOL: The First Snow"),
     ("Channel list (official site)", "/channels.html", "Every public channel in one place"),
 ]
 
@@ -169,11 +169,23 @@ ENF = f"""
   <p>On Threads <a href="{BIZ['threads']}" target="_blank" rel="noopener me">@5loveinus</a> he explains the pen name
   as <strong>“곰곰히 = 곰곰이 + 천천히”</strong> — thinking something over carefully, and slowly — and describes his
   writing, in translation, as <em>“words that resonate, the way rainwater gathers to make a sea — poems by the owner
-  of FIX U, the iPhone repair shop in Cheonan and Asan.”</em> In December 2026 he gathered 215 of those
-  poems — chosen from 769 posts published between July 2024 and December 2026 — into a first collection,
-  <em>초설</em> (Choseol, “First Snow”): six parts, 243 pages, in Korean. The cover, the six parts and three of
-  the poems are on the <a href="/book-choseol.html">Choseol page</a>. Poems and songs are a separate body of
-  work from the repair guides.</p>
+  of FIX U, the iPhone repair shop in Cheonan and Asan.”</em> In December 2026 he gathered the poems from that
+  record — 215 of them in the first draft, then 132 after a final revision — into a first collection,
+  <em>초설</em> (Choseol, “First Snow”): six parts, 160 pages, in Korean, sent to Bookk (paperback) and
+  Upaper (ebook) for publication. The cover, the six parts and three of the poems are on the
+  <a href="/book-choseol.html">Choseol page</a>. Poems and songs are a separate body of work from the repair
+  guides.</p>
+
+  <h2>CHOSEOL: The First Snow — the English edition</h2>
+  <p>All 132 poems also appear in English as <strong>CHOSEOL: The First Snow — A Collection of Poems</strong>,
+  translated line by line by Gomgomhi, with the Korean titles kept beside the English ones. The edition is
+  5.5 × 8.5 inches, 172 pages, with seven full-page plates, and is published through Amazon Kindle Direct
+  Publishing: a Kindle eBook (US$4.99, enrolled in KDP Select) and a paperback (US$12.99, ISBN
+  <strong>979-8-14872-663-0</strong>), both available worldwide once approved.</p>
+  <p>As of 5 December 2026 both editions are <strong>in review at Amazon KDP</strong> — the Kindle eBook
+  (ASIN A8X565HXCK46Q) and the paperback (GFW6DNY3E89). Store links will be added to the
+  <a href="/book-choseol.html">Choseol page</a> when the review is complete. The edition opens with two lines from
+  one of the poems, 「It Is Not the Snow That Falls」: <em>“Snow does not fall on us. We fall into the snow.”</em></p>
 
   <h2>Coffee U — a 24-hour unmanned café</h2>
   <p>He also runs <strong>Coffee U</strong> (커피유), a 24-hour unmanned café. It is a separate business from the

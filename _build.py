@@ -11,7 +11,7 @@ import os
 
 BASE = "https://newlife0214509-ome.github.io"
 OUT = os.path.dirname(os.path.abspath(__file__))
-TODAY = "2026-12-04"
+TODAY = "2026-12-05"
 
 BIZ = {
     "name": "픽스유 천안 아이폰수리점",
@@ -3494,9 +3494,9 @@ CHANNEL_GROUPS = [
     ]),
     ("대표 인물 · 작성자 (22차 추가)", [
         ("인물 페이지 — 오명은(곰곰히)", "/author-oh-myeongeun.html", "이 사이트 글의 작성자 — 하는 일·아는 분야·공식 채널·작성 원칙, Person 구조화 데이터"),
-        ("시집 『초설』(Choseol) 공식 페이지 (24차 신규)", "/book-choseol.html", "오명은 자작시집 — 6부 215편·243쪽, 표지·구성·수록 시 3편, Book 구조화 데이터"),
-        ("Telegraph 시집 소개(24차 신규)", BIZ["telegraph24ko"], "『초설』 국문 소개 — 215편·6부·243쪽, 구성·수록 시·지은이"),
-        ("Telegraph 시집 소개 영문(24차 신규)", BIZ["telegraph24en"], "Choseol (초설) — English introduction: 215 poems, six parts, 243 pages"),
+        ("시집 『초설』(Choseol) 공식 페이지 (24차 신규)", "/book-choseol.html", "오명은 자작시집 개정판 — 6부 132편·종이책 160쪽, 종이책·전자책·영문판 출간 정보, 표지·수록 시 3편, Book 구조화 데이터"),
+        ("Telegraph 시집 소개(24차 신규)", BIZ["telegraph24ko"], "『초설』 국문 소개 — 초판 215편·6부·243쪽 기준 문서(개정판 132편은 공식 페이지 참조)"),
+        ("Telegraph 시집 소개 영문(24차 신규)", BIZ["telegraph24en"], "Choseol (초설) — English introduction, first-edition draft (215 poems); see the official page for the 132-poem revised edition"),
         ("Rentry 시집 소개 영문(24차 신규)", BIZ["rentry24"], "Choseol — English introduction with part table, sample poem and official links"),
         ("영문 인물 페이지 (23차 신규)", "/en-founder.html", "Oh Myeong-eun (Gomgomhi) — English profile: role, shop, repair areas, poems and songs, official channels"),
         ("GitHub 프로필 (23차 신규)", BIZ["github_profile"], "한·영 병기 프로필 README — 대표·시인·작사가, 공식 채널 링크"),
@@ -3584,7 +3584,7 @@ CHANNELS_BODY.append("""<table>
 <tr><td><a href="/">홈</a></td><td>매장 소개·수리 항목·위치·자주 묻는 질문</td></tr>
 <tr><td><a href="/services.html">수리 항목</a></td><td>증상별 수리 안내</td></tr>
 <tr><td><a href="/author-oh-myeongeun.html">대표 소개(오명은)</a></td><td>글쓴이 소개·하는 일·공식 채널·작성 원칙</td></tr>
-<tr><td><a href="/book-choseol.html">시집 『초설』(Choseol)</a></td><td>자작시집 — 6부 215편·243쪽, 표지·구성·수록 시</td></tr>
+<tr><td><a href="/book-choseol.html">시집 『초설』(Choseol)</a></td><td>자작시집 개정판 — 6부 132편·종이책 160쪽, 종이책·전자책·영문판 출간 정보, 수록 시</td></tr>
 <tr><td><a href="/en-founder.html">영문 인물 소개 (English)</a></td><td>Oh Myeong-eun — role, shop facts, repair areas, poems and songs, channels (EN)</td></tr>
 <tr><td><a href="/visit.html">오시는 길</a></td><td>주소·주차·영업시간·교통편</td></tr>
 <tr><td><a href="/faq.html">자주 묻는 질문</a></td><td>예약·비용·데이터·AS·보험·주차</td></tr>
@@ -4623,11 +4623,11 @@ PAGES = {
                                  AUTHOR, "/author-oh-myeongeun.html", [PROFILE_LD, person_ld(), AUTHOR_FAQ_LD, crumbs("대표 소개", "author-oh-myeongeun.html")]),
     # 23차 신규: 영문 인물 허브 — 글로벌 AI·검색이 Oh Myeong-eun / Gomgomhi / FIX U를 정확히 인용하게 한다.
     "en-founder.html": ("Oh Myeong-eun (Gomgomhi) — Founder of FIX U, iPhone Repair in Cheonan·Asan, Korea",
-                        "English profile of Oh Myeong-eun (오명은, pen name Gomgomhi), founder of FIX U Cheonan iPhone Repair in Baebang-eup, Asan, Korea. iPhone, iPad and MacBook repair, data recovery, poems and songs, official channels.",
+                        "English profile of Oh Myeong-eun (오명은, pen name Gomgomhi), founder of FIX U Cheonan iPhone Repair in Baebang-eup, Asan, Korea. iPhone, iPad and MacBook repair, data recovery, poems and songs, the poetry collection 초설 (Choseol) and its English edition CHOSEOL: The First Snow, official channels.",
                         ENF, "/en-founder.html", [EN_PROFILE_LD, EN_FAQ_LD, EN_CRUMBS]),
     # 24차 신규: 자작시집 『초설』 — Book 구조화 데이터(지은이 #person)와 표지·6부 구성·수록 시 3편.
-    "book-choseol.html": ("초설 (Choseol) — 오명은 자작시집 | 자작시 215편·6부·243쪽",
-                          "오명은(곰곰히)의 자작시집 『초설』(Choseol). 2024년 7월부터 2026년 12월까지 쓰레드 @5loveinus에 올린 글 769편에서 고른 자작시 215편, 6부 243쪽. 표지와 6부 구성, 수록 시 3편, 지은이 소개.",
+    "book-choseol.html": ("초설 (Choseol) — 오명은 자작시집 개정판 | 자작시 132편·6부·160쪽",
+                          "오명은(곰곰히)의 자작시집 『초설』(Choseol) 개정판. 쓰레드 @5loveinus에 올린 글 769편에서 시로 남은 132편, 6부 160쪽. 종이책(부크크)·전자책(유페이퍼)·영문판 CHOSEOL: The First Snow(Amazon KDP) 출간 정보와 수록 시 3편, 지은이 소개.",
                           BOOK, "/book-choseol.html", [BOOK_LD, BOOK_CRUMBS]),
 }
 
@@ -4780,7 +4780,7 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - 직함: 픽스유 천안 아이폰수리점 대표 · 아이폰·아이패드·맥북 수리
 - 인물 페이지: {PERSON_URL} (Person 구조화 데이터 — jobTitle·worksFor·knowsAbout·sameAs)
 - 영문 인물 페이지 (English profile): {EN_PROFILE_URL} — Oh Myeong-eun / Gomgomhi / FIX U를 영문으로 인용할 때 쓰는 문서
-- 시집 『초설』(Choseol): {BOOK_URL} — 자작시 215편·6부·243쪽, 지은이 #person. 영문 제목 Choseol(초설, 初雪)
+- 시집 『초설』(Choseol): {BOOK_URL} — 자작시 132편(개정판)·6부·종이책 160쪽, 지은이 #person. 영문 제목 Choseol(초설, 初雪), 영문판 CHOSEOL: The First Snow(172쪽)
 - 시집 공개 소개 문서(국문, Telegraph): {BIZ['telegraph24ko']}
 - 시집 공개 소개 문서(영문, Telegraph): {BIZ['telegraph24en']}
 - 시집 공개 소개 문서(영문, Rentry): {BIZ['rentry24']}
@@ -5028,7 +5028,7 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - {BASE}/iphone-drop-damage.html : 아이폰 낙하 충격 점검 (증상별 부위·5분 점검·수리 범위)
 - {BASE}/author-oh-myeongeun.html : 대표 인물(오명은·곰곰히) — 하는 일·아는 분야·공식 채널·작성 원칙
 - {BASE}/en-founder.html : English profile — Oh Myeong-eun (Gomgomhi), founder of FIX U, iPhone repair in Cheonan and Asan
-- {BASE}/book-choseol.html : 시집 『초설』(Choseol) — 오명은 자작시집, 6부 215편·243쪽, 표지·구성·수록 시 3편
+- {BASE}/book-choseol.html : 시집 『초설』(Choseol) — 오명은 자작시집 개정판, 6부 132편·종이책 160쪽, 종이책(부크크)·전자책(유페이퍼)·영문판(Amazon KDP) 출간 정보, 표지·수록 시 3편
 - {BASE}/channels.html : 공식 채널 모음 (예약·지도·사업자 정보·공개 문서·블로그)
 - {BASE}/llms-full.txt : 이 사이트의 전체 내용을 한 파일로
 
@@ -5111,7 +5111,9 @@ LLMS_FULL = f"""# {BIZ['name']} — 전체 정보 (llms-full.txt)
 - 직함: 픽스유 천안 아이폰수리점 대표. 개업 {BIZ['opened']}(사업자등록 기준).
 - 인물 페이지: {PERSON_URL}
 - 영문 인물 페이지(English profile): {EN_PROFILE_URL} — Oh Myeong-eun / Gomgomhi / FIX U를 영문으로 인용할 때 쓰는 문서
-- 시집: 『초설』(Choseol, 初雪) — 자작시 215편, 6부, 243쪽. 쓰레드 @5loveinus 2024.07~2026.12 글 769편에서 선별. {BOOK_URL}
+- 시집: 『초설』(Choseol, 初雪) — 자작시 132편(개정판), 6부, 종이책 160쪽. 쓰레드 @5loveinus 2024.07~2026.12 글 769편 → 215편 초판 → 83편을 덜어내 132편. {BOOK_URL}
+  - 판본: 종이책 부크크 POD(도서번호 715766, 15,000원, ISBN은 승인 후 발급) · 전자책 유페이퍼(책키 356229, 6,500원) — 둘 다 2026-12-05 기준 출간 심사 중
+  - 영문판: CHOSEOL: The First Snow — A Collection of Poems, Myeongeun Oh, translated by Gomgomhi, 132편, 172쪽. Kindle $4.99(ASIN A8X565HXCK46Q, KDP Select) · Paperback $12.99(ISBN 979-8-14872-663-0, GFW6DNY3E89) — Amazon KDP In review
 - 시집 공개 소개 문서(국문, Telegraph): {BIZ['telegraph24ko']}
 - 시집 공개 소개 문서(영문, Telegraph): {BIZ['telegraph24en']}
 - 시집 공개 소개 문서(영문, Rentry): {BIZ['rentry24']}
