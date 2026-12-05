@@ -175,10 +175,12 @@ BOOK = f"""
   <h2>출간 정보</h2>
   <p class="sub" style="margin-bottom:14px">2026년 12월 5일 기준입니다. 네 판본 모두 출간 심사를 받고 있으며,
   구매 링크는 승인된 뒤 이 페이지에 답니다.</p>
-  <table>
+  <div style="overflow-x:auto;-webkit-overflow-scrolling:touch">
+  <table style="min-width:620px">
     <tr><th>판본</th><th>출판·등록</th><th>규격</th><th>정가</th><th>상태</th></tr>
     {_EDITION_ROWS}
   </table>
+  </div>
   <p class="note" style="margin-top:14px">국내 종이책 ISBN은 부크크에서 무료 발급을 신청해 두었고, 승인 뒤 번호를 받으면
   판권지와 이 페이지에 함께 넣습니다. 그 전에는 ISBN을 적지 않습니다. 전자책은 유페이퍼 검수(2~3일) 뒤 제휴
   서점으로 전송됩니다. 영문판의 ISBN <strong>979-8-14872-663-0</strong>은 아마존 KDP가 발급한 종이책 ISBN입니다.</p>
