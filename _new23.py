@@ -179,7 +179,7 @@ ENF = f"""
   <h2>CHOSEOL: The First Snow — the English edition</h2>
   <p>All 132 poems also appear in English as <strong>CHOSEOL: The First Snow — A Collection of Poems</strong>,
   translated line by line by Gomgomhi, with the Korean titles kept beside the English ones. The edition is
-  5.5 × 8.5 inches, 172 pages, with seven full-page plates, and is published through Amazon Kindle Direct
+  5.5 × 8.5 inches, 172 pages, with seven full-page plates, and will be published through Amazon Kindle Direct
   Publishing: a Kindle eBook (US$4.99, enrolled in KDP Select) and a paperback (US$12.99, ISBN
   <strong>979-8-14872-663-0</strong>), both available worldwide once approved.</p>
   <p>As of 5 December 2026 both editions are <strong>in review at Amazon KDP</strong> — the Kindle eBook
