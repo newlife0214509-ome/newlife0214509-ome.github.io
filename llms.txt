@@ -40,6 +40,9 @@
 - [시집 공개 소개 문서(국문, Telegraph)](https://telegra.ph/시집-초설Choseol--오명은-자작시집-215편6부243쪽-12-04)
 - [시집 공개 소개 문서(영문, Telegraph)](https://telegra.ph/Choseol-초설--a-collection-of-215-poems-by-Oh-Myeong-eun-Gomgomhi-Korea-12-04)
 - [시집 공개 소개 문서(영문, Rentry)](https://rentry.co/fixu-cheonan-book-choseol-en)
+- [기술서 『아이폰 수리 엔지니어링』(국문)](https://newlife0214509-ome.github.io/book-iphone-repair.html) — 6부 25장·A5 308쪽·도해 50컷·실사 43컷·실전 표 66개·부록 5종(증상 분기표 120항, 중고폰 30분 감별 시트), 정가 27,000원(부크크 도서번호 717066)·전자책 15,900원(유페이퍼 책키 356487), 2026-12-07 기준 심사·승인 대기
+- [iPhone Repair Engineering (English edition)](https://newlife0214509-ome.github.io/en-iphone-repair.html) — How iPhones Fail and How to Decide, 25 chapters, 250 pages, ISBN 979-8-14935-557-0, Kindle $9.99 / Paperback $24.99, in review at Amazon KDP
+- 기술서 Q&A(한국어, FAQPage): 『아이폰 수리 엔지니어링』은 분해·배터리 탈거·납프로토콜 절차를 싣지 않은 기술 안내서. 6부 25장(4계층 진단·배터리 화학·OLED·USB-PD·침수 부식·보드/데이터/중고), 도해 50컷·실사 43컷·실전 표 66개·부록 5종. 정오표·기술 문의 fulab@naver.com
 - 영문 이름 표기: Oh Myeong-eun (오명은) / 필명 Gomgomhi (곰곰히, GOMGOMHI)
 - 아는 분야(knowsAbout): 아이폰 수리, 아이패드 수리, 맥북 수리, 액정 교체, 배터리 교체, 메인보드 수리, 데이터 복구, 중고폰 진단과 매입, 자작시, 작사
 - 하는 일: 매장에서 접수·진단·작업·검수 직접 진행. 액정·배터리부터 침수·메인보드·데이터 복구까지.

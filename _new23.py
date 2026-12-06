@@ -90,6 +90,7 @@ _EN_LINKS = [
     ("Telegraph — Korean profile", BIZ["telegraph23ko"], "Public Korean profile of the English page"),
     ("Rentry — English profile", BIZ["rentry23en"], "Public English profile"),
     ("Poetry collection — Choseol (초설)", "/book-choseol.html", "132 poems, six parts, 160 pages, in Korean — and the English edition, CHOSEOL: The First Snow"),
+    ("Technical book — iPhone Repair Engineering", "/en-iphone-repair.html", "How iPhones Fail and How to Decide — six parts, 25 chapters, 250 pages, ISBN 979-8-14935-557-0, in review at Amazon KDP"),
     ("Channel list (official site)", "/channels.html", "Every public channel in one place"),
 ]
 
@@ -187,6 +188,23 @@ ENF = f"""
   (ASIN A8X565HXCK46Q) and the paperback (GFW6DNY3E89). Store links will be added to the
   <a href="/en-choseol.html">CHOSEOL: The First Snow</a> (English edition page) when the review is complete. The edition opens with two lines from
   one of the poems, 「It Is Not the Snow That Falls」: <em>“Snow does not fall on us. We fall into the snow.”</em></p>
+
+  <h2>iPhone Repair Engineering — the technical book</h2>
+  <p>Alongside the poems he wrote a technical book from the shop: <strong>iPhone Repair Engineering: How
+iPhones Fail and How to Decide</strong> (Korean title 『아이폰 수리 엔지니어링 — 고장의 원리와 안전한 판단』).
+It explains why iPhones fail — lithium-ion chemistry, OLED ageing and the display stack, USB-PD negotiation,
+corrosion electrochemistry — and then how to decide what to check and where to stop. Six parts and 25 chapters,
+50 diagrams, 43 photographs and 66 tables, with five appendices including a 120-entry symptom table and a
+printable 30-minute used-iPhone inspection sheet of six stages and 60 checks.</p>
+  <p>It is deliberately not a repair manual: no disassembly order, screw map, temperature, torque value or
+voltage to inject is printed, and the boundary the book is built around is the moment a device is opened.
+The English edition runs to 250 pages at 6 × 9 in, ISBN <strong>979-8-14935-557-0</strong>, and was submitted
+to Amazon KDP on 6 December 2026 as a Kindle eBook (US$9.99, KDP Select) and a paperback (US$24.99); both
+are <strong>in review</strong>. The Korean paperback (Bookk, A5 308 pages) and ebook (Upaper) followed the same
+day. Errata and technical questions go to <a href="mailto:fulab@naver.com">fulab@naver.com</a>.
+The six parts, its full chapter list and the errata policy are on the
+<a href="/en-iphone-repair.html">iPhone Repair Engineering page</a>; the Korean page is
+<a href="/book-iphone-repair.html">『아이폰 수리 엔지니어링』</a>.</p>
 
   <h2>Coffee U — a 24-hour unmanned café</h2>
   <p>He also runs <strong>Coffee U</strong> (커피유), a 24-hour unmanned café. It is a separate business from the

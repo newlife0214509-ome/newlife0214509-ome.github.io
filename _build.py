@@ -222,6 +222,12 @@ BOOK_ID = BOOK_URL + "#book-choseol"
 BOOK_IMG_PATH = "/assets/book-choseol-cover.jpg"
 BOOK_IMG = BASE + BOOK_IMG_PATH
 BOOK_IMG_W, BOOK_IMG_H = 827, 1211
+
+# 27차(2026-12-07): 기술서 『아이폰 수리 엔지니어링』(영문 iPhone Repair Engineering).
+# Book 노드 정의는 /book-iphone-repair.html·/en-iphone-repair.html 두 페이지에만 두고,
+# 인물 페이지·사이트맵·llms·푸터는 이 주소를 가리킨다(본문·LD는 아래 _new27.py에서 만든다).
+TECH_URL = BASE + "/book-iphone-repair.html"
+EN_TECH_URL = BASE + "/en-iphone-repair.html"
 BOOK_IMG_ALT = "『초설』(Choseol) 표지 — 눈 내리는 호숫가를 걷는 사람과 아이"
 
 
@@ -250,7 +256,14 @@ def person_ld():
         # 24차: 대표작(자작시집 『초설』) 연결 — 작품 정의는 시집 페이지(#book-choseol)에 있다.
         "subjectOf": {"@type": "Book", "@id": BOOK_ID, "name": "초설", "url": BOOK_URL},
         # 26차: 지은 책을 Person 쪽에서도 명시한다(Book.author ↔ Person.authorOf 상호 참조).
-        "authorOf": {"@type": "Book", "@id": BOOK_ID, "name": "초설", "url": BOOK_URL},
+        # 27차: 기술서 『아이폰 수리 엔지니어링』도 authorOf에 함께 둔다(정의는 그 책의 페이지).
+        "authorOf": [
+            {"@type": "Book", "@id": BOOK_ID, "name": "초설", "url": BOOK_URL},
+            {"@type": "Book", "@id": BASE + "/book-iphone-repair.html#book-iphone-repair",
+             "name": "아이폰 수리 엔지니어링", "url": BASE + "/book-iphone-repair.html"},
+            {"@type": "Book", "@id": BASE + "/en-iphone-repair.html#book-iphone-repair-en",
+             "name": "iPhone Repair Engineering", "url": BASE + "/en-iphone-repair.html"},
+        ],
     }
 
 CSS = """
@@ -571,6 +584,8 @@ def footer():
         <li><a href="/author-oh-myeongeun.html">대표 소개(오명은)</a></li>
         <li><a href="/book-choseol.html">시집 『초설』(Choseol)</a></li>
         <li><a href="/en-choseol.html">English: CHOSEOL: The First Snow</a></li>
+        <li><a href="/book-iphone-repair.html">책 『아이폰 수리 엔지니어링』</a></li>
+        <li><a href="/en-iphone-repair.html">English: iPhone Repair Engineering</a></li>
         <li><a href="/en-founder.html">English: about the founder</a></li>
         <li><a href="/channels.html">공식 채널 모아보기</a></li>
       </ul>
@@ -628,7 +643,7 @@ def page(path, title, desc, body, active, extra_ld=None, og_image="/images/og-fi
         })
     blocks = graph_ld(head_nodes + extras)
     # 23차: 한국어 인물 페이지 ↔ 영문 인물 페이지를 hreflang으로 묶는다(두 페이지에만 넣어 나머지 <head> 상한을 지킨다).
-    lang = "en" if path in ("en-founder.html", "en-choseol.html") else "ko"
+    lang = "en" if path in ("en-founder.html", "en-choseol.html", "en-iphone-repair.html") else "ko"
     og_locale = "en_US" if lang == "en" else "ko_KR"
     alt_links = ""
     if path in ("author-oh-myeongeun.html", "en-founder.html"):
@@ -641,6 +656,12 @@ def page(path, title, desc, body, active, extra_ld=None, og_image="/images/og-fi
         _ko = f'<link rel="alternate" hreflang="ko" href="{BOOK_URL}">\n'
         _en = f'<link rel="alternate" hreflang="en" href="{EN_BOOK_URL}">\n'
         _xd = f'<link rel="alternate" hreflang="x-default" href="{BOOK_URL}">\n'
+        alt_links = (_en + _ko + _xd) if lang == "en" else (_ko + _en + _xd)
+    # 27차: 기술서 국문 페이지 ↔ 영문 페이지를 hreflang으로 묶는다(같은 책의 두 언어판).
+    elif path in ("book-iphone-repair.html", "en-iphone-repair.html"):
+        _ko = f'<link rel="alternate" hreflang="ko" href="{TECH_URL}">\n'
+        _en = f'<link rel="alternate" hreflang="en" href="{EN_TECH_URL}">\n'
+        _xd = f'<link rel="alternate" hreflang="x-default" href="{TECH_URL}">\n'
         alt_links = (_en + _ko + _xd) if lang == "en" else (_ko + _en + _xd)
     return f"""<!DOCTYPE html>
 <html lang="{lang}">
@@ -928,7 +949,7 @@ INDEX = f"""
         <li><strong>지역화폐·제로페이·간편결제</strong> 모두 됩니다.</li>
         <li><strong>보험 서류가 필요하면</strong> 여행자보험·일상생활배상책임보험 청구용 서류를 발급해 드립니다(통신사 보험 제외).</li>
       </ul>
-      <p class="note" style="margin-top:14px">이 사이트의 수리 안내와 지역 안내는 대표 <strong>오명은(곰곰히)</strong>이 매장에서 확인한 내용과 Apple 지원 문서를 근거로 정리합니다. <a href="/author-oh-myeongeun.html">대표 소개 보기 →</a> · <a href="/book-choseol.html">시집 『초설』(Choseol) 보기 →</a> · <a href="/en-choseol.html">영문 시집 CHOSEOL: The First Snow →</a></p>
+      <p class="note" style="margin-top:14px">이 사이트의 수리 안내와 지역 안내는 대표 <strong>오명은(곰곰히)</strong>이 매장에서 확인한 내용과 Apple 지원 문서를 근거로 정리합니다. <a href="/author-oh-myeongeun.html">대표 소개 보기 →</a> · <a href="/book-choseol.html">시집 『초설』(Choseol) 보기 →</a> · <a href="/en-choseol.html">영문 시집 CHOSEOL: The First Snow →</a> · <a href="/book-iphone-repair.html">기술서 『아이폰 수리 엔지니어링』 보기 →</a></p>
     </div>
     <div>
       <img src="/images/worktable.jpg" width="1012" height="759" loading="lazy"
@@ -3505,6 +3526,8 @@ CHANNEL_GROUPS = [
         ("인물 페이지 — 오명은(곰곰히)", "/author-oh-myeongeun.html", "이 사이트 글의 작성자 — 하는 일·아는 분야·공식 채널·작성 원칙, Person 구조화 데이터"),
         ("시집 『초설』(Choseol) 공식 페이지 (24차 신규)", "/book-choseol.html", "오명은 자작시집 개정판 — 6부 132편·종이책 160쪽, 종이책·전자책·영문판 출간 정보, 표지·수록 시 3편, Book 구조화 데이터"),
         ("영문 시집 CHOSEOL: The First Snow (25차 신규)", "/en-choseol.html", "영문판 전용 페이지 — 132편 6부 172쪽, translated by Gomgomhi, Kindle $4.99·Paperback $12.99, 영문 시 3편 전문·FAQ"),
+        ("기술서 『아이폰 수리 엔지니어링』 공식 페이지 (27차 신규)", "/book-iphone-repair.html", "6부 25장·A5 308쪽·도해 50컷·실사 43컷·실전 표 66개·부록 5종, 부크크·유페이퍼·KDP 출간 상태, 정오표·기술 문의 — Book·FAQPage 구조화 데이터"),
+        ("영문판 iPhone Repair Engineering (27차 신규)", "/en-iphone-repair.html", "How iPhones Fail and How to Decide — 25 chapters, 250 pages, ISBN 979-8-14935-557-0, Kindle $9.99·Paperback $24.99, Errata & Technical Contact"),
         ("Telegraph 시집 소개(24차 신규)", BIZ["telegraph24ko"], "『초설』 국문 소개 — 초판 215편·6부·243쪽 기준 문서(개정판 132편은 공식 페이지 참조)"),
         ("Telegraph 시집 소개 영문(24차 신규)", BIZ["telegraph24en"], "Choseol (초설) — English introduction, first-edition draft (215 poems); see the official page for the 132-poem revised edition"),
         ("Rentry 시집 소개 영문(24차 신규)", BIZ["rentry24"], "Choseol — English introduction with part table, sample poem and official links"),
@@ -4433,6 +4456,9 @@ exec(compile(open(os.path.join(OUT, "_new24.py"), encoding="utf-8").read(), "_ne
 # 25차 영문 시집 랜딩(/en-choseol.html) 페이지 콘텐츠(_new25.py) 병합
 exec(compile(open(os.path.join(OUT, "_new25.py"), encoding="utf-8").read(), "_new25.py", "exec"))
 
+# 27차 기술서 『아이폰 수리 엔지니어링』 국·영문(/book-iphone-repair.html·/en-iphone-repair.html) 콘텐츠(_new27.py) 병합
+exec(compile(open(os.path.join(OUT, "_new27.py"), encoding="utf-8").read(), "_new27.py", "exec"))
+
 PAGES = {
     "index.html": ("천안·아산 아이폰 수리 픽스유 | 배방·천안아산역 당일 수리",
                    "충남 아산 배방읍 천안아산역 인근 아이폰·아이패드·맥북 수리점. 액정·배터리·침수·보드, 정품 추출 부품, 초기화 없음, 연중무휴.",
@@ -4647,6 +4673,16 @@ PAGES = {
     "en-choseol.html": ("CHOSEOL: The First Snow — Poems by Myeongeun Oh, translated by Gomgomhi",
                         "English edition of the Korean poetry collection 초설 (Choseol) by Myeongeun Oh (Gomgomhi): 132 poems in six parts, 172 pages, translated line for line. Kindle US$4.99 and paperback US$12.99 (ISBN 979-8-14872-663-0) in review at Amazon KDP. Three poems in full.",
                         ENB, "", [EN_BOOK_WEBPAGE, EN_BOOK_LD, EN_BOOK_FAQ_LD, EN_BOOK_CRUMBS]),
+    # 27차 신규: 기술서 『아이폰 수리 엔지니어링』 — Book·FAQPage 구조화 데이터, 6부 25장 구성·수록 스펙·
+    # 출간 상태·정오표(#errata) 안내. 출간 전이라 구매 링크·국내 ISBN은 쓰지 않는다.
+    "book-iphone-repair.html": ("아이폰 수리 엔지니어링 — 고장의 원리와 안전한 판단 | 오명은 지음, 6부 25장·A5 308쪽",
+                                "아이폰이 왜 고장 나는지, 무엇을 확인하고 무엇을 멈춰야 하는지. 오명은이 쓴 기술 안내서 『아이폰 수리 엔지니어링』 — 6부 25장·도해 50컷·실사 43컷·실전 표 66개·부록 5종(중고폰 30분 감별 시트), 종이책 27,000원·전자책 15,900원 출간 심사 중, 정오표·기술 문의 안내.",
+                                TECH, "", [TECH_LD, TECH_FAQ_LD, TECH_CRUMBS]),
+    # 27차 신규: 영문판 랜딩(/en-iphone-repair.html) — 아이폰 수리 엔지니어링의 영어판. ISBN
+    # 979-8-14935-557-0, Kindle $9.99·Paperback $24.99, KDP In review, Errata & Technical Contact.
+    "en-iphone-repair.html": ("iPhone Repair Engineering — How iPhones Fail and How to Decide | Myeongeun Oh",
+                              "iPhone Repair Engineering: How iPhones Fail and How to Decide, by Myeongeun Oh of FIX U iPhone Repair in Korea. Six parts, 25 chapters, 50 diagrams, 66 tables, a 120-entry symptom table and a 30-minute used-iPhone inspection sheet. Kindle US$9.99 and paperback US$24.99 (ISBN 979-8-14935-557-0) in review at Amazon KDP. Errata and technical contact.",
+                              ENT, "", [EN_TECH_LD, EN_TECH_FAQ_LD, EN_TECH_CRUMBS]),
 }
 
 for fname, (title, desc, body, active, extra) in PAGES.items():
@@ -4663,6 +4699,13 @@ for fname, (title, desc, body, active, extra) in PAGES.items():
     if fname == "en-choseol.html":
         pg_kw = dict(og_image=EN_BOOK_IMG_PATH, og_image_alt=EN_BOOK_IMG_ALT,
                      og_image_size=(EN_BOOK_IMG_W, EN_BOOK_IMG_H))
+    # 27차: 기술서 국·영문 페이지의 공유 카드는 각 판본 표지를 쓴다.
+    if fname == "book-iphone-repair.html":
+        pg_kw = dict(og_image=TECH_IMG_PATH, og_image_alt=TECH_IMG_ALT,
+                     og_image_size=(TECH_IMG_W, TECH_IMG_H))
+    if fname == "en-iphone-repair.html":
+        pg_kw = dict(og_image=EN_TECH_IMG_PATH, og_image_alt=EN_TECH_IMG_ALT,
+                     og_image_size=(EN_TECH_IMG_W, EN_TECH_IMG_H))
     with open(os.path.join(OUT, fname), "w", encoding="utf-8") as f:
         f.write(page(fname, title, desc, body, active, extra, **pg_kw))
 
@@ -4696,7 +4739,7 @@ for p in ["index.html", "services.html", "iphone-screen.html", "iphone-battery.h
           "bongmyeong-yonggok-sinchang.html", "sejong-gongju-yesan-dangjin.html", "dunpo-eumbong-jiksan.html",
           "university-district.html", "iphone-backup-before-repair.html", "iphone-ghost-touch.html", "repair-warranty-as.html",
           "iphone-repair-time.html", "iphone-old-models-repair.html", "ipad-screen-repair.html", "cheonan-east-asan-west.html",
-          "apple-pencil-charging.html", "iphone-heat-battery-drain.html", "iphone-passcode-lockout.html", "iphone-vibration-taptic.html", "baebang-buldang-office.html", "ipad-magic-keyboard.html", "iphone-data-migration.html", "apple-watch-charging.html", "iphone-drop-damage.html", "weekend-night-repair.html", "channels.html", "author-oh-myeongeun.html", "en-founder.html", "book-choseol.html", "en-choseol.html"]:
+          "apple-pencil-charging.html", "iphone-heat-battery-drain.html", "iphone-passcode-lockout.html", "iphone-vibration-taptic.html", "baebang-buldang-office.html", "ipad-magic-keyboard.html", "iphone-data-migration.html", "apple-watch-charging.html", "iphone-drop-damage.html", "weekend-night-repair.html", "channels.html", "author-oh-myeongeun.html", "en-founder.html", "book-choseol.html", "en-choseol.html", "book-iphone-repair.html", "en-iphone-repair.html"]:
     loc = BASE + "/" if p == "index.html" else BASE + "/" + p
     pri = "1.0" if p == "index.html" else ("0.9" if p in ("services.html", "iphone-screen.html", "water-damage.html", "iphone-back-glass.html",
                                                           "iphone-charging.html", "iphone-camera.html", "data-recovery.html",
@@ -4808,6 +4851,9 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - 시집 공개 소개 문서(국문, Telegraph): {BIZ['telegraph24ko']}
 - 시집 공개 소개 문서(영문, Telegraph): {BIZ['telegraph24en']}
 - 시집 공개 소개 문서(영문, Rentry): {BIZ['rentry24']}
+- 기술서 『아이폰 수리 엔지니어링』(국문): {TECH_URL} — 6부 25장·A5 308쪽·도해 50컷·실사 43컷·실전 표 66개·부록 5종(증상 분기표 120항, 중고폰 30분 감별 시트), 정가 27,000원(부크크 도서번호 717066)·전자책 15,900원(유페이퍼 책키 356487), 2026-12-07 기준 심사·승인 대기
+- iPhone Repair Engineering (English edition): {EN_TECH_URL} — How iPhones Fail and How to Decide, 25 chapters, 250 pages, ISBN 979-8-14935-557-0, Kindle $9.99 / Paperback $24.99, in review at Amazon KDP
+- 기술서 Q&A(한국어, FAQPage): 『아이폰 수리 엔지니어링』은 분해·배터리 탈거·납프로토콜 절차를 싣지 않은 기술 안내서. 6부 25장(4계층 진단·배터리 화학·OLED·USB-PD·침수 부식·보드/데이터/중고), 도해 50컷·실사 43컷·실전 표 66개·부록 5종. 정오표·기술 문의 fulab@naver.com
 - 영문 이름 표기: Oh Myeong-eun (오명은) / 필명 Gomgomhi (곰곰히, GOMGOMHI)
 - 아는 분야(knowsAbout): 아이폰 수리, 아이패드 수리, 맥북 수리, 액정 교체, 배터리 교체, 메인보드 수리, 데이터 복구, 중고폰 진단과 매입, 자작시, 작사
 - 하는 일: 매장에서 접수·진단·작업·검수 직접 진행. 액정·배터리부터 침수·메인보드·데이터 복구까지.
@@ -5142,6 +5188,11 @@ LLMS_FULL = f"""# {BIZ['name']} — 전체 정보 (llms-full.txt)
 - 시집: 『초설』(Choseol, 初雪) — 자작시 132편(개정판), 6부, 종이책 160쪽. 쓰레드 @5loveinus 2024.07~2026.12 글 769편 → 215편 초판 → 83편을 덜어내 132편. {BOOK_URL}
   - 판본: 종이책 부크크 POD(도서번호 715766, 15,000원, ISBN은 승인 후 발급) · 전자책 유페이퍼(책키 356229, 6,500원) — 둘 다 2026-12-05 기준 출간 심사 중
   - 영문판: CHOSEOL: The First Snow — A Collection of Poems, Myeongeun Oh, translated by Gomgomhi, 132편, 172쪽. Kindle $4.99(ASIN A8X565HXCK46Q, KDP Select) · Paperback $12.99(ISBN 979-8-14872-663-0, GFW6DNY3E89) — Amazon KDP In review
+- 기술서: 『아이폰 수리 엔지니어링 — 고장의 원리와 안전한 판단』(영문 iPhone Repair Engineering: How iPhones Fail and How to Decide) — 6부 25장, A5 308쪽(국문)·250쪽(영문 6×9), 도해 50컷·실사 43컷·실전 표 66개·부록 5종(증상 분기표 120항·중고폰 30분 감별 시트 6단계 60항목·견적 체크리스트·기종별 구조 지도·용어/검증 등급표). 분해·배터리 탈거·보드 수리 절차는 싣지 않음(경계는 ‘기기를 여는 순간’). {TECH_URL} · ENGLISH: {EN_TECH_URL}
+  - 국문 판본: 부크크 A5 308쪽 정가 27,000원(도서번호 717066, 2026-12-06 심사요청, ISBN은 승인 후 발급) · 유페이퍼 전자책 15,900원(책키 356487, 승인대기, 등록 출간일 2026-12-21)
+  - 영문 판본: Amazon KDP Kindle $9.99(KDP Select 90일) · Paperback $24.99(ISBN 979-8-14935-557-0, 6×9 250쪽) — 2026-12-06 제출, In review
+  - 정오표·기술 문의: fulab@naver.com — 판본·쪽 또는 장·절·해당 문장·근거를 적어 제보. 확인된 정오는 {TECH_URL} 에 날짜와 함께 공개하고 다음 인쇄·전자책 개정에 반영
+- 기술서 Q&A(한국어, FAQPage와 같은 답): 『아이폰 수리 엔지니어링』은 아이폰이 왜 고장 나는지(배터리 화학·OLED 구동·USB-PD 협상·부식 전기화학)와 무엇을 확인/멈춰야 하는지 다루는 기술 안내서. 절차·수치·나사 지도 없음. 중고폰 30분 감별 시트는 기기를 열지 않고 6단계 60항목으로 검수. 2026-12-07 기준 국문 종이·전자책과 영문판 모두 판매 전(심사·승인 대기)
 - 시집 공개 소개 문서(국문, Telegraph): {BIZ['telegraph24ko']}
 - 시집 공개 소개 문서(영문, Telegraph): {BIZ['telegraph24en']}
 - 시집 공개 소개 문서(영문, Rentry): {BIZ['rentry24']}
