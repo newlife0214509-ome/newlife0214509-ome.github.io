@@ -181,12 +181,13 @@ ENF = f"""
   <h2>CHOSEOL: The First Snow — the English edition</h2>
   <p>All 132 poems also appear in English as <strong>CHOSEOL: The First Snow — A Collection of Poems</strong>,
   translated line by line by Gomgomhi, with the Korean titles kept beside the English ones. The edition is
-  5.5 × 8.5 inches, 172 pages, with seven full-page plates, and will be published through Amazon Kindle Direct
-  Publishing: a Kindle eBook (US$4.99, enrolled in KDP Select) and a paperback (US$12.99, ISBN
-  <strong>979-8-14872-663-0</strong>), both available worldwide once approved.</p>
-  <p>As of 5 December 2026 both editions are <strong>in review at Amazon KDP</strong> — the Kindle eBook
-  (ASIN A8X565HXCK46Q) and the paperback (GFW6DNY3E89). Store links will be added to the
-  <a href="/en-choseol.html">CHOSEOL: The First Snow</a> (English edition page) when the review is complete. The edition opens with two lines from
+  5.5 × 8.5 inches, 172 pages, with seven full-page plates, published on Amazon on 7 December 2026:
+  a Kindle eBook (US$4.99, enrolled in KDP Select) and a paperback (US$12.99, ISBN
+  <strong>979-8-14872-663-0</strong>), sold in all territories.</p>
+  <p>Both editions are <strong>live on Amazon</strong> — the Kindle eBook (ASIN B0HTKHCX8T) and the
+  paperback (ASIN B0HV2M4N6R): <a href="https://www.amazon.com/dp/B0HTKHCX8T" target="_blank" rel="noopener">Kindle</a> ·
+  <a href="https://www.amazon.com/dp/B0HV2M4N6R" target="_blank" rel="noopener">paperback</a>. The
+  <a href="/en-choseol.html">CHOSEOL: The First Snow</a> (English edition page) lists the contents and three poems in full. The edition opens with two lines from
   one of the poems, 「It Is Not the Snow That Falls」: <em>“Snow does not fall on us. We fall into the snow.”</em></p>
 
   <h2>iPhone Repair Engineering — the technical book</h2>
