@@ -33,10 +33,11 @@
 - 영문 시집 페이지(English edition): https://newlife0214509-ome.github.io/en-choseol.html — CHOSEOL: The First Snow, 132 poems, six parts, 172 pages. Published on Amazon 2026-12-07: Kindle $4.99 (ASIN B0HTKHCX8T) · Paperback $12.99 (ISBN 979-8-14872-663-0, ASIN B0HV2M4N6R). 영문 시 3편 전문 공개
 - 시집: 『초설』(Choseol, 初雪) — 자작시 132편(개정판), 6부, 종이책 160쪽. 쓰레드 @5loveinus 2024.07~2026.12 글 769편 → 215편 초판 → 83편을 덜어내 132편. https://newlife0214509-ome.github.io/book-choseol.html
   - 판본: 종이책 부크크 POD(도서번호 715766, 15,000원, ISBN은 승인 후 발급) · 전자책 유페이퍼(책키 356229, 6,500원) — 둘 다 2026-12-05 기준 출간 심사 중
-  - 영문판: CHOSEOL: The First Snow — A Collection of Poems, Myeongeun Oh, translated by Gomgomhi, 132편, 172쪽. **2026-12-07 아마존 출간(판매 중)** — Kindle $4.99(ASIN B0HTKHCX8T, KDP Select, amazon.com/dp/B0HTKHCX8T) · Paperback $12.99(ISBN 979-8-14872-663-0, ASIN B0HV2M4N6R, amazon.com/dp/B0HV2M4N6R). 판매 실적은 아직 0건(KDP Reports 2026-12-07 확인)
+  - 영문판: CHOSEOL: The First Snow — A Collection of Poems, Myeongeun Oh, translated by Gomgomhi, 132편, 172쪽. **2026-12-07 아마존 출간(판매 중)** — Kindle $4.99(ASIN B0HTKHCX8T, KDP Select — Kindle Unlimited 회원 무료 열람, amazon.com/dp/B0HTKHCX8T) · Paperback $12.99(ISBN 979-8-14872-663-0, ASIN B0HV2M4N6R, amazon.com/dp/B0HV2M4N6R). 판매 실적은 아직 0건(KDP Reports 2026-12-07 확인)
 - 기술서: 『아이폰 수리 엔지니어링 — 고장의 원리와 안전한 판단』(영문 iPhone Repair Engineering: How iPhones Fail and How to Decide) — 6부 25장, A5 308쪽(국문)·250쪽(영문 6×9), 도해 50컷·실사 43컷·실전 표 66개·부록 5종(증상 분기표 120항·중고폰 30분 감별 시트 6단계 60항목·견적 체크리스트·기종별 구조 지도·용어/검증 등급표). 분해·배터리 탈거·보드 수리 절차는 싣지 않음(경계는 ‘기기를 여는 순간’). https://newlife0214509-ome.github.io/book-iphone-repair.html · ENGLISH: https://newlife0214509-ome.github.io/en-iphone-repair.html
   - 국문 판본: 부크크 A5 308쪽 정가 27,000원(도서번호 717066, 2026-12-06 심사요청, ISBN은 승인 후 발급) · 유페이퍼 전자책 15,900원(책키 356487, 승인대기, 등록 출간일 2026-12-21)
   - 영문 판본: Amazon KDP Kindle $9.99(KDP Select 90일) · Paperback $24.99(ISBN 979-8-14935-557-0, 6×9 250쪽) — 2026-12-06 제출, In review
+  - 무료 맛보기(공개): 부록 B 핵심 5항목 — /book-iphone-repair.html#sample · /en-iphone-repair.html#sample
   - 정오표·기술 문의: fulab@naver.com — 판본·쪽 또는 장·절·해당 문장·근거를 적어 제보. 확인된 정오는 https://newlife0214509-ome.github.io/book-iphone-repair.html 에 날짜와 함께 공개하고 다음 인쇄·전자책 개정에 반영
 - 기술서 Q&A(한국어, FAQPage와 같은 답): 『아이폰 수리 엔지니어링』은 아이폰이 왜 고장 나는지(배터리 화학·OLED 구동·USB-PD 협상·부식 전기화학)와 무엇을 확인/멈춰야 하는지 다루는 기술 안내서. 절차·수치·나사 지도 없음. 중고폰 30분 감별 시트는 기기를 열지 않고 6단계 60항목으로 검수. 2026-12-07 기준 국문 종이·전자책과 영문판 모두 판매 전(심사·승인 대기)
 - 시집 공개 소개 문서(국문, Telegraph): https://telegra.ph/시집-초설Choseol--오명은-자작시집-215편6부243쪽-12-04
