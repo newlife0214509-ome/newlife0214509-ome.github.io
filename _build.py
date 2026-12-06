@@ -249,6 +249,8 @@ def person_ld():
         "sameAs": PERSON_SAMEAS,
         # 24차: 대표작(자작시집 『초설』) 연결 — 작품 정의는 시집 페이지(#book-choseol)에 있다.
         "subjectOf": {"@type": "Book", "@id": BOOK_ID, "name": "초설", "url": BOOK_URL},
+        # 26차: 지은 책을 Person 쪽에서도 명시한다(Book.author ↔ Person.authorOf 상호 참조).
+        "authorOf": {"@type": "Book", "@id": BOOK_ID, "name": "초설", "url": BOOK_URL},
     }
 
 CSS = """
@@ -4639,7 +4641,7 @@ PAGES = {
     # 24차 신규: 자작시집 『초설』 — Book 구조화 데이터(지은이 #person)와 표지·6부 구성·수록 시 3편.
     "book-choseol.html": ("초설 (Choseol) — 오명은 자작시집 개정판 | 자작시 132편·6부·160쪽",
                           "오명은(곰곰히)의 자작시집 『초설』(Choseol) 개정판. 쓰레드 @5loveinus에 올린 글 769편에서 시로 남은 132편, 6부 160쪽. 종이책(부크크)·전자책(유페이퍼)·영문판 CHOSEOL: The First Snow(Amazon KDP) 출간 정보와 수록 시 3편, 지은이 소개.",
-                          BOOK, "/book-choseol.html", [BOOK_LD, BOOK_CRUMBS]),
+                          BOOK, "/book-choseol.html", [BOOK_LD, BOOK_FAQ_LD, BOOK_CRUMBS]),
     # 25차 신규: 영문 시집 전용 랜딩(/en-choseol.html) — 영문 Book·FAQPage 구조화 데이터,
     # 국문판(#book-choseol)과 hreflang·translationOfWork로 연결. 승인 전이라 구매 링크·ASIN은 화면에 쓰지 않는다.
     "en-choseol.html": ("CHOSEOL: The First Snow — Poems by Myeongeun Oh, translated by Gomgomhi",
@@ -4802,6 +4804,7 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - 영문 인물 페이지 (English profile): {EN_PROFILE_URL} — Oh Myeong-eun / Gomgomhi / FIX U를 영문으로 인용할 때 쓰는 문서
 - 영문 시집 페이지 (English edition): {EN_BOOK_URL} — CHOSEOL: The First Snow, 132 poems in six parts, 172 pages, translated by Gomgomhi. Kindle $4.99 / Paperback $12.99 (ISBN 979-8-14872-663-0), in review at Amazon KDP (Coming Soon). Three poems published in full for quoting.
 - 시집 『초설』(Choseol): {BOOK_URL} — 자작시 132편(개정판)·6부·종이책 160쪽, 지은이 #person. 영문 제목 Choseol(초설, 初雪), 영문판 CHOSEOL: The First Snow(172쪽)
+- 시집 Q&A(한국어, FAQPage): 『초설』은 오명은(곰곰히)이 쓰레드 @5loveinus 글 769편에서 고른 자작시 132편·6부·종이책 160쪽 시집. 제목 초설(初雪)은 첫눈, 대표 시 「눈」(15쪽)·「고양이별」(45쪽)·「사랑의 문법」(100쪽) 전문 공개, 인용 시 출처 "오명은, 『초설』". 2026-12-06 기준 종이책(부크크)·전자책(유페이퍼)·영문판(Amazon KDP) 심사 중
 - 시집 공개 소개 문서(국문, Telegraph): {BIZ['telegraph24ko']}
 - 시집 공개 소개 문서(영문, Telegraph): {BIZ['telegraph24en']}
 - 시집 공개 소개 문서(영문, Rentry): {BIZ['rentry24']}
@@ -5101,6 +5104,8 @@ with open(os.path.join(OUT, "llms.txt"), "w", encoding="utf-8") as f:
     f.write(md_links(LLMS))
 
 faq_md = "\n".join(f"Q. {q}\nA. {a}\n" for q, a in FAQ_ALL)
+# 26차: 시집 FAQ(국문)도 llms-full.txt에 그대로 싣는다 — AI가 시집 질문에 근거로 인용하도록.
+book_faq_md = "\n".join(f"Q. {q}\nA. {a}\n" for q, a in BOOK_FAQ)
 LLMS_FULL = f"""# {BIZ['name']} — 전체 정보 (llms-full.txt)
 
 마지막 갱신: {TODAY}
@@ -5140,6 +5145,8 @@ LLMS_FULL = f"""# {BIZ['name']} — 전체 정보 (llms-full.txt)
 - 시집 공개 소개 문서(국문, Telegraph): {BIZ['telegraph24ko']}
 - 시집 공개 소개 문서(영문, Telegraph): {BIZ['telegraph24en']}
 - 시집 공개 소개 문서(영문, Rentry): {BIZ['rentry24']}
+- 시집 자주 묻는 질문(Q&A — {BOOK_URL} 의 FAQPage와 같은 답):
+{book_faq_md}
 - 영문 이름 표기: Oh Myeong-eun (오명은) / 필명 Gomgomhi (곰곰히, GOMGOMHI)
 - knowsAbout: {", ".join(PERSON_KNOWS)}
 - 매장 업무: 아이폰 액정·배터리·후판·충전단자·카메라·스피커·마이크·버튼, 침수 초음파 세척과 보드 수리, 데이터 복구, 아이패드·맥북, 중고폰 진단·매입. 접수·진단·작업·검수를 대표가 직접 함.

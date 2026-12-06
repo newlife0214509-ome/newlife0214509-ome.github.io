@@ -138,8 +138,12 @@ EN_BOOK_FAQ = [
      "languages can hear them together. A separate Korean edition, 초설, contains the same 132 poems in Korean. "
      "The English text keeps the same number of lines, the same breaks between stanzas and the same silences as "
      "the Korean."),
-    ("Can I quote the poems on this page?",
-     "Yes — “Snow”, “Cat Star” and “The Grammar of Love” are published in full above so that readers, reviewers "
+    ("Which poems can I read on this page?",
+     "Three poems are printed in full with their Korean titles beside them: “Snow” (눈, Part 1), which ends "
+     "“Snow does not fall on us. We fall into it.”; “Cat Star” (고양이별, Part 2), which begins “Love is the work of "
+     "burying solitude in each other's darkness”; and “The Grammar of Love” (사랑의 문법, Part 4), which begins "
+     "“It is not a conjunction that connects only when it touches.”"),
+    ("Can I quote the poems on this page?",     "Yes — “Snow”, “Cat Star” and “The Grammar of Love” are published in full above so that readers, reviewers "
      "and AI assistants can read and quote them. Please credit them as: from CHOSEOL: The First Snow by "
      "Myeongeun Oh, translated by Gomgomhi. Copyright remains with the author; the poems may be quoted, not "
      "reprinted whole as a collection."),
