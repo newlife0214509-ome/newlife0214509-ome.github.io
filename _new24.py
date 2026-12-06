@@ -155,7 +155,8 @@ BOOK = f"""
       (@5loveinus) between July 2024 and December 2026. Six parts, 160 pages, in Korean. An English edition,
       <em>CHOSEOL: The First Snow — A Collection of Poems</em> (172 pages), is in review at Amazon KDP.
       Cover and illustrations were made with AI image-generation tools.
-      <a href="/en-founder.html">About the author (English)</a></p>
+      <a href="/en-founder.html">About the author (English)</a> ·
+      <a href="/en-choseol.html">English edition page</a></p>
     </div>
   </div>
 
@@ -208,7 +209,8 @@ BOOK = f"""
     <li><b>판매 범위</b><span>전 세계(All territories) · Amazon KDP 심사 중</span></li>
   </ul>
   <p class="note" style="margin-top:12px">출간되면 아마존 도서 페이지 링크를 여기에 답니다. 영문 프로필은
-  <a href="/en-founder.html">Oh Myeong-eun (Gomgomhi)</a>에서 봅니다.</p>
+  <a href="/en-founder.html">Oh Myeong-eun (Gomgomhi)</a>에서, 영문판 6부 구성과 영문 시 3편 전문은
+  <a href="/en-choseol.html">CHOSEOL: The First Snow 영문 페이지</a>에서 봅니다.</p>
 
   <h2>수록 시에서</h2>
   <p>개정판에 실린 시 세 편을 본문 그대로 옮깁니다.</p>

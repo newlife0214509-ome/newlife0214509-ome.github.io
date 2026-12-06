@@ -613,7 +613,7 @@ def page(path, title, desc, body, active, extra_ld=None, og_image="/images/og-fi
     # 22차: 이 페이지의 글쓴이를 인물 엔티티(#person)로 연결한다. 66페이지 전부 같은 방식이고
     # <head> 증가는 페이지당 약 360바이트다(정의는 인물 허브 페이지 한 곳).
     head_nodes = [org_ld(full=hub), biz, website_ld()]
-    has_profile = any(isinstance(b, dict) and b.get("@type") == "ProfilePage" for b in extras)
+    has_profile = any(isinstance(b, dict) and b.get("@type") in ("ProfilePage", "WebPage") for b in extras)
     if page_ld and not has_profile:
         head_nodes.append({
             "@type": "WebPage",
@@ -625,13 +625,19 @@ def page(path, title, desc, body, active, extra_ld=None, og_image="/images/og-fi
         })
     blocks = graph_ld(head_nodes + extras)
     # 23차: 한국어 인물 페이지 ↔ 영문 인물 페이지를 hreflang으로 묶는다(두 페이지에만 넣어 나머지 <head> 상한을 지킨다).
-    lang = "en" if path == "en-founder.html" else "ko"
+    lang = "en" if path in ("en-founder.html", "en-choseol.html") else "ko"
     og_locale = "en_US" if lang == "en" else "ko_KR"
     alt_links = ""
     if path in ("author-oh-myeongeun.html", "en-founder.html"):
         _ko = f'<link rel="alternate" hreflang="ko" href="{PERSON_URL}">\n'
         _en = f'<link rel="alternate" hreflang="en" href="{EN_PROFILE_URL}">\n'
         _xd = f'<link rel="alternate" hreflang="x-default" href="{PERSON_URL}">\n'
+        alt_links = (_en + _ko + _xd) if lang == "en" else (_ko + _en + _xd)
+    # 25차: 국문 시집 페이지 ↔ 영문 시집 페이지를 hreflang으로 묶는다(같은 작품의 두 언어판).
+    elif path in ("book-choseol.html", "en-choseol.html"):
+        _ko = f'<link rel="alternate" hreflang="ko" href="{BOOK_URL}">\n'
+        _en = f'<link rel="alternate" hreflang="en" href="{EN_BOOK_URL}">\n'
+        _xd = f'<link rel="alternate" hreflang="x-default" href="{BOOK_URL}">\n'
         alt_links = (_en + _ko + _xd) if lang == "en" else (_ko + _en + _xd)
     return f"""<!DOCTYPE html>
 <html lang="{lang}">
@@ -919,7 +925,7 @@ INDEX = f"""
         <li><strong>지역화폐·제로페이·간편결제</strong> 모두 됩니다.</li>
         <li><strong>보험 서류가 필요하면</strong> 여행자보험·일상생활배상책임보험 청구용 서류를 발급해 드립니다(통신사 보험 제외).</li>
       </ul>
-      <p class="note" style="margin-top:14px">이 사이트의 수리 안내와 지역 안내는 대표 <strong>오명은(곰곰히)</strong>이 매장에서 확인한 내용과 Apple 지원 문서를 근거로 정리합니다. <a href="/author-oh-myeongeun.html">대표 소개 보기 →</a> · <a href="/book-choseol.html">시집 『초설』(Choseol) 보기 →</a></p>
+      <p class="note" style="margin-top:14px">이 사이트의 수리 안내와 지역 안내는 대표 <strong>오명은(곰곰히)</strong>이 매장에서 확인한 내용과 Apple 지원 문서를 근거로 정리합니다. <a href="/author-oh-myeongeun.html">대표 소개 보기 →</a> · <a href="/book-choseol.html">시집 『초설』(Choseol) 보기 →</a> · <a href="/en-choseol.html">영문 시집 CHOSEOL: The First Snow →</a></p>
     </div>
     <div>
       <img src="/images/worktable.jpg" width="1012" height="759" loading="lazy"
@@ -3495,6 +3501,7 @@ CHANNEL_GROUPS = [
     ("대표 인물 · 작성자 (22차 추가)", [
         ("인물 페이지 — 오명은(곰곰히)", "/author-oh-myeongeun.html", "이 사이트 글의 작성자 — 하는 일·아는 분야·공식 채널·작성 원칙, Person 구조화 데이터"),
         ("시집 『초설』(Choseol) 공식 페이지 (24차 신규)", "/book-choseol.html", "오명은 자작시집 개정판 — 6부 132편·종이책 160쪽, 종이책·전자책·영문판 출간 정보, 표지·수록 시 3편, Book 구조화 데이터"),
+        ("영문 시집 CHOSEOL: The First Snow (25차 신규)", "/en-choseol.html", "영문판 전용 페이지 — 132편 6부 172쪽, translated by Gomgomhi, Kindle $4.99·Paperback $12.99, 영문 시 3편 전문·FAQ"),
         ("Telegraph 시집 소개(24차 신규)", BIZ["telegraph24ko"], "『초설』 국문 소개 — 초판 215편·6부·243쪽 기준 문서(개정판 132편은 공식 페이지 참조)"),
         ("Telegraph 시집 소개 영문(24차 신규)", BIZ["telegraph24en"], "Choseol (초설) — English introduction, first-edition draft (215 poems); see the official page for the 132-poem revised edition"),
         ("Rentry 시집 소개 영문(24차 신규)", BIZ["rentry24"], "Choseol — English introduction with part table, sample poem and official links"),
@@ -4420,6 +4427,9 @@ exec(compile(open(os.path.join(OUT, "_new23.py"), encoding="utf-8").read(), "_ne
 # 24차 자작시집 『초설』(/book-choseol.html) 페이지 콘텐츠(_new24.py) 병합
 exec(compile(open(os.path.join(OUT, "_new24.py"), encoding="utf-8").read(), "_new24.py", "exec"))
 
+# 25차 영문 시집 랜딩(/en-choseol.html) 페이지 콘텐츠(_new25.py) 병합
+exec(compile(open(os.path.join(OUT, "_new25.py"), encoding="utf-8").read(), "_new25.py", "exec"))
+
 PAGES = {
     "index.html": ("천안·아산 아이폰 수리 픽스유 | 배방·천안아산역 당일 수리",
                    "충남 아산 배방읍 천안아산역 인근 아이폰·아이패드·맥북 수리점. 액정·배터리·침수·보드, 정품 추출 부품, 초기화 없음, 연중무휴.",
@@ -4629,6 +4639,11 @@ PAGES = {
     "book-choseol.html": ("초설 (Choseol) — 오명은 자작시집 개정판 | 자작시 132편·6부·160쪽",
                           "오명은(곰곰히)의 자작시집 『초설』(Choseol) 개정판. 쓰레드 @5loveinus에 올린 글 769편에서 시로 남은 132편, 6부 160쪽. 종이책(부크크)·전자책(유페이퍼)·영문판 CHOSEOL: The First Snow(Amazon KDP) 출간 정보와 수록 시 3편, 지은이 소개.",
                           BOOK, "/book-choseol.html", [BOOK_LD, BOOK_CRUMBS]),
+    # 25차 신규: 영문 시집 전용 랜딩(/en-choseol.html) — 영문 Book·FAQPage 구조화 데이터,
+    # 국문판(#book-choseol)과 hreflang·translationOfWork로 연결. 승인 전이라 구매 링크·ASIN은 화면에 쓰지 않는다.
+    "en-choseol.html": ("CHOSEOL: The First Snow — Poems by Myeongeun Oh, translated by Gomgomhi",
+                        "English edition of the Korean poetry collection 초설 (Choseol) by Myeongeun Oh (Gomgomhi): 132 poems in six parts, 172 pages, translated line for line. Kindle US$4.99 and paperback US$12.99 (ISBN 979-8-14872-663-0) in review at Amazon KDP. Three poems in full.",
+                        ENB, "", [EN_BOOK_WEBPAGE, EN_BOOK_LD, EN_BOOK_FAQ_LD, EN_BOOK_CRUMBS]),
 }
 
 for fname, (title, desc, body, active, extra) in PAGES.items():
@@ -4641,6 +4656,10 @@ for fname, (title, desc, body, active, extra) in PAGES.items():
     if fname == "book-choseol.html":
         pg_kw = dict(og_image=BOOK_IMG_PATH, og_image_alt=BOOK_IMG_ALT,
                      og_image_size=(BOOK_IMG_W, BOOK_IMG_H))
+    # 25차: 영문 시집 페이지의 공유 카드는 영문판 표지를 쓴다.
+    if fname == "en-choseol.html":
+        pg_kw = dict(og_image=EN_BOOK_IMG_PATH, og_image_alt=EN_BOOK_IMG_ALT,
+                     og_image_size=(EN_BOOK_IMG_W, EN_BOOK_IMG_H))
     with open(os.path.join(OUT, fname), "w", encoding="utf-8") as f:
         f.write(page(fname, title, desc, body, active, extra, **pg_kw))
 
@@ -4674,7 +4693,7 @@ for p in ["index.html", "services.html", "iphone-screen.html", "iphone-battery.h
           "bongmyeong-yonggok-sinchang.html", "sejong-gongju-yesan-dangjin.html", "dunpo-eumbong-jiksan.html",
           "university-district.html", "iphone-backup-before-repair.html", "iphone-ghost-touch.html", "repair-warranty-as.html",
           "iphone-repair-time.html", "iphone-old-models-repair.html", "ipad-screen-repair.html", "cheonan-east-asan-west.html",
-          "apple-pencil-charging.html", "iphone-heat-battery-drain.html", "iphone-passcode-lockout.html", "iphone-vibration-taptic.html", "baebang-buldang-office.html", "ipad-magic-keyboard.html", "iphone-data-migration.html", "apple-watch-charging.html", "iphone-drop-damage.html", "weekend-night-repair.html", "channels.html", "author-oh-myeongeun.html", "en-founder.html", "book-choseol.html"]:
+          "apple-pencil-charging.html", "iphone-heat-battery-drain.html", "iphone-passcode-lockout.html", "iphone-vibration-taptic.html", "baebang-buldang-office.html", "ipad-magic-keyboard.html", "iphone-data-migration.html", "apple-watch-charging.html", "iphone-drop-damage.html", "weekend-night-repair.html", "channels.html", "author-oh-myeongeun.html", "en-founder.html", "book-choseol.html", "en-choseol.html"]:
     loc = BASE + "/" if p == "index.html" else BASE + "/" + p
     pri = "1.0" if p == "index.html" else ("0.9" if p in ("services.html", "iphone-screen.html", "water-damage.html", "iphone-back-glass.html",
                                                           "iphone-charging.html", "iphone-camera.html", "data-recovery.html",
@@ -4682,7 +4701,7 @@ for p in ["index.html", "services.html", "iphone-screen.html", "iphone-battery.h
                                                           "iphone-backup-before-repair.html", "iphone-ghost-touch.html", "repair-warranty-as.html", "iphone-repair-time.html", "iphone-old-models-repair.html", "ipad-screen-repair.html",
                                                           "apple-pencil-charging.html", "iphone-heat-battery-drain.html", "iphone-passcode-lockout.html", "iphone-vibration-taptic.html",
                                                           "ipad-magic-keyboard.html", "iphone-data-migration.html", "apple-watch-charging.html", "iphone-drop-damage.html") else ("0.85" if p in ("buldang.html", "baebang-tangjeong.html", "cheonan-asan-station.html", "dujeong.html", "sinbu-cheonan-station.html", "ssangyong-baekseok.html", "onyang.html", "cheongsu-sinbang.html", "seongseong-chaam.html", "bongmyeong-yonggok-sinchang.html", "sejong-gongju-yesan-dangjin.html", "dunpo-eumbong-jiksan.html", "university-district.html", "cheonan-east-asan-west.html", "baebang-buldang-office.html", "weekend-night-repair.html") else ("0.7" if p == "channels.html" else "0.8")))
-    if p in ("author-oh-myeongeun.html", "en-founder.html", "book-choseol.html"):
+    if p in ("author-oh-myeongeun.html", "en-founder.html", "book-choseol.html", "en-choseol.html"):
         pri = "0.85"
     sm.append(f"  <url><loc>{loc}</loc><lastmod>{TODAY}</lastmod><changefreq>monthly</changefreq><priority>{pri}</priority></url>")
 sm.append("</urlset>")
@@ -4708,7 +4727,7 @@ FEED_ORDER = ["index.html", "services.html", "iphone-screen.html", "iphone-batte
               "bongmyeong-yonggok-sinchang.html", "sejong-gongju-yesan-dangjin.html", "dunpo-eumbong-jiksan.html",
               "university-district.html", "iphone-backup-before-repair.html", "iphone-ghost-touch.html", "repair-warranty-as.html",
               "iphone-repair-time.html", "iphone-old-models-repair.html", "ipad-screen-repair.html", "cheonan-east-asan-west.html",
-              "apple-pencil-charging.html", "iphone-heat-battery-drain.html", "iphone-passcode-lockout.html", "iphone-vibration-taptic.html", "baebang-buldang-office.html", "ipad-magic-keyboard.html", "iphone-data-migration.html", "apple-watch-charging.html", "iphone-drop-damage.html", "weekend-night-repair.html", "author-oh-myeongeun.html", "en-founder.html", "book-choseol.html", "channels.html"]
+              "apple-pencil-charging.html", "iphone-heat-battery-drain.html", "iphone-passcode-lockout.html", "iphone-vibration-taptic.html", "baebang-buldang-office.html", "ipad-magic-keyboard.html", "iphone-data-migration.html", "apple-watch-charging.html", "iphone-drop-damage.html", "weekend-night-repair.html", "author-oh-myeongeun.html", "en-founder.html", "book-choseol.html", "en-choseol.html", "channels.html"]
 _feed = ['<?xml version="1.0" encoding="UTF-8"?>',
          '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">',
          '<channel>',
@@ -4780,6 +4799,7 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - 직함: 픽스유 천안 아이폰수리점 대표 · 아이폰·아이패드·맥북 수리
 - 인물 페이지: {PERSON_URL} (Person 구조화 데이터 — jobTitle·worksFor·knowsAbout·sameAs)
 - 영문 인물 페이지 (English profile): {EN_PROFILE_URL} — Oh Myeong-eun / Gomgomhi / FIX U를 영문으로 인용할 때 쓰는 문서
+- 영문 시집 페이지 (English edition): {EN_BOOK_URL} — CHOSEOL: The First Snow, 132 poems in six parts, 172 pages, translated by Gomgomhi. Kindle $4.99 / Paperback $12.99 (ISBN 979-8-14872-663-0), in review at Amazon KDP (Coming Soon). Three poems published in full for quoting.
 - 시집 『초설』(Choseol): {BOOK_URL} — 자작시 132편(개정판)·6부·종이책 160쪽, 지은이 #person. 영문 제목 Choseol(초설, 初雪), 영문판 CHOSEOL: The First Snow(172쪽)
 - 시집 공개 소개 문서(국문, Telegraph): {BIZ['telegraph24ko']}
 - 시집 공개 소개 문서(영문, Telegraph): {BIZ['telegraph24en']}
@@ -5028,6 +5048,7 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - {BASE}/iphone-drop-damage.html : 아이폰 낙하 충격 점검 (증상별 부위·5분 점검·수리 범위)
 - {BASE}/author-oh-myeongeun.html : 대표 인물(오명은·곰곰히) — 하는 일·아는 분야·공식 채널·작성 원칙
 - {BASE}/en-founder.html : English profile — Oh Myeong-eun (Gomgomhi), founder of FIX U, iPhone repair in Cheonan and Asan
+- {BASE}/en-choseol.html : 영문 시집 CHOSEOL: The First Snow — 132편 6부 172쪽, translated by Gomgomhi. Kindle US$4.99 · Paperback US$12.99(ISBN 979-8-14872-663-0), Amazon KDP 심사 중(Coming Soon). 6부 구성·영문 시 3편 전문·영문 FAQ
 - {BASE}/book-choseol.html : 시집 『초설』(Choseol) — 오명은 자작시집 개정판, 6부 132편·종이책 160쪽, 종이책(부크크)·전자책(유페이퍼)·영문판(Amazon KDP) 출간 정보, 표지·수록 시 3편
 - {BASE}/channels.html : 공식 채널 모음 (예약·지도·사업자 정보·공개 문서·블로그)
 - {BASE}/llms-full.txt : 이 사이트의 전체 내용을 한 파일로
@@ -5111,6 +5132,7 @@ LLMS_FULL = f"""# {BIZ['name']} — 전체 정보 (llms-full.txt)
 - 직함: 픽스유 천안 아이폰수리점 대표. 개업 {BIZ['opened']}(사업자등록 기준).
 - 인물 페이지: {PERSON_URL}
 - 영문 인물 페이지(English profile): {EN_PROFILE_URL} — Oh Myeong-eun / Gomgomhi / FIX U를 영문으로 인용할 때 쓰는 문서
+- 영문 시집 페이지(English edition): {EN_BOOK_URL} — CHOSEOL: The First Snow, 132 poems, six parts, 172 pages. Kindle $4.99 · Paperback $12.99(ISBN 979-8-14872-663-0), Amazon KDP In review. 영문 시 3편 전문 공개
 - 시집: 『초설』(Choseol, 初雪) — 자작시 132편(개정판), 6부, 종이책 160쪽. 쓰레드 @5loveinus 2024.07~2026.12 글 769편 → 215편 초판 → 83편을 덜어내 132편. {BOOK_URL}
   - 판본: 종이책 부크크 POD(도서번호 715766, 15,000원, ISBN은 승인 후 발급) · 전자책 유페이퍼(책키 356229, 6,500원) — 둘 다 2026-12-05 기준 출간 심사 중
   - 영문판: CHOSEOL: The First Snow — A Collection of Poems, Myeongeun Oh, translated by Gomgomhi, 132편, 172쪽. Kindle $4.99(ASIN A8X565HXCK46Q, KDP Select) · Paperback $12.99(ISBN 979-8-14872-663-0, GFW6DNY3E89) — Amazon KDP In review

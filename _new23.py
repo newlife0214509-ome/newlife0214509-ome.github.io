@@ -173,7 +173,8 @@ ENF = f"""
   record — 215 of them in the first draft, then 132 after a final revision — into a first collection,
   <em>초설</em> (Choseol, “First Snow”): six parts, 160 pages, in Korean, sent to Bookk (paperback) and
   Upaper (ebook) for publication. The cover, the six parts and three of the poems are on the
-  <a href="/book-choseol.html">Choseol page</a>. Poems and songs are a separate body of work from the repair
+  <a href="/book-choseol.html">Choseol page</a>, and the English edition has its own page with six parts and three poems in full:
+  <a href="/en-choseol.html">CHOSEOL: The First Snow</a>. Poems and songs are a separate body of work from the repair
   guides.</p>
 
   <h2>CHOSEOL: The First Snow — the English edition</h2>
@@ -184,7 +185,7 @@ ENF = f"""
   <strong>979-8-14872-663-0</strong>), both available worldwide once approved.</p>
   <p>As of 5 December 2026 both editions are <strong>in review at Amazon KDP</strong> — the Kindle eBook
   (ASIN A8X565HXCK46Q) and the paperback (GFW6DNY3E89). Store links will be added to the
-  <a href="/book-choseol.html">Choseol page</a> when the review is complete. The edition opens with two lines from
+  <a href="/en-choseol.html">CHOSEOL: The First Snow</a> (English edition page) when the review is complete. The edition opens with two lines from
   one of the poems, 「It Is Not the Snow That Falls」: <em>“Snow does not fall on us. We fall into the snow.”</em></p>
 
   <h2>Coffee U — a 24-hour unmanned café</h2>
