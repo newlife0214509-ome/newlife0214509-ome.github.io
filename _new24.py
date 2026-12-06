@@ -47,16 +47,19 @@ _POEM_BLOCKS = "\n".join(
     f'  <figcaption class="poem-date">{d} · 『초설』</figcaption>\n</figure>'
     for t, d, v in _BOOK_POEMS)
 
-# 판본 표 — 2026-12-05 확인값. 심사 중인 판본은 링크 없이 상태만 적는다.
+# 판본 표 — 2026-12-07 06:50 KST 확인값(부크크 심사·유페이퍼 승인대기·KDP 책장 Live).
+# 28차(2026-12-07): 영문판 Kindle·Paperback가 아마존에서 Live가 되어 실제 ASIN·구매 링크를 넣는다.
 _EDITIONS = [
     ("종이책 (POD)", "부크크", "A5 148×210mm · 160쪽 · 흑백 · 무선제본", "15,000원",
      "출간 심사 중 · 도서번호 715766"),
     ("전자책", "유페이퍼", "EPUB 2.0 · 표지·판권 포함", "6,500원",
      "출간 심사 중 · 책키 356229"),
     ("영문판 Kindle", "Amazon KDP", "EPUB3 · 132편 · KDP Select", "$4.99",
-     "In review · ASIN A8X565HXCK46Q"),
+     "<b>출간</b> · ASIN B0HTKHCX8T · "
+     "<a href=\"https://www.amazon.com/dp/B0HTKHCX8T\" target=\"_blank\" rel=\"noopener\">아마존에서 보기</a>"),
     ("영문판 Paperback", "Amazon KDP", "5.5×8.5 in · 172쪽 · 흑백", "$12.99",
-     "In review · ISBN 979-8-14872-663-0"),
+     "<b>출간</b> · ISBN 979-8-14872-663-0 · "
+     "<a href=\"https://www.amazon.com/dp/B0HV2M4N6R\" target=\"_blank\" rel=\"noopener\">아마존에서 보기</a>"),
 ]
 
 _EDITION_ROWS = "\n".join(
@@ -78,7 +81,8 @@ BOOK_LD = {
     "genre": "시",
     "abstract": ("오명은(곰곰히)이 2024년 7월부터 2026년 12월까지 쓰레드 @5loveinus에 올린 글 769편에서 "
                  "시로 남은 215편으로 초판을 만들고, 다시 83편을 덜어내 132편으로 정선한 자작시집 개정판. "
-                 "6부 160쪽, 한국어. 영문판 CHOSEOL: The First Snow(172쪽)도 함께 출간 준비 중."),
+                 "6부 160쪽, 한국어. 영문판 CHOSEOL: The First Snow(172쪽)는 2026년 12월 7일 "
+                 "아마존 Kindle(ASIN B0HTKHCX8T)과 종이책(ISBN 979-8-14872-663-0)으로 출간되었다."),
     "mainEntityOfPage": {"@id": BOOK_URL + "#webpage"},
     "workExample": [
         {
@@ -102,8 +106,13 @@ BOOK_LD = {
             "alternateName": "A Collection of Poems",
             "bookFormat": "EBook",
             "inLanguage": "en",
+            "numberOfPages": 172,
             "author": {"@id": PERSON_ID},
             "translator": {"@type": "Person", "name": "Gomgomhi"},
+            "identifier": {"@type": "PropertyValue", "propertyID": "ASIN", "value": "B0HTKHCX8T"},
+            "url": "https://www.amazon.com/dp/B0HTKHCX8T",
+            "offers": {"@type": "Offer", "price": "4.99", "priceCurrency": "USD",
+                       "availability": "https://schema.org/InStock"},
         },
         {
             "@type": "Book",
@@ -115,6 +124,10 @@ BOOK_LD = {
             "isbn": "979-8-14872-663-0",
             "author": {"@id": PERSON_ID},
             "translator": {"@type": "Person", "name": "Gomgomhi"},
+            "identifier": {"@type": "PropertyValue", "propertyID": "ASIN", "value": "B0HV2M4N6R"},
+            "url": "https://www.amazon.com/dp/B0HV2M4N6R",
+            "offers": {"@type": "Offer", "price": "12.99", "priceCurrency": "USD",
+                       "availability": "https://schema.org/InStock"},
         },
     ],
 }
@@ -136,7 +149,7 @@ BOOK_FAQ = [
     ("『초설』은 어떤 시집인가요?",
      "오명은(곰곰히)이 2024년 7월 22일부터 2026년 12월 3일까지 쓰레드 @5loveinus에 올린 글 769편에서 "
      "시로 남은 132편을 골라 여섯 부로 묶은 자작시집입니다. 6부 132편, 종이책 160쪽(A5), 한국어입니다. "
-     "2026년 12월 6일 현재 종이책(부크크)·전자책(유페이퍼)·영문판(Amazon KDP) 네 판본이 출간 심사 중입니다."),
+     "2026년 12월 7일 현재 영문판은 아마존에서 출간되어 판매 중이고, 국문 종이책(부크크)·전자책(유페이퍼)은 출간 심사 중입니다."),
     ("제목 ‘초설’은 무슨 뜻인가요?",
      "초설(初雪)은 그해 처음 내리는 눈, 곧 첫눈입니다. 영문 제목은 CHOSEOL: The First Snow이고 1부 제목도 "
      "「첫눈이 오는 자리」입니다. 수록 시 「눈」의 “떨어지는 게 아니다 / 내가 끝내 말하지 못한 것들이 "
@@ -146,10 +159,12 @@ BOOK_FAQ = [
      "실었습니다. 「고양이별」은 “사랑은 서로의 어둠에 고독을 묻어두는 일”로, 「사랑의 문법」은 “닿아야 "
      "이어지는 접속사가 아니야”로 시작합니다. 세 편 모두 개정판 본문과 대조해 그대로 옮겼습니다."),
     ("어디서 살 수 있고 언제 나오나요?",
-     "2026년 12월 6일 기준으로 네 판본 모두 출간 심사를 받고 있습니다. 종이책은 부크크(A5·160쪽·15,000원), "
-     "전자책은 유페이퍼(6,500원), 영문판은 Amazon KDP(Kindle $4.99, Paperback $12.99·ISBN "
-     "979-8-14872-663-0)입니다. 승인이 끝나면 구매 링크를 이 페이지에 답니다. 국내 종이책 ISBN은 부크크에서 "
-     "승인 뒤 발급받아 판권지와 이 페이지에 함께 넣습니다."),
+     "영문판은 2026년 12월 7일부터 아마존에서 판매 중입니다. Kindle $4.99(ASIN B0HTKHCX8T, "
+     "amazon.com/dp/B0HTKHCX8T), Paperback $12.99(ISBN 979-8-14872-663-0, ASIN B0HV2M4N6R, "
+     "amazon.com/dp/B0HV2M4N6R)입니다. 국내 종이책은 부크크(A5·160쪽·15,000원), 전자책은 "
+     "유페이퍼(6,500원)로 2026년 12월 7일 현재 출간 심사를 받고 있고, 승인이 끝나면 상품 페이지 "
+     "링크를 이 페이지에 답니다. 국내 종이책 ISBN은 부크크에서 승인 뒤 발급받아 판권지와 이 페이지에 "
+     "함께 넣습니다."),
     ("영문판과 국문판은 무엇이 다른가요?",
      "같은 132편입니다. 영문판 CHOSEOL: The First Snow는 5.5×8.5인치 172쪽에 삽화 7점을 넣고 시 제목을 "
      "영문과 국문으로 나란히 두었으며, 옮긴이는 곰곰히(Gomgomhi)입니다. 국문판은 A5 160쪽에 삽화 6점입니다. "
@@ -192,13 +207,16 @@ BOOK = f"""
         <li><b>수록</b><span>자작시 132편 · 6부 · 삽화 6점</span></li>
         <li><b>분량</b><span>종이책 160쪽 (A5)</span></li>
         <li><b>판본</b><span>종이책(부크크 POD) · 전자책(유페이퍼) · 영문판(Amazon KDP)</span></li>
-        <li><b>출간</b><span>2026년 12월 — 네 판본 모두 출간 심사 중</span></li>
-        <li><b>언어</b><span>한국어 · 영문판 <em>CHOSEOL: The First Snow</em> 함께 준비</span></li>
+        <li><b>출간</b><span>영문판 2026년 12월 7일 아마존 출간 · 국내판(부크크·유페이퍼) 심사 중</span></li>
+        <li><b>언어</b><span>한국어 · 영문판 <em>CHOSEOL: The First Snow</em></span></li>
+        <li><b>구매</b><span><a href="https://www.amazon.com/dp/B0HTKHCX8T" target="_blank" rel="noopener">Kindle $4.99</a> · <a href="https://www.amazon.com/dp/B0HV2M4N6R" target="_blank" rel="noopener">Paperback $12.99</a> (Amazon)</span></li>
       </ul>
       <p class="note" style="margin-top:16px"><b>English</b> — <em>Choseol</em> (초설, “First Snow”) is a collection of
       132 poems by Oh Myeong-eun (pen name Gomgomhi), selected from 769 posts he published on Threads
       (@5loveinus) between July 2024 and December 2026. Six parts, 160 pages, in Korean. An English edition,
-      <em>CHOSEOL: The First Snow — A Collection of Poems</em> (172 pages), is in review at Amazon KDP.
+      <em>CHOSEOL: The First Snow — A Collection of Poems</em> (172 pages), is published on Amazon:
+      <a href="https://www.amazon.com/dp/B0HTKHCX8T" target="_blank" rel="noopener">Kindle $4.99</a> ·
+      <a href="https://www.amazon.com/dp/B0HV2M4N6R" target="_blank" rel="noopener">Paperback $12.99</a>.
       Cover and illustrations were made with AI image-generation tools.
       <a href="/en-founder.html">About the author (English)</a> ·
       <a href="/en-choseol.html">English edition page</a></p>
@@ -228,15 +246,17 @@ BOOK = f"""
   </table>
 
   <h2>출간 정보</h2>
-  <p class="sub" style="margin-bottom:14px">2026년 12월 5일 기준입니다. 네 판본 모두 출간 심사를 받고 있으며,
-  구매 링크는 승인된 뒤 이 페이지에 답니다.</p>
+  <p class="sub" style="margin-bottom:14px">2026년 12월 7일 기준입니다. 영문판 Kindle·Paperback는 아마존에서
+  판매 중이고, 국내 종이책(부크크)·전자책(유페이퍼)은 출간 심사를 받고 있습니다. 국내판 구매 링크는
+  승인된 뒤 이 페이지에 답니다.</p>
   <div style="overflow-x:auto;-webkit-overflow-scrolling:touch">
   <table style="min-width:620px">
     <tr><th>판본</th><th>출판·등록</th><th>규격</th><th>정가</th><th>상태</th></tr>
     {_EDITION_ROWS}
   </table>
   </div>
-  <p class="note" style="margin-top:14px">국내 종이책 ISBN은 부크크에서 무료 발급을 신청해 두었고, 승인 뒤 번호를 받으면
+  <p class="note" style="margin-top:14px">영문판 Kindle ASIN <strong>B0HTKHCX8T</strong>($4.99)과 Paperback ASIN
+  <strong>B0HV2M4N6R</strong>($12.99)는 2026년 12월 7일 아마존에서 판매를 시작했습니다. 국내 종이책 ISBN은 부크크에서 무료 발급을 신청해 두었고, 승인 뒤 번호를 받으면
   판권지와 이 페이지에 함께 넣습니다. 그 전에는 ISBN을 적지 않습니다. 전자책은 유페이퍼 검수(2~3일) 뒤 제휴
   서점으로 전송됩니다. 영문판의 ISBN <strong>979-8-14872-663-0</strong>은 아마존 KDP가 발급한 종이책 ISBN입니다.
   표지와 차례 배치를 달리해 만든 편집용 PDF는 165쪽이고, 부크크에 올린 판매본 내지는 160쪽입니다.
@@ -249,11 +269,11 @@ BOOK = f"""
   <p style="margin:18px 0;font-family:Georgia,'Nanum Myeongjo',serif;font-size:17px;line-height:1.9;color:#1f2937">“Snow does not fall on us.<br>We fall into the snow.”</p>
   <p class="sub" style="margin-top:-10px">— 「It Is Not the Snow That Falls」 (「눈이 내리는 게 아니야」), 영문판 권두 인용</p>
   <ul class="info-list">
-    <li><b>Kindle</b><span>$4.99 · KDP Select 90일 등록 · ASIN A8X565HXCK46Q · In review</span></li>
-    <li><b>Paperback</b><span>$12.99 · 172쪽 · ISBN 979-8-14872-663-0 · GFW6DNY3E89 · In review</span></li>
-    <li><b>판매 범위</b><span>전 세계(All territories) · Amazon KDP 심사 중</span></li>
+    <li><b>Kindle</b><span>$4.99 · KDP Select 등록 · ASIN B0HTKHCX8T · <a href="https://www.amazon.com/dp/B0HTKHCX8T" target="_blank" rel="noopener">아마존에서 보기</a></span></li>
+    <li><b>Paperback</b><span>$12.99 · 172쪽 · ISBN 979-8-14872-663-0 · ASIN B0HV2M4N6R · <a href="https://www.amazon.com/dp/B0HV2M4N6R" target="_blank" rel="noopener">아마존에서 보기</a></span></li>
+    <li><b>판매 범위</b><span>전 세계(All territories) · 2026년 12월 7일 출간</span></li>
   </ul>
-  <p class="note" style="margin-top:12px">출간되면 아마존 도서 페이지 링크를 여기에 답니다. 영문 프로필은
+  <p class="note" style="margin-top:12px">아마존 도서 페이지에서 바로 구매할 수 있습니다(Kindle ASIN B0HTKHCX8T · Paperback ASIN B0HV2M4N6R). 영문 프로필은
   <a href="/en-founder.html">Oh Myeong-eun (Gomgomhi)</a>에서, 영문판 6부 구성과 영문 시 3편 전문은
   <a href="/en-choseol.html">CHOSEOL: The First Snow 영문 페이지</a>에서 봅니다.</p>
 
@@ -280,7 +300,8 @@ BOOK = f"""
   </ul>
 
   <p class="note" style="margin-top:26px">이 페이지는 시집의 표지와 구성, 수록 시 일부, 판본별 출간 정보를 소개합니다.
-  구매 링크와 국내 ISBN은 출간 승인 뒤에 반영하며, 확인되지 않은 값은 적지 않습니다. 작품의 저작권은 지은이
+  영문판의 구매 링크·ASIN·ISBN은 아마존 상품 페이지와 KDP 책장에서 확인한 값이고, 국내판 구매 링크와
+  국내 ISBN은 출간 승인 뒤에 반영합니다. 확인되지 않은 값은 적지 않습니다. 작품의 저작권은 지은이
   오명은에게 있습니다.</p>
 
   <div class="cta" style="margin-top:36px">

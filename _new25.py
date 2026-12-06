@@ -6,9 +6,9 @@
   6부 영문 제목·제사는 choseol-en.md의 `## Part` 절과 그 아래 인용을 그대로 옮겼다.
 - 수록 시 3편(「Snow」·「Cat Star」·「The Grammar of Love」)은 영문판 본문과 한 줄씩 대조해 옮겼다.
   AI 검색이 인용할 수 있도록 전문을 공개한다.
-- 판본: Kindle $4.99(ASIN A8X565HXCK46Q, KDP Select 90일), Paperback $12.99
-  (ISBN 979-8-14872-663-0, GFW6DNY3E89, 5.5×8.5in 172면). 둘 다 2026-12-05 02:06 KDP In review.
-  승인 전이므로 구매 링크·ASIN을 화면 문구에 쓰지 않고 `Coming Soon / In Review on Amazon KDP`로 적는다.
+- 판본: Kindle $4.99(ASIN B0HTKHCX8T, KDP Select 등록), Paperback $12.99
+  (ISBN 979-8-14872-663-0, ASIN B0HV2M4N6R, 5.5×8.5in 172면). 둘 다 2026-12-07 06:50 KST KDP 책장 Live.
+  28차(2026-12-07): 승인되었으므로 실제 ASIN과 아마존 구매 링크를 화면에 적는다.
 - 국문판은 /book-choseol.html(#book-choseol)이 정의하며, 이 페이지의 Book은 translationOfWork로 그 @id를 가리킨다.
 확인되지 않은 판매량·별점·수상·경력은 쓰지 않는다.
 """
@@ -96,10 +96,12 @@ _EN_POEM_BLOCKS = "\n".join(
     for t, d, v in _EN_POEMS)
 
 _EN_EDITIONS = [
-    ("Kindle eBook", "Amazon KDP", "EPUB · KDP Select (90 days)", "$4.99",
-     "In review · Coming Soon"),
+    ("Kindle eBook", "Amazon KDP", "EPUB · KDP Select", "$4.99",
+     "<b>Published</b> · ASIN B0HTKHCX8T · "
+     "<a href=\"https://www.amazon.com/dp/B0HTKHCX8T\" target=\"_blank\" rel=\"noopener\">View on Amazon</a>"),
     ("Paperback", "Amazon KDP", "5.5 × 8.5 in · 172 pages · black &amp; white interior", "$12.99",
-     f"In review · ISBN 979-8-14872-663-0"),
+     "<b>Published</b> · ISBN 979-8-14872-663-0 · "
+     "<a href=\"https://www.amazon.com/dp/B0HV2M4N6R\" target=\"_blank\" rel=\"noopener\">View on Amazon</a>"),
     ("Korean paperback 초설", "Bookk (POD)", "A5 · 160 pages", "—",
      "In review · Korean edition"),
     ("Korean ebook 초설", "Upaper", "EPUB 2.0", "—",
@@ -123,11 +125,11 @@ EN_BOOK_FAQ = [
      "(@gomgomhi_music). Gomgomhi (곰곰히, “thinking something over, slowly”) is his pen name. CHOSEOL: The First "
      "Snow is his first collection."),
     ("Where can I buy it, and when does it come out?",
-     "Both English editions are in review at Amazon Kindle Direct Publishing as of 6 December 2026 and are "
-     "listed as Coming Soon: a Kindle eBook at US$4.99 (enrolled in KDP Select for 90 days) and a paperback at "
-     "US$12.99 with the ISBN 979-8-14872-663-0, sold in all territories. Amazon store links are added to this "
-     "page once the review is complete. The Korean editions of 초설 (Bookk paperback, Upaper eBook) are also "
-     "in review."),
+     "Both English editions are on sale at Amazon since 7 December 2026: a Kindle eBook at US$4.99 "
+     "(ASIN B0HTKHCX8T, enrolled in KDP Select, so it can be read in Kindle Unlimited), and a paperback at "
+     "US$12.99 with the ISBN 979-8-14872-663-0 (ASIN B0HV2M4N6R), sold in all territories — "
+     "amazon.com/dp/B0HTKHCX8T and amazon.com/dp/B0HV2M4N6R. The Korean editions of 초설 (Bookk paperback, "
+     "Upaper eBook) are still in review in Korea; their store links will be added here once approved."),
     ("Where do the poems come from?",
      "They were chosen from 769 posts the author published on Threads between 22 July 2024 and 3 December 2026. "
      "Serialized fiction, shop notices, notes on music and photographs, greetings and jokes were set aside, "
@@ -180,17 +182,24 @@ EN_BOOK_LD = {
     "genre": "Poetry",
     "abstract": ("132 poems by Myeongeun Oh (Gomgomhi), selected from 769 posts he wrote on Threads between "
                  "July 2024 and December 2026 and translated line for line into English. Six parts, 172 pages, "
-                 "seven plates; Kindle and paperback editions in review at Amazon KDP."),
+                 "seven plates; Kindle and paperback editions published at Amazon KDP on 7 December 2026."),
     "translationOfWork": {"@id": BOOK_ID},
     "mainEntityOfPage": {"@id": EN_BOOK_URL + "#webpage"},
     "workExample": [
         {"@type": "Book", "name": "CHOSEOL: The First Snow (Kindle eBook)", "bookFormat": "EBook",
-         "inLanguage": "en", "author": {"@id": PERSON_ID}, "translator": {"@type": "Person", "name": "Gomgomhi"},
+         "inLanguage": "en", "numberOfPages": 172, "author": {"@id": PERSON_ID},
+         "translator": {"@type": "Person", "name": "Gomgomhi"},
+         "identifier": {"@type": "PropertyValue", "propertyID": "ASIN", "value": "B0HTKHCX8T"},
+         "url": "https://www.amazon.com/dp/B0HTKHCX8T",
          "offers": {"@type": "Offer", "price": "4.99", "priceCurrency": "USD",
-                    "availability": "https://schema.org/PreOrder"}},
+                    "availability": "https://schema.org/InStock"}},
         {"@type": "Book", "name": "CHOSEOL: The First Snow (Paperback)", "bookFormat": "Paperback",
          "inLanguage": "en", "numberOfPages": 172, "isbn": "979-8-14872-663-0",
-         "author": {"@id": PERSON_ID}, "translator": {"@type": "Person", "name": "Gomgomhi"}},
+         "author": {"@id": PERSON_ID}, "translator": {"@type": "Person", "name": "Gomgomhi"},
+         "identifier": {"@type": "PropertyValue", "propertyID": "ASIN", "value": "B0HV2M4N6R"},
+         "url": "https://www.amazon.com/dp/B0HV2M4N6R",
+         "offers": {"@type": "Offer", "price": "12.99", "priceCurrency": "USD",
+                    "availability": "https://schema.org/InStock"}},
     ],
 }
 
@@ -239,8 +248,9 @@ ENB = f"""
         <li><b>Contents</b><span>132 poems · 6 parts · 7 full-page plates</span></li>
         <li><b>Length</b><span>172 pages · 5.5 × 8.5 in · black &amp; white interior</span></li>
         <li><b>Formats</b><span>Kindle eBook (US$4.99) · Paperback (US$12.99, ISBN 979-8-14872-663-0)</span></li>
-        <li><b>Publication</b><span>December 2026 · Amazon KDP · all territories</span></li>
-        <li><b>Status</b><span>In review on Amazon KDP — <strong>Coming Soon</strong></span></li>
+        <li><b>Publication</b><span>7 December 2026 · Amazon · all territories</span></li>
+        <li><b>Buy</b><span><a href="https://www.amazon.com/dp/B0HTKHCX8T" target="_blank" rel="noopener">Kindle US$4.99</a> · <a href="https://www.amazon.com/dp/B0HV2M4N6R" target="_blank" rel="noopener">Paperback US$12.99</a></span></li>
+        <li><b>Status</b><span>Published on Amazon — Kindle ASIN B0HTKHCX8T · Paperback ASIN B0HV2M4N6R</span></li>
       </ul>
       <p class="note" style="margin-top:16px"><b>한국어</b> — 같은 시집의 국문판은
       <a href="/book-choseol.html">초설 (Choseol) 시집 페이지</a>에서 봅니다. 지은이 소개는
@@ -287,9 +297,10 @@ ENB = f"""
     {_EN_EDITION_ROWS}
   </table>
   </div>
-  <p class="note" style="margin-top:14px">The Kindle eBook is enrolled in KDP Select for 90 days, so it can be
-  borrowed in Kindle Unlimited and will be offered free for up to five days during its first promotion. The
+  <p class="note" style="margin-top:14px">The Kindle eBook is enrolled in KDP Select, so it can be
+  borrowed in Kindle Unlimited and can be offered free for up to five days during a promotion. The
   paperback is sold in all territories; 979-8-14872-663-0 is the ISBN issued by Amazon KDP for that edition.
+  Both editions went on sale on 7 December 2026 (Kindle ASIN B0HTKHCX8T, paperback ASIN B0HV2M4N6R).
   The Korean editions — a Bookk paperback of 160 pages and a Upaper eBook — contain the same 132 poems in
   Korean and are in review in Korea.</p>
 
@@ -328,7 +339,7 @@ ENB = f"""
 
   <p class="note" style="margin-top:26px">This page introduces the English edition of the collection: its six
   parts, three poems in full, and the publication status of each edition. Prices and the ISBN are those entered
-  at Amazon KDP; store links are added after approval, and no sales, ratings or reviews are claimed here. The
+  at Amazon; store links point to the live listings, and no sales, ratings or reviews are claimed here. The
   copyright in the poems belongs to Myeongeun Oh.</p>
 
   <div class="cta" style="margin-top:36px">
