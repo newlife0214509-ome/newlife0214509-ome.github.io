@@ -11,7 +11,7 @@ import os
 
 BASE = "https://newlife0214509-ome.github.io"
 OUT = os.path.dirname(os.path.abspath(__file__))
-TODAY = "2026-12-05"
+TODAY = "2026-12-06"
 
 BIZ = {
     "name": "픽스유 천안 아이폰수리점",
