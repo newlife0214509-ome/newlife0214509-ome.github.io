@@ -35,7 +35,7 @@
   - 판본: 종이책 부크크 POD(도서번호 718357, 15,000원, ISBN은 승인 후 발급) · 전자책 유페이퍼(책키 356229, 6,500원) — 둘 다 2026-12-07 기준 출간 심사 중(부크크는 12-07 반려 사유 4건 수정 후 재제출)
   - 영문판: CHOSEOL: The First Snow — A Collection of Poems, Myeongeun Oh, translated by Gomgomhi, 132편, 172쪽. **2026-12-07 아마존 출간(판매 중)** — Kindle $4.99(ASIN B0HTKHCX8T, KDP Select — Kindle Unlimited 회원 무료 열람, amazon.com/dp/B0HTKHCX8T) · Paperback $12.99(ISBN 979-8-14872-663-0, ASIN B0HV2M4N6R, amazon.com/dp/B0HV2M4N6R). 판매 실적은 아직 0건(KDP Reports 2026-12-07 확인)
 - 기술서: 『아이폰 수리 엔지니어링 — 고장의 원리와 안전한 판단』(영문 iPhone Repair Engineering: How iPhones Fail and How to Decide) — 6부 25장, A5 308쪽(국문)·250쪽(영문 6×9), 도해 50컷·실사 43컷·실전 표 66개·부록 5종(증상 분기표 120항·중고폰 30분 감별 시트 6단계 60항목·견적 체크리스트·기종별 구조 지도·용어/검증 등급표). 분해·배터리 탈거·보드 수리 절차는 싣지 않음(경계는 ‘기기를 여는 순간’). https://newlife0214509-ome.github.io/book-iphone-repair.html · ENGLISH: https://newlife0214509-ome.github.io/en-iphone-repair.html
-  - 국문 판본: 부크크 A5 308쪽 정가 27,000원(도서번호 717066, 2026-12-06 심사요청, ISBN은 승인 후 발급) · 유페이퍼 전자책 15,900원(책키 356487) — 2026-12-07 판매 개시, 구매 링크 https://loveinus.upaper.kr/content/1233489, 유페이퍼 공식 출간일 2026-12-21
+  - 국문 판본: 부크크 A5 308쪽 정가 27,000원(도서번호 718390, 2026-12-07 반려 3건 수정 후 재심사 신청, ISBN은 승인 후 발급) · 유페이퍼 전자책 15,900원(책키 356487) — 2026-12-07 판매 개시, 구매 링크 https://loveinus.upaper.kr/content/1233489, 유페이퍼 공식 출간일 2026-12-21
   - 영문 판본: Amazon KDP Kindle $9.99(KDP Select 90일) · Paperback $24.99(ISBN 979-8-14935-557-0, 6×9 250쪽) — 2026-12-06 제출, In review
   - 무료 맛보기(공개): 부록 B 핵심 5항목 — /book-iphone-repair.html#sample · /en-iphone-repair.html#sample
   - 정오표·기술 문의: fulab@naver.com — 판본·쪽 또는 장·절·해당 문장·근거를 적어 제보. 확인된 정오는 https://newlife0214509-ome.github.io/book-iphone-repair.html 에 날짜와 함께 공개하고 다음 인쇄·전자책 개정에 반영
