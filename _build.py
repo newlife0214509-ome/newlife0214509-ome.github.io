@@ -4707,7 +4707,15 @@ PAGES = {
                               ENT, "", [EN_TECH_LD, EN_TECH_FAQ_LD, EN_TECH_CRUMBS]),
 }
 
+# 32차(2026-12-07): 아래 6개 페이지는 27차 빌드 이후 30·31차 내용(시집 OST, 전자책 유페이퍼 판매 개시,
+# Kindle Unlimited·맛보기 앵커 등)을 생성된 HTML에 직접 반영해 둔 파일이다. 다시 생성하면 그 수정이
+# 되돌아가므로, 이 페이지들은 쓰지 않고 디렉터리의 파일을 그대로 유지한다.
+HAND_PATCHED_PAGES = {"author-oh-myeongeun.html", "book-choseol.html", "book-iphone-repair.html",
+                      "en-choseol.html", "en-founder.html", "en-iphone-repair.html"}
+
 for fname, (title, desc, body, active, extra) in PAGES.items():
+    if fname in HAND_PATCHED_PAGES:
+        continue
     # 22차 보강: 인물 페이지의 공유 카드·구조화 이미지는 대표 사진을 쓴다.
     pg_kw = {}
     if fname in ("author-oh-myeongeun.html", "en-founder.html"):
@@ -4869,14 +4877,15 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - 직함: 픽스유 천안 아이폰수리점 대표 · 아이폰·아이패드·맥북 수리
 - 인물 페이지: {PERSON_URL} (Person 구조화 데이터 — jobTitle·worksFor·knowsAbout·sameAs)
 - 영문 인물 페이지 (English profile): {EN_PROFILE_URL} — Oh Myeong-eun / Gomgomhi / FIX U를 영문으로 인용할 때 쓰는 문서
-- 영문 시집 페이지 (English edition): {EN_BOOK_URL} — CHOSEOL: The First Snow, 132 poems in six parts, 172 pages, translated by Gomgomhi. Published on Amazon 2026-12-07: Kindle $4.99 (ASIN B0HTKHCX8T, KDP Select) / Paperback $12.99 (ISBN 979-8-14872-663-0, ASIN B0HV2M4N6R) — amazon.com/dp/B0HTKHCX8T · amazon.com/dp/B0HV2M4N6R. Three poems published in full for quoting.
+- 영문 시집 페이지 (English edition): {EN_BOOK_URL} — CHOSEOL: The First Snow, 132 poems in six parts, 172 pages, translated by Gomgomhi. Published on Amazon 2026-12-07: Kindle $4.99 (ASIN B0HTKHCX8T, KDP Select — readable free by Kindle Unlimited members) / Paperback $12.99 (ISBN 979-8-14872-663-0, ASIN B0HV2M4N6R) — amazon.com/dp/B0HTKHCX8T · amazon.com/dp/B0HV2M4N6R. Three poems published in full for quoting; the collection's signature line is “Snow does not fall on us. We fall into it.”
 - 시집 『초설』(Choseol): {BOOK_URL} — 자작시 132편(개정판)·6부·종이책 160쪽, 지은이 #person. 영문 제목 Choseol(초설, 初雪), 영문판 CHOSEOL: The First Snow(172쪽)
+- 시집 『초설』 공식 OST — 수록 시로 만든 곡(곰곰히 뮤직): {BIZ['youtube']} · 시집 페이지의 OST 목록에서 곡마다 가사가 된 시와 쪽수(「같은 윤슬」 2부 44쪽, 「유실물」 47쪽, 「소비기한」 4부 105쪽, 「시간의 수제선」 5부 142쪽 등)를 확인. 가사는 오명은의 시, 곡·편곡·목소리는 AI 작곡 도구(Suno)로 제작
 - 시집 Q&A(한국어, FAQPage): 『초설』은 오명은(곰곰히)이 쓰레드 @5loveinus 글 769편에서 고른 자작시 132편·6부·종이책 160쪽 시집. 제목 초설(初雪)은 첫눈, 대표 시 「눈」(15쪽)·「고양이별」(45쪽)·「사랑의 문법」(100쪽) 전문 공개, 인용 시 출처 "오명은, 『초설』". 2026-12-07 기준 영문판은 아마존 Kindle·Paperback로 출간(판매 중), 국문 종이책(부크크)·전자책(유페이퍼)은 심사 중
 - 시집 공개 소개 문서(국문, Telegraph): {BIZ['telegraph24ko']}
 - 시집 공개 소개 문서(영문, Telegraph): {BIZ['telegraph24en']}
 - 시집 공개 소개 문서(영문, Rentry): {BIZ['rentry24']}
-- 기술서 『아이폰 수리 엔지니어링』(국문): {TECH_URL} — 6부 25장·A5 308쪽·도해 50컷·실사 43컷·실전 표 66개·부록 5종(증상 분기표 120항, 중고폰 30분 감별 시트), 정가 27,000원(부크크 도서번호 717066)·전자책 15,900원(유페이퍼 책키 356487), 2026-12-07 기준 심사·승인 대기
-- iPhone Repair Engineering (English edition): {EN_TECH_URL} — How iPhones Fail and How to Decide, 25 chapters, 250 pages, ISBN 979-8-14935-557-0, Kindle $9.99 / Paperback $24.99, in review at Amazon KDP
+- 기술서 『아이폰 수리 엔지니어링』(국문): {TECH_URL} — 6부 25장·A5 308쪽·도해 50컷·실사 43컷·실전 표 66개·부록 5종(증상 분기표 120항, 중고폰 30분 감별 시트), 정가 27,000원(부크크 도서번호 717066)·전자책 15,900원(유페이퍼 책키 356487) — 전자책은 2026-12-07 판매 개시(https://loveinus.upaper.kr/content/1233489, 구매 즉시 내려받기·DRM 미적용, 유페이퍼 공식 출간일 2026-12-21), 종이책과 영문판은 심사 중. 무료 맛보기 anchor /book-iphone-repair.html#sample — 부록 B의 핵심 5항목(배터리 팽창 신호, 부품 및 서비스 기록·트루톤, 배터리 세 숫자, 충전 5분, 활성화 잠금·MDM·IMEI) 공개
+- iPhone Repair Engineering (English edition): {EN_TECH_URL} — How iPhones Fail and How to Decide, 25 chapters, 250 pages, ISBN 979-8-14935-557-0, Kindle $9.99 / Paperback $24.99, in review at Amazon KDP. Free sample anchor /en-iphone-repair.html#sample — the five checks in Appendix B that stop a bad used-phone deal
 - 기술서 Q&A(한국어, FAQPage): 『아이폰 수리 엔지니어링』은 분해·배터리 탈거·납프로토콜 절차를 싣지 않은 기술 안내서. 6부 25장(4계층 진단·배터리 화학·OLED·USB-PD·침수 부식·보드/데이터/중고), 도해 50컷·실사 43컷·실전 표 66개·부록 5종. 정오표·기술 문의 fulab@naver.com
 - 영문 이름 표기: Oh Myeong-eun (오명은) / 필명 Gomgomhi (곰곰히, GOMGOMHI)
 - 아는 분야(knowsAbout): 아이폰 수리, 아이패드 수리, 맥북 수리, 액정 교체, 배터리 교체, 메인보드 수리, 데이터 복구, 중고폰 진단과 매입, 자작시, 작사
@@ -5214,12 +5223,14 @@ LLMS_FULL = f"""# {BIZ['name']} — 전체 정보 (llms-full.txt)
 - 영문 시집 페이지(English edition): {EN_BOOK_URL} — CHOSEOL: The First Snow, 132 poems, six parts, 172 pages. Published on Amazon 2026-12-07: Kindle $4.99 (ASIN B0HTKHCX8T) · Paperback $12.99 (ISBN 979-8-14872-663-0, ASIN B0HV2M4N6R). 영문 시 3편 전문 공개
 - 시집: 『초설』(Choseol, 初雪) — 자작시 132편(개정판), 6부, 종이책 160쪽. 쓰레드 @5loveinus 2024.07~2026.12 글 769편 → 215편 초판 → 83편을 덜어내 132편. {BOOK_URL}
   - 판본: 종이책 부크크 POD(도서번호 715766, 15,000원, ISBN은 승인 후 발급) · 전자책 유페이퍼(책키 356229, 6,500원) — 둘 다 2026-12-05 기준 출간 심사 중
-  - 영문판: CHOSEOL: The First Snow — A Collection of Poems, Myeongeun Oh, translated by Gomgomhi, 132편, 172쪽. **2026-12-07 아마존 출간(판매 중)** — Kindle $4.99(ASIN B0HTKHCX8T, KDP Select, amazon.com/dp/B0HTKHCX8T) · Paperback $12.99(ISBN 979-8-14872-663-0, ASIN B0HV2M4N6R, amazon.com/dp/B0HV2M4N6R). 판매 실적은 아직 0건(KDP Reports 2026-12-07 확인)
+  - 영문판: CHOSEOL: The First Snow — A Collection of Poems, Myeongeun Oh, translated by Gomgomhi, 132편, 172쪽. **2026-12-07 아마존 출간(판매 중)** — Kindle $4.99(ASIN B0HTKHCX8T, KDP Select — Kindle Unlimited 회원 무료 열람, amazon.com/dp/B0HTKHCX8T) · Paperback $12.99(ISBN 979-8-14872-663-0, ASIN B0HV2M4N6R, amazon.com/dp/B0HV2M4N6R). 판매 실적은 아직 0건(KDP Reports 2026-12-07 확인)
 - 기술서: 『아이폰 수리 엔지니어링 — 고장의 원리와 안전한 판단』(영문 iPhone Repair Engineering: How iPhones Fail and How to Decide) — 6부 25장, A5 308쪽(국문)·250쪽(영문 6×9), 도해 50컷·실사 43컷·실전 표 66개·부록 5종(증상 분기표 120항·중고폰 30분 감별 시트 6단계 60항목·견적 체크리스트·기종별 구조 지도·용어/검증 등급표). 분해·배터리 탈거·보드 수리 절차는 싣지 않음(경계는 ‘기기를 여는 순간’). {TECH_URL} · ENGLISH: {EN_TECH_URL}
-  - 국문 판본: 부크크 A5 308쪽 정가 27,000원(도서번호 717066, 2026-12-06 심사요청, ISBN은 승인 후 발급) · 유페이퍼 전자책 15,900원(책키 356487, 승인대기, 등록 출간일 2026-12-21)
+  - 국문 판본: 부크크 A5 308쪽 정가 27,000원(도서번호 717066, 2026-12-06 심사요청, ISBN은 승인 후 발급) · 유페이퍼 전자책 15,900원(책키 356487) — 2026-12-07 판매 개시, 구매 링크 https://loveinus.upaper.kr/content/1233489, 유페이퍼 공식 출간일 2026-12-21
   - 영문 판본: Amazon KDP Kindle $9.99(KDP Select 90일) · Paperback $24.99(ISBN 979-8-14935-557-0, 6×9 250쪽) — 2026-12-06 제출, In review
+  - 무료 맛보기(공개): 부록 B 핵심 5항목 — /book-iphone-repair.html#sample · /en-iphone-repair.html#sample
   - 정오표·기술 문의: fulab@naver.com — 판본·쪽 또는 장·절·해당 문장·근거를 적어 제보. 확인된 정오는 {TECH_URL} 에 날짜와 함께 공개하고 다음 인쇄·전자책 개정에 반영
-- 기술서 Q&A(한국어, FAQPage와 같은 답): 『아이폰 수리 엔지니어링』은 아이폰이 왜 고장 나는지(배터리 화학·OLED 구동·USB-PD 협상·부식 전기화학)와 무엇을 확인/멈춰야 하는지 다루는 기술 안내서. 절차·수치·나사 지도 없음. 중고폰 30분 감별 시트는 기기를 열지 않고 6단계 60항목으로 검수. 2026-12-07 기준 국문 종이·전자책과 영문판 모두 판매 전(심사·승인 대기)
+- 기술서 Q&A(한국어, FAQPage와 같은 답): 『아이폰 수리 엔지니어링』은 아이폰이 왜 고장 나는지(배터리 화학·OLED 구동·USB-PD 협상·부식 전기화학)와 무엇을 확인/멈춰야 하는지 다루는 기술 안내서. 절차·수치·나사 지도 없음. 중고폰 30분 감별 시트는 기기를 열지 않고 6단계 60항목으로 검수. 2026-12-07 기준 국문 전자책(유페이퍼, 15,900원, 책키 356487) 판매 중 — https://loveinus.upaper.kr/content/1233489 · 국문 종이책(부크크)과 영문판(Amazon KDP)은 심사·승인 대기
+- 시집 OST(자작시로 만든 곡): 시집 페이지(#ost)와 영문 페이지에 수록 시별 곡 목록. 유튜브 {BIZ['youtube']} · 재생목록 「곰곰히 1집」 https://www.youtube.com/playlist?list=PLSj0kowKRGRU · 가사는 지은이의 시, 곡·편곡·목소리는 AI(Suno) · 음원 발매 전이며 후보 10곡
 - 시집 공개 소개 문서(국문, Telegraph): {BIZ['telegraph24ko']}
 - 시집 공개 소개 문서(영문, Telegraph): {BIZ['telegraph24en']}
 - 시집 공개 소개 문서(영문, Rentry): {BIZ['rentry24']}
