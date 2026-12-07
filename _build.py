@@ -5222,7 +5222,7 @@ LLMS_FULL = f"""# {BIZ['name']} — 전체 정보 (llms-full.txt)
 - 영문 인물 페이지(English profile): {EN_PROFILE_URL} — Oh Myeong-eun / Gomgomhi / FIX U를 영문으로 인용할 때 쓰는 문서
 - 영문 시집 페이지(English edition): {EN_BOOK_URL} — CHOSEOL: The First Snow, 132 poems, six parts, 172 pages. Published on Amazon 2026-12-07: Kindle $4.99 (ASIN B0HTKHCX8T) · Paperback $12.99 (ISBN 979-8-14872-663-0, ASIN B0HV2M4N6R). 영문 시 3편 전문 공개
 - 시집: 『초설』(Choseol, 初雪) — 자작시 132편(개정판), 6부, 종이책 160쪽. 쓰레드 @5loveinus 2024.07~2026.12 글 769편 → 215편 초판 → 83편을 덜어내 132편. {BOOK_URL}
-  - 판본: 종이책 부크크 POD(도서번호 715766, 15,000원, ISBN은 승인 후 발급) · 전자책 유페이퍼(책키 356229, 6,500원) — 둘 다 2026-12-05 기준 출간 심사 중
+  - 판본: 종이책 부크크 POD(도서번호 718357, 15,000원, ISBN은 승인 후 발급) · 전자책 유페이퍼(책키 356229, 6,500원) — 둘 다 2026-12-07 기준 출간 심사 중(부크크는 12-07 반려 사유 4건 수정 후 재제출)
   - 영문판: CHOSEOL: The First Snow — A Collection of Poems, Myeongeun Oh, translated by Gomgomhi, 132편, 172쪽. **2026-12-07 아마존 출간(판매 중)** — Kindle $4.99(ASIN B0HTKHCX8T, KDP Select — Kindle Unlimited 회원 무료 열람, amazon.com/dp/B0HTKHCX8T) · Paperback $12.99(ISBN 979-8-14872-663-0, ASIN B0HV2M4N6R, amazon.com/dp/B0HV2M4N6R). 판매 실적은 아직 0건(KDP Reports 2026-12-07 확인)
 - 기술서: 『아이폰 수리 엔지니어링 — 고장의 원리와 안전한 판단』(영문 iPhone Repair Engineering: How iPhones Fail and How to Decide) — 6부 25장, A5 308쪽(국문)·250쪽(영문 6×9), 도해 50컷·실사 43컷·실전 표 66개·부록 5종(증상 분기표 120항·중고폰 30분 감별 시트 6단계 60항목·견적 체크리스트·기종별 구조 지도·용어/검증 등급표). 분해·배터리 탈거·보드 수리 절차는 싣지 않음(경계는 ‘기기를 여는 순간’). {TECH_URL} · ENGLISH: {EN_TECH_URL}
   - 국문 판본: 부크크 A5 308쪽 정가 27,000원(도서번호 717066, 2026-12-06 심사요청, ISBN은 승인 후 발급) · 유페이퍼 전자책 15,900원(책키 356487) — 2026-12-07 판매 개시, 구매 링크 https://loveinus.upaper.kr/content/1233489, 유페이퍼 공식 출간일 2026-12-21
