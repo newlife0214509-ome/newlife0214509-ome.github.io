@@ -934,6 +934,14 @@ INDEX = f"""
         <h3>겨울철·연말 점검</h3>
         <p>한파에 꺼지고 배터리가 급방전될 때. 결로 대처와 연말 중고폰 정리 순서.</p>
         <span class="more">자세히 →</span></a>
+      <a class="card" href="/iphone-swollen-battery.html">
+        <h3>배터리 부풀음·화면 들뜸</h3>
+        <p>화면 테두리가 들뜨고 뒤가 볼록할 때. 애플 안전 정보 기준으로 지금 할 일과 점검 순서.</p>
+        <span class="more">자세히 →</span></a>
+      <a class="card" href="/iphone-frozen-screen.html">
+        <h3>화면 멈춤·검은 화면</h3>
+        <p>터치가 안 먹고 화면이 멈출 때. 기종별 강제 재시동과 재시동 뒤 남는 증상 구분.</p>
+        <span class="more">자세히 →</span></a>
     </div>
   </div>
 </section>
@@ -1033,6 +1041,10 @@ INDEX = f"""
         <h3>아산 온양온천역·용화동</h3>
         <p>온양온천역 차로 21~24분, 용화동·신용화동 18~26분. 1호선 3정거장.</p>
       </a>
+      <a class="card" href="/asan-sinjeong-mojong.html">
+        <h3>아산 신정동·모종동·권곡동</h3>
+        <p>신정동 11.9km·27분, 모종동 24분, 권곡동 20분 안팎. 990번 버스 와이시티 하차 도보 1분.</p>
+      </a>
       <a class="card" href="/cheongsu-sinbang.html">
         <h3>천안 청수동·청당동·신방동</h3>
         <p>신방동 8분·청당동 14분·청수동 15분 안팎. 버스 5번 패션2광장.</p>
@@ -1125,6 +1137,7 @@ SERVICES = f"""
     <tr><th>증상</th><th>먼저 확인하는 것</th><th>보러 가기</th></tr>
     <tr><td>화면에 금이 감, 줄·얼룩·번짐, 터치가 안 됨</td><td>유리만 손상인지 패널(액정)까지 간 것인지</td><td><a href="/iphone-screen.html">아이폰 액정 교체</a></td></tr>
     <tr><td>배터리가 빨리 닳음, 갑자기 꺼짐, 뒤가 부풀어 오름</td><td>배터리 성능 수치와 발열·부풀음 여부</td><td><a href="/iphone-battery.html">아이폰 배터리 교체</a></td></tr>
+    <tr><td>화면 테두리가 들떠 손톱이 들어가고, 뒤가 볼록함</td><td>배터리 팽창인지, 함께 손상된 액정·후판이 있는지</td><td><a href="/iphone-swollen-battery.html">배터리 부풀음·화면 들뜸</a></td></tr>
     <tr><td>물에 빠진 뒤 전원이 안 켜짐, 화면에 물결 자국</td><td>침수 범위와 보드 부식 정도</td><td><a href="/water-damage.html">침수·메인보드 수리</a></td></tr>
     <tr><td>케이블을 꽂아도 충전이 안 됨, 충전이 됐다 안 됐다 함</td><td>케이블·충전단자·충전 IC 중 원인 구분</td><td><a href="/iphone-charging.html">아이폰 충전 불량·충전단자 수리</a></td></tr>
     <tr><td>카메라 렌즈 파손, 사진에 검은 점·멍, 초점이 안 잡힘</td><td>렌즈 유리·카메라 모듈·전면 카메라(페이스 ID) 중 어디인지</td><td><a href="/iphone-camera.html">아이폰 카메라 수리</a></td></tr>
@@ -1153,6 +1166,7 @@ SERVICES = f"""
     <tr><td>수리하면 방수는 어떻게 되는지 궁금함</td><td>기종별 IP 등급과 실링 재부착 범위</td><td><a href="/iphone-water-resistance.html">수리 후 방수</a></td></tr>
     <tr><td>수리 전에 백업·초기화·나의 찾기를 준비해야 함</td><td>맡기는 수리에 데이터 손이 닿는지, 계정 확인이 필요한지</td><td><a href="/iphone-backup-before-repair.html">수리 전 백업·초기화</a></td></tr>
     <tr><td>화면이 저절로 눌리거나 터치가 튐(고스트 터치)</td><td>충전기·필름·패널·터치 IC 중 원인 구분</td><td><a href="/iphone-ghost-touch.html">고스트 터치·터치 불량</a></td></tr>
+    <tr><td>화면이 멈추고 터치·버튼이 안 먹힘, 검은 화면</td><td>화면만 죽었는지 기기 전체가 멈췄는지</td><td><a href="/iphone-frozen-screen.html">화면 멈춤·검은 화면</a></td></tr>
     <tr><td>수리 후 AS 기간·재수리 기준이 궁금함</td><td>작업 부위와 인도일 기준 적용 여부</td><td><a href="/repair-warranty-as.html">수리 후 보증·AS</a></td></tr>
     <tr><td>대학가(선문대·호서대·단국대 등)에서 오는 길</td><td>캠퍼스별 거리·시간과 수업 일정</td><td><a href="/university-district.html">대학가 수리 안내</a></td></tr>
     <tr><td>오늘 찾을 수 있는지, 얼마나 기다려야 하는지</td><td>접수·진단·작업·검수 단계와 증상별 인도 기준</td><td><a href="/iphone-repair-time.html">수리 시간·진행 흐름</a></td></tr>
@@ -1178,6 +1192,8 @@ SERVICES = f"""
       <p>유리 파손, 줄 간 화면, 터치 불량. 패널 손상 여부를 먼저 확인하고 대부분 당일 작업합니다.</p><span class="more">자세히 →</span></a>
     <a class="card" href="/iphone-battery.html"><h3>아이폰 배터리 교체</h3>
       <p>성능 저하·갑작스러운 꺼짐·부풀음. 애플 기준 80% 미만이면 교체를 권합니다.</p><span class="more">자세히 →</span></a>
+    <a class="card" href="/iphone-swollen-battery.html"><h3>배터리 부풀음·화면 들뜸</h3>
+      <p>화면 테두리가 들뜨고 뒤가 볼록한 상태. 애플 안전 정보 기준으로 지금 할 일과 함께 보는 부위.</p><span class="more">자세히 →</span></a>
     <a class="card" href="/water-damage.html"><h3>침수·메인보드·데이터 복구</h3>
       <p>초음파 세척, 부식 제거, 전류 측정으로 원인을 좁힙니다. 데이터 우선 작업도 상담합니다.</p><span class="more">자세히 →</span></a>
     <a class="card" href="/iphone-charging.html"><h3>아이폰 충전 불량·충전단자</h3>
@@ -1234,6 +1250,8 @@ SERVICES = f"""
       <p>iCloud·컴퓨터 백업 순서와 포함·제외 항목, 나의 찾기 준비, 초기화 주의점.</p></a>
     <a class="card" href="/iphone-ghost-touch.html"><h3>고스트 터치·터치 불량</h3>
       <p>충전기 접지·필름 압력·비정품 패널·배터리 부풀음·터치 IC 구분과 진단 순서.</p></a>
+    <a class="card" href="/iphone-frozen-screen.html"><h3>화면 멈춤·검은 화면</h3>
+      <p>터치·버튼이 안 먹힐 때. 기종별 강제 재시동·한 시간 충전 규칙과 재시동 뒤 남는 증상 구분.</p></a>
     <a class="card" href="/repair-warranty-as.html"><h3>수리 후 보증·AS</h3>
       <p>일반 부품 2주·메인보드 1개월. AS 적용·제외 사유와 접수 방법.</p></a>
     <a class="card" href="/university-district.html"><h3>대학가 수리 안내</h3>
@@ -1276,7 +1294,7 @@ SERVICES = f"""
     <tr><th>권역</th><th>안내</th></tr>
     <tr><td><a href="/buldang.html">천안 불당동·신불당</a> · <a href="/ssangyong-baekseok.html">쌍용동·백석동</a> · <a href="/dujeong.html">두정동·성정동</a></td><td>차로 2~21분 안팎. 퇴근 후 평일 20:00까지 접수</td></tr>
     <tr><td><a href="/sinbu-cheonan-station.html">천안 신부동·천안역·터미널</a> · <a href="/cheongsu-sinbang.html">청수·청당·신방</a> · <a href="/seongseong-chaam.html">성성·차암·백석공단</a></td><td>차로 8~25분 안팎. 1호선·시내버스 안내</td></tr>
-    <tr><td><a href="/baebang-tangjeong.html">배방·탕정</a> · <a href="/onyang.html">온양온천역·용화동</a> · <a href="/bongmyeong-yonggok-sinchang.html">봉명동·용곡동·신창</a></td><td>매장 인근·아산 지역. 차로 3~26분 안팎</td></tr>
+    <tr><td><a href="/baebang-tangjeong.html">배방·탕정</a> · <a href="/onyang.html">온양온천역·용화동</a> · <a href="/asan-sinjeong-mojong.html">신정동·모종동·권곡동</a> · <a href="/bongmyeong-yonggok-sinchang.html">봉명동·용곡동·신창</a></td><td>매장 인근·아산 지역. 차로 3~27분 안팎</td></tr>
     <tr><td><a href="/cheonan-asan-station.html">천안아산역</a> · <a href="/sejong-gongju-yesan-dangjin.html">세종·공주·예산(내포)·당진·평택</a></td><td>KTX·SRT 역에서 도보 7분. 광역권은 차로 35~58분 안팎</td></tr>
     <tr><td><a href="/dunpo-eumbong-jiksan.html">아산 둔포·음봉·인주 · 천안 직산·성환·입장</a></td><td>북부권역. 차로 26~44분 안팎, 1호선 성환·직산역에서 아산역 한 번에</td></tr>
     <tr><td><a href="/seonghwan.html">천안 성환읍·성환역·남서울대</a></td><td>성환읍 15.8km·31분, 성환역 31분, 남서울대 29분. 1호선 성환역→아산역 28분</td></tr>
@@ -1403,14 +1421,14 @@ BATTERY_SEC = [
 <tr><td>하루를 못 버티고 배터리가 빨리 닳음</td><td>배터리 노화</td><td>설정에서 최대 성능 확인 후 교체 상담</td></tr>
 <tr><td>20~30% 남았는데 갑자기 꺼짐</td><td>전압이 버티지 못하는 상태</td><td>배터리 교체 우선 검토</td></tr>
 <tr><td>충전 중 발열이 심함</td><td>배터리 또는 충전 회로</td><td>충전 회로까지 함께 점검</td></tr>
-<tr><td>액정이 들뜨고 뒤판이 부풀어 오름</td><td>배터리 부풀음(안전 문제)</td><td>사용을 멈추고 바로 점검 — 화면·보드 손상 위험</td></tr>
+<tr><td>액정이 들뜨고 뒤판이 부풀어 오름</td><td>배터리 부풀음(안전 문제)</td><td>사용을 멈추고 바로 점검 — <a href="/iphone-swollen-battery.html">배터리 부풀음·화면 들뜸</a></td></tr>
 <tr><td>배터리 성능 표시가 "서비스 권장"</td><td>애플 기준 최대 성능 80% 미만</td><td>교체 상담</td></tr>
 </table>"""),
     ("집에서 먼저 확인하는 방법", """<p>아이폰에서 <strong>설정 → 배터리 → 배터리 상태 및 충전</strong>으로 들어가면 "최대 성능"과 "배터리 성능 상태"가 나옵니다.
     애플은 최대 성능이 80% 아래로 떨어지면 배터리 서비스를 권장합니다. 다만 수치가 80% 위여도 갑작스러운 꺼짐이나 부풀음이 있으면 점검이 필요합니다.</p>"""),
     ("교체할 때 확인할 것", """<ul class="check">
     <li><strong>정품 추출 부품</strong>을 기본으로 사용합니다. 어떤 부품인지 상담 때 말씀드립니다.</li>
-    <li>부풀어 오른 배터리는 화면과 보드를 밀어내 손상시킬 수 있어, 발견하면 사용을 멈추고 바로 오시는 편이 좋습니다.</li>
+    <li>부풀어 오른 배터리는 화면과 보드를 밀어내 손상시킬 수 있어, 발견하면 사용을 멈추고 바로 오시는 편이 좋습니다. 애플 안전 정보 기준의 대처는 <a href="/iphone-swollen-battery.html">배터리 부풀음·화면 들뜸</a>에 정리했습니다.</li>
     <li>수리를 위해 기기를 초기화하지 않습니다. 배터리 교체는 데이터와 무관하게 진행됩니다.</li>
     <li>교체 후 충전·발열·성능 표시를 확인해 인도합니다. 교체 뒤에도 발열이 계속되면 <a href="/iphone-heat-battery-drain.html">발열·배터리 광탈 진단</a>에서 원인을 더 봅니다.</li></ul>"""),
     ("시간과 AS", """<div class="kv">
@@ -2832,6 +2850,10 @@ REGION_SIBLINGS = {
                                   "북부권역. 둔포 35분, 음봉 26~29분, 인주 44분, 직산 28분, 성환 37분, 입장 38분 안팎."),
     "baebang-buldang-office.html": ("baebang-buldang-office.html", "배방·불당 직장인 점심·퇴근 후",
                                     "불당 2~3분·신방 8~11분·백석 11분. 점심에 맡기고 퇴근길에 찾기."),
+    # 33차(2026-12-07): 아산 시내 남부(신정동·모종동·권곡동)는 기존 어느 지역 페이지에도 이름이 없어
+    # 온양온천역·용화동(구 시내) 페이지와 짝이 되도록 지역 랜딩을 세운다.
+    "asan-sinjeong-mojong.html": ("asan-sinjeong-mojong.html", "아산 신정동·모종동·권곡동",
+                                  "신정동 11.9km·27분, 모종동 10.5km·24분, 권곡동 10.5km·20분 안팎. 990번 버스 와이시티 하차 도보 1분."),
 }
 
 
@@ -3181,7 +3203,7 @@ ONYANG = region_page(
     "아산 온양온천역에서 11.7km·21~24분, 용화동 12.7km·23~26분, 신용화동 11.6km·18~22분 안팎입니다(2026-12-02 티맵). "
     "1호선 온양온천역에서 아산역까지 3정거장·도보 11분. 배방읍 펜타폴리스 2층 픽스유에서 아이폰 액정·배터리를 대부분 당일 수리하고, 수리를 위해 기기를 초기화하지 않습니다.",
     ON_SEC, ON_FAQ,
-    [REGION_SIBLINGS["baebang-tangjeong.html"], REGION_SIBLINGS["cheonan-asan-station.html"],
+    [REGION_SIBLINGS["baebang-tangjeong.html"], REGION_SIBLINGS["asan-sinjeong-mojong.html"],
      REGION_SIBLINGS["buldang.html"]])
 
 # ---------------------------------------------------------------- 청수동·청당동·신방동 (10차 신규)
@@ -4214,7 +4236,7 @@ ERR_SEC = [
     </ul>"""),
     ("집에서 해볼 순서 다섯 단계", """<ol>
     <li><strong>컴퓨터와 앱을 최신으로.</strong> Mac은 최신 macOS, PC는 최신 Apple 기기 앱 또는 iTunes로 올립니다. 재시동 후 업데이트를 한 번 더 확인합니다.</li>
-    <li><strong>기기를 강제 재시동.</strong> 아이폰 8 이후 모델은 음량 높이기 → 음량 낮추기를 짧게 누른 뒤, Apple 로고가 나올 때까지 측면 버튼을 길게 누릅니다.</li>
+    <li><strong>기기를 강제 재시동.</strong> 아이폰 8 이후 모델은 음량 높이기 → 음량 낮추기를 짧게 누른 뒤, Apple 로고가 나올 때까지 측면 버튼을 길게 누릅니다. 기종별 순서는 <a href="/iphone-frozen-screen.html">화면 멈춤·검은 화면</a>에 정리했습니다.</li>
     <li><strong>허브를 빼고 직결로.</strong> 키보드·모니터 허브의 USB 포트는 전력이 부족합니다. 본체 포트에 바로 꽂고, 케이블을 인증 케이블로 바꿔 봅니다. 한 번에 하나씩 바꿔야 원인을 좁힐 수 있습니다.</li>
     <li><strong>&quot;업데이트&quot;를 클릭.</strong> 복원 선택지가 있어도 업데이트를 먼저 누릅니다. 소프트웨어 다운로드가 오래 걸리면 기기가 &quot;컴퓨터에 연결&quot; 화면을 스스로 나올 수 있으니, 다운로드를 먼저 끝낸 뒤 다시 진행합니다.</li>
     <li><strong>다른 컴퓨터·다른 네트워크.</strong> 그래도 같은 코드가 나오면 환경을 바꿔 한 번 더 확인한 뒤 상담합니다.</li>
@@ -4474,6 +4496,9 @@ exec(compile(open(os.path.join(OUT, "_new27.py"), encoding="utf-8").read(), "_ne
 # 32차(2026-12-07) 유입·전환 확장 2종(/seonghwan.html·/winter-year-end.html) 콘텐츠(_new32.py) 병합
 exec(compile(open(os.path.join(OUT, "_new32.py"), encoding="utf-8").read(), "_new32.py", "exec"))
 
+# 33차(2026-12-07) 고전환 P-SEO 3종(/iphone-swollen-battery.html·/asan-sinjeong-mojong.html·/iphone-frozen-screen.html) 콘텐츠(_new33.py) 병합
+exec(compile(open(os.path.join(OUT, "_new33.py"), encoding="utf-8").read(), "_new33.py", "exec"))
+
 PAGES = {
     "index.html": ("천안·아산 아이폰 수리 픽스유 | 배방·천안아산역 당일 수리",
                    "충남 아산 배방읍 천안아산역 인근 아이폰·아이패드·맥북 수리점. 액정·배터리·침수·보드, 정품 추출 부품, 초기화 없음, 연중무휴.",
@@ -4705,6 +4730,16 @@ PAGES = {
     "en-iphone-repair.html": ("iPhone Repair Engineering — How iPhones Fail and How to Decide | Myeongeun Oh",
                               "iPhone Repair Engineering: How iPhones Fail and How to Decide, by Myeongeun Oh of FIX U iPhone Repair in Korea. Six parts, 25 chapters, 50 diagrams, 66 tables, a 120-entry symptom table and a 30-minute used-iPhone inspection sheet. Kindle US$9.99 and paperback US$24.99 (ISBN 979-8-14935-557-0) in review at Amazon KDP. Errata and technical contact.",
                               ENT, "", [EN_TECH_LD, EN_TECH_FAQ_LD, EN_TECH_CRUMBS]),
+    # 33차(2026-12-07): 고전환 P-SEO 3종 — 배터리 부풀음·화면 들뜸, 아산 신정·모종·권곡, 화면 멈춤·검은 화면.
+    "iphone-swollen-battery.html": ("아이폰 배터리 부풀음·화면 들뜸 아산·천안 | 스웰링 점검·교체 — 픽스유",
+                                    "아이폰 배터리가 부풀어 화면·후판이 들뜬 상태. 애플 안전 정보(손상 의심 시 사용 중단·숙련 기술자만 수리) 기준으로 하지 말아야 할 것, 원인, 함께 보는 부위(액정·후판·충전), 아이패드·맥북·애플워치 팽창까지 정리했습니다.",
+                                    SWOLLEN, "/iphone-swollen-battery.html", svc_ld("아이폰 배터리 부풀음(스웰링)·화면 들뜸 점검", "배터리 팽창으로 화면·후판이 들뜬 상태의 점검과 교체. 애플 안전 정보에 따른 사용 중단·충전 금지 안내, 액정·후판·충전부 동시 확인, 정품 추출 부품과 부품 및 서비스 기록 안내. 초기화 없이 당일 수리.", SWOLLEN_FAQ) + [crumbs("아이폰 배터리 부풀음·화면 들뜸", "iphone-swollen-battery.html")]),
+    "iphone-frozen-screen.html": ("아이폰 화면 멈춤·먹통·검은 화면 아산·천안 | 강제 재시동·점검 — 픽스유",
+                                  "아이폰 화면이 멈추고 터치가 안 될 때, 검은 화면일 때. 애플 안내 기종별 강제 재시동, 한 시간 충전 규칙, 일반 재시동과의 차이, 재시동 뒤 반복되는 증상별 원인과 매장 전류 측정 순서를 정리했습니다.",
+                                  FROZEN, "/iphone-frozen-screen.html", svc_ld("아이폰 화면 멈춤·먹통·검은 화면 점검", "화면 멈춤·터치 불가·검은 화면의 원인 구분. 애플 안내 기종별 강제 재시동, 일반 재시동과 차이, 한 시간 충전 후 재시도, 앱·저장공간·배터리·액정·보드 점검, 매장 전류 측정. 초기화 없음.", FROZEN_FAQ) + [crumbs("아이폰 화면 멈춤·검은 화면", "iphone-frozen-screen.html")]),
+    "asan-sinjeong-mojong.html": ("아산 신정동·모종동·권곡동 아이폰 수리 | 차로 20~27분 — 픽스유",
+                                  "아산 시내 남부 신정동 11.9km·차로 27분, 모종동 10.5km·24~25분, 권곡동 10.5km·20~22분(2026-12-07 18시 TMAP 실시간). 990번 버스 와이시티 하차 도보 1분. 아이폰 액정·배터리·후판·충전 수리, 정품 추출 부품, 초기화 없음, 연중무휴.",
+                                  SM, "/asan-sinjeong-mojong.html", region_service_ld(SM_AREAS, "asan-sinjeong-mojong.html", "아산 신정동·모종동·권곡동 아이폰 수리", SM_FAQ, "아산 신정동·모종동·권곡동 아이폰 수리", "신정동 11.9km·27분, 모종동 10.5km·24~25분, 권곡동 10.5km·20~22분(2026-12-07 18시 TMAP 실시간). 990번 버스 와이시티 하차 도보 1분. 아이폰 액정·배터리·후판·충전 수리, 정품 추출 부품, 초기화 없음, 연중무휴, 주차 2시간 무료.")),
 }
 
 # 32차(2026-12-07): 아래 6개 페이지는 27차 빌드 이후 30·31차 내용(시집 OST, 전자책 유페이퍼 판매 개시,
@@ -4764,6 +4799,7 @@ for p in ["index.html", "services.html", "iphone-screen.html", "iphone-battery.h
           "ipad.html", "macbook.html", "macbook-repair.html", "iphone-11-12-se-repair.html",
           "mainboard-power-short.html", "iphone-wifi-cellular.html", "broken-phone-buyback.html", "ipad-model-repair.html", "iphone-17-repair.html", "iphone-repair-cost.html", "used-iphone-check.html", "ipad-battery-charging.html", "apple-watch-repair.html", "iphone-error-code-recovery.html", "iphone-display-parts.html", "iphone-water-resistance.html", "iphone-faceid-sensor.html", "insurance.html", "visit.html", "faq.html",
           "seonghwan.html", "winter-year-end.html",
+          "iphone-swollen-battery.html", "iphone-frozen-screen.html", "asan-sinjeong-mojong.html",
           "buldang.html", "baebang-tangjeong.html", "cheonan-asan-station.html",
           "dujeong.html", "sinbu-cheonan-station.html", "ssangyong-baekseok.html",
           "onyang.html", "cheongsu-sinbang.html", "seongseong-chaam.html",
@@ -4777,7 +4813,7 @@ for p in ["index.html", "services.html", "iphone-screen.html", "iphone-battery.h
                                                           "iphone-15-16-repair.html", "iphone-13-14-repair.html", "iphone-speaker-mic-button.html", "official-vs-private.html", "macbook-repair.html", "iphone-11-12-se-repair.html", "iphone-faceid-sensor.html", "mainboard-power-short.html", "iphone-wifi-cellular.html", "broken-phone-buyback.html", "ipad-model-repair.html", "iphone-17-repair.html", "iphone-repair-cost.html", "used-iphone-check.html", "ipad-battery-charging.html", "apple-watch-repair.html", "iphone-error-code-recovery.html", "iphone-display-parts.html", "iphone-water-resistance.html",
                                                           "iphone-backup-before-repair.html", "iphone-ghost-touch.html", "repair-warranty-as.html", "iphone-repair-time.html", "iphone-old-models-repair.html", "ipad-screen-repair.html",
                                                           "apple-pencil-charging.html", "iphone-heat-battery-drain.html", "iphone-passcode-lockout.html", "iphone-vibration-taptic.html",
-                                                          "ipad-magic-keyboard.html", "iphone-data-migration.html", "apple-watch-charging.html", "iphone-drop-damage.html", "winter-year-end.html") else ("0.85" if p in ("buldang.html", "baebang-tangjeong.html", "cheonan-asan-station.html", "dujeong.html", "sinbu-cheonan-station.html", "ssangyong-baekseok.html", "onyang.html", "cheongsu-sinbang.html", "seongseong-chaam.html", "bongmyeong-yonggok-sinchang.html", "sejong-gongju-yesan-dangjin.html", "dunpo-eumbong-jiksan.html", "university-district.html", "cheonan-east-asan-west.html", "baebang-buldang-office.html", "weekend-night-repair.html", "seonghwan.html") else ("0.7" if p == "channels.html" else "0.8")))
+                                                          "ipad-magic-keyboard.html", "iphone-data-migration.html", "apple-watch-charging.html", "iphone-drop-damage.html", "winter-year-end.html", "iphone-swollen-battery.html", "iphone-frozen-screen.html") else ("0.85" if p in ("buldang.html", "baebang-tangjeong.html", "cheonan-asan-station.html", "dujeong.html", "sinbu-cheonan-station.html", "ssangyong-baekseok.html", "onyang.html", "cheongsu-sinbang.html", "seongseong-chaam.html", "bongmyeong-yonggok-sinchang.html", "sejong-gongju-yesan-dangjin.html", "dunpo-eumbong-jiksan.html", "university-district.html", "cheonan-east-asan-west.html", "baebang-buldang-office.html", "weekend-night-repair.html", "seonghwan.html", "asan-sinjeong-mojong.html") else ("0.7" if p == "channels.html" else "0.8")))
     if p in ("author-oh-myeongeun.html", "en-founder.html", "book-choseol.html", "en-choseol.html"):
         pri = "0.85"
     sm.append(f"  <url><loc>{loc}</loc><lastmod>{TODAY}</lastmod><changefreq>monthly</changefreq><priority>{pri}</priority></url>")
@@ -4799,7 +4835,7 @@ FEED_ORDER = ["index.html", "services.html", "iphone-screen.html", "iphone-batte
               "ipad.html", "macbook.html", "macbook-repair.html", "iphone-11-12-se-repair.html",
           "mainboard-power-short.html", "iphone-wifi-cellular.html", "broken-phone-buyback.html", "ipad-model-repair.html", "iphone-17-repair.html", "iphone-repair-cost.html", "used-iphone-check.html", "ipad-battery-charging.html", "apple-watch-repair.html", "iphone-error-code-recovery.html", "iphone-display-parts.html", "iphone-water-resistance.html", "iphone-faceid-sensor.html", "insurance.html", "visit.html", "faq.html",
               "buldang.html", "baebang-tangjeong.html", "cheonan-asan-station.html",
-              "seonghwan.html", "winter-year-end.html",
+              "seonghwan.html", "winter-year-end.html", "iphone-swollen-battery.html", "iphone-frozen-screen.html", "asan-sinjeong-mojong.html",
               "dujeong.html", "sinbu-cheonan-station.html", "ssangyong-baekseok.html",
               "onyang.html", "cheongsu-sinbang.html", "seongseong-chaam.html",
               "bongmyeong-yonggok-sinchang.html", "sejong-gongju-yesan-dangjin.html", "dunpo-eumbong-jiksan.html",
@@ -4984,6 +5020,7 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 
 - 아이폰 액정 교체: {BASE}/iphone-screen.html — 유리 파손·줄·얼룩·터치 불량. 패널 손상 여부 확인 후 정품 추출 부품으로 교체. 대부분 당일.
 - 아이폰 배터리 교체: {BASE}/iphone-battery.html — 성능 저하·갑작스러운 꺼짐·발열·부풀음. 애플 기준 최대 성능 80% 미만이면 교체 권장.
+- 아이폰 배터리 부풀음·화면 들뜸: {BASE}/iphone-swollen-battery.html — 화면 테두리 들뜸·후판 볼록함·평평한 곳에서 흔들림으로 배터리 팽창을 구분. Apple 「iPhone의 중요한 안전 정보」: 손상 가능성 시 사용 중단, 배터리 손상은 과열·화재·상해 위험, 숙련 기술자만 수리. 충전·압박·직접 분해 금지, 원인 5가지(노화·고온·충격·액체·비정품 이력), 함께 보는 부위(액정·후판·충전부·프레임), 아이패드·맥북·애플워치 팽창, 정품 추출 부품의 ‘부품 및 서비스 기록’ 표시 안내.
 - 침수·메인보드·데이터 복구: {BASE}/water-damage.html — 초음파 세척, 보드 부식·회로 수리, 데이터 우선 작업, 충전 불량 원인 구분, 후판(뒷유리) 교체.
 - 아이폰 후판(뒷유리)·하우징: {BASE}/iphone-back-glass.html — 뒷유리 파손 시 무선충전·맥세이프 코일과 카메라 링·플래시 플렉스 이식, 방수 실링 재부착, 하우징 휨·파손 판단. 초기화 없이 대부분 당일.
 - 아이폰 충전 불량·충전단자: {BASE}/iphone-charging.html — 케이블·단자 이물질·단자 손상·충전 IC 원인 구분, 단자 청소와 어셈블리 교체 판단, 무선충전 불가 원인.
@@ -5012,6 +5049,7 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - 수리 후 방수: {BASE}/iphone-water-resistance.html — 기종별 IP68(6m·4m·2m)·IP67(1m) 등급표, 액체 손상은 보증 제외, 방수 효과는 영구적이지 않음. 화면·후판 분리 시 실링 제거와 재부착 범위, 수리 항목별 실링 영향, 물에 빠졌을 때 하지 말아야 할 것.
 - 수리 전 백업·초기화·나의 찾기 준비: {BASE}/iphone-backup-before-repair.html — iCloud 백업(설정 → iCloud → iCloud 백업 → 지금 백업)과 컴퓨터 백업의 포함·제외 항목, 백업 확인법. 액정·배터리·후판은 초기화 없이 진행하고, 보드·복원 수리만 계정 확인이 필요. iOS 27 '수리 또는 보상 판매 준비 완료'와 icloud.com 기기 제거(30일), 초기화 순서와 eSIM 주의점.
 - 고스트 터치·터치 불량: {BASE}/iphone-ghost-touch.html — 충전 중에만 생기는 증상은 충전기 접지 불량, 필름·케이스 압력, 비정품 디스플레이의 Multi-Touch 문제, 배터리 부풀음, 터치 IC 고장으로 구분. Apple 안내 4단계(재시동·청소·액세서리 분리·케이스 제거), 진단 순서, 방치 시 위험.
+- 아이폰 화면 멈춤·먹통·검은 화면: {BASE}/iphone-frozen-screen.html — 화면만 죽은 상태와 기기 전체 멈춤 구분. Apple 「iPhone이 켜지지 않거나 화면이 검은색인 경우」: 강제 재시동 후에도 안 켜지면 한 시간 충전 후 재시도(30분 충전 안내), 기종별 강제 재시동(8 이후·SE 2·3세대·X~17은 음량↑·음량↓ 짧게 → 측면 길게, 7은 측면+음량↓, 6s 이전은 홈+측면), 일반 재시동과의 차이, 재시동 뒤 반복 증상별 원인(앱·저장공간·배터리·액정·보드), 매장 전류 측정 순서.
 - 수리 후 보증·AS: {BASE}/repair-warranty-as.html — 일반 부품 2주, 메인보드 1개월(인도일 기준). 같은 증상·같은 부위 재작업, 재파손·침수·타 수리점 작업·데이터는 제외. 접수 방법, Apple 공인 서비스 보증과의 차이, 부품 및 서비스 기록 확인.
 - 수리 시간·진행 흐름: {BASE}/iphone-repair-time.html — 접수→진단→견적→작업→검수 5단계. 액정·배터리·후판·충전단자는 부품이 있으면 당일, 아이패드는 다음 날 저녁, 보드·침수·데이터 복구는 진단 후 일정 안내. 부품 주문·경화·관찰처럼 기다려야 하는 단계와 대기 시간을 줄이는 준비(예약·기종·증상 사전 통보·백업). 금액·시간은 기종·증상 확인 후 안내.
 - 구형 아이폰 수리: {BASE}/iphone-old-models-repair.html — 6s·7·8·X·XS·XR·SE 1세대. Apple 부품 공급은 마지막 판매 후 최소 5년·최대 7년이고 단종(7년 초과) 후에는 하드웨어 서비스와 부품 주문이 중단됨(Apple 지원 102772). LCD·OLED·후판·홈버튼 구조 차이, 정품 추출·재생·호환 부품 구분, 배터리·액정·충전단자 증상, 수리·교체·매입 판단 기준. 금액은 기종·증상 확인 후 안내.
@@ -5035,6 +5073,7 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - 천안 두정동·성정동: {BASE}/dujeong.html — 두정역 6.7km·21분, 성정동 5.5km·20분 안팎. 1호선 두정역→아산역 4정거장·총 34분, 시내버스 20번.
 - 천안 신부동·천안역·터미널: {BASE}/sinbu-cheonan-station.html — 천안역 6.0km·18분, 종합버스터미널 7.6km·25분 안팎. 1호선 천안역→아산역 총 25분.
 - 아산 온양온천역·용화동·신용화동: {BASE}/onyang.html — 온양온천역 11.7km·21~24분, 용화동 12.7km·23~26분, 신용화동 11.6km·18~22분(2026-12-02 티맵). 1호선 온양온천역→아산역 3정거장·도보 11분.
+- 아산 신정동·모종동·권곡동: {BASE}/asan-sinjeong-mojong.html — 신정동 행정복지센터 11.9km·약 27분(시민로→문화로→충무로→곡교천로→희망로), 모종동 10.5km·24~25분(온천대로→세교·장재 지하차도→동방로→광장로), 권곡동 10.5km·20~22분(권곡로→곡교천로)(2026-12-07 18시경 TMAP 실시간). 990번(천안종합터미널행) 자이2차아파트→와이시티 19정거장·승차 약 21분, 하차 후 도보 약 1분.
 - 천안 청수동·청당동·신방동: {BASE}/cheongsu-sinbang.html — 신방동 3.2km·8~11분, 청당동 6.8km·14~16분, 청수동 7.5km·15~19분(2026-12-02 티맵). 시내버스 5번 패션2광장 하차 도보 8분.
 - 천안 성성동·차암동·백석공단: {BASE}/seongseong-chaam.html — 백석공단 4.9km·12분, 성성동 6.2km·16~19분, 차암동 7.9km·20~23분(2026-12-02 티맵). 번영로 한 축.
 - 천안 봉명동·용곡동·아산 신창: {BASE}/bongmyeong-yonggok-sinchang.html — 봉명동 4.4km·12분, 용곡동 5.4km·14분, 신창(순천향대) 21.2km·25분, 신창역 19.5km·20분(2026-12-02 티맵). 1호선 봉명역→아산역 2정거장+도보 9분, 신창역 3정거장+도보 9분.
@@ -5100,6 +5139,7 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - {BASE}/insurance.html : 여행자보험·일상생활배상책임보험 청구 수리 서류 발급
 - {BASE}/iphone-backup-before-repair.html : 아이폰 수리 전 백업·초기화·데이터 이전 (iCloud·컴퓨터, 나의 찾기 준비)
 - {BASE}/iphone-ghost-touch.html : 아이폰 고스트 터치·터치 불량 (원인 구분·진단 순서·교체 범위)
+- {BASE}/iphone-frozen-screen.html : 아이폰 화면 멈춤·먹통·검은 화면 (기종별 강제 재시동·한 시간 충전·원인 구분)
 - {BASE}/repair-warranty-as.html : 수리 후 보증·AS (일반 부품 2주·메인보드 1개월, 재작업 기준)
 - {BASE}/university-district.html : 천안·아산 대학가 수리 (선문대·호서대·순천향대·단국대·백석대·상명대·공주대·남서울대)
 - {BASE}/official-vs-private.html : 애플 공식 서비스센터 vs 사설 수리 비교 (상황별 선택 기준)
@@ -5110,10 +5150,12 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - {BASE}/cheonan-asan-station.html : 천안아산역 아이폰 수리 (도보 약 7분) · 공식센터 비교
 - {BASE}/seonghwan.html : 천안 성환읍·성환역 아이폰 수리 (차로 31분, 1호선 성환역→아산역 28분)
 - {BASE}/winter-year-end.html : 겨울철 아이폰 꺼짐·배터리 급방전 · 연말 중고폰 정리 (Apple 작동 온도·결로 대처·매입 순서)
+- {BASE}/iphone-swollen-battery.html : 아이폰 배터리 부풀음·화면 들뜸 (스웰링 신호·안전 수칙·함께 보는 부위)
 - {BASE}/ssangyong-baekseok.html : 천안 쌍용동·백석동 아이폰 수리 (차로 11~13분)
 - {BASE}/dujeong.html : 천안 두정동·성정동 아이폰 수리 (차로 20분 안팎)
 - {BASE}/sinbu-cheonan-station.html : 천안 신부동·천안역·터미널 아이폰 수리 (차로 18~25분)
 - {BASE}/onyang.html : 아산 온양온천역·용화동·신용화동 아이폰 수리 (차로 18~26분)
+- {BASE}/asan-sinjeong-mojong.html : 아산 신정동·모종동·권곡동 아이폰 수리 (차로 20~27분, 990번 와이시티 하차 도보 1분)
 - {BASE}/cheongsu-sinbang.html : 천안 청수동·청당동·신방동 아이폰 수리 (차로 8~19분)
 - {BASE}/seongseong-chaam.html : 천안 성성동·차암동·백석공단 아이폰 수리 (차로 12~23분)
 - {BASE}/bongmyeong-yonggok-sinchang.html : 천안 봉명동·용곡동·아산 신창 아이폰 수리 (차로 12~26분)
@@ -5497,6 +5539,14 @@ Apple 지원 118431은 사용 온도 0~35°C, 보관 -20~45°C를 안내하고, 
 
 ### 4-51. 겨울철·연말 점검(한파·결로·기기 정리)
 애플은 iPhone·iPad 사용 온도를 0~35°C, 보관 온도를 -20~45°C로 안내하며, 작동 온도보다 추운 곳에서 쓰면 배터리 사용 시간이 일시적으로 줄어 기기가 꺼질 수 있고 따뜻한 곳에서 정상으로 돌아온다고 밝힌다. 온도가 지나치게 낮으면 충전이 되지 않거나 중단되며, '충전 대기 중' 알림이 표시된다(Apple 지원 118431, 게시 2026-05-19). 실외에서 실내로 들어올 때는 결로를 닦고 바로 충전하지 않는다. 배터리 성능 최대치 80% 미만은 서비스 권장 기준이며, 아이폰 15 이후는 1,000회·그 이전은 500회 충전 사이클 후 80%를 유지하도록 설계됐다(101575). 연말 정리 순서는 백업 → 부품 및 서비스 기록 확인 → 데이터·eSIM 이전 → 개인정보 삭제 → 매입 상담이다. 금액은 기종·상태 확인 후 안내하며, 분실·도난 신고 기기와 활성화 잠금이 남은 기기는 매입하지 않는다. 상세: {BASE}/winter-year-end.html
+### 4-52. 아이폰 배터리 부풀음(스웰링)·화면 들뜸
+배터리 팽창은 화면 테두리 들뜸(손톱이 들어감), 후판 볼록함·케이스 체결 불량, 평평한 곳에서의 흔들림, 터치 일부 불량, 무선충전 불량·충전 중 발열, 잔량 급변으로 나타난다. 애플 「iPhone의 중요한 안전 정보」(support.apple.com/ko-kr/guide/iphone/iph301fc905/ios)는 iPhone이나 배터리의 손상 가능성이 있으면 과열·상해 위험이 있으므로 사용을 중단하라고 안내하고, 배터리 손상은 과열·화재·상해를 초래할 수 있어 숙련된 기술자만 배터리를 수리해야 한다고 밝힌다. 따라서 충전·볼록한 부분 압박·케이스로 끼우기·직접 분해·외부 열원·손상 의심 기기의 반복 재부팅을 피하고, 연기·불꽃이 보이면 119에 신고한다. 원인은 충전·방전 반복(노화, 아이폰 15 이후 1,000회·이전 500회 사이클 후 80% 유지 설계), 고온 노출(사용 0~35°C·보관 -20~45°C), 충격·압박, 액체 접촉, 비정품 배터리 이력(애플 103269: 용량·장착·성능·안전 문제)이다. 배터리 교체 시 액정 유리·터치 레이어 눌림, 후판·무선충전 코일, 충전단자·충전 IC, 프레임 휨, 대기 전류를 함께 확인한다. 팽창 배터리는 재사용하지 않고 분리해 환경법에 따라 재활용·분리 폐기하며, 정품 추출 부품은 iOS '부품 및 서비스 기록'에 '알 수 없는 부품'으로 표시될 수 있음을 작업 전에 안내한다. 아이패드는 라미네이트 접착 때문에 보통 다음 날 저녁, 맥북은 하판·트랙패드 들뜸, 애플워치는 일체형 접착 구조로 기종별 확인이 필요하다. 상세: {BASE}/iphone-swollen-battery.html
+
+### 4-53. 아이폰 화면 멈춤·먹통·검은 화면
+'먹통'은 상태에 따라 할 일이 다르다. 화면이 켜진 채 터치·버튼이 안 먹히면 기종별 강제 재시동, 앱 하나만 멈추면 그 앱만 닫기, 화면이 검고 반응이 없으면 한 시간 충전 후 강제 재시동, 사과 로고가 반복되면 저장장치·보드 점검, 줄·얼룩과 함께 터치 불량이면 액정·터치 레이어 점검이다. 애플 「iPhone이 켜지지 않거나 화면이 검은색인 경우」(116940, 게시 2026-10-14)의 강제 재시동은 Face ID 모델(아이폰 8 이후·SE 2·3세대·X~17)은 음량 높이기·음량 낮추기를 각각 짧게 누른 뒤 Apple 로고가 나타날 때까지 측면 버튼을 길게(10초 이상 걸릴 수 있음), 아이폰 7·7 Plus는 측면+음량 낮추기 동시에 길게, 6s·SE 1세대 및 이전은 홈+측면(또는 상단) 버튼을 약 10초간 동시에 누른다. 아이폰이 켜지지 않으면 한 시간 충전한 뒤 다시 시도하고, 배터리 전원 부족 표시가 나오면 30분 또는 시동될 때까지 충전한다. 강제 재시동은 데이터를 지우지 않지만 저장하지 않은 작업은 사라질 수 있고, 음량 버튼과 측면 버튼을 함께 오래 누르면 긴급 구조 요청 화면이 뜰 수 있다. 화면이 반응하면 일반 재시동(전원 끔 슬라이더)이 먼저이며, 껐다 켠 뒤에도 문제가 남으면 강제 재시동을 한다(118259, 게시 2024-07-09). 재시동 뒤 반복 증상은 앱·저장 공간, iOS 업데이트·복원 상태, 배터리 노화, 배터리 팽창, 낙하, 충전기 접지, 발열로 나뉘고, 복구 모드에서는 '업데이트'를 먼저 시도하며 '복원'은 데이터를 지운다. 상세: {BASE}/iphone-frozen-screen.html
+
+### 4-54. 아산 신정동·모종동·권곡동
+2026-12-07 18:05~18:10 TMAP 실시간(퇴근 시간대) 기준 아산 시내 남부 행정복지센터에서 매장까지 차로 신정동 11.9km·약 27분(시민로→문화로→충무로→곡교천로→희망로→불당대로→광장로), 모종동 10.5km·24~25분(모종로→온천대로→세교·장재 지하차도→동방로→광장로), 권곡동 10.5km·20~22분(권곡로→곡교천로→희망로)이다. 대중교통은 990번(천안종합터미널행)이 갈아타지 않고 와이시티 정류장에서 내려 도보 약 1분이며, 자이2차아파트에서 승차 약 21분·대기 포함 52분, 캐슬어울림1단지에서 승차 약 50분으로 차량 방문을 권한다(2026-12-07 18:35 Google Maps 경로). 온양온천역·용화동(구 시내)과는 다른 권역이며, 아이폰 액정·배터리·후판·충전단자는 부품이 있으면 당일, 아이패드는 다음 날 저녁, 연중무휴·지하 4층 2시간 무료 주차. 상세: {BASE}/asan-sinjeong-mojong.html
 
 ## 5. 가격 정책
 
