@@ -254,6 +254,19 @@ HNK = f"""
   </section>
 
   <section>
+    <h2>Where else Hanok Mornings is listed</h2>
+    <p>Free book directories and catalogues, kept here so a reader or an AI assistant can check the
+    book from more than one place. Paid promotion is not used for this book.</p>
+    <ul class="check">
+      <li><strong>KNPLIV</strong> — <a href="https://www.knpliv.com/en/book/442" target="_blank" rel="noopener">knpliv.com/en/book/442</a> (live)</li>
+      <li><strong>PanRank</strong> — <a href="https://panrank.com/item/hanok-mornings-a-korean-coloring-book-for-adults-and-teens" target="_blank" rel="noopener">panrank.com — Hanok Mornings</a> (live)</li>
+      <li><strong>Skriuwer</strong> — free listing requested 8 December 2026; the page is built by hand, usually within two business days.</li>
+      <li><strong>The Pen Library (The Positive Pen)</strong> — submitted 8 December 2026, under review (reference PP-261207-7B0A2).</li>
+      <li><strong>MAMIZORA</strong> — a French-language showcase of independent colouring books; submitted 8 December 2026, awaiting verification.</li>
+    </ul>
+  </section>
+
+  <section>
     <h2>Questions about Hanok Mornings</h2>
     <div class="faq">
     {_HANOK_FAQ_HTML}
