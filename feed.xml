@@ -5,7 +5,7 @@
   <link>https://newlife0214509-ome.github.io/</link>
   <description>충남 아산시 배방읍 펜타폴리스 2층 아이폰·아이패드·맥북 수리 전문점. 천안아산역 1번 출구 도보 약 7분, 애플 공식 서비스센터 도보 5분. 정품 추출 부품, 수리 시 기기 초기화 없음, 연중무휴.</description>
   <language>ko</language>
-  <lastBuildDate>Sun, 06 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 12:45:00 +0900</lastBuildDate>
   <generator>픽스유 천안 아이폰수리점 static site</generator>
   <copyright>© 픽스유 천안 아이폰수리점 (709-66-00651)</copyright>
   <atom:link href="https://newlife0214509-ome.github.io/feed.xml" rel="self" type="application/rss+xml"/>
@@ -14,6 +14,22 @@
     <title>픽스유 천안 아이폰수리점 — 아이폰·아이패드·맥북 수리 안내</title>
     <link>https://newlife0214509-ome.github.io/</link>
   </image>
+  <item>
+    <title>아이폰 수리 엔지니어링 — 고장의 원리와 안전한 판단 | 오명은 기술서, 전자책 판매 개시</title>
+    <link>https://newlife0214509-ome.github.io/book-iphone-repair.html</link>
+    <guid isPermaLink="true">https://newlife0214509-ome.github.io/book-iphone-repair.html</guid>
+    <pubDate>Mon, 07 Dec 2026 10:05:00 +0900</pubDate>
+    <dc:creator>오명은 (곰곰히)</dc:creator>
+    <description>아이폰이 왜 고장 나는지를 배터리 화학·OLED 구동·USB-PD 협상·부식 전기화학으로 설명하고, 무엇을 확인하고 무엇을 멈춰야 하는지 판단하는 법을 다룬 기술서. 6부 25장·A5 308쪽·도해 50컷·실전 표 66개·부록 5종. 전자책(유페이퍼, 15,900원) 2026-12-07 판매 개시 — https://loveinus.upaper.kr/content/1233489</description>
+  </item>
+  <item>
+    <title>iPhone Repair Engineering: How iPhones Fail and How to Decide — Myeongeun Oh</title>
+    <link>https://newlife0214509-ome.github.io/en-iphone-repair.html</link>
+    <guid isPermaLink="true">https://newlife0214509-ome.github.io/en-iphone-repair.html</guid>
+    <pubDate>Mon, 07 Dec 2026 10:05:00 +0900</pubDate>
+    <dc:creator>오명은 (곰곰히)</dc:creator>
+    <description>English edition of the iPhone repair engineering book by Oh Myeong-eun: why iPhones fail — lithium-ion chemistry, OLED ageing, USB-PD negotiation, corrosion — and how to decide what to check and what to stop. Six parts, 25 chapters, 250 pages, ISBN 979-8-14935-557-0. Korean ebook on sale at Upaper (https://loveinus.upaper.kr/content/1233489).</description>
+  </item>
   <item>
     <title>천안·아산 아이폰 수리 픽스유 | 배방·천안아산역 당일 수리</title>
     <link>https://newlife0214509-ome.github.io/</link>
