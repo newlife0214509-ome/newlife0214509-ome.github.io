@@ -155,9 +155,9 @@ HNK = f"""
 
   <div style="border:2px solid var(--blue);border-radius:16px;padding:22px 24px;margin:0 0 26px;background:#fff">
     <p style="margin:0 0 8px;font-size:19px;font-weight:800;color:var(--ink)">Choose one color. Start with the cat.</p>
-    <p style="margin:0 0 4px;color:#334155">Open the book to page 7 and the first design is waiting: a hanok gate,
-    a bicycle, a kettle still steaming on the stone step, and a cat that has claimed the warm spot. No skill needed,
-    no instructions to read — the page is already drawn, and you only have to decide which color goes first.</p>
+    <p style="margin:0 0 4px;color:#334155">The book's own description puts it plainly: open to page 7, choose one color, start with the cat.
+Nothing to read, nothing to charge, no deadline — the page is already drawn, and the only decision left is
+which color goes first.</p>
     <div class="btnrow" style="margin:14px 0 0">
       <a class="btn primary" href="https://www.amazon.com/dp/B0HV5G8HG6" target="_blank" rel="noopener">Paperback · US$9.99</a>
       <a class="btn ghost" href="https://www.amazon.co.uk/dp/B0HV5G8HG6" target="_blank" rel="noopener">Amazon UK</a>
@@ -220,7 +220,7 @@ HNK = f"""
   <section>
     <h2>How to use it</h2>
     <ol>
-      <li><strong>Open to page 7.</strong> The first design is the hanok gate with the cat on the step. Start with the cat — it is the smallest shape on the page and the quickest to finish, and finishing something is what makes the next page easy.</li>
+      <li><strong>Open to page 7 and start with the cat.</strong> It is the smallest shape on the page and the quickest to finish, and finishing something is what makes the next page easy.</li>
       <li><strong>Choose one color, not a palette.</strong> The book is drawn so that a single color carried across a page already reads as a picture. Adding a second is a decision you can make later.</li>
       <li><strong>Test a new pen on the color test page first.</strong> Especially with markers: the paper is white and uncoated, and a wet pen behaves differently from a pencil.</li>
       <li><strong>Work from the middle outward.</strong> Roof tiles and stone walls are the largest open areas; the cat, the kettle and the bicycle are the details. Large areas first means the pen has time to dry before the details.</li>
