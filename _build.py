@@ -11,7 +11,7 @@ import os
 
 BASE = "https://newlife0214509-ome.github.io"
 OUT = os.path.dirname(os.path.abspath(__file__))
-TODAY = "2026-12-06"
+TODAY = "2026-12-07"
 
 BIZ = {
     "name": "픽스유 천안 아이폰수리점",
@@ -930,6 +930,10 @@ INDEX = f"""
         <h3>주말·공휴일 수리</h3>
         <p>일요일·공휴일 13:00~18:00. 시간대별 당일 인도 가능성과 실측 거리.</p>
         <span class="more">자세히 →</span></a>
+      <a class="card" href="/winter-year-end.html">
+        <h3>겨울철·연말 점검</h3>
+        <p>한파에 꺼지고 배터리가 급방전될 때. 결로 대처와 연말 중고폰 정리 순서.</p>
+        <span class="more">자세히 →</span></a>
     </div>
   </div>
 </section>
@@ -1048,6 +1052,10 @@ INDEX = f"""
       <a class="card" href="/dunpo-eumbong-jiksan.html">
         <h3>아산 북부·천안 북부</h3>
         <p>둔포 35분·음봉 26~29분·인주 44분·직산 28분·성환 37분·입장 38분 안팎. 1호선 성환·직산역.</p>
+      </a>
+      <a class="card" href="/seonghwan.html">
+        <h3>천안 성환읍·성환역</h3>
+        <p>성환읍 15.8km·차로 31분, 남서울대 29분. 1호선 성환역→아산역 28분·도보 9분.</p>
       </a>
       <a class="card" href="/cheonan-east-asan-west.html">
         <h3>천안 동남부·아산 서남부</h3>
@@ -1271,9 +1279,11 @@ SERVICES = f"""
     <tr><td><a href="/baebang-tangjeong.html">배방·탕정</a> · <a href="/onyang.html">온양온천역·용화동</a> · <a href="/bongmyeong-yonggok-sinchang.html">봉명동·용곡동·신창</a></td><td>매장 인근·아산 지역. 차로 3~26분 안팎</td></tr>
     <tr><td><a href="/cheonan-asan-station.html">천안아산역</a> · <a href="/sejong-gongju-yesan-dangjin.html">세종·공주·예산(내포)·당진·평택</a></td><td>KTX·SRT 역에서 도보 7분. 광역권은 차로 35~58분 안팎</td></tr>
     <tr><td><a href="/dunpo-eumbong-jiksan.html">아산 둔포·음봉·인주 · 천안 직산·성환·입장</a></td><td>북부권역. 차로 26~44분 안팎, 1호선 성환·직산역에서 아산역 한 번에</td></tr>
+    <tr><td><a href="/seonghwan.html">천안 성환읍·성환역·남서울대</a></td><td>성환읍 15.8km·31분, 성환역 31분, 남서울대 29분. 1호선 성환역→아산역 28분</td></tr>
     <tr><td><a href="/cheonan-east-asan-west.html">천안 목천·병천·풍세 · 아산 송악·염치·도고</a></td><td>동남부·서남부 외곽. 차로 20~36분 안팎, 남부대로·취암산터널 축</td></tr>
     <tr><td><a href="/baebang-buldang-office.html">배방·불당 직장인(점심·퇴근 후)</a></td><td>불당 2~3분·신방 8~11분·백석 11분. 평일 20:00까지, 맡기고 찾기</td></tr>
     <tr><td><a href="/weekend-night-repair.html">주말·일요일·공휴일 방문</a></td><td>연중무휴, 주말·공휴일 13:00~18:00. 예약 우선·시간대별 인도 가능성</td></tr>
+    <tr><td><a href="/winter-year-end.html">겨울철 아이폰 꺼짐·배터리 급방전 · 연말 중고폰 정리</a></td><td>한파 저온 동작·결로 대처, 연말 데이터 이전·매입 순서</td></tr>
   </table>
 
   <h2>비용과 시간은 이렇게 안내합니다</h2>
@@ -3473,7 +3483,9 @@ NORTH = region_page(
     "1호선 성환역·직산역에서 아산역까지 한 번에 오고, 역에서 매장까지 도보 약 9분입니다.",
     NORTH_SEC, NORTH_FAQ,
     [REGION_SIBLINGS["buldang.html"], REGION_SIBLINGS["baebang-tangjeong.html"],
-     REGION_SIBLINGS["seongseong-chaam.html"], REGION_SIBLINGS["cheonan-asan-station.html"]])
+     REGION_SIBLINGS["seongseong-chaam.html"], REGION_SIBLINGS["cheonan-asan-station.html"],
+     ("seonghwan.html", "천안 성환읍·성환역",
+      "성환읍 15.8km·31분, 성환역 15.5km·31분. 1호선 성환역→아산역 28분.")])
 
 # ---------------------------------------------------------------- 채널 허브 /channels.html
 # 1~9차에서 실제 라이브로 확인한 공식·외부 공개 채널만 넣는다(추정·미게시 URL 금지).
@@ -4459,6 +4471,9 @@ exec(compile(open(os.path.join(OUT, "_new25.py"), encoding="utf-8").read(), "_ne
 # 27차 기술서 『아이폰 수리 엔지니어링』 국·영문(/book-iphone-repair.html·/en-iphone-repair.html) 콘텐츠(_new27.py) 병합
 exec(compile(open(os.path.join(OUT, "_new27.py"), encoding="utf-8").read(), "_new27.py", "exec"))
 
+# 32차(2026-12-07) 유입·전환 확장 2종(/seonghwan.html·/winter-year-end.html) 콘텐츠(_new32.py) 병합
+exec(compile(open(os.path.join(OUT, "_new32.py"), encoding="utf-8").read(), "_new32.py", "exec"))
+
 PAGES = {
     "index.html": ("천안·아산 아이폰 수리 픽스유 | 배방·천안아산역 당일 수리",
                    "충남 아산 배방읍 천안아산역 인근 아이폰·아이패드·맥북 수리점. 액정·배터리·침수·보드, 정품 추출 부품, 초기화 없음, 연중무휴.",
@@ -4680,6 +4695,13 @@ PAGES = {
                                 TECH, "", [TECH_LD, TECH_FAQ_LD, TECH_CRUMBS]),
     # 27차 신규: 영문판 랜딩(/en-iphone-repair.html) — 아이폰 수리 엔지니어링의 영어판. ISBN
     # 979-8-14935-557-0, Kindle $9.99·Paperback $24.99, KDP In review, Errata & Technical Contact.
+    # 32차 신규 2종 — 성환 단독 지역 랜딩, 겨울철·연말 수요 랜딩
+    "seonghwan.html": ("천안 성환 아이폰 수리 | 성환역 1호선 28분·차로 31분 — 픽스유",
+                       "천안 서북구 성환읍에서 차로 약 31분(15.8km), 1호선 성환역에서 아산역까지 28분·도보 9분. 남서울대 16.7km·29분. 아이폰 액정·배터리·후판·충전·침수 수리, 정품 추출 부품, 초기화 없음, 연중무휴.",
+                       SEONGHWAN, "/seonghwan.html", region_service_ld(SEONGHWAN_AREAS, "seonghwan.html", "천안 성환 아이폰 수리", SEONGHWAN_FAQ, "천안 성환 아이폰 수리", "성환읍 15.8km·31분, 성환역 15.5km·31분, 남서울대 16.7km·29분(2026-12 TMAP). 1호선 성환역→아산역 28분·도보 9분. 아이폰 액정·배터리·후판·충전·침수 수리, 정품 추출 부품, 초기화 없음, 연중무휴, 주차 2시간 무료.")),
+    "winter-year-end.html": ("겨울철 아이폰 꺼짐·배터리 급방전 · 연말 중고폰 정리 아산·천안 — 픽스유",
+                              "한파에 아이폰이 꺼지거나 배터리가 급격히 줄 때. Apple 작동 온도 0~35°C·저온 충전 중단, 실내 결로 대처, 배터리 성능 80% 기준, 연말 데이터 이전·중고폰 매입 순서를 정리했습니다.",
+                              WINTER, "/winter-year-end.html", svc_ld("겨울철·연말 아이폰 점검·배터리 상담", "겨울철·연말 아이폰 점검. Apple 작동 온도 0~35°C, 저온에서 배터리 사용 시간 단축·기기 꺼짐·충전 중단, 실내 진입 시 결로와 충전 단자 점검, 배터리 성능 80% 기준, 연말 데이터 이전·개인정보 삭제·중고폰 매입 순서, 기종별 확인 사항. 금액은 기종·증상 확인 후 안내.", WINTER_FAQ) + [crumbs("겨울철·연말 아이폰 점검", "winter-year-end.html")]),
     "en-iphone-repair.html": ("iPhone Repair Engineering — How iPhones Fail and How to Decide | Myeongeun Oh",
                               "iPhone Repair Engineering: How iPhones Fail and How to Decide, by Myeongeun Oh of FIX U iPhone Repair in Korea. Six parts, 25 chapters, 50 diagrams, 66 tables, a 120-entry symptom table and a 30-minute used-iPhone inspection sheet. Kindle US$9.99 and paperback US$24.99 (ISBN 979-8-14935-557-0) in review at Amazon KDP. Errata and technical contact.",
                               ENT, "", [EN_TECH_LD, EN_TECH_FAQ_LD, EN_TECH_CRUMBS]),
@@ -4733,6 +4755,7 @@ for p in ["index.html", "services.html", "iphone-screen.html", "iphone-battery.h
           "iphone-15-16-repair.html", "iphone-13-14-repair.html", "iphone-speaker-mic-button.html", "official-vs-private.html",
           "ipad.html", "macbook.html", "macbook-repair.html", "iphone-11-12-se-repair.html",
           "mainboard-power-short.html", "iphone-wifi-cellular.html", "broken-phone-buyback.html", "ipad-model-repair.html", "iphone-17-repair.html", "iphone-repair-cost.html", "used-iphone-check.html", "ipad-battery-charging.html", "apple-watch-repair.html", "iphone-error-code-recovery.html", "iphone-display-parts.html", "iphone-water-resistance.html", "iphone-faceid-sensor.html", "insurance.html", "visit.html", "faq.html",
+          "seonghwan.html", "winter-year-end.html",
           "buldang.html", "baebang-tangjeong.html", "cheonan-asan-station.html",
           "dujeong.html", "sinbu-cheonan-station.html", "ssangyong-baekseok.html",
           "onyang.html", "cheongsu-sinbang.html", "seongseong-chaam.html",
@@ -4746,7 +4769,7 @@ for p in ["index.html", "services.html", "iphone-screen.html", "iphone-battery.h
                                                           "iphone-15-16-repair.html", "iphone-13-14-repair.html", "iphone-speaker-mic-button.html", "official-vs-private.html", "macbook-repair.html", "iphone-11-12-se-repair.html", "iphone-faceid-sensor.html", "mainboard-power-short.html", "iphone-wifi-cellular.html", "broken-phone-buyback.html", "ipad-model-repair.html", "iphone-17-repair.html", "iphone-repair-cost.html", "used-iphone-check.html", "ipad-battery-charging.html", "apple-watch-repair.html", "iphone-error-code-recovery.html", "iphone-display-parts.html", "iphone-water-resistance.html",
                                                           "iphone-backup-before-repair.html", "iphone-ghost-touch.html", "repair-warranty-as.html", "iphone-repair-time.html", "iphone-old-models-repair.html", "ipad-screen-repair.html",
                                                           "apple-pencil-charging.html", "iphone-heat-battery-drain.html", "iphone-passcode-lockout.html", "iphone-vibration-taptic.html",
-                                                          "ipad-magic-keyboard.html", "iphone-data-migration.html", "apple-watch-charging.html", "iphone-drop-damage.html") else ("0.85" if p in ("buldang.html", "baebang-tangjeong.html", "cheonan-asan-station.html", "dujeong.html", "sinbu-cheonan-station.html", "ssangyong-baekseok.html", "onyang.html", "cheongsu-sinbang.html", "seongseong-chaam.html", "bongmyeong-yonggok-sinchang.html", "sejong-gongju-yesan-dangjin.html", "dunpo-eumbong-jiksan.html", "university-district.html", "cheonan-east-asan-west.html", "baebang-buldang-office.html", "weekend-night-repair.html") else ("0.7" if p == "channels.html" else "0.8")))
+                                                          "ipad-magic-keyboard.html", "iphone-data-migration.html", "apple-watch-charging.html", "iphone-drop-damage.html", "winter-year-end.html") else ("0.85" if p in ("buldang.html", "baebang-tangjeong.html", "cheonan-asan-station.html", "dujeong.html", "sinbu-cheonan-station.html", "ssangyong-baekseok.html", "onyang.html", "cheongsu-sinbang.html", "seongseong-chaam.html", "bongmyeong-yonggok-sinchang.html", "sejong-gongju-yesan-dangjin.html", "dunpo-eumbong-jiksan.html", "university-district.html", "cheonan-east-asan-west.html", "baebang-buldang-office.html", "weekend-night-repair.html", "seonghwan.html") else ("0.7" if p == "channels.html" else "0.8")))
     if p in ("author-oh-myeongeun.html", "en-founder.html", "book-choseol.html", "en-choseol.html"):
         pri = "0.85"
     sm.append(f"  <url><loc>{loc}</loc><lastmod>{TODAY}</lastmod><changefreq>monthly</changefreq><priority>{pri}</priority></url>")
@@ -4768,6 +4791,7 @@ FEED_ORDER = ["index.html", "services.html", "iphone-screen.html", "iphone-batte
               "ipad.html", "macbook.html", "macbook-repair.html", "iphone-11-12-se-repair.html",
           "mainboard-power-short.html", "iphone-wifi-cellular.html", "broken-phone-buyback.html", "ipad-model-repair.html", "iphone-17-repair.html", "iphone-repair-cost.html", "used-iphone-check.html", "ipad-battery-charging.html", "apple-watch-repair.html", "iphone-error-code-recovery.html", "iphone-display-parts.html", "iphone-water-resistance.html", "iphone-faceid-sensor.html", "insurance.html", "visit.html", "faq.html",
               "buldang.html", "baebang-tangjeong.html", "cheonan-asan-station.html",
+              "seonghwan.html", "winter-year-end.html",
               "dujeong.html", "sinbu-cheonan-station.html", "ssangyong-baekseok.html",
               "onyang.html", "cheongsu-sinbang.html", "seongseong-chaam.html",
               "bongmyeong-yonggok-sinchang.html", "sejong-gongju-yesan-dangjin.html", "dunpo-eumbong-jiksan.html",
@@ -5010,6 +5034,7 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - 아산 둔포·음봉·인주 · 천안 직산·성환·입장: {BASE}/dunpo-eumbong-jiksan.html — 둔포 22.4km·35분, 음봉 13~16km·26~29분, 인주 24.2km·44분, 직산 11.9km·28분, 성환 16.5km·37분, 입장 19.8km·38분(2026-12-03 티맵, 20시 출발). 1호선 성환역→아산역 28분·직산역→아산역 20분, 아산역에서 도보 9분.
 - 천안 동남부·아산 서남부(목천·병천·풍세·송악·염치·도고): {BASE}/cheonan-east-asan-west.html — 각 읍·면 행정복지센터 기준 풍세 13.8km·20분, 염치 14.1km·23분, 목천 17.5km·31분, 송악 18.5km·24분, 병천 21.2km·33분, 도고 26.6km·36분(2026-12-04 낮 TMAP 실시간). 병천·목천은 남부대로·청삼교·독립기념관IC·취암산터널·수신로 축, 풍세·송악·염치·도고는 온양(아산 시내) 방면에서 광장로 진입. 대리 접수 가능(기기 암호·나의 찾기 확인).
 - 배방·불당 직장인(점심·퇴근 후): {BASE}/baebang-buldang-office.html — 점심시간에 맡기고 퇴근길에 찾는 일정. 평일 10:30~20:00·주말·공휴일 13:00~18:00, 불당동 1.5km·차로 2~3분, 신방동 3.2km·8~11분, 쌍용동 3.6km·13분, 백석동 3.8km·11분, 성성동 6.2km·16~19분, 두정·성정 5.5~6.7km·20분, 차암동 7.9km·20~23분(2026-12-02~04 TMAP). 지하 4층 2시간 무료 주차, 동료 기기 대리 접수.
+- 천안 성환읍·성환역·남서울대: {BASE}/seonghwan.html — 성환읍 15.8km·차로 31분, 성환역 15.5km·31분(2026-12-07 13:40 TMAP 실시간), 남서울대 16.7km·29분(2026-12-04). 1호선 성환역→아산역 28분·아산역에서 도보 9분. 아이폰 액정·배터리·후판·충전 수리, 아이패드는 다음 날 저녁.
 - 주말·일요일·공휴일 방문: {BASE}/weekend-night-repair.html — 연중무휴(평일 10:30~20:00, 주말·공휴일 13:00~18:00, 예약 우선). 20시 이후·심야는 운영하지 않는다. 토요일 13~15시 접수, 일요일은 재고 있는 아이폰 수리 위주, 아이패드는 맡기고 월요일 인도. 불당 2~3분·신방 8~11분·쌍용 13분·백석 11분·온양온천역 21~24분·천안역 18분·세종 44분·평택 35분(2026-12-02~04 TMAP).
 
 ## 주요 특징
@@ -5074,6 +5099,8 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - {BASE}/buldang.html : 천안 불당동·신불당 아이폰 수리 (차로 2~3분)
 - {BASE}/baebang-tangjeong.html : 배방·탕정 아이폰 수리 (탕정에서 차로 약 13분)
 - {BASE}/cheonan-asan-station.html : 천안아산역 아이폰 수리 (도보 약 7분) · 공식센터 비교
+- {BASE}/seonghwan.html : 천안 성환읍·성환역 아이폰 수리 (차로 31분, 1호선 성환역→아산역 28분)
+- {BASE}/winter-year-end.html : 겨울철 아이폰 꺼짐·배터리 급방전 · 연말 중고폰 정리 (Apple 작동 온도·결로 대처·매입 순서)
 - {BASE}/ssangyong-baekseok.html : 천안 쌍용동·백석동 아이폰 수리 (차로 11~13분)
 - {BASE}/dujeong.html : 천안 두정동·성정동 아이폰 수리 (차로 20분 안팎)
 - {BASE}/sinbu-cheonan-station.html : 천안 신부동·천안역·터미널 아이폰 수리 (차로 18~25분)
@@ -5453,6 +5480,12 @@ Apple 지원 118431은 사용 온도 0~35°C, 보관 -20~45°C를 안내하고, 
 
 ### 4-49. 주말·일요일·공휴일 방문
 매장은 연중무휴로, 평일 10:30~20:00, 주말·공휴일 13:00~18:00이며 주말·공휴일은 예약 손님 우선이다. 20시 이후·심야에는 운영하지 않는다. 토요일은 13~15시 접수가 당일 인도에 유리하고, 일요일·공휴일은 13시 오픈·18시 마감이라 부품 주문이 불가능해 재고가 있는 아이폰 액정·배터리·후판·충전단자 위주로 당일 처리가 가능하다. 아이패드는 접착·경화 때문에 보통 다음 날 저녁, 일요일 접수는 월요일 인도이며, 메인보드·쇼트·침수·데이터 복구는 진단 후 일정을 안내한다. 매장까지 차로 불당 1.5km·2~3분, 신방 3.2km·8~11분, 쌍용 3.6km·13분, 백석 3.8km·11분, 성성 6.2km·16~19분, 두정·성정 5.5~6.7km·20분, 차암 7.9km·20~23분, 천안역 6.0km·18분, 터미널 7.6km·25분, 온양온천역 11.7km·21~24분, 세종 48.9km·44분, 평택 24.9~26.2km·35분, 목천 17.5km·31분, 병천 21.2km·33분이다(2026-12-02~04 TMAP 실측). KTX·SRT 천안아산역 도보 약 7분, 1호선 아산역 도보 약 9분, 지하 4층 2시간 무료 주차. 상세: {BASE}/weekend-night-repair.html
+
+### 4-50. 천안 성환(성환읍·성환역·남서울대)
+천안 서북구 성환읍에서 차로 약 31분(15.8km), 성환역 15.5km·31분(2026-12-07 13:40 TMAP 실시간), 남서울대 16.7km·29분(2026-12-04 11:50). 같은 출발지라도 2026-12-03 20시 퇴근 시간대에는 16.5km·37분으로 측정됐다. 1호선 성환역에서 아산역까지 도보 포함 약 28분, 아산역에서 매장까지 도보 약 9분(0.6km). 성환·직산·입장은 번영로·천안대로 축으로 오고, 겨울·연말 기기 점검은 별도 안내 페이지에 정리되어 있다. 상세: {BASE}/seonghwan.html
+
+### 4-51. 겨울철·연말 점검(한파·결로·기기 정리)
+애플은 iPhone·iPad 사용 온도를 0~35°C, 보관 온도를 -20~45°C로 안내하며, 작동 온도보다 추운 곳에서 쓰면 배터리 사용 시간이 일시적으로 줄어 기기가 꺼질 수 있고 따뜻한 곳에서 정상으로 돌아온다고 밝힌다. 온도가 지나치게 낮으면 충전이 되지 않거나 중단되며, '충전 대기 중' 알림이 표시된다(Apple 지원 118431, 게시 2026-05-19). 실외에서 실내로 들어올 때는 결로를 닦고 바로 충전하지 않는다. 배터리 성능 최대치 80% 미만은 서비스 권장 기준이며, 아이폰 15 이후는 1,000회·그 이전은 500회 충전 사이클 후 80%를 유지하도록 설계됐다(101575). 연말 정리 순서는 백업 → 부품 및 서비스 기록 확인 → 데이터·eSIM 이전 → 개인정보 삭제 → 매입 상담이다. 금액은 기종·상태 확인 후 안내하며, 분실·도난 신고 기기와 활성화 잠금이 남은 기기는 매입하지 않는다. 상세: {BASE}/winter-year-end.html
 
 ## 5. 가격 정책
 
