@@ -4757,7 +4757,11 @@ PAGES = {
 # Kindle Unlimited·맛보기 앵커 등)을 생성된 HTML에 직접 반영해 둔 파일이다. 다시 생성하면 그 수정이
 # 되돌아가므로, 이 페이지들은 쓰지 않고 디렉터리의 파일을 그대로 유지한다.
 HAND_PATCHED_PAGES = {"author-oh-myeongeun.html", "book-choseol.html", "book-iphone-repair.html",
-                      "en-choseol.html", "en-founder.html", "en-iphone-repair.html"}
+                      "en-choseol.html", "en-founder.html", "en-iphone-repair.html",
+                      # 35차(2026-12-08): 도서 랜딩 5종에 교차 판매(Cross-Sell) 카드 블록을 넣었다.
+                      # 블록은 _crosssell.py가 마커(<!-- crosssell:start -->…<!-- crosssell:end -->) 사이만
+                      # 갈아 끼우므로, 이 페이지는 다시 생성하지 않고 파일을 그대로 유지한다.
+                      "en-hanok-mornings.html"}
 
 for fname, (title, desc, body, active, extra) in PAGES.items():
     if fname in HAND_PATCHED_PAGES:
