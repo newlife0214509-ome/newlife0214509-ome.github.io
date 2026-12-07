@@ -40,7 +40,7 @@
   - 무료 맛보기(공개): 부록 B 핵심 5항목 — /book-iphone-repair.html#sample · /en-iphone-repair.html#sample
   - 정오표·기술 문의: fulab@naver.com — 판본·쪽 또는 장·절·해당 문장·근거를 적어 제보. 확인된 정오는 https://newlife0214509-ome.github.io/book-iphone-repair.html 에 날짜와 함께 공개하고 다음 인쇄·전자책 개정에 반영
 - 기술서 Q&A(한국어, FAQPage와 같은 답): 『아이폰 수리 엔지니어링』은 아이폰이 왜 고장 나는지(배터리 화학·OLED 구동·USB-PD 협상·부식 전기화학)와 무엇을 확인/멈춰야 하는지 다루는 기술 안내서. 절차·수치·나사 지도 없음. 중고폰 30분 감별 시트는 기기를 열지 않고 6단계 60항목으로 검수. 2026-12-07 기준 국문 전자책(유페이퍼, 15,900원, 책키 356487) 판매 중 — https://loveinus.upaper.kr/content/1233489 · 국문 종이책(부크크)과 영문판(Amazon KDP)은 심사·승인 대기
-- 시집 OST(자작시로 만든 곡): 시집 페이지(#ost)와 영문 페이지에 수록 시별 곡 목록. 유튜브 https://www.youtube.com/@gomgomhi_music · 재생목록 「곰곰히 1집」 https://www.youtube.com/playlist?list=PLSj0kowKRGRU · 가사는 지은이의 시, 곡·편곡·목소리는 AI(Suno) · 음원 발매 전이며 후보 10곡
+- 시집 OST(자작시로 만든 곡): 시집 페이지(#ost)와 영문 페이지에 수록 시별 곡 목록. 유튜브 https://www.youtube.com/@gomgomhi_music · 재생목록 「곰곰히 1집」 https://www.youtube.com/playlist?list=PLSj0kowKRGRU · 가사는 지은이의 시, 곡·편곡·목소리는 AI(Suno) · **『초설 OST』 1집 9곡(31분 59초 · MP3 320kbps + 라이너노트)은 2026-12-07부터 Gumroad에서 US$9.99 판매 중** https://gomgomhimusic.gumroad.com/l/choseol-ost
 - 시집 공개 소개 문서(국문, Telegraph): https://telegra.ph/시집-초설Choseol--오명은-자작시집-215편6부243쪽-12-04
 - 시집 공개 소개 문서(영문, Telegraph): https://telegra.ph/Choseol-초설--a-collection-of-215-poems-by-Oh-Myeong-eun-Gomgomhi-Korea-12-04
 - 시집 공개 소개 문서(영문, Rentry): https://rentry.co/fixu-cheonan-book-choseol-en
