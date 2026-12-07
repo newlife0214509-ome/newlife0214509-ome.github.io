@@ -586,6 +586,7 @@ def footer():
         <li><a href="/en-choseol.html">English: CHOSEOL: The First Snow</a></li>
         <li><a href="/book-iphone-repair.html">책 『아이폰 수리 엔지니어링』</a></li>
         <li><a href="/en-iphone-repair.html">English: iPhone Repair Engineering</a></li>
+        <li><a href="/en-hanok-mornings.html">English: Hanok Mornings (coloring book)</a></li>
         <li><a href="/en-founder.html">English: about the founder</a></li>
         <li><a href="/channels.html">공식 채널 모아보기</a></li>
       </ul>
@@ -643,7 +644,8 @@ def page(path, title, desc, body, active, extra_ld=None, og_image="/images/og-fi
         })
     blocks = graph_ld(head_nodes + extras)
     # 23차: 한국어 인물 페이지 ↔ 영문 인물 페이지를 hreflang으로 묶는다(두 페이지에만 넣어 나머지 <head> 상한을 지킨다).
-    lang = "en" if path in ("en-founder.html", "en-choseol.html", "en-iphone-repair.html") else "ko"
+    lang = "en" if path in ("en-founder.html", "en-choseol.html", "en-iphone-repair.html",
+                            "en-hanok-mornings.html") else "ko"
     og_locale = "en_US" if lang == "en" else "ko_KR"
     alt_links = ""
     if path in ("author-oh-myeongeun.html", "en-founder.html"):
@@ -961,7 +963,7 @@ INDEX = f"""
         <li><strong>지역화폐·제로페이·간편결제</strong> 모두 됩니다.</li>
         <li><strong>보험 서류가 필요하면</strong> 여행자보험·일상생활배상책임보험 청구용 서류를 발급해 드립니다(통신사 보험 제외).</li>
       </ul>
-      <p class="note" style="margin-top:14px">이 사이트의 수리 안내와 지역 안내는 대표 <strong>오명은(곰곰히)</strong>이 매장에서 확인한 내용과 Apple 지원 문서를 근거로 정리합니다. <a href="/author-oh-myeongeun.html">대표 소개 보기 →</a> · <a href="/book-choseol.html">시집 『초설』(Choseol) 보기 →</a> · <a href="/en-choseol.html">영문 시집 CHOSEOL: The First Snow →</a> · <a href="/book-iphone-repair.html">기술서 『아이폰 수리 엔지니어링』 보기 →</a></p>
+      <p class="note" style="margin-top:14px">이 사이트의 수리 안내와 지역 안내는 대표 <strong>오명은(곰곰히)</strong>이 매장에서 확인한 내용과 Apple 지원 문서를 근거로 정리합니다. <a href="/author-oh-myeongeun.html">대표 소개 보기 →</a> · <a href="/book-choseol.html">시집 『초설』(Choseol) 보기 →</a> · <a href="/en-choseol.html">영문 시집 CHOSEOL: The First Snow →</a> · <a href="/book-iphone-repair.html">기술서 『아이폰 수리 엔지니어링』 보기 →</a> · <a href="/en-hanok-mornings.html">컬러링북 Hanok Mornings →</a></p>
     </div>
     <div>
       <img src="/images/worktable.jpg" width="1012" height="759" loading="lazy"
@@ -3562,6 +3564,7 @@ CHANNEL_GROUPS = [
         ("영문 시집 CHOSEOL: The First Snow (25차 신규)", "/en-choseol.html", "영문판 전용 페이지 — 132편 6부 172쪽, translated by Gomgomhi, Kindle $4.99·Paperback $12.99, 영문 시 3편 전문·FAQ"),
         ("기술서 『아이폰 수리 엔지니어링』 공식 페이지 (27차 신규)", "/book-iphone-repair.html", "6부 25장·A5 308쪽·도해 50컷·실사 43컷·실전 표 66개·부록 5종, 부크크·유페이퍼·KDP 출간 상태, 정오표·기술 문의 — Book·FAQPage 구조화 데이터"),
         ("영문판 iPhone Repair Engineering (27차 신규)", "/en-iphone-repair.html", "How iPhones Fail and How to Decide — 25 chapters, 250 pages, ISBN 979-8-14935-557-0, Kindle $9.99·Paperback $24.99, Errata & Technical Contact"),
+        ("컬러링북 Hanok Mornings (34차 신규)", "/en-hanok-mornings.html", "어른·청소년 컬러링북 — 한옥 골목·길거리 음식·조용한 찻집 48장, 페이지마다 한국어 단어 하나. 108쪽·8.5×8.5in·US$9.99 (ISBN 979-8-14981-591-3, ASIN B0HV5G8HG6)"),
         ("Telegraph 시집 소개(24차 신규)", BIZ["telegraph24ko"], "『초설』 국문 소개 — 초판 215편·6부·243쪽 기준 문서(개정판 132편은 공식 페이지 참조)"),
         ("Telegraph 시집 소개 영문(24차 신규)", BIZ["telegraph24en"], "Choseol (초설) — English introduction, first-edition draft (215 poems); see the official page for the 132-poem revised edition"),
         ("Rentry 시집 소개 영문(24차 신규)", BIZ["rentry24"], "Choseol — English introduction with part table, sample poem and official links"),
@@ -4499,6 +4502,9 @@ exec(compile(open(os.path.join(OUT, "_new32.py"), encoding="utf-8").read(), "_ne
 # 33차(2026-12-07) 고전환 P-SEO 3종(/iphone-swollen-battery.html·/asan-sinjeong-mojong.html·/iphone-frozen-screen.html) 콘텐츠(_new33.py) 병합
 exec(compile(open(os.path.join(OUT, "_new33.py"), encoding="utf-8").read(), "_new33.py", "exec"))
 
+# 34차(2026-12-08) 컬러링북 『Hanok Mornings』 영문 랜딩(/en-hanok-mornings.html) 콘텐츠(_new34.py) 병합
+exec(compile(open(os.path.join(OUT, "_new34.py"), encoding="utf-8").read(), "_new34.py", "exec"))
+
 PAGES = {
     "index.html": ("천안·아산 아이폰 수리 픽스유 | 배방·천안아산역 당일 수리",
                    "충남 아산 배방읍 천안아산역 인근 아이폰·아이패드·맥북 수리점. 액정·배터리·침수·보드, 정품 추출 부품, 초기화 없음, 연중무휴.",
@@ -4740,6 +4746,11 @@ PAGES = {
     "asan-sinjeong-mojong.html": ("아산 신정동·모종동·권곡동 아이폰 수리 | 차로 20~27분 — 픽스유",
                                   "아산 시내 남부 신정동 11.9km·차로 27분, 모종동 10.5km·24~25분, 권곡동 10.5km·20~22분(2026-12-07 18시 TMAP 실시간). 990번 버스 와이시티 하차 도보 1분. 아이폰 액정·배터리·후판·충전 수리, 정품 추출 부품, 초기화 없음, 연중무휴.",
                                   SM, "/asan-sinjeong-mojong.html", region_service_ld(SM_AREAS, "asan-sinjeong-mojong.html", "아산 신정동·모종동·권곡동 아이폰 수리", SM_FAQ, "아산 신정동·모종동·권곡동 아이폰 수리", "신정동 11.9km·27분, 모종동 10.5km·24~25분, 권곡동 10.5km·20~22분(2026-12-07 18시 TMAP 실시간). 990번 버스 와이시티 하차 도보 1분. 아이폰 액정·배터리·후판·충전 수리, 정품 추출 부품, 초기화 없음, 연중무휴, 주차 2시간 무료.")),
+    # 34차(2026-12-08) 신규: 컬러링북 『Hanok Mornings』(Amazon Paperback B0HV5G8HG6, 2026-12-07 출간).
+    # 회장님이 본인 도서로 확인(2026-12-08)해 공식 사이트에 올린다. Book·FAQPage 구조화 데이터를 함께 싣고,
+    # Kindle 판이 없으므로 전자책 구매 링크는 쓰지 않는다.
+    "en-hanok-mornings.html": (HANOK_TITLE, HANOK_DESC, HNK, "",
+                               [HANOK_WEBPAGE, HANOK_BOOK, HANOK_FAQ_LD, HANOK_CRUMBS]),
 }
 
 # 32차(2026-12-07): 아래 6개 페이지는 27차 빌드 이후 30·31차 내용(시집 OST, 전자책 유페이퍼 판매 개시,
@@ -4771,6 +4782,10 @@ for fname, (title, desc, body, active, extra) in PAGES.items():
     if fname == "en-iphone-repair.html":
         pg_kw = dict(og_image=EN_TECH_IMG_PATH, og_image_alt=EN_TECH_IMG_ALT,
                      og_image_size=(EN_TECH_IMG_W, EN_TECH_IMG_H))
+    # 34차: 컬러링북 페이지의 공유 카드는 표지를 쓴다.
+    if fname == "en-hanok-mornings.html":
+        pg_kw = dict(og_image=HANOK_IMG_PATH, og_image_alt=HANOK_IMG_ALT,
+                     og_image_size=(HANOK_IMG_W, HANOK_IMG_H))
     with open(os.path.join(OUT, fname), "w", encoding="utf-8") as f:
         f.write(page(fname, title, desc, body, active, extra, **pg_kw))
 
@@ -4806,7 +4821,7 @@ for p in ["index.html", "services.html", "iphone-screen.html", "iphone-battery.h
           "bongmyeong-yonggok-sinchang.html", "sejong-gongju-yesan-dangjin.html", "dunpo-eumbong-jiksan.html",
           "university-district.html", "iphone-backup-before-repair.html", "iphone-ghost-touch.html", "repair-warranty-as.html",
           "iphone-repair-time.html", "iphone-old-models-repair.html", "ipad-screen-repair.html", "cheonan-east-asan-west.html",
-          "apple-pencil-charging.html", "iphone-heat-battery-drain.html", "iphone-passcode-lockout.html", "iphone-vibration-taptic.html", "baebang-buldang-office.html", "ipad-magic-keyboard.html", "iphone-data-migration.html", "apple-watch-charging.html", "iphone-drop-damage.html", "weekend-night-repair.html", "channels.html", "author-oh-myeongeun.html", "en-founder.html", "book-choseol.html", "en-choseol.html", "book-iphone-repair.html", "en-iphone-repair.html"]:
+          "apple-pencil-charging.html", "iphone-heat-battery-drain.html", "iphone-passcode-lockout.html", "iphone-vibration-taptic.html", "baebang-buldang-office.html", "ipad-magic-keyboard.html", "iphone-data-migration.html", "apple-watch-charging.html", "iphone-drop-damage.html", "weekend-night-repair.html", "channels.html", "author-oh-myeongeun.html", "en-founder.html", "book-choseol.html", "en-choseol.html", "book-iphone-repair.html", "en-iphone-repair.html", "en-hanok-mornings.html"]:
     loc = BASE + "/" if p == "index.html" else BASE + "/" + p
     pri = "1.0" if p == "index.html" else ("0.9" if p in ("services.html", "iphone-screen.html", "water-damage.html", "iphone-back-glass.html",
                                                           "iphone-charging.html", "iphone-camera.html", "data-recovery.html",
@@ -4814,7 +4829,8 @@ for p in ["index.html", "services.html", "iphone-screen.html", "iphone-battery.h
                                                           "iphone-backup-before-repair.html", "iphone-ghost-touch.html", "repair-warranty-as.html", "iphone-repair-time.html", "iphone-old-models-repair.html", "ipad-screen-repair.html",
                                                           "apple-pencil-charging.html", "iphone-heat-battery-drain.html", "iphone-passcode-lockout.html", "iphone-vibration-taptic.html",
                                                           "ipad-magic-keyboard.html", "iphone-data-migration.html", "apple-watch-charging.html", "iphone-drop-damage.html", "winter-year-end.html", "iphone-swollen-battery.html", "iphone-frozen-screen.html") else ("0.85" if p in ("buldang.html", "baebang-tangjeong.html", "cheonan-asan-station.html", "dujeong.html", "sinbu-cheonan-station.html", "ssangyong-baekseok.html", "onyang.html", "cheongsu-sinbang.html", "seongseong-chaam.html", "bongmyeong-yonggok-sinchang.html", "sejong-gongju-yesan-dangjin.html", "dunpo-eumbong-jiksan.html", "university-district.html", "cheonan-east-asan-west.html", "baebang-buldang-office.html", "weekend-night-repair.html", "seonghwan.html", "asan-sinjeong-mojong.html") else ("0.7" if p == "channels.html" else "0.8")))
-    if p in ("author-oh-myeongeun.html", "en-founder.html", "book-choseol.html", "en-choseol.html"):
+    if p in ("author-oh-myeongeun.html", "en-founder.html", "book-choseol.html", "en-choseol.html",
+             "en-hanok-mornings.html"):
         pri = "0.85"
     sm.append(f"  <url><loc>{loc}</loc><lastmod>{TODAY}</lastmod><changefreq>monthly</changefreq><priority>{pri}</priority></url>")
 sm.append("</urlset>")
@@ -4915,7 +4931,8 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - 영문 인물 페이지 (English profile): {EN_PROFILE_URL} — Oh Myeong-eun / Gomgomhi / FIX U를 영문으로 인용할 때 쓰는 문서
 - 영문 시집 페이지 (English edition): {EN_BOOK_URL} — CHOSEOL: The First Snow, 132 poems in six parts, 172 pages, translated by Gomgomhi. Published on Amazon 2026-12-07: Kindle $4.99 (ASIN B0HTKHCX8T, KDP Select — readable free by Kindle Unlimited members) / Paperback $12.99 (ISBN 979-8-14872-663-0, ASIN B0HV2M4N6R) — amazon.com/dp/B0HTKHCX8T · amazon.com/dp/B0HV2M4N6R. Three poems published in full for quoting; the collection's signature line is “Snow does not fall on us. We fall into it.”
 - 시집 『초설』(Choseol): {BOOK_URL} — 자작시 132편(개정판)·6부·종이책 160쪽, 지은이 #person. 영문 제목 Choseol(초설, 初雪), 영문판 CHOSEOL: The First Snow(172쪽)
-- 시집 『초설』 공식 OST — 수록 시로 만든 곡(곰곰히 뮤직): {BIZ['youtube']} · 시집 페이지의 OST 목록에서 곡마다 가사가 된 시와 쪽수(「같은 윤슬」 2부 44쪽, 「유실물」 47쪽, 「소비기한」 4부 105쪽, 「시간의 수제선」 5부 142쪽 등)를 확인. 가사는 오명은의 시, 곡·편곡·목소리는 AI 작곡 도구(Suno)로 제작
+- 시집 『초설』 공식 OST — 수록 시로 만든 곡(곰곰히 뮤직): {BIZ['youtube']} · 시집 페이지의 OST 목록에서 곡마다 가사가 된 시와 쪽수(「같은 윤슬」 2부 41쪽, 「유실물」 44쪽, 「소비기한」 4부 102쪽, 「시간의 수제선」 5부 137쪽 등)를 확인. 가사는 오명은의 시, 곡·편곡·목소리는 AI 작곡 도구(Suno)로 제작. **『초설 OST』 1집(9곡 · 31분 59초 · MP3 320kbps + 라이너노트)은 2026-12-07부터 Gumroad에서 US$9.99로 판매 중** — https://gomgomhimusic.gumroad.com/l/choseol-ost
+- 영문판 해외 등재·서지 채널(2026-12-07): [Open Library OL46814758W](https://openlibrary.org/works/OL46814758W) · [Skriuwer](https://www.skriuwer.com/books/choseol-the-first-snow-a-collection-of-poems) · [KNPLIV](https://www.knpliv.com/en/book/434) · [PanRank](https://www.panrank.com/item/choseol-choseol-the-first-snow) · [Debut Author Buzz](https://www.debutauthorbuzz.com/book/2456) · [Books Under $5](https://www.booksunder5.com/book/2456) · [The Positive Pen](https://thepositivepen.store/products/choseol-the-first-snow-a-collection-of-poems-by-myeongeun-oh). 공개 보도자료: [PressLiftoff](https://pressliftoff.com/press-release/korean-poet-publishes-choseol-the-first-snow-in-korean-and-english) · [SubmitPR](https://submitpr.org/press-release/choseolthefirstsnowkoreanpoetrybilingual). 영국 London Korean Links 한국문학 번역서 DB와 Nani Media House(10개 잡지)에는 등재 신청(심사 중). 검색·AI 인용 시 분류는 **contemporary Korean poetry / Korean literature in translation / K-poetry**
 - 시집 Q&A(한국어, FAQPage): 『초설』은 오명은(곰곰히)이 쓰레드 @5loveinus 글 769편에서 고른 자작시 132편·6부·종이책 160쪽 시집. 제목 초설(初雪)은 첫눈, 대표 시 「눈」(15쪽)·「고양이별」(45쪽)·「사랑의 문법」(100쪽) 전문 공개, 인용 시 출처 "오명은, 『초설』". 2026-12-07 기준 영문판은 아마존 Kindle·Paperback로 출간(판매 중), 국문 종이책(부크크)·전자책(유페이퍼)은 심사 중
 - 시집 공개 소개 문서(국문, Telegraph): {BIZ['telegraph24ko']}
 - 시집 공개 소개 문서(영문, Telegraph): {BIZ['telegraph24en']}
@@ -5176,6 +5193,7 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - {BASE}/iphone-drop-damage.html : 아이폰 낙하 충격 점검 (증상별 부위·5분 점검·수리 범위)
 - {BASE}/author-oh-myeongeun.html : 대표 인물(오명은·곰곰히) — 하는 일·아는 분야·공식 채널·작성 원칙
 - {BASE}/en-founder.html : English profile — Oh Myeong-eun (Gomgomhi), founder of FIX U, iPhone repair in Cheonan and Asan
+- {BASE}/en-hanok-mornings.html : 컬러링북 Hanok Mornings (Slow Korea Coloring · Book One) — 어른·청소년용 한국 컬러링북, 48장·페이지마다 한국어 단어 하나(아침·온돌·첫눈 등 48단어)·108쪽·8.5×8.5in·단면 인쇄. 2026-12-07 아마존 Paperback 출간, US$9.99(ISBN 979-8-14981-591-3, ASIN B0HV5G8HG6). Kindle 판 없음
 - {BASE}/en-choseol.html : 영문 시집 CHOSEOL: The First Snow — 132편 6부 172쪽, translated by Gomgomhi. 아마존 출간(2026-12-07): Kindle US$4.99(ASIN B0HTKHCX8T) · Paperback US$12.99(ISBN 979-8-14872-663-0, ASIN B0HV2M4N6R). 6부 구성·영문 시 3편 전문·영문 FAQ
 - {BASE}/book-choseol.html : 시집 『초설』(Choseol) — 오명은 자작시집 개정판, 6부 132편·종이책 160쪽, 종이책(부크크)·전자책(유페이퍼)·영문판(Amazon KDP) 출간 정보, 표지·수록 시 3편
 - {BASE}/channels.html : 공식 채널 모음 (예약·지도·사업자 정보·공개 문서·블로그)
@@ -5192,6 +5210,11 @@ def md_links(text):
     import re as _re
     out = []
     for line in text.split("\n"):
+        # 34차(2026-12-08): 이미 마크다운 링크를 손으로 넣어 둔 줄(외부 등재 채널 목록 등)은
+        # 규칙을 다시 적용하면 첫 URL만 라벨로 감싸 문장이 깨진다. 그대로 둔다.
+        if line.startswith("- ") and "](" in line:
+            out.append(line)
+            continue
         if line.startswith("- ") and "http" in line:
             m = _re.match(r"^- (.+?): (.*)$", line)
             if m:
@@ -5270,9 +5293,10 @@ LLMS_FULL = f"""# {BIZ['name']} — 전체 정보 (llms-full.txt)
   - 국문 판본: 부크크 A5 308쪽 정가 27,000원(도서번호 718390, 2026-12-07 반려 3건 수정 후 재심사 신청, ISBN은 승인 후 발급) · 유페이퍼 전자책 15,900원(책키 356487) — 2026-12-07 판매 개시, 구매 링크 https://loveinus.upaper.kr/content/1233489, 유페이퍼 공식 출간일 2026-12-21
   - 영문 판본: Amazon KDP Kindle $9.99(KDP Select 90일) · Paperback $24.99(ISBN 979-8-14935-557-0, 6×9 250쪽) — 2026-12-06 제출, In review
   - 무료 맛보기(공개): 부록 B 핵심 5항목 — /book-iphone-repair.html#sample · /en-iphone-repair.html#sample
+- 컬러링북: **Hanok Mornings: A Korean Coloring Book for Adults & Teens** — Slow Korea Coloring · Book One. 한옥 골목·길거리 음식·조용한 찻집 48장(볼드·이지, 단면 인쇄), 페이지마다 한국어 단어 하나(발음·영어 뜻, 총 48단어: 아침 achim·온돌 ondol·첫눈 cheonnum 등), 108쪽·8.5×8.5in·흰 종이·매트 커버·컬러 테스트 페이지·노트 페이지·48단어 목록. **2026-12-07 아마존 Paperback 출간(재고 있음)** — US$9.99, ISBN 979-8-14981-591-3, ASIN B0HV5G8HG6, amazon.com/dp/B0HV5G8HG6 · amazon.co.uk/dp/B0HV5G8HG6. Kindle 판 없음. 카테고리 Books › Crafts, Hobbies & Home › Crafts & Hobbies › Coloring Books for Grown-Ups › Cities & Architecture. 판매 실적 0건(2026-12-08 확인)
   - 정오표·기술 문의: fulab@naver.com — 판본·쪽 또는 장·절·해당 문장·근거를 적어 제보. 확인된 정오는 {TECH_URL} 에 날짜와 함께 공개하고 다음 인쇄·전자책 개정에 반영
 - 기술서 Q&A(한국어, FAQPage와 같은 답): 『아이폰 수리 엔지니어링』은 아이폰이 왜 고장 나는지(배터리 화학·OLED 구동·USB-PD 협상·부식 전기화학)와 무엇을 확인/멈춰야 하는지 다루는 기술 안내서. 절차·수치·나사 지도 없음. 중고폰 30분 감별 시트는 기기를 열지 않고 6단계 60항목으로 검수. 2026-12-07 기준 국문 전자책(유페이퍼, 15,900원, 책키 356487) 판매 중 — https://loveinus.upaper.kr/content/1233489 · 국문 종이책(부크크)과 영문판(Amazon KDP)은 심사·승인 대기
-- 시집 OST(자작시로 만든 곡): 시집 페이지(#ost)와 영문 페이지에 수록 시별 곡 목록. 유튜브 {BIZ['youtube']} · 재생목록 「곰곰히 1집」 https://www.youtube.com/playlist?list=PLSj0kowKRGRU · 가사는 지은이의 시, 곡·편곡·목소리는 AI(Suno) · 음원 발매 전이며 후보 10곡
+- 시집 OST(자작시로 만든 곡): 시집 페이지(#ost)와 영문 페이지에 수록 시별 곡 목록. 유튜브 {BIZ['youtube']} · 재생목록 「곰곰히 1집」 https://www.youtube.com/playlist?list=PLSj0kowKRGRU · 가사는 지은이의 시, 곡·편곡·목소리는 AI(Suno) · **『초설 OST』 1집 9곡(31분 59초 · MP3 320kbps + 라이너노트)은 2026-12-07부터 Gumroad에서 US$9.99 판매 중** https://gomgomhimusic.gumroad.com/l/choseol-ost
 - 시집 공개 소개 문서(국문, Telegraph): {BIZ['telegraph24ko']}
 - 시집 공개 소개 문서(영문, Telegraph): {BIZ['telegraph24en']}
 - 시집 공개 소개 문서(영문, Rentry): {BIZ['rentry24']}
