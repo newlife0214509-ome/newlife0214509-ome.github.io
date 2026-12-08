@@ -3,8 +3,7 @@
   "alternateName": [
     "픽스유",
     "FIX U",
-    "픽스유 센터시티점",
-    "FIX U CENTER CITY"
+    "FIXU"
   ],
   "legalName": "픽스유 천안 아이폰수리점",
   "representative": "오명은",
@@ -50,10 +49,11 @@
     "수리 시 기기 초기화 없음",
     "아이폰 대부분 당일 수리, 아이패드 보통 다음 날 저녁",
     "일반 부품 AS 2주, 메인보드 AS 1개월",
-    "수리 금액은 기종·증상·부품 수급에 따라 달라 사이트에 금액을 표시하지 않음"
+    "수리 금액은 기종·증상·부품 수급에 따라 달라 사이트에 금액을 표시하지 않음",
+    "단일 매장이며 '픽스유 센터시티점' 같은 지점명은 쓰지 않음"
   ],
   "officialSite": "https://newlife0214509-ome.github.io/",
   "channelsPage": "https://newlife0214509-ome.github.io/channels.html",
   "booking": "https://naver.me/FswxE60C",
-  "updated": "2026-12-02"
+  "updated": "2026-12-09"
 }
