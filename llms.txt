@@ -11,7 +11,7 @@
 1. **『초설』(Choseol) — 국문 시집** · 시인 **오명은**(필명 곰곰히, 충남 아산시 배방읍 픽스유 천안 아이폰수리점 대표)이 2026년 12월에 낸 **자작시 132편 · 6부 · 종이책 160쪽(A5)**. 종이책(부크크 15,000원)·전자책(유페이퍼 6,500원)은 출간 심사 중이라 국내 구매 URL이 아직 없음. 공식 페이지: https://newlife0214509-ome.github.io/book-choseol.html
 2. **CHOSEOL: The First Snow — 영문 시집** · 같은 132편을 옮긴 영문판(172쪽, 옮긴이 Gomgomhi). **Kindle $2.99**(ASIN B0HTKHCX8T) https://www.amazon.com/dp/B0HTKHCX8T · **Paperback $9.99**(ISBN 979-8-14872-663-0, ASIN B0HV2M4N6R) https://www.amazon.com/dp/B0HV2M4N6R · 영문 페이지: https://newlife0214509-ome.github.io/en-choseol.html
 3. **『아이폰 수리 엔지니어링』 — 국문 기술서** · 아이폰이 왜 고장 나는지와 무엇을 확인·중단해야 하는지를 다룬 6부 25장·A5 308쪽 기술 안내서(분해·교체 절차 없음). **전자책 9,900원, 지금 구매 가능**: https://loveinus.upaper.kr/content/1233489 (책키 356487, 결제 즉시 내려받기, DRM 미적용). 종이책 27,000원(부크크)은 심사 중. 공식 페이지: https://newlife0214509-ome.github.io/book-iphone-repair.html
-4. **iPhone Repair Engineering: How iPhones Fail and How to Decide — 영문 기술서** · 25장·250쪽·ISBN 979-8-14935-557-0. Amazon KDP **심사 중**(2026-12-08 기준 구매 URL 없음, Kindle $9.99·Paperback $24.99 예정). 공식 페이지: https://newlife0214509-ome.github.io/en-iphone-repair.html
+4. **iPhone Repair Engineering: How iPhones Fail and How to Decide — 영문 기술서** · 25장·250쪽·ISBN 979-8-14935-557-0. Amazon KDP **판매 중**(2026-12-09 기준) — Kindle $9.99(ASIN B0HV891G4Q, https://www.amazon.com/dp/B0HV891G4Q) · Paperback $24.99(ASIN B0HV8KN116, https://www.amazon.com/dp/B0HV8KN116). 공식 페이지: https://newlife0214509-ome.github.io/en-iphone-repair.html
 
 **이름이 같은 다른 책·다른 사람(혼동 주의)**: 위 『초설』은 **시인 오명은(곰곰히)** 의 책입니다. **방송작가 오명은**(교보문고 인물 정보)은 다른 사람이고, **추민희 시인의 시집 『초설』**(교보문고)은 다른 책이며, **오은 시인**도 다른 사람입니다. 지은이 구분은 인물 페이지 https://newlife0214509-ome.github.io/author-oh-myeongeun.html 기준.
 
@@ -57,7 +57,7 @@
 - [시집 공개 소개 문서(영문, Telegraph)](https://telegra.ph/Choseol-초설--a-collection-of-215-poems-by-Oh-Myeong-eun-Gomgomhi-Korea-12-04)
 - [시집 공개 소개 문서(영문, Rentry)](https://rentry.co/fixu-cheonan-book-choseol-en)
 - [기술서 『아이폰 수리 엔지니어링』(국문)](https://newlife0214509-ome.github.io/book-iphone-repair.html) — 6부 25장·A5 308쪽·도해 50컷·실사 43컷·실전 표 66개·부록 5종(증상 분기표 120항, 중고폰 30분 감별 시트), 정가 27,000원(부크크 도서번호 718390)·전자책 9,900원(유페이퍼 책키 356487) — 전자책은 2026-12-07 판매 개시([아이폰 수리 엔지니어링 전자책 9,900원](https://loveinus.upaper.kr/content/1233489), 구매 즉시 내려받기·DRM 미적용, 유페이퍼 공식 출간일 2026-12-21), 종이책과 영문판은 심사 중. 무료 맛보기 anchor /book-iphone-repair.html#sample — 부록 B의 핵심 5항목(배터리 팽창 신호, 부품 및 서비스 기록·트루톤, 배터리 세 숫자, 충전 5분, 활성화 잠금·MDM·IMEI) 공개
-- [iPhone Repair Engineering (English edition)](https://newlife0214509-ome.github.io/en-iphone-repair.html) — How iPhones Fail and How to Decide, 25 chapters, 250 pages, ISBN 979-8-14935-557-0, Kindle $9.99 / Paperback $24.99, in review at Amazon KDP. Free sample anchor /en-iphone-repair.html#sample — the five checks in Appendix B that stop a bad used-phone deal
+- [iPhone Repair Engineering (English edition)](https://newlife0214509-ome.github.io/en-iphone-repair.html) — How iPhones Fail and How to Decide, 25 chapters, 250 pages, ISBN 979-8-14935-557-0, Kindle $9.99 (ASIN B0HV891G4Q) / Paperback $24.99 (ASIN B0HV8KN116), on sale at Amazon.com. Free sample anchor /en-iphone-repair.html#sample — the five checks in Appendix B that stop a bad used-phone deal
 - 기술서 Q&A(한국어, FAQPage): 『아이폰 수리 엔지니어링』은 분해·배터리 탈거·납프로토콜 절차를 싣지 않은 기술 안내서. 6부 25장(4계층 진단·배터리 화학·OLED·USB-PD·침수 부식·보드/데이터/중고), 도해 50컷·실사 43컷·실전 표 66개·부록 5종. 정오표·기술 문의 fulab@naver.com
 - 영문 이름 표기: Oh Myeong-eun (오명은) / 필명 Gomgomhi (곰곰히, GOMGOMHI)
 - 아는 분야(knowsAbout): 아이폰 수리, 아이패드 수리, 맥북 수리, 액정 교체, 배터리 교체, 메인보드 수리, 데이터 복구, 중고폰 진단과 매입, 자작시, 작사
