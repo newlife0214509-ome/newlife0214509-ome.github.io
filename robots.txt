@@ -58,5 +58,6 @@ User-agent: CCBot
 Allow: /
 
 Sitemap: https://newlife0214509-ome.github.io/sitemap.xml
+# ai.txt: https://newlife0214509-ome.github.io/ai.txt
 # llms.txt: https://newlife0214509-ome.github.io/llms.txt
 # RSS: https://newlife0214509-ome.github.io/feed.xml

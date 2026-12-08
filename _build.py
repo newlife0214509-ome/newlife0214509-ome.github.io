@@ -15,7 +15,7 @@ TODAY = "2026-12-07"
 
 BIZ = {
     "name": "픽스유 천안 아이폰수리점",
-    "alt": ["픽스유", "FIX U", "픽스유 센터시티점"],
+    "alt": ["픽스유", "FIX U", "FIXU", "FIX U Cheonan iPhone Repair"],
     "phone": "010-8222-8289",
     "phone_intl": "+82-10-8222-8289",
     "addr1": "충남 아산시 배방읍 광장로 177-10",
@@ -488,7 +488,7 @@ def business_ld(full=False):
     }
     if full:
         node.update({
-            "description": "충남 아산시 배방읍, 천안아산역 인근의 아이폰·아이패드·맥북 수리 전문점. 액정·배터리·후판(뒷유리)·충전단자·침수·메인보드·데이터 복구를 다루고, 애플 공식 서비스센터에서 도보 5분 거리다. 정품 추출 부품을 기본으로 사용하고 수리를 위해 기기를 초기화하지 않는다.",
+            "description": "충남 아산시 배방읍, 천안아산역 인근의 아이폰·아이패드·맥북 수리 전문점. 액정·배터리·후판(뒷유리)·충전단자·침수·메인보드·데이터 복구를 다루고, 애플 공식 서비스센터에서 도보 6분 거리다. 정품 추출 부품을 기본으로 사용하고 수리를 위해 기기를 초기화하지 않는다.",
             "image": [BASE + "/images/store-exterior.jpg", BASE + "/images/store-interior.jpg", BASE + "/images/worktable.jpg"],
             "additionalProperty": [
                 {"@type": "PropertyValue", "name": "연중무휴", "value": "연중무휴 영업(공휴일 포함)"},
@@ -586,6 +586,7 @@ def footer():
         <li><a href="/en-choseol.html">English: CHOSEOL: The First Snow</a></li>
         <li><a href="/book-iphone-repair.html">책 『아이폰 수리 엔지니어링』</a></li>
         <li><a href="/en-iphone-repair.html">English: iPhone Repair Engineering</a></li>
+        <li><a href="/hanok-mornings.html">컬러링북 Hanok Mornings (한국어)</a></li>
         <li><a href="/en-hanok-mornings.html">English: Hanok Mornings (coloring book)</a></li>
         <li><a href="/en-founder.html">English: about the founder</a></li>
         <li><a href="/channels.html">공식 채널 모아보기</a></li>
@@ -715,7 +716,7 @@ INDEX = f"""
         <span class="eyebrow">천안아산역 인근 · 배방읍 · 연중무휴</span>
         <h1>아이폰·아이패드 수리,<br><em>픽스유</em>에서 당일로 끝내세요</h1>
         <p class="lead">충남 아산시 배방읍 펜타폴리스 2층. 애플 공식 서비스센터(갤러리아 센터시티 9층)에서
-        도보 5분 거리의 아이폰·아이패드·맥북 수리 전문점입니다. 정품 추출 부품을 기본으로 쓰고,
+        도보 6분 거리의 아이폰·아이패드·맥북 수리 전문점입니다. 정품 추출 부품을 기본으로 쓰고,
         수리를 위해 고객님 기기를 초기화하지 않습니다.</p>
         <div class="btnrow">
           <a class="btn primary" href="{BIZ['booking']}" target="_blank" rel="noopener">네이버 예약하기</a>
@@ -737,7 +738,7 @@ INDEX = f"""
       <div><b>당일 수리</b><span>아이폰 대부분</span></div>
       <div><b>정품 추출 부품</b><span>기본 사용</span></div>
       <div><b>초기화 없음</b><span>데이터 그대로</span></div>
-      <div><b>도보 5분</b><span>애플 공식센터</span></div>
+      <div><b>도보 6분</b><span>애플 공식센터</span></div>
     </div>
     <p class="note" style="margin:0 0 26px">2026년 11월~2027년 2월 <strong>패널·후판·배터리 할인행사</strong> 진행 중 — 적용 여부와 금액은 기종·증상 확인 후 안내합니다.</p>
   </div>
@@ -786,7 +787,7 @@ INDEX = f"""
         <span class="more">자세히 →</span></a>
       <a class="card" href="/official-vs-private.html">
         <h3>공식센터 vs 사설 수리</h3>
-        <p>도보 5분 거리 애플 공식센터와 비교해, 지금 상황에 맞는 곳을 고르는 기준.</p>
+        <p>도보 6분 거리 애플 공식센터와 비교해, 지금 상황에 맞는 곳을 고르는 기준.</p>
         <span class="more">자세히 →</span></a>
       <a class="card" href="/iphone-back-glass.html">
         <h3>후판(뒷유리)·하우징</h3>
@@ -1075,6 +1076,18 @@ INDEX = f"""
         <h3>천안 동남부·아산 서남부</h3>
         <p>목천 31분·병천 33분·풍세 20분·송악 24분·염치 23분·도고 36분 안팎. 읍·면별 실측.</p>
       </a>
+      <a class="card" href="/cheonan-iphone-repair.html">
+        <h3>천안 시내 전체 — 아이폰 수리</h3>
+        <p>천안에서 오는 길·시간과 매장을 고르는 기준, 당일 수리 안내를 한 장에 정리했습니다.</p>
+      </a>
+      <a class="card" href="/asan.html">
+        <h3>아산 시내 전체 — 아이폰 수리</h3>
+        <p>배방·탕정·온양·둔포에서 오는 길과 당일 수리. 천안아산역 1번 출구 도보 약 7분(400m).</p>
+      </a>
+      <a class="card" href="/baebang.html">
+        <h3>배방읍·배방역</h3>
+        <p>매장이 있는 배방읍 안내. 배방역·읍내에서 차로 11~12분, 평일 20:00까지 접수.</p>
+      </a>
     </div>
   </div>
 </section>
@@ -1211,7 +1224,7 @@ SERVICES = f"""
     <a class="card" href="/iphone-speaker-mic-button.html"><h3>스피커·마이크·버튼 수리</h3>
       <p>통화 소리 작음·지지직·마이크 불량·전원/음량 버튼. 이물질 청소와 부품 교체를 나눠 판단합니다.</p><span class="more">자세히 →</span></a>
     <a class="card" href="/official-vs-private.html"><h3>공식센터 vs 사설 수리 비교</h3>
-      <p>갤러리아 센터시티 9층 애플 공식센터(도보 5분)와 사설 수리. 데이터·시간·보증·보험 기준 상황별 비교.</p><span class="more">자세히 →</span></a>
+      <p>갤러리아 센터시티 9층 애플 공식센터(도보 6분)와 사설 수리. 데이터·시간·보증·보험 기준 상황별 비교.</p><span class="more">자세히 →</span></a>
     <a class="card" href="/iphone-back-glass.html"><h3>아이폰 후판·하우징 수리</h3>
       <p>뒷유리(후판) 파손. 무선충전·맥세이프 코일, 카메라 링, 방수 실링, 하우징 휨까지 함께 점검합니다.</p><span class="more">자세히 →</span></a>
     <a class="card" href="/ipad.html"><h3>아이패드 수리</h3>
@@ -1592,7 +1605,7 @@ INS_SEC = [
     ("필요한 서류는 보험사마다 다릅니다", """<p>보험사와 상품에 따라 요구하는 서류가 다릅니다. 보험사에서 안내받은 서류 목록을 가지고 오시면 그에 맞춰 준비해 드립니다.
     수리 전에 미리 알려주시면 견적 단계에서부터 서류를 함께 준비할 수 있습니다.</p>
     <p>보상 대상 여부, 자기부담금, 청구 기한은 보험사가 정합니다. 수리를 시작하기 전에 보험사에 <strong>보상 가능 여부와 필요 서류</strong>를 먼저 확인하시면, 서류를 다시 준비하는 일을 줄일 수 있습니다.</p>
-    <p>제조사 보증·리콜·애플케어플러스에 해당하는 기기라면 사설 수리 전에 공식 서비스센터 접수가 먼저입니다. 두 경로의 차이는 <a href="/official-vs-private.html">공식센터 vs 사설 수리 비교</a>에 정리해 두었습니다. 갤러리아 센터시티 9층 애플 공식 서비스센터는 매장에서 도보 5분 거리입니다.</p>
+    <p>제조사 보증·리콜·애플케어플러스에 해당하는 기기라면 사설 수리 전에 공식 서비스센터 접수가 먼저입니다. 두 경로의 차이는 <a href="/official-vs-private.html">공식센터 vs 사설 수리 비교</a>에 정리해 두었습니다. 갤러리아 센터시티 9층 애플 공식 서비스센터는 매장에서 도보 6분 거리입니다.</p>
     <p class="note">보험금 지급 여부와 금액은 보험사가 정합니다. 이 매장은 청구에 필요한 수리 관련 서류를 발급하는 역할입니다.</p>"""),
     ("어디서 발급하나요", """<p>매장에서 수리와 함께 발급합니다. {addr}이며, 영업시간은 연중무휴 평일 10:30~20:00 / 주말·공휴일 13:00~18:00입니다.</p>
     <p>수리 없이 서류만 필요한 경우(다른 곳에서 수리한 기기 등)에는 발급할 수 있는 범위가 달라지므로 전화로 먼저 확인해 주세요. <a href="/visit.html">오시는 길·주차 안내</a></p>""".replace("{addr}", BIZ["addr_full"])),
@@ -1871,7 +1884,7 @@ DATA = service_page(
 
 # ---------------------------------------------------------------- 공식센터 vs 사설
 OVP_SEC = [
-    ("두 곳은 하는 일이 다릅니다", """<p>갤러리아 센터시티 9층에 애플 공식 서비스센터가 있고, 픽스유는 그 건물에서 도보 5분 거리인 펜타폴리스 2층에 있습니다.
+    ("두 곳은 하는 일이 다릅니다", """<p>갤러리아 센터시티 9층에 애플 공식 서비스센터가 있고, 픽스유는 그 건물에서 도보 6분 거리인 펜타폴리스 2층에 있습니다.
     가까이 있어도 두 곳이 하는 일은 다릅니다. 공식 서비스센터는 제조사 정책(보증·리콜·애플케어플러스)에 따라 접수하고,
     사설 수리점은 증상을 직접 확인해 부품과 작업 범위를 정한 뒤 바로 수리합니다.
     어느 한쪽이 무조건 낫다고 말하기보다, 지금 상황이 어느 쪽에 맞는지가 중요합니다.</p>
@@ -1888,7 +1901,7 @@ OVP_SEC = [
     <tr><td>보험 청구 서류</td><td>보험 청구용 서류 발급은 다루지 않습니다.</td><td>여행자보험·일상생활배상책임보험 청구에 필요한 수리 서류를 발급합니다(통신사 보험 제외).</td></tr>
     <tr><td>처리 범위</td><td>기기 진단, 보증 수리, 배터리·화면 등 정품 부품 교체, 기기 교환 판정.</td><td>액정·배터리·후판·충전·카메라·침수 세척·메인보드 회로 수리·데이터 복구, 아이패드·맥북까지. 보드 단위 수리와 데이터 우선 작업을 다룹니다.</td></tr>
     <tr><td>비용 안내</td><td>진단 후 정책에 따른 금액을 안내받습니다.</td><td>기종·증상·부품 수급에 따라 달라 접수 후 안내합니다. 이 사이트에는 금액을 적지 않았습니다.</td></tr>
-    <tr><td>거리</td><td>픽스유에서 도보 5분(갤러리아 센터시티 9층).</td><td>천안아산역 1번 출구 도보 약 7분, 건물 지하 4층까지 2시간 무료 주차.</td></tr>
+    <tr><td>거리</td><td>픽스유에서 도보 6분(갤러리아 센터시티 9층).</td><td>천안아산역 1번 출구 도보 약 7분, 건물 지하 4층까지 2시간 무료 주차.</td></tr>
     </table>"""),
     ("상황별로 이렇게 고르세요", """<table>
     <tr><th>지금 상황</th><th>먼저 갈 곳</th><th>이유</th></tr>
@@ -1918,7 +1931,7 @@ OVP_SEC = [
     <li><strong>작업 범위와 금액을 서면으로 주는가</strong> — 접수할 때 무엇을 얼마에 하는지 안내받고 진행 여부를 정하시면 됩니다.</li>
     </ul>
     <p class="note">수리 전에는 가능하면 아이클라우드나 컴퓨터로 백업해 두세요. 어떤 수리든 데이터 사고를 100% 막을 수는 없습니다.</p>"""),
-    ("두 곳이 도보 5분 — 이렇게 함께 쓰세요", """<p>공식 서비스센터와 픽스유는 같은 거리 안에 있습니다. 한 곳에서 안 된다고 해서 끝이 아닙니다.</p>
+    ("두 곳이 도보 6분 — 이렇게 함께 쓰세요", """<p>공식 서비스센터와 픽스유는 같은 거리 안에 있습니다. 한 곳에서 안 된다고 해서 끝이 아닙니다.</p>
     <ul class="check">
     <li>공식센터에서 <strong>보증 기간이 지났다</strong>거나 <strong>유상 수리</strong>로 안내받았다면, 걸리는 기간과 금액을 비교해 보세요. 오늘 안에 필요하면 픽스유로 오시면 됩니다.</li>
     <li>공식센터에서 <strong>“기기 교체”</strong>로 안내받았는데 데이터를 살리고 싶다면, 보드 수리 가능성을 먼저 진단해 드립니다.</li>
@@ -1936,11 +1949,11 @@ OVP_FAQ = [
     ("애플케어플러스에 가입되어 있는데 픽스유에서 수리해도 되나요?",
      "가입 혜택은 공식 채널에서 받는 것이 원칙이라, 먼저 공식센터를 권해 드립니다. 다만 공식센터 예약이 며칠 걸리는데 오늘 급히 써야 하는 상황이라면 그 차이를 비교해 안내드리고, 결정은 고객님이 하시면 됩니다."),
     ("두 곳을 다 이용할 수 있나요?",
-     "네. 갤러리아 센터시티 9층 공식 서비스센터와 픽스유는 도보 5분 거리입니다. 공식센터에서 안내받은 내용을 가지고 오시면 수리 가능 범위와 예상 시간을 더 정확히 안내드릴 수 있습니다."),
+     "네. 갤러리아 센터시티 9층 공식 서비스센터와 픽스유는 도보 6분 거리입니다. 공식센터에서 안내받은 내용을 가지고 오시면 수리 가능 범위와 예상 시간을 더 정확히 안내드릴 수 있습니다."),
 ]
 OVP = service_page(
     "official-vs-private.html", "애플 공식 서비스센터 vs 사설 수리 — 상황별 선택 기준",
-    "갤러리아 센터시티 9층 애플 공식 서비스센터(도보 5분)와 사설 수리(픽스유)를 데이터 초기화 여부, 소요 시간, 보증·보험 청구, 부품 기준으로 비교합니다. 보증·리콜은 공식센터, 당일 수리·데이터 보존·침수·보드 수리는 픽스유가 맞는 이유를 상황별로 정리했습니다.",
+    "갤러리아 센터시티 9층 애플 공식 서비스센터(도보 6분)와 사설 수리(픽스유)를 데이터 초기화 여부, 소요 시간, 보증·보험 청구, 부품 기준으로 비교합니다. 보증·리콜은 공식센터, 당일 수리·데이터 보존·침수·보드 수리는 픽스유가 맞는 이유를 상황별로 정리했습니다.",
     OVP_SEC, OVP_FAQ, "애플 공식 서비스센터·사설 수리 비교",
     "애플 공식 서비스센터와 사설 수리점을 데이터 초기화·소요 시간·보증·부품·보험 서류 기준으로 비교. 보증·리콜·애플케어플러스는 공식센터, 당일 수리·데이터 보존·침수·보드 수리는 픽스유.")
 
@@ -2879,7 +2892,7 @@ BULDANG_SEC = [
 <tr><td>뒷유리(후판) 파손</td><td>케이스 없이 사용</td><td>무선충전 코일·카메라 링 상태를 함께 봅니다 — <a href="/water-damage.html">후판 교체 안내</a></td></tr>
 <tr><td>아이패드 화면·충전</td><td>학습·필기용 태블릿</td><td>보통 다음 날 저녁에 찾아가실 수 있습니다 — <a href="/ipad.html">아이패드 수리</a></td></tr>
 </table>"""),
-    ("갤러리아 센터시티 공식 서비스센터와의 거리", """<p>갤러리아 센터시티 9층에 애플 공식 서비스센터가 있고, 픽스유는 그 건물에서 도보 5분 거리인 펜타폴리스 2층에 있습니다.
+    ("갤러리아 센터시티 공식 서비스센터와의 거리", """<p>갤러리아 센터시티 9층에 애플 공식 서비스센터가 있고, 픽스유는 그 건물에서 도보 6분 거리인 펜타폴리스 2층에 있습니다.
 공식센터는 제조사 보증·리콜처럼 제조사 정책에 따른 접수를 하고, 픽스유는 액정·배터리·후판·충전·침수·메인보드·데이터 복구와 보험 청구 서류를 다룹니다.
 공식센터의 예약 방식·소요 기간·비용은 센터에 직접 확인하시고, 오늘 안에 끝내야 한다면 픽스유로 먼저 전화해 보세요.</p>"""),
     ("불당동에서 오실 때 시간 맞추기", f"""<div class="kv">
@@ -2960,7 +2973,7 @@ ST_SEC = [
 <p class="note">2026-12-02 카카오맵 기준입니다. 역사 안에서 나오는 동선에 따라 조금 더 걸릴 수 있습니다. 간판은 <strong>FIX U</strong>(픽스유)입니다.</p>"""),
     ("애플 공식 서비스센터와 픽스유, 무엇이 다른가", """<table>
 <tr><th>항목</th><th>애플 공식 서비스센터 (갤러리아 센터시티 9층)</th><th>픽스유 (펜타폴리스 2층)</th></tr>
-<tr><td>매장에서</td><td>도보 5분</td><td>역에서 도보 7분</td></tr>
+<tr><td>매장에서</td><td>도보 6분</td><td>역에서 도보 7분</td></tr>
 <tr><td>주된 역할</td><td>제조사 보증·정품 부품·리콜 등 제조사 정책에 따른 접수</td><td>액정·배터리·후판·충전·침수·메인보드·데이터 복구, 보험 청구 서류</td></tr>
 <tr><td>접수 방식</td><td>센터 예약·진단 절차에 따름(센터에 직접 확인)</td><td>전화·네이버 예약, 매장 접수</td></tr>
 <tr><td>소요 시간</td><td>센터 정책에 따름(센터에 직접 확인)</td><td>아이폰은 대부분 당일, 아이패드는 보통 다음 날 저녁</td></tr>
@@ -2989,7 +3002,7 @@ ST_FAQ = [
     ("기차 타기 전에 액정 교체가 가능한가요?",
      "아이폰 액정은 대부분 당일 처리하지만 기종과 부품 재고에 따라 다릅니다. 출발 전에 전화로 기종과 증상을 알려주시면 가능 여부와 걸리는 시간을 바로 안내합니다."),
     ("공식 서비스센터와 같은 곳인가요?",
-     "아닙니다. 애플 공식 서비스센터는 갤러리아 센터시티 9층에 따로 있고, 픽스유는 그 건물에서 도보 5분 거리의 별도 매장입니다."),
+     "아닙니다. 애플 공식 서비스센터는 갤러리아 센터시티 9층에 따로 있고, 픽스유는 그 건물에서 도보 6분 거리의 별도 매장입니다."),
     ("여행자보험 청구 서류를 받을 수 있나요?",
      "네. 여행 중 파손된 기기의 수리와 함께 여행자보험 청구에 필요한 서류를 발급합니다. 통신사 보험 청구는 해당하지 않습니다."),
 ]
@@ -3564,6 +3577,7 @@ CHANNEL_GROUPS = [
         ("영문 시집 CHOSEOL: The First Snow (25차 신규)", "/en-choseol.html", "영문판 전용 페이지 — 132편 6부 172쪽, translated by Gomgomhi, Kindle $4.99·Paperback $12.99, 영문 시 3편 전문·FAQ"),
         ("기술서 『아이폰 수리 엔지니어링』 공식 페이지 (27차 신규)", "/book-iphone-repair.html", "6부 25장·A5 308쪽·도해 50컷·실사 43컷·실전 표 66개·부록 5종, 부크크·유페이퍼·KDP 출간 상태, 정오표·기술 문의 — Book·FAQPage 구조화 데이터"),
         ("영문판 iPhone Repair Engineering (27차 신규)", "/en-iphone-repair.html", "How iPhones Fail and How to Decide — 25 chapters, 250 pages, ISBN 979-8-14935-557-0, Kindle $9.99·Paperback $24.99, Errata & Technical Contact"),
+        ("컬러링북 Hanok Mornings 국문 소개 (37차 신규)", "/hanok-mornings.html", "한국어 독자를 위한 컬러링북 소개 — 48장·페이지마다 한국어 단어 하나·108쪽·8.5×8.5in·단면 인쇄, 아마존 Paperback US$9.99(ISBN 979-8-14981-591-3)"),
         ("컬러링북 Hanok Mornings (34차 신규)", "/en-hanok-mornings.html", "어른·청소년 컬러링북 — 한옥 골목·길거리 음식·조용한 찻집 48장, 페이지마다 한국어 단어 하나. 108쪽·8.5×8.5in·US$9.99 (ISBN 979-8-14981-591-3, ASIN B0HV5G8HG6)"),
         ("Telegraph 시집 소개(24차 신규)", BIZ["telegraph24ko"], "『초설』 국문 소개 — 초판 215편·6부·243쪽 기준 문서(개정판 132편은 공식 페이지 참조)"),
         ("Telegraph 시집 소개 영문(24차 신규)", BIZ["telegraph24en"], "Choseol (초설) — English introduction, first-edition draft (215 poems); see the official page for the 132-poem revised edition"),
@@ -3685,11 +3699,11 @@ VISIT = f"""
 <article class="wrap">
   <h1>오시는 길 · 주차 · 영업시간</h1>
   <p class="lead">{BIZ['addr_full']} (우 {BIZ['zip']}). 천안아산역 1번 출구에서 도보 약 7분(400m 내외),
-  갤러리아 센터시티에 있는 애플 공식 서비스센터(9층)에서 도보 5분 거리입니다. 건물 지하 4층까지 2시간 무료 주차가 됩니다.</p>
+  갤러리아 센터시티에 있는 애플 공식 서비스센터(9층)에서 도보 6분 거리입니다. 건물 지하 4층까지 2시간 무료 주차가 됩니다.</p>
   <div class="two">
     <div>
       <ul class="info-list">
-        <li><b>상호</b><span>{BIZ['name']} (FIX U · 픽스유 센터시티점)</span></li>
+        <li><b>상호</b><span>{BIZ['name']} (FIX U · FIXU)</span></li>
         <li><b>주소</b><span>{BIZ['addr_full']}</span></li>
         <li><b>전화</b><span><a href="tel:+821082228289">{BIZ['phone']}</a></span></li>
         <li><b>층·호수</b><span>펜타폴리스 2층 202호 (간판 FIX U)</span></li>
@@ -3716,7 +3730,7 @@ VISIT = f"""
     <tr><td>기차(천안아산역)</td><td>1번 출구에서 도보 약 7분(400m 내외). KTX·SRT 이용 후 걸어오실 수 있습니다.</td></tr>
     <tr><td>자동차</td><td>건물 지하 주차장 이용, 지하 4층까지 2시간 무료. 매장에서 주차 등록을 도와드립니다.</td></tr>
     <tr><td>방문 시간대</td><td>주말·공휴일은 예약 손님 우선입니다. 시간대별 인도 가능성은 <a href="/weekend-night-repair.html">주말·공휴일 수리</a>에 정리했습니다.</td></tr>
-    <tr><td>주변 기준점</td><td>갤러리아 센터시티·펜타폴리스 건물 2층. 애플 공식 서비스센터가 있는 갤러리아 센터시티에서 도보 5분입니다.</td></tr>
+    <tr><td>주변 기준점</td><td>갤러리아 센터시티·펜타폴리스 건물 2층. 애플 공식 서비스센터가 있는 갤러리아 센터시티에서 도보 6분입니다.</td></tr>
   </table>
 
   <h2>방문 전에 알려주시면 좋은 것</h2>
@@ -3749,7 +3763,7 @@ FAQ_ALL = [
     ("AS 기간은 얼마인가요?", "일반 부품은 2주, 메인보드 수리는 1개월입니다."),
     ("주차가 되나요?", "건물 지하 주차장을 이용하실 수 있습니다. 지하 4층까지 2시간 무료입니다."),
     ("여행자보험·배상책임보험 청구 서류를 받을 수 있나요?", "네. 여행자보험과 일상생활 배상책임보험 청구에 필요한 수리 서류를 발급합니다. 통신사 보험 청구는 해당하지 않습니다. 보험사가 요구하는 서류 목록을 가지고 오시면 맞춰 준비해 드립니다."),
-    ("공식 서비스센터와 어떤 차이가 있나요?", "애플 공식 서비스센터(갤러리아 센터시티 9층)에서 도보 5분 거리에 있습니다. 픽스유는 정품 추출 부품으로 아이폰 대부분을 당일 수리하고, 수리를 위해 기기를 초기화하지 않습니다. 공식센터에서 안내받은 내용을 가지고 상담하셔도 됩니다."),
+    ("공식 서비스센터와 어떤 차이가 있나요?", "애플 공식 서비스센터(갤러리아 센터시티 9층)에서 도보 6분 거리에 있습니다. 픽스유는 정품 추출 부품으로 아이폰 대부분을 당일 수리하고, 수리를 위해 기기를 초기화하지 않습니다. 공식센터에서 안내받은 내용을 가지고 상담하셔도 됩니다."),
     ("어떤 기기를 수리하나요?", "아이폰·아이패드 전 기종과 맥북을 다룹니다. 맥북은 기종과 연식에 따라 부품 수급이 달라 접수 전에 가능 여부를 확인합니다."),
     ("침수된 기기도 살릴 수 있나요?", "침수 범위와 경과 시간에 따라 다릅니다. 초음파 세척과 건조, 전류 측정으로 상태를 확인하고, 수리가 어려우면 작업 전에 먼저 말씀드립니다."),
     ("수리 중 기다릴 수 있나요?", "매장에서 대기하실 수 있습니다. 작업 시간이 긴 경우에는 완료 시간을 안내드리고 다시 오시면 됩니다."),
@@ -4533,7 +4547,7 @@ PAGES = {
     "data-recovery.html": ("아이폰 데이터 복구 아산·천안 | 무한사과·부팅 불량, 초기화 없이 — 픽스유",
                            "아이폰 무한 사과, 부팅 반복, 전원이 안 켜지는 상태에서 사진·연락처를 살리는 순서. 복구 모드 “업데이트”와 “복구”의 차이, 화면 교체로 데이터 확인, 저장장치 손상 시 한계까지 안내합니다.",
                            DATA, "/data-recovery.html", svc_ld("아이폰 데이터 복구", "무한사과·부팅 불량·전원 불량에서 초기화 없이 데이터를 살리는 진단 순서. 복구 모드 업데이트·복구 구분, 화면 교체로 데이터 확인, 아이클라우드 백업 활용.", DATA_FAQ) + [crumbs("아이폰 데이터 복구", "data-recovery.html")]),
-    "official-vs-private.html": ("애플 공식 서비스센터 vs 사설 수리 비교 | 천안·아산 도보 5분 — 픽스유",
+    "official-vs-private.html": ("애플 공식 서비스센터 vs 사설 수리 비교 | 천안·아산 도보 6분 — 픽스유",
                                 "갤러리아 센터시티 9층 애플 공식 서비스센터와 사설 수리(픽스유)를 데이터 초기화·소요 시간·보증·부품·보험 청구 서류로 비교합니다. 보증·리콜·애플케어플러스는 공식센터, 당일 수리·데이터 보존·침수·보드 수리는 픽스유.",
                                 OVP, "/official-vs-private.html", svc_ld("아이폰 수리 접수·상담 (공식센터·사설 비교)", "애플 공식 서비스센터와 사설 수리의 차이를 상황별로 비교해 수리 경로를 안내. 데이터 초기화 없음, 아이폰 대부분 당일 수리, 보험 청구 서류 발급.", OVP_FAQ) + [crumbs("공식센터 vs 사설 수리", "official-vs-private.html")]),
     "iphone-15-16-repair.html": ("아이폰 15·16 수리 아산·천안 | USB-C·후판·카메라·액정 — 픽스유",
@@ -4606,7 +4620,7 @@ PAGES = {
                                "아산시 배방읍 매장과 탕정면에서 오는 길 안내. 탕정면 행정복지센터 기준 차로 약 13분(5.3km). 아이폰 액정·배터리 당일 수리, 아이패드·맥북, 초기화 없음.",
                                BT, "/baebang-tangjeong.html", region_ld(["아산시 배방읍", "아산시 탕정면"], "baebang-tangjeong.html", "배방·탕정 아이폰 수리", BT_FAQ)),
     "cheonan-asan-station.html": ("천안아산역 아이폰 수리 | 역에서 도보 7분 — 픽스유",
-                                  "천안아산역 1번 출구에서 도보 약 7분(400m), 펜타폴리스 2층 픽스유. 여행 중 파손·급한 수리, 애플 공식 서비스센터(도보 5분)와의 역할 차이, 여행자보험 청구 서류.",
+                                  "천안아산역 1번 출구에서 도보 약 7분(400m), 펜타폴리스 2층 픽스유. 여행 중 파손·급한 수리, 애플 공식 서비스센터(도보 6분)와의 역할 차이, 여행자보험 청구 서류.",
                                   STATION, "/cheonan-asan-station.html", region_ld(["천안아산역 일대", "아산시 배방읍", "천안시 서북구 불당동"], "cheonan-asan-station.html", "천안아산역 아이폰 수리", ST_FAQ)),
     "dujeong.html": ("천안 두정동·성정동 아이폰 수리 | 차로 20분 안팎 — 픽스유",
                      "천안 서북구 두정동·성정동에서 차로 5.5~6.7km, 20분 안팎. 1호선 두정역→아산역 34분, 시내버스 20번. 배방읍 펜타폴리스 2층에서 아이폰 액정·배터리 당일 수리, 초기화 없음.",
@@ -4639,7 +4653,7 @@ PAGES = {
                       "픽스유 천안 아이폰수리점이 직접 운영·게시한 공개 채널을 한곳에 모았습니다. 네이버 예약, 카카오맵, 사업자114, 로컬비즈, 비즈114, GitHub, Blogger, 티스토리, Notion, Google 문서·스프레드시트, Netlify 등.",
                       CHANNELS, "/channels.html", [crumbs("공식 채널", "channels.html")]),
     "visit.html": ("오시는 길·주차·영업시간 | 픽스유 천안 아이폰수리점 (천안아산역 도보 7분)",
-                   "충남 아산시 배방읍 광장로 177-10 펜타폴리스 2층 202호. 천안아산역 1번 출구 도보 약 7분(400m), 애플 공식 서비스센터 도보 5분, 지하 4층 2시간 무료 주차. 연중무휴.",
+                   "충남 아산시 배방읍 광장로 177-10 펜타폴리스 2층 202호. 천안아산역 1번 출구 도보 약 7분(400m), 애플 공식 서비스센터 도보 6분, 지하 4층 2시간 무료 주차. 연중무휴.",
                    VISIT, "/visit.html", [crumbs("오시는 길", "visit.html")]),
     "faq.html": ("자주 묻는 질문 | 픽스유 천안 아이폰수리점",
                  "예약·수리비·소요 시간·데이터·AS·보험·주차에 대해 자주 묻는 질문과 답변. 연중무휴, 평일 10:30~20:00 / 주말·공휴일 13:00~18:00.",
@@ -4819,20 +4833,21 @@ for p in ["index.html", "services.html", "iphone-screen.html", "iphone-battery.h
           "mainboard-power-short.html", "iphone-wifi-cellular.html", "broken-phone-buyback.html", "ipad-model-repair.html", "iphone-17-repair.html", "iphone-repair-cost.html", "used-iphone-check.html", "ipad-battery-charging.html", "apple-watch-repair.html", "iphone-error-code-recovery.html", "iphone-display-parts.html", "iphone-water-resistance.html", "iphone-faceid-sensor.html", "insurance.html", "visit.html", "faq.html",
           "seonghwan.html", "winter-year-end.html",
           "iphone-swollen-battery.html", "iphone-frozen-screen.html", "asan-sinjeong-mojong.html",
+          "asan.html", "baebang.html", "cheonan-iphone-repair.html",
           "buldang.html", "baebang-tangjeong.html", "cheonan-asan-station.html",
           "dujeong.html", "sinbu-cheonan-station.html", "ssangyong-baekseok.html",
           "onyang.html", "cheongsu-sinbang.html", "seongseong-chaam.html",
           "bongmyeong-yonggok-sinchang.html", "sejong-gongju-yesan-dangjin.html", "dunpo-eumbong-jiksan.html",
           "university-district.html", "iphone-backup-before-repair.html", "iphone-ghost-touch.html", "repair-warranty-as.html",
           "iphone-repair-time.html", "iphone-old-models-repair.html", "ipad-screen-repair.html", "cheonan-east-asan-west.html",
-          "apple-pencil-charging.html", "iphone-heat-battery-drain.html", "iphone-passcode-lockout.html", "iphone-vibration-taptic.html", "baebang-buldang-office.html", "ipad-magic-keyboard.html", "iphone-data-migration.html", "apple-watch-charging.html", "iphone-drop-damage.html", "weekend-night-repair.html", "channels.html", "author-oh-myeongeun.html", "en-founder.html", "book-choseol.html", "en-choseol.html", "book-iphone-repair.html", "en-iphone-repair.html", "en-hanok-mornings.html"]:
+          "apple-pencil-charging.html", "iphone-heat-battery-drain.html", "iphone-passcode-lockout.html", "iphone-vibration-taptic.html", "baebang-buldang-office.html", "ipad-magic-keyboard.html", "iphone-data-migration.html", "apple-watch-charging.html", "iphone-drop-damage.html", "weekend-night-repair.html", "channels.html", "author-oh-myeongeun.html", "en-founder.html", "book-choseol.html", "en-choseol.html", "book-iphone-repair.html", "en-iphone-repair.html", "en-hanok-mornings.html", "hanok-mornings.html"]:
     loc = BASE + "/" if p == "index.html" else BASE + "/" + p
     pri = "1.0" if p == "index.html" else ("0.9" if p in ("services.html", "iphone-screen.html", "water-damage.html", "iphone-back-glass.html",
                                                           "iphone-charging.html", "iphone-camera.html", "data-recovery.html",
                                                           "iphone-15-16-repair.html", "iphone-13-14-repair.html", "iphone-speaker-mic-button.html", "official-vs-private.html", "macbook-repair.html", "iphone-11-12-se-repair.html", "iphone-faceid-sensor.html", "mainboard-power-short.html", "iphone-wifi-cellular.html", "broken-phone-buyback.html", "ipad-model-repair.html", "iphone-17-repair.html", "iphone-repair-cost.html", "used-iphone-check.html", "ipad-battery-charging.html", "apple-watch-repair.html", "iphone-error-code-recovery.html", "iphone-display-parts.html", "iphone-water-resistance.html",
                                                           "iphone-backup-before-repair.html", "iphone-ghost-touch.html", "repair-warranty-as.html", "iphone-repair-time.html", "iphone-old-models-repair.html", "ipad-screen-repair.html",
                                                           "apple-pencil-charging.html", "iphone-heat-battery-drain.html", "iphone-passcode-lockout.html", "iphone-vibration-taptic.html",
-                                                          "ipad-magic-keyboard.html", "iphone-data-migration.html", "apple-watch-charging.html", "iphone-drop-damage.html", "winter-year-end.html", "iphone-swollen-battery.html", "iphone-frozen-screen.html") else ("0.85" if p in ("buldang.html", "baebang-tangjeong.html", "cheonan-asan-station.html", "dujeong.html", "sinbu-cheonan-station.html", "ssangyong-baekseok.html", "onyang.html", "cheongsu-sinbang.html", "seongseong-chaam.html", "bongmyeong-yonggok-sinchang.html", "sejong-gongju-yesan-dangjin.html", "dunpo-eumbong-jiksan.html", "university-district.html", "cheonan-east-asan-west.html", "baebang-buldang-office.html", "weekend-night-repair.html", "seonghwan.html", "asan-sinjeong-mojong.html") else ("0.7" if p == "channels.html" else "0.8")))
+                                                          "ipad-magic-keyboard.html", "iphone-data-migration.html", "apple-watch-charging.html", "iphone-drop-damage.html", "winter-year-end.html", "iphone-swollen-battery.html", "iphone-frozen-screen.html", "cheonan-iphone-repair.html") else ("0.85" if p in ("buldang.html", "baebang-tangjeong.html", "cheonan-asan-station.html", "dujeong.html", "sinbu-cheonan-station.html", "ssangyong-baekseok.html", "onyang.html", "cheongsu-sinbang.html", "seongseong-chaam.html", "bongmyeong-yonggok-sinchang.html", "sejong-gongju-yesan-dangjin.html", "dunpo-eumbong-jiksan.html", "university-district.html", "cheonan-east-asan-west.html", "baebang-buldang-office.html", "weekend-night-repair.html", "seonghwan.html", "asan-sinjeong-mojong.html", "asan.html", "baebang.html") else ("0.7" if p == "channels.html" else "0.8")))
     if p in ("author-oh-myeongeun.html", "en-founder.html", "book-choseol.html", "en-choseol.html",
              "en-hanok-mornings.html"):
         pri = "0.85"
@@ -4861,13 +4876,14 @@ FEED_ORDER = ["index.html", "services.html", "iphone-screen.html", "iphone-batte
               "bongmyeong-yonggok-sinchang.html", "sejong-gongju-yesan-dangjin.html", "dunpo-eumbong-jiksan.html",
               "university-district.html", "iphone-backup-before-repair.html", "iphone-ghost-touch.html", "repair-warranty-as.html",
               "iphone-repair-time.html", "iphone-old-models-repair.html", "ipad-screen-repair.html", "cheonan-east-asan-west.html",
-              "apple-pencil-charging.html", "iphone-heat-battery-drain.html", "iphone-passcode-lockout.html", "iphone-vibration-taptic.html", "baebang-buldang-office.html", "ipad-magic-keyboard.html", "iphone-data-migration.html", "apple-watch-charging.html", "iphone-drop-damage.html", "weekend-night-repair.html", "author-oh-myeongeun.html", "en-founder.html", "book-choseol.html", "en-choseol.html", "channels.html"]
+              "apple-pencil-charging.html", "iphone-heat-battery-drain.html", "iphone-passcode-lockout.html", "iphone-vibration-taptic.html", "baebang-buldang-office.html", "ipad-magic-keyboard.html", "iphone-data-migration.html", "apple-watch-charging.html", "iphone-drop-damage.html", "weekend-night-repair.html", "author-oh-myeongeun.html", "en-founder.html", "book-choseol.html", "en-choseol.html",
+              "en-hanok-mornings.html", "book-iphone-repair.html", "en-iphone-repair.html", "channels.html"]
 _feed = ['<?xml version="1.0" encoding="UTF-8"?>',
          '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">',
          '<channel>',
          f"  <title>{_x(BIZ['name'])} — 아이폰·아이패드·맥북 수리 안내</title>",
          f"  <link>{BASE}/</link>",
-         "  <description>" + _x("충남 아산시 배방읍 펜타폴리스 2층 아이폰·아이패드·맥북 수리 전문점. 천안아산역 1번 출구 도보 약 7분, 애플 공식 서비스센터 도보 5분. 정품 추출 부품, 수리 시 기기 초기화 없음, 연중무휴.") + "</description>",
+         "  <description>" + _x("충남 아산시 배방읍 펜타폴리스 2층 아이폰·아이패드·맥북 수리 전문점. 천안아산역 1번 출구 도보 약 7분, 애플 공식 서비스센터 도보 6분. 정품 추출 부품, 수리 시 기기 초기화 없음, 연중무휴.") + "</description>",
          "  <language>ko</language>",
          f"  <lastBuildDate>{_feed_date}</lastBuildDate>",
          f"  <generator>{_x(BIZ['name'])} static site</generator>",
@@ -4877,7 +4893,25 @@ _feed = ['<?xml version="1.0" encoding="UTF-8"?>',
          f"    <url>{BASE}/images/fixu-logo.jpg</url>",
          f"    <title>{_x(BIZ['name'])} — 아이폰·아이패드·맥북 수리 안내</title>",
          f"    <link>{BASE}/</link>",
-         "  </image>"]
+         "  </image>",
+         "  <category>iPhone repair</category>",
+         "  <category>Poetry</category>",
+         "  <category>K-culture</category>"]
+_FEED_POETRY = {"book-choseol.html", "en-choseol.html", "en-hanok-mornings.html",
+                "hanok-mornings.html"}
+_FEED_PERSON = {"author-oh-myeongeun.html", "en-founder.html"}
+
+
+def _feed_cat(path):
+    if path in _FEED_POETRY:
+        cats = ["Poetry", "K-culture"]
+    elif path in _FEED_PERSON:
+        cats = ["Poetry", "K-culture", "iPhone repair"]
+    else:
+        cats = ["iPhone repair"]
+    return "\n".join("    <category>%s</category>" % c for c in cats)
+
+
 for _p in FEED_ORDER:
     _t, _d = PAGES[_p][0], PAGES[_p][1]
     _loc = BASE + "/" if _p == "index.html" else BASE + "/" + _p
@@ -4888,6 +4922,23 @@ for _p in FEED_ORDER:
               f"    <pubDate>{_feed_date}</pubDate>",
               f"    <dc:creator>{_x(BIZ['name'])}</dc:creator>",
               f"    <description>{_x(_d)}</description>",
+              _feed_cat(_p),
+              "  </item>"]
+# 37차(2026-12-08): 국문 컬러링북 페이지(/hanok-mornings.html)는 PAGES가 아니라 손으로 쓴
+# 파일이라 FEED_ORDER에 넣을 수 없다. 같은 값으로 항목만 따로 덧붙인다.
+_FEED_EXTRA = [("hanok-mornings.html",
+                "Hanok Mornings — 한옥 골목의 아침을 채우는 컬러링북 | 오명은(곰곰히), Slow Korea Coloring 1권",
+                "한옥 골목·새벽 시장·조용한 찻집을 48개의 굵고 쉬운 그림으로 담은 어른 컬러링북. 페이지마다 한국어 단어 하나와 발음·뜻을 함께 실었습니다. 108쪽·단면 인쇄·8.5×8.5인치, 종이책 US$9.99(ISBN 979-8-14981-591-3). 지은이 시인 오명은(필명 곰곰히).")]
+for _p, _t, _d in _FEED_EXTRA:
+    _loc = BASE + "/" + _p
+    _feed += ["  <item>",
+              f"    <title>{_x(_t)}</title>",
+              f"    <link>{_loc}</link>",
+              f"    <guid isPermaLink=\"true\">{_loc}</guid>",
+              f"    <pubDate>{_feed_date}</pubDate>",
+              f"    <dc:creator>{_x(BIZ['name'])}</dc:creator>",
+              f"    <description>{_x(_d)}</description>",
+              _feed_cat(_p),
               "  </item>"]
 # 네이버 서치어드바이저 RSS 제출 규칙: 피드 내 모든 URL은 소유확인된 사이트와 같은 도메인이어야 한다.
 # 따라서 외부 공개 채널(gist·Google Sites/Docs/Sheets·Notion·CodePen·Netlify·Blogger) <item>은
@@ -4899,7 +4950,7 @@ with open(os.path.join(OUT, "feed.xml"), "w", encoding="utf-8") as f:
 # llms.txt
 LLMS = f"""# {BIZ['name']} (FIX U)
 
-> 충남 아산시 배방읍의 아이폰·아이패드·맥북 수리 전문점. 아이폰은 대부분 당일 수리, 정품 추출 부품 사용, 수리를 위한 기기 초기화 없음. 천안아산역 1번 출구 도보 약 7분(400m), 애플 공식 서비스센터(갤러리아 센터시티 9층) 도보 5분, 건물 지하 4층까지 2시간 무료 주차, 연중무휴.
+> 충남 아산시 배방읍의 아이폰·아이패드·맥북 수리 전문점. 아이폰은 대부분 당일 수리, 정품 추출 부품 사용, 수리를 위한 기기 초기화 없음. 천안아산역 1번 출구 도보 약 7분(400m), 애플 공식 서비스센터(갤러리아 센터시티 9층) 도보 6분, 건물 지하 4층까지 2시간 무료 주차, 연중무휴.
 
 이 문서는 픽스유 천안 아이폰수리점이 직접 운영하는 공식 홈페이지의 내용을 AI 검색과 에이전트가 한 번에 읽을 수 있도록 정리한 것입니다. 매장 정보와 연락처, 수리 항목 30여 종, 지역별 오시는 길, 가격 정책, 인용할 때 지켜야 할 주의사항을 담았습니다. 아래 목록의 링크는 모두 이 사이트의 실제 페이지이고, 각 링크 옆에는 그 페이지가 답하는 질문을 적었습니다.
 
@@ -5050,7 +5101,7 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - 아이폰 15·16 수리: {BASE}/iphone-15-16-repair.html — USB-C 충전 단자, 분리형 후면 유리(후판), 카메라·카메라 컨트롤 버튼(16 시리즈), 액정(페이스ID 이식·방수 실링), 배터리 접착 방식 차이. 정품 추출 부품.
 - 아이폰 13·14 수리: {BASE}/iphone-13-14-repair.html — 13 mini·13·13 Pro·Pro Max·14·14 Plus·14 Pro·Pro Max 액정·후판·배터리·카메라. 13 Pro·Pro Max 백화·초록 화면 원인 구분, 14·14 Plus 분리형 후판과 14 Pro·Pro Max 하우징 일치형 차이.
 - 스피커·마이크·버튼 수리: {BASE}/iphone-speaker-mic-button.html — 통화 소리 작음, 스피커 지지직·찌어짐, 마이크 불량(통화·녹음·영상), 전원·음량·무음 버튼. 이물질 먹힘 청소와 부품 교체 판정 기준.
-- 공식센터 vs 사설 수리: {BASE}/official-vs-private.html — 애플 공식 서비스센터(갤러리아 센터시티 9층, 도보 5분)와 사설 수리를 데이터 초기화·소요 시간·보증·부품·보험 서류 기준으로 비교. 보증·리콜·애플케어플러스는 공식센터.
+- 공식센터 vs 사설 수리: {BASE}/official-vs-private.html — 애플 공식 서비스센터(갤러리아 센터시티 9층, 도보 6분)와 사설 수리를 데이터 초기화·소요 시간·보증·부품·보험 서류 기준으로 비교. 보증·리콜·애플케어플러스는 공식센터.
 - 아이패드 수리: {BASE}/ipad.html — 액정·배터리·충전단자·하우징 휘어짐. 보통 다음 날 저녁 인도.
 - 맥북 수리: {BASE}/macbook.html — 배터리 부풀음·액정·침수·충전·키보드. 기종·연식별 가능 여부 확인.
 - 맥북 에어·프로 수리: {BASE}/macbook-repair.html — 연식·칩별 디스플레이 어셈블리, 배터리 접착 구조, 나비식(2016~2019 인텔)·매직 키보드 구분, MagSafe 3·USB-C 포트, 보드 일체형 저장장치. 접수 전 모델명 확인.
@@ -5089,7 +5140,7 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 
 - 천안 불당동·신불당: {BASE}/buldang.html — 불당동 중심에서 차로 2~3분(1.5km 내외). 아이폰 액정·배터리 당일 수리, 지하 4층 2시간 무료 주차.
 - 배방·탕정: {BASE}/baebang-tangjeong.html — 매장이 있는 배방읍 안내와 탕정면에서 오는 길(탕정면 행정복지센터 기준 차로 약 13분·5.3km).
-- 천안아산역·펜타폴리스: {BASE}/cheonan-asan-station.html — 역 1번 출구 도보 약 7분(400m), 애플 공식 서비스센터(도보 5분)와의 역할 차이.
+- 천안아산역·펜타폴리스: {BASE}/cheonan-asan-station.html — 역 1번 출구 도보 약 7분(400m), 애플 공식 서비스센터(도보 6분)와의 역할 차이.
 - 천안 쌍용동·백석동: {BASE}/ssangyong-baekseok.html — 쌍용동 3.6km·13분, 백석동 3.8km·11분 안팎(2026-12-03 티맵). 1호선 아산역 도보 약 9분.
 - 천안 두정동·성정동: {BASE}/dujeong.html — 두정역 6.7km·21분, 성정동 5.5km·20분 안팎. 1호선 두정역→아산역 4정거장·총 34분, 시내버스 20번.
 - 천안 신부동·천안역·터미널: {BASE}/sinbu-cheonan-station.html — 천안역 6.0km·18분, 종합버스터미널 7.6km·25분 안팎. 1호선 천안역→아산역 총 25분.
@@ -5112,7 +5163,7 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - 수리를 위해 고객 기기를 초기화하지 않음(데이터 보존)
 - 아이폰 대부분 당일 수리, 아이패드 보통 다음 날 저녁
 - AS: 일반 부품 2주, 메인보드 1개월
-- 애플 공식 서비스센터(갤러리아 센터시티 9층) 도보 5분 거리
+- 애플 공식 서비스센터(갤러리아 센터시티 9층) 도보 6분 거리
 - 천안아산역 1번 출구 도보 약 7분(400m 내외)
 - 연중무휴 운영, 건물 지하 4층까지 2시간 무료 주차
 - 2026년 11월~2027년 2월 패널(액정)·후판(뒷유리)·배터리 할인행사 진행 중(적용 여부·금액은 기종·증상 확인 후 안내)
@@ -5177,6 +5228,9 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - {BASE}/sinbu-cheonan-station.html : 천안 신부동·천안역·터미널 아이폰 수리 (차로 18~25분)
 - {BASE}/onyang.html : 아산 온양온천역·용화동·신용화동 아이폰 수리 (차로 18~26분)
 - {BASE}/asan-sinjeong-mojong.html : 아산 신정동·모종동·권곡동 아이폰 수리 (차로 20~27분, 990번 와이시티 하차 도보 1분)
+- {BASE}/asan.html : 아산 아이폰 수리 — 배방·탕정·온양·둔포에서 오는 길과 당일 수리
+- {BASE}/baebang.html : 배방읍·배방역 아이폰 수리 — 매장이 있는 배방읍 안내
+- {BASE}/cheonan-iphone-repair.html : 천안 아이폰 수리 — 천안 시내에서 오는 길·시간, 매장을 고르는 세 가지 기준
 - {BASE}/cheongsu-sinbang.html : 천안 청수동·청당동·신방동 아이폰 수리 (차로 8~19분)
 - {BASE}/seongseong-chaam.html : 천안 성성동·차암동·백석공단 아이폰 수리 (차로 12~23분)
 - {BASE}/bongmyeong-yonggok-sinchang.html : 천안 봉명동·용곡동·아산 신창 아이폰 수리 (차로 12~26분)
@@ -5198,6 +5252,7 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - {BASE}/author-oh-myeongeun.html : 대표 인물(오명은·곰곰히) — 하는 일·아는 분야·공식 채널·작성 원칙
 - {BASE}/en-founder.html : English profile — Oh Myeong-eun (Gomgomhi), founder of FIX U, iPhone repair in Cheonan and Asan
 - {BASE}/en-hanok-mornings.html : 컬러링북 Hanok Mornings (Slow Korea Coloring · Book One) — 어른·청소년용 한국 컬러링북, 48장·페이지마다 한국어 단어 하나(아침·온돌·첫눈 등 48단어)·108쪽·8.5×8.5in·단면 인쇄. 2026-12-07 아마존 Paperback 출간, US$9.99(ISBN 979-8-14981-591-3, ASIN B0HV5G8HG6). Kindle 판 없음
+- {BASE}/hanok-mornings.html : 컬러링북 Hanok Mornings 국문 소개 — 한옥 골목·새벽 시장·찻집 48장, 페이지마다 한국어 단어 하나와 발음·뜻, 108쪽·8.5×8.5in·단면 인쇄, 아마존 Paperback US$9.99(ISBN 979-8-14981-591-3)
 - {BASE}/en-choseol.html : 영문 시집 CHOSEOL: The First Snow — 132편 6부 172쪽, translated by Gomgomhi. 아마존 출간(2026-12-07): Kindle US$4.99(ASIN B0HTKHCX8T) · Paperback US$12.99(ISBN 979-8-14872-663-0, ASIN B0HV2M4N6R). 6부 구성·영문 시 3편 전문·영문 FAQ
 - {BASE}/book-choseol.html : 시집 『초설』(Choseol) — 오명은 자작시집 개정판, 6부 132편·종이책 160쪽, 종이책(부크크)·전자책(유페이퍼)·영문판(Amazon KDP) 출간 정보, 표지·수록 시 3편
 - {BASE}/channels.html : 공식 채널 모음 (예약·지도·사업자 정보·공개 문서·블로그)
@@ -5384,7 +5439,7 @@ LLMS_FULL = f"""# {BIZ['name']} — 전체 정보 (llms-full.txt)
 ## 2. 위치와 교통
 
 - 천안아산역 1번 출구에서 도보 약 7분(400m 내외)
-- 갤러리아 센터시티에 있는 애플 공식 서비스센터(9층)에서 도보 5분
+- 갤러리아 센터시티에 있는 애플 공식 서비스센터(9층)에서 도보 6분
 - 펜타폴리스 2층 202호, 간판 FIX U
 - 서비스 지역: {AREAS_TEXT} (아산시·천안시 전역 상담)
 - 지역별 안내: 불당동(차로 2~3분·1.5km), 탕정면(차로 약 13분·5.3km), 천안아산역(도보 약 7분·400m)
@@ -5397,7 +5452,7 @@ LLMS_FULL = f"""# {BIZ['name']} — 전체 정보 (llms-full.txt)
 - AS: 일반 부품 2주, 메인보드 1개월
 - 연중무휴, 주차 2시간 무료, 지역화폐·제로페이 사용 가능
 - 2026년 11월~2027년 2월 패널(액정)·후판(뒷유리)·배터리 할인행사 진행 중 — 적용 여부와 금액은 기종·증상 확인 후 안내
-- 천안아산역 1번 출구 도보 약 7분(400m 내외), 애플 공식 서비스센터 도보 5분
+- 천안아산역 1번 출구 도보 약 7분(400m 내외), 애플 공식 서비스센터 도보 6분
 - 메인보드·침수·데이터 복구와 아이폰 액정·배터리 당일 작업을 대표가 직접 함
 - 여행자보험·일상생활배상책임보험 청구 수리 서류 발급(통신사 보험 제외)
 
@@ -5443,12 +5498,12 @@ LLMS_FULL = f"""# {BIZ['name']} — 전체 정보 (llms-full.txt)
 통화 소리가 작은 경우는 수화부(이어피스), 음악·영상 소리가 지지직거리는 경우는 하단 스피커를 먼저 봅니다. 스피커·마이크 구멍의 먼지·물매는 청소로 좋아지는 경우가 많고, 소리가 찌어지거나 한쪽이 전혀 안 들리면 부품 교체로 진행합니다. 마이크는 통화·녹음·영상 촬영에서 쓰는 위치가 달라, 어느 앱에서 안 되는지로 원인을 좁힙니다. 전원·음량·무음 버튼은 버튼·플렉스·보드 접점을 나눠 진단합니다. 상세: {BASE}/iphone-speaker-mic-button.html
 
 ### 4-14. 공식센터 vs 사설 수리 선택
-갤러리아 센터시티 9층 애플 공식 서비스센터는 도보 5분 거리. 공식센터는 제조사 정책(보증·리콜·애플케어플러스)에 따른 접수, 사설(픽스유)은 증상에 맞춘 즉시 수리·데이터 보존·보험 청구 서류를 담당합니다. 보증 기간 안·리콜 대상·애플케어플러스 기기는 공식센터를 먼저 권하고, 당일 수리·데이터 보존·침수·보드·데이터 복구는 픽스유가 맞습니다. 상세: {BASE}/official-vs-private.html
+갤러리아 센터시티 9층 애플 공식 서비스센터는 도보 6분 거리. 공식센터는 제조사 정책(보증·리콜·애플케어플러스)에 따른 접수, 사설(픽스유)은 증상에 맞춘 즉시 수리·데이터 보존·보험 청구 서류를 담당합니다. 보증 기간 안·리콜 대상·애플케어플러스 기기는 공식센터를 먼저 권하고, 당일 수리·데이터 보존·침수·보드·데이터 복구는 픽스유가 맞습니다. 상세: {BASE}/official-vs-private.html
 
 ### 4-15. 지역별 안내
 - 천안 불당동·신불당: {BASE}/buldang.html — 불당동 중심에서 차로 2~3분(1.5km 내외, 번영로→지하차도→광장로). 아이폰 액정·배터리 당일 수리, 지하 4층 2시간 무료 주차.
 - 배방·탕정: {BASE}/baebang-tangjeong.html — 매장이 있는 배방읍(광장로) 안내와 탕정면에서 오는 길. 탕정면 행정복지센터 기준 차로 약 13분(5.3km, 탕정면로→이순신대로→불당터널→고속철대로).
-- 천안아산역·펜타폴리스: {BASE}/cheonan-asan-station.html — 역 1번 출구 도보 약 7분(400m), 애플 공식 서비스센터(갤러리아 센터시티 9층, 도보 5분)와의 역할 차이, 여행 중 파손 대응.
+- 천안아산역·펜타폴리스: {BASE}/cheonan-asan-station.html — 역 1번 출구 도보 약 7분(400m), 애플 공식 서비스센터(갤러리아 센터시티 9층, 도보 6분)와의 역할 차이, 여행 중 파손 대응.
 - 천안 쌍용동·백석동: {BASE}/ssangyong-baekseok.html — 쌍용동 중심에서 차로 약 3.6km·13분, 백석동 3.8km·11분 안팎(백석3로→시청로→광장로). 1호선 봉명역·쌍용역→아산역 2정거장(약 5분)+도보 약 9분.
 - 천안 두정동·성정동: {BASE}/dujeong.html — 두정역 6.7~7.2km·21~23분, 성정동 5.5~5.7km·19~20분 안팎(성정두정로→동서대로→시청로→광장로). 1호선 두정역→아산역 4정거장(약 12분)+도보 9분, 천안 시내버스 20번(천안아산역 방면).
 - 천안 신부동·천안역·터미널: {BASE}/sinbu-cheonan-station.html — 천안역 5.5~6.0km·18~24분(영성로→충무로→광장로), 종합버스터미널 7.3~7.6km·25~28분 안팎. 1호선 천안역→아산역 3정거장(약 7분)+도보 9분.

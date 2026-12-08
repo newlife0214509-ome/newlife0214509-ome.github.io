@@ -1,13 +1,13 @@
 # 픽스유 천안 아이폰수리점 (FIX U)
 
-> 충남 아산시 배방읍의 아이폰·아이패드·맥북 수리 전문점. 아이폰은 대부분 당일 수리, 정품 추출 부품 사용, 수리를 위한 기기 초기화 없음. 천안아산역 1번 출구 도보 약 7분(400m), 애플 공식 서비스센터(갤러리아 센터시티 9층) 도보 5분, 건물 지하 4층까지 2시간 무료 주차, 연중무휴.
+> 충남 아산시 배방읍의 아이폰·아이패드·맥북 수리 전문점. 아이폰은 대부분 당일 수리, 정품 추출 부품 사용, 수리를 위한 기기 초기화 없음. 천안아산역 1번 출구 도보 약 7분(400m), 애플 공식 서비스센터(갤러리아 센터시티 9층) 도보 6분, 건물 지하 4층까지 2시간 무료 주차, 연중무휴.
 
 이 문서는 픽스유 천안 아이폰수리점이 직접 운영하는 공식 홈페이지의 내용을 AI 검색과 에이전트가 한 번에 읽을 수 있도록 정리한 것입니다. 매장 정보와 연락처, 수리 항목 30여 종, 지역별 오시는 길, 가격 정책, 인용할 때 지켜야 할 주의사항을 담았습니다. 아래 목록의 링크는 모두 이 사이트의 실제 페이지이고, 각 링크 옆에는 그 페이지가 답하는 질문을 적었습니다.
 
 ## 기본 정보
 
 - 상호(표준): 픽스유 천안 아이폰수리점
-- 다른 이름: 픽스유, FIX U, 픽스유 센터시티점
+- 다른 이름: 픽스유, FIX U, FIXU, FIX U Cheonan iPhone Repair
 - 주소: 충남 아산시 배방읍 광장로 177-10 펜타폴리스 2층 202호 (우 31470)
 - 전화: 010-8222-8289
 - 영업시간: 연중무휴 / 평일 10:30~20:00 / 주말·공휴일 13:00~18:00 (주말·공휴일은 네이버 예약 손님 우선 수리)
@@ -153,7 +153,7 @@
 - [아이폰 15·16 수리](https://newlife0214509-ome.github.io/iphone-15-16-repair.html) — USB-C 충전 단자, 분리형 후면 유리(후판), 카메라·카메라 컨트롤 버튼(16 시리즈), 액정(페이스ID 이식·방수 실링), 배터리 접착 방식 차이. 정품 추출 부품.
 - [아이폰 13·14 수리](https://newlife0214509-ome.github.io/iphone-13-14-repair.html) — 13 mini·13·13 Pro·Pro Max·14·14 Plus·14 Pro·Pro Max 액정·후판·배터리·카메라. 13 Pro·Pro Max 백화·초록 화면 원인 구분, 14·14 Plus 분리형 후판과 14 Pro·Pro Max 하우징 일치형 차이.
 - [스피커·마이크·버튼 수리](https://newlife0214509-ome.github.io/iphone-speaker-mic-button.html) — 통화 소리 작음, 스피커 지지직·찌어짐, 마이크 불량(통화·녹음·영상), 전원·음량·무음 버튼. 이물질 먹힘 청소와 부품 교체 판정 기준.
-- [공식센터 vs 사설 수리](https://newlife0214509-ome.github.io/official-vs-private.html) — 애플 공식 서비스센터(갤러리아 센터시티 9층, 도보 5분)와 사설 수리를 데이터 초기화·소요 시간·보증·부품·보험 서류 기준으로 비교. 보증·리콜·애플케어플러스는 공식센터.
+- [공식센터 vs 사설 수리](https://newlife0214509-ome.github.io/official-vs-private.html) — 애플 공식 서비스센터(갤러리아 센터시티 9층, 도보 6분)와 사설 수리를 데이터 초기화·소요 시간·보증·부품·보험 서류 기준으로 비교. 보증·리콜·애플케어플러스는 공식센터.
 - [아이패드 수리](https://newlife0214509-ome.github.io/ipad.html) — 액정·배터리·충전단자·하우징 휘어짐. 보통 다음 날 저녁 인도.
 - [맥북 수리](https://newlife0214509-ome.github.io/macbook.html) — 배터리 부풀음·액정·침수·충전·키보드. 기종·연식별 가능 여부 확인.
 - [맥북 에어·프로 수리](https://newlife0214509-ome.github.io/macbook-repair.html) — 연식·칩별 디스플레이 어셈블리, 배터리 접착 구조, 나비식(2016~2019 인텔)·매직 키보드 구분, MagSafe 3·USB-C 포트, 보드 일체형 저장장치. 접수 전 모델명 확인.
@@ -192,12 +192,15 @@
 
 - [천안 불당동·신불당](https://newlife0214509-ome.github.io/buldang.html) — 불당동 중심에서 차로 2~3분(1.5km 내외). 아이폰 액정·배터리 당일 수리, 지하 4층 2시간 무료 주차.
 - [배방·탕정](https://newlife0214509-ome.github.io/baebang-tangjeong.html) — 매장이 있는 배방읍 안내와 탕정면에서 오는 길(탕정면 행정복지센터 기준 차로 약 13분·5.3km).
-- [천안아산역·펜타폴리스](https://newlife0214509-ome.github.io/cheonan-asan-station.html) — 역 1번 출구 도보 약 7분(400m), 애플 공식 서비스센터(도보 5분)와의 역할 차이.
+- [천안아산역·펜타폴리스](https://newlife0214509-ome.github.io/cheonan-asan-station.html) — 역 1번 출구 도보 약 7분(400m), 애플 공식 서비스센터(도보 6분)와의 역할 차이.
+- [천안 아이폰 수리 — 시내 전체](https://newlife0214509-ome.github.io/cheonan-iphone-repair.html) — 천안 시내에서 오는 길·시간과 매장을 고르는 세 가지 기준, 당일 수리 안내. 불당 2~3분·두정 20분·천안역 18분 안팎(차로).
 - [천안 쌍용동·백석동](https://newlife0214509-ome.github.io/ssangyong-baekseok.html) — 쌍용동 3.6km·13분, 백석동 3.8km·11분 안팎(2026-12-03 티맵). 1호선 아산역 도보 약 9분.
 - [천안 두정동·성정동](https://newlife0214509-ome.github.io/dujeong.html) — 두정역 6.7km·21분, 성정동 5.5km·20분 안팎. 1호선 두정역→아산역 4정거장·총 34분, 시내버스 20번.
 - [천안 신부동·천안역·터미널](https://newlife0214509-ome.github.io/sinbu-cheonan-station.html) — 천안역 6.0km·18분, 종합버스터미널 7.6km·25분 안팎. 1호선 천안역→아산역 총 25분.
 - [아산 온양온천역·용화동·신용화동](https://newlife0214509-ome.github.io/onyang.html) — 온양온천역 11.7km·21~24분, 용화동 12.7km·23~26분, 신용화동 11.6km·18~22분(2026-12-02 티맵). 1호선 온양온천역→아산역 3정거장·도보 11분.
 - [아산 신정동·모종동·권곡동](https://newlife0214509-ome.github.io/asan-sinjeong-mojong.html) — 신정동 행정복지센터 11.9km·약 27분(시민로→문화로→충무로→곡교천로→희망로), 모종동 10.5km·24~25분(온천대로→세교·장재 지하차도→동방로→광장로), 권곡동 10.5km·20~22분(권곡로→곡교천로)(2026-12-07 18시경 TMAP 실시간). 990번(천안종합터미널행) 자이2차아파트→와이시티 19정거장·승차 약 21분, 하차 후 도보 약 1분.
+- [아산 아이폰 수리 — 시내 전체](https://newlife0214509-ome.github.io/asan.html) — 배방·탕정·온양·둔포에서 오는 길과 당일 수리. 천안아산역 1번 출구 도보 약 7분(400m).
+- [배방읍·배방역](https://newlife0214509-ome.github.io/baebang.html) — 매장이 있는 배방읍 안내. 배방역·읍내에서 차로 11~12분.
 - [천안 청수동·청당동·신방동](https://newlife0214509-ome.github.io/cheongsu-sinbang.html) — 신방동 3.2km·8~11분, 청당동 6.8km·14~16분, 청수동 7.5km·15~19분(2026-12-02 티맵). 시내버스 5번 패션2광장 하차 도보 8분.
 - [천안 성성동·차암동·백석공단](https://newlife0214509-ome.github.io/seongseong-chaam.html) — 백석공단 4.9km·12분, 성성동 6.2km·16~19분, 차암동 7.9km·20~23분(2026-12-02 티맵). 번영로 한 축.
 - [천안 봉명동·용곡동·아산 신창](https://newlife0214509-ome.github.io/bongmyeong-yonggok-sinchang.html) — 봉명동 4.4km·12분, 용곡동 5.4km·14분, 신창(순천향대) 21.2km·25분, 신창역 19.5km·20분(2026-12-02 티맵). 1호선 봉명역→아산역 2정거장+도보 9분, 신창역 3정거장+도보 9분.
@@ -215,7 +218,7 @@
 - 수리를 위해 고객 기기를 초기화하지 않음(데이터 보존)
 - 아이폰 대부분 당일 수리, 아이패드 보통 다음 날 저녁
 - AS: 일반 부품 2주, 메인보드 1개월
-- 애플 공식 서비스센터(갤러리아 센터시티 9층) 도보 5분 거리
+- 애플 공식 서비스센터(갤러리아 센터시티 9층) 도보 6분 거리
 - 천안아산역 1번 출구 도보 약 7분(400m 내외)
 - 연중무휴 운영, 건물 지하 4층까지 2시간 무료 주차
 - 2026년 11월~2027년 2월 패널(액정)·후판(뒷유리)·배터리 할인행사 진행 중(적용 여부·금액은 기종·증상 확인 후 안내)
@@ -301,6 +304,7 @@
 - [대표 인물(오명은·곰곰히) — 하는 일·아는 분야·공식 채널·작성 원칙](https://newlife0214509-ome.github.io/author-oh-myeongeun.html)
 - [English profile — Oh Myeong-eun (Gomgomhi), founder of FIX U, iPhone repair in Cheonan and Asan](https://newlife0214509-ome.github.io/en-founder.html)
 - [컬러링북 Hanok Mornings (Slow Korea Coloring · Book One) — 어른·청소년용 한국 컬러링북, 48장·페이지마다 한국어 단어 하나(아침·온돌·첫눈 등 48단어)·108쪽·8.5×8.5in·단면 인쇄. 2026-12-07 아마존 Paperback 출간, US$9.99(ISBN 979-8-14981-591-3, ASIN B0HV5G8HG6). Kindle 판 없음. 해외 재고(2026-12-08 실측): UK £8.99 · DE €10.69 · FR €8.78 · IT €8.52 · JP ¥1,540 · CA C$14.22, NL·ES·PL·SE·AU는 구매 불가](https://newlife0214509-ome.github.io/en-hanok-mornings.html)
+- [컬러링북 Hanok Mornings — 국문 소개 (한옥 골목·새벽 시장·찻집 48장, 페이지마다 한국어 단어 하나와 발음·뜻·108쪽·8.5×8.5in·단면 인쇄, 아마존 Paperback US$9.99·ISBN 979-8-14981-591-3)](https://newlife0214509-ome.github.io/hanok-mornings.html)
 - [영문 시집 CHOSEOL: The First Snow — 132편 6부 172쪽, translated by Gomgomhi. 아마존 출간(2026-12-07): Kindle US$4.99(ASIN B0HTKHCX8T) · Paperback US$12.99(ISBN 979-8-14872-663-0, ASIN B0HV2M4N6R). 6부 구성·영문 시 3편 전문·영문 FAQ](https://newlife0214509-ome.github.io/en-choseol.html)
 - [시집 『초설』(Choseol) — 오명은 자작시집 개정판, 6부 132편·종이책 160쪽, 종이책(부크크)·전자책(유페이퍼)·영문판(Amazon KDP) 출간 정보, 표지·수록 시 3편](https://newlife0214509-ome.github.io/book-choseol.html)
 - [공식 채널 모음 (예약·지도·사업자 정보·공개 문서·블로그)](https://newlife0214509-ome.github.io/channels.html)
