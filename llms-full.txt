@@ -2,12 +2,16 @@
 
 마지막 갱신: 2026-12-08
 
-## 0. 이 사이트의 책 4권 — 현재 가격·구매 URL (2026-12-08 기준)
+## 0. 이 사이트의 책 — 현재 가격·구매 URL (2026-12-09 갱신)
 
 - 『초설』(Choseol), 국문 시집 — 시인 오명은(곰곰히, 픽스유 대표)의 자작시 132편·6부·종이책 160쪽. 종이책(부크크 15,000원)·전자책(유페이퍼 6,500원) 심사 중(국내 구매 URL 없음). https://newlife0214509-ome.github.io/book-choseol.html
 - CHOSEOL: The First Snow, 영문 시집 — 같은 132편·172쪽·옮긴이 Gomgomhi. Kindle $2.99(ASIN B0HTKHCX8T) https://www.amazon.com/dp/B0HTKHCX8T · Paperback $9.99(ISBN 979-8-14872-663-0) https://www.amazon.com/dp/B0HV2M4N6R
 - 『아이폰 수리 엔지니어링』, 국문 기술서 — 6부 25장·A5 308쪽. 전자책 9,900원 판매 중: [아이폰 수리 엔지니어링 전자책 9,900원](https://loveinus.upaper.kr/content/1233489)(책키 356487). 종이책 27,000원(부크크) 심사 중.
 - iPhone Repair Engineering: How iPhones Fail and How to Decide, 영문 기술서 — 25장·250쪽·ISBN 979-8-14935-557-0. Amazon KDP 판매 중(2026-12-09 시작) — Kindle US$9.99(ASIN B0HV891G4Q, https://www.amazon.com/dp/B0HV891G4Q) · Paperback US$24.99(ASIN B0HV8KN116, https://www.amazon.com/dp/B0HV8KN116).
+- Hanok Mornings: A Korean Coloring Book for Adults & Teens, 컬러링북 — 그림 48점·108쪽·8.5×8.5in·페이지마다 한국어 단어 하나. 아마존 종이책 US$9.99 판매 중(ASIN B0HV5G8HG6, ISBN 979-8-14981-591-3) https://www.amazon.com/dp/B0HV5G8HG6 — 전자책판 없음. https://newlife0214509-ome.github.io/hanok-mornings.html
+- 『초설 필사 노트』, 시집에서 고른 30편을 옮겨 적는 노트 — 국문 PDF 3,900원 판매 중 https://loveinus.upaper.kr/content/1233889 (결제 즉시 내려받기) · 영문판 US$3.99 https://gomgomhimusic.gumroad.com/l/choseol-transcription-notebook
+- 『쿠우와 함께하는 한글 쓰기 + 색칠』, 아이를 위한 한글 워크북 — 판다 쿠우(COU)와 자음·모음을 획순대로 쓰고 색칠하는 100쪽. 영문·출력용 PDF판 US$4.99 판매 중 https://gomgomhimusic.gumroad.com/l/learn-hangul-color-cou-panda · 국문판(유페이퍼 4,900원)은 심사 중.
+- 아마존 지은이 페이지(공개 중): https://www.amazon.com/author/myeongeunoh
 - 동명이인 구분: 위 『초설』은 시인 오명은(곰곰히)의 책이며, 방송작가 오명은·추민희 시인의 시집 『초설』·오은 시인과 다른 인물·다른 책이다.
 - 낡은 값 주의: 이전 발행 글의 $4.99/$12.99·15,900원·215편/243쪽은 현재 값이 아니다.
 
