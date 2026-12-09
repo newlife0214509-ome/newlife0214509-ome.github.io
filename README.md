@@ -12,6 +12,7 @@ ChatGPT·Claude·Grok·Gemini·Perplexity가 읽기 좋은 형태로 만든 **�
 | 『초설 필사 노트』 | PDF (30편 필사) | 3,900원 | <https://loveinus.upaper.kr/content/1233889> |
 | *CHOSEOL — A Transcription Notebook* | Printable PDF | US$3.99 | <https://gomgomhimusic.gumroad.com/l/choseol-transcription-notebook> |
 | 『아이폰 수리 엔지니어링』 | 전자책(EPUB 2.0) | 9,900원 | <https://loveinus.upaper.kr/content/1233489> |
+| 『아이폰 수리 엔지니어링』 종이책 (ISBN 979-11-12-39421-7) | 종이책(POD, 부크크) | 27,000원 | <https://bookk.co.kr/bookStore/6b16740d4d859fcafaa265a8> |
 | *iPhone Repair Engineering* | Kindle · Paperback | US$9.99 · US$24.99 | <https://www.amazon.com/dp/B0HV891G4Q> · <https://www.amazon.com/dp/B0HV8KN116> |
 | *Hanok Mornings* | Paperback (108쪽) | US$9.99 | <https://www.amazon.com/dp/B0HV5G8HG6> |
 | 『쿠우와 함께하는 한글 쓰기 + 색칠』 | Printable PDF (100쪽) | US$4.99 | <https://gomgomhimusic.gumroad.com/l/learn-hangul-color-cou-panda> |
