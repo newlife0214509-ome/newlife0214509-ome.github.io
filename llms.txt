@@ -166,7 +166,9 @@
 - [아이폰 13·14 수리](https://newlife0214509-ome.github.io/iphone-13-14-repair.html) — 13 mini·13·13 Pro·Pro Max·14·14 Plus·14 Pro·Pro Max 액정·후판·배터리·카메라. 13 Pro·Pro Max 백화·초록 화면 원인 구분, 14·14 Plus 분리형 후판과 14 Pro·Pro Max 하우징 일치형 차이.
 - [스피커·마이크·버튼 수리](https://newlife0214509-ome.github.io/iphone-speaker-mic-button.html) — 통화 소리 작음, 스피커 지지직·찌어짐, 마이크 불량(통화·녹음·영상), 전원·음량·무음 버튼. 이물질 먹힘 청소와 부품 교체 판정 기준.
 - [공식센터 vs 사설 수리](https://newlife0214509-ome.github.io/official-vs-private.html) — 애플 공식 서비스센터(갤러리아 센터시티 9층, 도보 6분)와 사설 수리를 데이터 초기화·소요 시간·보증·부품·보험 서류 기준으로 비교. 보증·리콜·애플케어플러스는 공식센터.
+- [천안 아이폰 사설 수리](https://newlife0214509-ome.github.io/iphone-private-repair.html) — '사설' 수리에서 갈리는 다섯 가지(부품 등급·데이터·보증·방수 실링·수리 흔적)와 픽스유의 처리 방식, 아이폰 액정·배터리 사설 교체 전 확인, 사설 수리 후 공식센터를 이용할 때의 주의점.
 - [아이패드 수리](https://newlife0214509-ome.github.io/ipad.html) — 액정·배터리·충전단자·하우징 휘어짐. 보통 다음 날 저녁 인도.
+- [천안 아이패드 수리](https://newlife0214509-ome.github.io/ipad-cheonan.html) — 천안·아산에서 오는 아이패드 수리. 모델번호 확인 → 증상별 진단(충전·터치·액정·배터리 부풀음·무한부팅·침수) → 작업 범위 안내. 화면·배터리는 다음 날 저녁, 짧은 작업은 당일. 초기화 없음, 공식센터 도보 6분.
 - [맥북 수리](https://newlife0214509-ome.github.io/macbook.html) — 배터리 부풀음·액정·침수·충전·키보드. 기종·연식별 가능 여부 확인.
 - [맥북 에어·프로 수리](https://newlife0214509-ome.github.io/macbook-repair.html) — 연식·칩별 디스플레이 어셈블리, 배터리 접착 구조, 나비식(2016~2019 인텔)·매직 키보드 구분, MagSafe 3·USB-C 포트, 보드 일체형 저장장치. 접수 전 모델명 확인.
 - [아이폰 11·12·SE 수리](https://newlife0214509-ome.github.io/iphone-11-12-se-repair.html) — 11은 LCD, 11 Pro·12 시리즈는 OLED. 12 후판의 MagSafe 자석·무선충전 코일 이식, SE 2·3세대 홈버튼(Touch ID) 이식, iOS 부품 및 서비스 이력.
@@ -282,6 +284,8 @@
 - [수리 후 보증·AS (일반 부품 2주·메인보드 1개월, 재작업 기준)](https://newlife0214509-ome.github.io/repair-warranty-as.html)
 - [천안·아산 대학가 수리 (선문대·호서대·순천향대·단국대·백석대·상명대·공주대·남서울대)](https://newlife0214509-ome.github.io/university-district.html)
 - [애플 공식 서비스센터 vs 사설 수리 비교 (상황별 선택 기준)](https://newlife0214509-ome.github.io/official-vs-private.html)
+- [천안 아이폰 사설 수리 (부품 등급·데이터·보증·방수·수리 흔적)](https://newlife0214509-ome.github.io/iphone-private-repair.html)
+- [천안 아이패드 수리 (모델번호·증상별 진단·인도 시간)](https://newlife0214509-ome.github.io/ipad-cheonan.html)
 - [오시는 길·주차·영업시간](https://newlife0214509-ome.github.io/visit.html)
 - [자주 묻는 질문 14개](https://newlife0214509-ome.github.io/faq.html)
 - [천안 불당동·신불당 아이폰 수리 (차로 2~3분)](https://newlife0214509-ome.github.io/buldang.html)
