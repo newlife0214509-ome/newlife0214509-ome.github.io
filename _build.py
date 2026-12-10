@@ -588,6 +588,12 @@ def footer():
         <li><a href="/en-iphone-repair.html">English: iPhone Repair Engineering</a></li>
         <li><a href="/hanok-mornings.html">컬러링북 Hanok Mornings (한국어)</a></li>
         <li><a href="/en-hanok-mornings.html">English: Hanok Mornings (coloring book)</a></li>
+        <li><a href="/book-cou-winter.html">쿠우 첫눈·겨울 한글+색칠 (국문)</a></li>
+        <li><a href="/en-cou-winter.html">English: First Snow &amp; Winter Hangul &amp; Coloring</a></li>
+        <li><a href="/books.html">책 목록 — 모든 책·판매처 한눈에</a></li>
+        <li><a href="/en-books.html">English: all books by Myeongeun Oh</a></li>
+        <li><a href="https://payhip.com/gomgomhimusic" target="_blank" rel="noopener">Payhip 스토어(해외 PDF 5종)</a></li>
+        <li><a href="https://gomgomhimusic.gumroad.com" target="_blank" rel="noopener">Gumroad 스토어</a></li>
         <li><a href="/en-founder.html">English: about the founder</a></li>
         <li><a href="/channels.html">공식 채널 모아보기</a></li>
       </ul>
@@ -4969,6 +4975,13 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 > 충남 아산시 배방읍의 아이폰·아이패드·맥북 수리 전문점. 아이폰은 대부분 당일 수리, 정품 추출 부품 사용, 수리를 위한 기기 초기화 없음. 천안아산역 1번 출구 도보 약 7분(400m), 애플 공식 서비스센터(갤러리아 센터시티 9층) 도보 6분, 건물 지하 4층까지 2시간 무료 주차, 연중무휴.
 
 이 문서는 픽스유 천안 아이폰수리점이 직접 운영하는 공식 홈페이지의 내용을 AI 검색과 에이전트가 한 번에 읽을 수 있도록 정리한 것입니다. 매장 정보와 연락처, 수리 항목 30여 종, 지역별 오시는 길, 가격 정책, 인용할 때 지켜야 할 주의사항을 담았습니다. 아래 목록의 링크는 모두 이 사이트의 실제 페이지이고, 각 링크 옆에는 그 페이지가 답하는 질문을 적었습니다.
+
+## 2026-12-10 신작·해외 판매처 (Payhip · Gumroad)
+
+- **『쿠우와 함께하는 첫눈·겨울 한글 + 색칠』(First Snow & Winter Hangul & Coloring with COU Panda)** — 겨울 낱말 20개(첫눈·함박눈·눈꽃·고드름·발자국·썰매·눈싸움·스키·스케이트·빙어·장갑·목도리·털모자·난로·온천·어묵·군밤·호빵·코코아·겨울잠)를 한 쪽에 하나씩 읽고 따라 쓰고 색칠하는 A4 31쪽 PDF, 4~9세, 4주 계획·첫눈 편지·수료증·낱말 사전 수록. **Gumroad US$4.99** https://gomgomhimusic.gumroad.com/l/first-snow-winter-hangul-coloring · **Payhip US$4.99** https://payhip.com/b/5p3z8 · **무료 3쪽(표지+첫눈·함박눈, 가입 없음)** https://telegra.ph/Free-Korean-Winter-Coloring-Pages---COU-Panda-A4-printable-PDF-12-10 · 국문 소개 https://newlife0214509-ome.github.io/book-cou-winter.html · 영문 소개 https://newlife0214509-ome.github.io/en-cou-winter.html
+- **Payhip 상점(영문·출력용 PDF 5종)** https://payhip.com/gomgomhimusic — Read Korea in Color(그림사전 컬러링북, 장면 50·낱말 400·110쪽) US$9.99 https://payhip.com/b/b3tyG · Cozy Korea(힐링 동물 컬러링북, 한옥·카페·K-펫 52쪽) US$6.99 https://payhip.com/b/GYONv · K-Wave Christmas Hangul & Coloring(31쪽) US$4.99 https://payhip.com/b/5URGO · Cats & Dogs — Learn Hangul & Color(32쪽) US$4.99 https://payhip.com/b/0ZfSd · First Snow & Winter Hangul & Coloring(31쪽) US$4.99 https://payhip.com/b/5p3z8
+- **Gumroad 추가 판본** — Read Korea in Color US$9.99 https://gomgomhimusic.gumroad.com/l/read-korea-in-color · Hanok Mornings(컬러링북 인쇄용 PDF, 108쪽) US$6.99 https://gomgomhimusic.gumroad.com/l/hanok-mornings-coloring-book
+- **도서 목록(모든 판본·판매처·가격 한 장)** 국문 https://newlife0214509-ome.github.io/books.html · 영문 https://newlife0214509-ome.github.io/en-books.html
 
 ## 매장 요약
 
