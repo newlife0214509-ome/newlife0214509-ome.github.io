@@ -3,7 +3,7 @@
 
 사실 근거(2026-12-10 직접 확인):
 - Gumroad US$4.99 라이브: https://gomgomhimusic.gumroad.com/l/learn-hangul-korean-daily-life-vietnamese (상품 ID mztbem, PDF 1.4MB 100쪽)
-- 부크크 종이책 도서번호 **726902** (2026.12.10 접수, 심사요청, 15,900원, A4 100쪽)
+- 부크크 종이책 도서번호 **726934** (2026.12.10 접수, 심사요청, 15,900원, A4 100쪽)
 - 유페이퍼 도서번호 **1234238** (2026.12.10 등록, 승인대기, 4,900원) — 승인 후 https://loveinus.upaper.kr/content/1234238
 - 검수·대조 기록: work/cou-vietnamese-hangul/vietnamese-crosscheck-report.md · out/등록-기록-2026-12-10.md
 가격은 책 정가만 쓴다.
@@ -15,7 +15,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 DATE = "2026-12-10"
 
 GR_VI = "https://gomgomhimusic.gumroad.com/l/learn-hangul-korean-daily-life-vietnamese"
-BOOKK_NO = "726902"
+BOOKK_NO = "726934"
 UP_NO = "1234238"
 UP_URL = "https://loveinus.upaper.kr"
 UP_CONTENT = "https://loveinus.upaper.kr/content/" + UP_NO
@@ -171,7 +171,7 @@ K_FAQ = [
     ("몇 쪽이고 어떤 판형인가요?",
      "A4(210×297mm) 100쪽, 내지 흑백입니다. 한 면에 한 장면, 뒷면은 빈 면이라 색칠이 다음 장으로 배지 않습니다. 16장면을 하루 한 장씩 채우면 24일, 두 달이면 책을 스스로 다 채웁니다."),
     ("어디서 살 수 있고 얼마인가요?",
-     "2026년 12월 10일 기준 — Gumroad US$4.99 판매 중(https://gomgomhimusic.gumroad.com/l/learn-hangul-korean-daily-life-vietnamese, 결제 즉시 PDF 내려받기), 부크크 종이책 15,900원은 심사 요청 중(도서번호 726902, 승인·최종 입점 뒤 서점 판매), 유페이퍼 PDF 4,900원은 승인 대기(도서번호 1234238). 가격과 판매 상태는 각 판매처 표시를 따릅니다."),
+     "2026년 12월 10일 기준 — Gumroad US$4.99 판매 중(https://gomgomhimusic.gumroad.com/l/learn-hangul-korean-daily-life-vietnamese, 결제 즉시 PDF 내려받기), 부크크 종이책 15,900원은 심사 요청 중(도서번호 726934, 승인·최종 입점 뒤 서점 판매), 유페이퍼 PDF 4,900원은 승인 대기(도서번호 1234238). 가격과 판매 상태는 각 판매처 표시를 따릅니다."),
     ("아이와 어른이 함께 쓸 수 있나요?",
      "됩니다. 한 면에 낱말 두 개·문장 하나·색칠 그림 하나로 구성되어 있어, 어른은 문장을 소리 내어 읽고 아이는 색칠과 따라 쓰기를 맡는 식으로 함께 쓸 수 있습니다. 한글을 처음 접하는 성인 학습자도 혼자 하루 10분씩 쓸 수 있습니다."),
     ("인쇄해서 학급이나 가정에서 나눠 써도 되나요?",
@@ -518,7 +518,7 @@ for fn, row, ld, anchor, nav in (
 # ================================================================ 4) llms.txt / llms-full.txt
 LL_K = ('- [쿠우 베트남어 첫 한글 + 한국생활 색칠(국문)](%s/book-cou-vietnamese.html) — 베트남에서 온 유학생·근로자·결혼이주 가정을 위한 '
         'A4 100쪽 한글 워크북. 자음 14·모음 10을 획순으로, 한국생활 16장면에서 낱말 32개·문장 16개를 베트남어 뜻·발음과 함께. 색칠 16장·성취 트래커·수료증. '
-        'Gumroad US$4.99(%s) 판매 중 · 부크크 종이책 15,900원 심사 요청(도서번호 726902) · 유페이퍼 4,900원 승인 대기(도서번호 1234238). '
+        'Gumroad US$4.99(%s) 판매 중 · 부크크 종이책 15,900원 심사 요청(도서번호 726934) · 유페이퍼 4,900원 승인 대기(도서번호 1234238). '
         '검색어: 베트남어 한글책 · 외국인 한글 워크북 · 다문화 가정 한글 · 한국생활 회화' % (BASE, GR_VI))
 LL_E = ('- [Learn Hangul & Korean Daily Life with COU Panda — Vietnamese Edition(영문)](%s/en-cou-vietnamese.html) — 14 consonants, 10 vowels, '
         '16 everyday Korean scenes, 32 words and 16 sentences glossed in Vietnamese, 16 coloring pages; A4 100 pages, US$4.99 on Gumroad. '
@@ -543,7 +543,7 @@ FULL_K = ('- 『쿠우와 함께하는 베트남어 첫 한글 + 한국생활 �
           '한국생활 16장면(한옥·아파트·편의점·카페·식당·지하철·버스정류장·기차역·공항·극장·서점·학교·회사·친구·가족·직장동료)에서 낱말 32개·문장 16개, '
           '모든 낱말에 베트남어 뜻·발음. 색칠 16장·문화 팁·성취 트래커·수료증·자모표, A4 100쪽. '
           'Gumroad US$4.99 판매 중 https://gomgomhimusic.gumroad.com/l/learn-hangul-korean-daily-life-vietnamese · '
-          '부크크 종이책 15,900원 심사 요청(도서번호 726902) · 유페이퍼 4,900원 승인 대기(도서번호 1234238) · '
+          '부크크 종이책 15,900원 심사 요청(도서번호 726934) · 유페이퍼 4,900원 승인 대기(도서번호 1234238) · '
           '국문 페이지 https://newlife0214509-ome.github.io/book-cou-vietnamese.html · 영문 페이지 https://newlife0214509-ome.github.io/en-cou-vietnamese.html')
 t = io.open(os.path.join(ROOT, "llms-full.txt"), encoding="utf-8").read()
 if "cou-vietnamese" not in t:
