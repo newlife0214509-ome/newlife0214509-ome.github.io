@@ -41,6 +41,9 @@ G = {
     "notebook": GR + "/l/choseol-transcription-notebook",
 }
 SAMPLE = "https://telegra.ph/Free-Korean-Winter-Coloring-Pages---COU-Panda-A4-printable-PDF-12-10"
+SAMPLE5 = "https://files.catbox.moe/sqby0t.pdf"          # 5쪽 샘플 v2(2026-12-10, 첫눈·겨울)
+BUNDLE = "https://payhip.com/b/pLjWc"  # Payhip 5권 묶음 US$19.99
+KPOPANGEL = "https://www.kpopangel.com/independent-musicians/gomgomhi"
 UP = {
     "kwave": "https://loveinus.upaper.kr/content/1234153",
     "pets": "https://loveinus.upaper.kr/content/1234165",
@@ -622,13 +625,16 @@ B_ROWS = [
      '<a href="%s" target="_blank" rel="noopener">Payhip</a>' % PH["cozy"]),
     ("『쿠우와 함께하는 첫눈·겨울 한글 + 색칠』", "겨울 낱말 20개 · A4 31쪽 · 4~9세",
      "Gumroad US$4.99 · Payhip US$4.99 · 국문 유페이퍼판 준비 중",
-     '<a href="%s" target="_blank" rel="noopener">Gumroad</a> · <a href="%s" target="_blank" rel="noopener">Payhip</a> · <a href="/book-cou-winter.html">국문 페이지</a> · <a href="%s" target="_blank" rel="noopener">무료 3쪽</a>' % (G["winter"], PH["winter"], SAMPLE)),
+     '<a href="%s" target="_blank" rel="noopener">Gumroad</a> · <a href="%s" target="_blank" rel="noopener">Payhip</a> · <a href="/book-cou-winter.html">국문 페이지</a> · <a href="%s" target="_blank" rel="noopener">무료 3쪽</a> · <a href="%s" target="_blank" rel="noopener">무료 5쪽 샘플</a>' % (G["winter"], PH["winter"], SAMPLE, SAMPLE5)),
     ("『쿠우와 함께하는 K-한류 크리스마스 한글 + 색칠』", "겨울 낱말 20개 · A4 31쪽 · 4~9세",
      "국문 PDF 4,900원(유페이퍼) · Gumroad US$4.99 · Payhip US$4.99",
      '<a href="%s" target="_blank" rel="noopener">유페이퍼</a> · <a href="%s" target="_blank" rel="noopener">Gumroad</a> · <a href="%s" target="_blank" rel="noopener">Payhip</a> · <a href="/book-cou-kwave-christmas.html">국문 페이지</a>' % (UP["kwave"], G["kwave"], PH["kwave"])),
     ("『쿠우와 함께하는 고양이·강아지 한글 + 색칠』", "동물 낱말 20개 · A4 32쪽 · 4~7세",
-     "국문 PDF 4,900원(유페이퍼, 승인 대기) · Gumroad US$4.99 · Payhip US$4.99",
+     "국문 PDF 4,900원(유페이퍼, 판매 중) · Gumroad US$4.99 · Payhip US$4.99",
      '<a href="%s" target="_blank" rel="noopener">유페이퍼</a> · <a href="%s" target="_blank" rel="noopener">Gumroad</a> · <a href="%s" target="_blank" rel="noopener">Payhip</a> · <a href="/book-cou-pets.html">국문 페이지</a>' % (UP["pets"], G["pets"], PH["pets"])),
+    ("The COU Panda & Slow Korea Shelf", "쿠우·Slow Korea 5권 묶음 · 합 256쪽 · 인쇄용 PDF 5개 (Read Korea in Color 110쪽 · 첫눈·겨울 31쪽 · K-한류 크리스마스 31쪽 · 고양이·강아지 32쪽 · Cozy Korea 52쪽)",
+     "Payhip US$19.99 (따로 사면 US$31.95)",
+     '<a href="%s" target="_blank" rel="noopener">Payhip 묶음</a>' % BUNDLE),
     ("『쿠우와 함께하는 한글 쓰기 + 색칠』", "자음·모음 획순 · 100쪽",
      "Gumroad US$4.99 · 국문판 준비 중",
      '<a href="%s" target="_blank" rel="noopener">Gumroad</a>' % G["hangul"]),
@@ -662,6 +668,7 @@ b_body = """
     <div class="card">
       <h3><a href="https://payhip.com/gomgomhimusic" target="_blank" rel="noopener">Payhip 상점</a></h3>
       <p>해외 독자용 영문·출력용 PDF 5종. Read Korea in Color US$9.99 · Cozy Korea US$6.99 · 쿠우 3종 각 US$4.99.
+      다섯 권을 한 번에 받는 묶음 <a href="https://payhip.com/b/pLjWc" target="_blank" rel="noopener">The COU Panda &amp; Slow Korea Shelf</a> US$19.99(따로 사면 US$31.95).
       미국·캐나다·EU·영국 세금 자동 처리, 수수료 5%.</p>
     </div>
     <div class="card">
@@ -671,7 +678,7 @@ b_body = """
     </div>
     <div class="card">
       <h3><a href="https://loveinus.upaper.kr" target="_blank" rel="noopener">유페이퍼</a></h3>
-      <p>국문 전자책(PDF·EPUB). 『아이폰 수리 엔지니어링』 9,900원 · 쿠우 크리스마스 4,900원 ·
+      <p>국문 전자책(PDF·EPUB). 『아이폰 수리 엔지니어링』 9,900원 · 쿠우 크리스마스·고양이·강아지 각 4,900원 ·
       초설 필사 노트 3,900원 · 『초설』 6,500원(승인 대기).</p>
     </div>
     <div class="card">
@@ -683,6 +690,11 @@ b_body = """
       <h3><a href="https://www.amazon.com/author/myeongeunoh" target="_blank" rel="noopener">아마존 KDP</a></h3>
       <p>영문 종이책·전자책. CHOSEOL Kindle $2.99·Paperback $9.99 · iPhone Repair Engineering Kindle $9.99·Paperback $24.99 ·
       Hanok Mornings Paperback $9.99.</p>
+    </div>
+    <div class="card">
+      <h3><a href="https://www.kpopangel.com/independent-musicians/gomgomhi" target="_blank" rel="noopener">KPopAngel 아티스트 프로필</a></h3>
+      <p>곰곰히(GOMGOMHI)를 해외 음악 사이트 KPopAngel에 독립 음악가로 소개한 페이지. 시집 『초설』과 9곡 OST(US$9.99, Gumroad),
+      YouTube·Instagram 공식 링크가 함께 실려 있습니다.</p>
     </div>
   </div>
 
@@ -771,8 +783,11 @@ EB_ROWS = [
      "US$4.99 on Gumroad and Payhip",
      '<a href="%s" target="_blank" rel="noopener">Gumroad</a> · <a href="%s" target="_blank" rel="noopener">Payhip</a> · <a href="/en-cou-kwave-christmas.html">page</a>' % (G["kwave"], PH["kwave"])),
     ("Cats &amp; Dogs — Learn Hangul &amp; Color with COU Panda", "20 cat and dog words · A4 32 pages · ages 4–7",
-     "US$4.99 on Gumroad and Payhip",
+     "US$4.99 on Gumroad and Payhip; Korean edition 4,900 KRW on Upaper",
      '<a href="%s" target="_blank" rel="noopener">Gumroad</a> · <a href="%s" target="_blank" rel="noopener">Payhip</a> · <a href="/en-cou-pets.html">page</a>' % (G["pets"], PH["pets"])),
+    ("The COU Panda &amp; Slow Korea Shelf", "Five printable books by COU Panda · 256 pages in five PDFs (Read Korea in Color 110 pp. · First Snow &amp; Winter 31 · K-Wave Christmas 31 · Cats &amp; Dogs 32 · Cozy Korea 52)",
+     "US$19.99 on Payhip (US$31.95 bought separately)",
+     '<a href="%s" target="_blank" rel="noopener">Payhip bundle</a>' % BUNDLE),
     ("Learn Hangul &amp; Color with COU Panda", "Consonants and vowels in stroke order · 100 pages",
      "US$4.99 on Gumroad",
      '<a href="%s" target="_blank" rel="noopener">Gumroad</a>' % G["hangul"]),
@@ -805,6 +820,7 @@ eb_body = """
     <div class="card">
       <h3><a href="https://payhip.com/gomgomhimusic" target="_blank" rel="noopener">Payhip</a></h3>
       <p>Five printable English PDFs: Read Korea in Color US$9.99 · Cozy Korea US$6.99 · three COU workbooks at US$4.99 each.
+      The five books also come as one bundle, <a href="https://payhip.com/b/pLjWc" target="_blank" rel="noopener">The COU Panda &amp; Slow Korea Shelf</a>, for US$19.99 (US$31.95 separately).
       US, Canada, EU and UK tax handled automatically.</p>
     </div>
     <div class="card">
@@ -816,6 +832,11 @@ eb_body = """
       <h3><a href="https://www.amazon.com/author/myeongeunoh" target="_blank" rel="noopener">Amazon</a></h3>
       <p>Paperbacks and Kindle editions: CHOSEOL Kindle $2.99 · Paperback $9.99 ·
       iPhone Repair Engineering Kindle $9.99 · Paperback $24.99 · Hanok Mornings Paperback $9.99.</p>
+    </div>
+    <div class="card">
+      <h3><a href="https://www.kpopangel.com/independent-musicians/gomgomhi" target="_blank" rel="noopener">KPopAngel artist profile</a></h3>
+      <p>GOMGOMHI (곰곰히) is listed as an independent musician on KPopAngel — the poetry collection <em>CHOSEOL: The First Snow</em>,
+      its nine-track OST (US$9.99 on Gumroad) and the official YouTube and Instagram links.</p>
     </div>
   </div>
 
