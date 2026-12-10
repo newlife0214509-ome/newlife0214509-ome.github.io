@@ -17,7 +17,8 @@ DATE = "2026-12-10"
 GR_VI = "https://gomgomhimusic.gumroad.com/l/learn-hangul-korean-daily-life-vietnamese"
 BOOKK_NO = "726902"
 UP_NO = "1234238"
-UP_URL = "https://loveinus.upaper.kr/content/" + UP_NO
+UP_URL = "https://loveinus.upaper.kr"
+UP_CONTENT = "https://loveinus.upaper.kr/content/" + UP_NO
 UP_PRICE = "4,900"
 
 SRC = io.open(os.path.join(ROOT, "book-cou-pets.html"), encoding="utf-8").read()
@@ -312,7 +313,7 @@ k_body = """
     <thead><tr><th>판본</th><th>가격</th><th>상태(2026-12-10)</th></tr></thead>
     <tbody>
       <tr><td><a href="{g}" target="_blank" rel="noopener">Gumroad PDF (해외·출력용)</a></td><td>US$4.99</td><td>판매 중 · 결제 즉시 내려받기</td></tr>
-      <tr><td><a href="{u}" target="_blank" rel="noopener">유페이퍼 PDF (국문)</a></td><td>{up}원</td><td>승인 대기 (도서번호 {upno}) — 승인 뒤 링크가 열립니다</td></tr>
+      <tr><td><a href="{u}" target="_blank" rel="noopener">유페이퍼 PDF (국문)</a></td><td>{up}원</td><td>승인 대기 (도서번호 {upno}) — 승인되면 {uc} 가 열립니다</td></tr>
       <tr><td>부크크 종이책 (A4 100쪽)</td><td>15,900원</td><td>심사 요청 (도서번호 {bkno}) — 승인·최종 입점 뒤 서점 판매</td></tr>
     </tbody>
   </table></div>
@@ -326,7 +327,7 @@ k_body = """
   <a href="/book-cou-pets.html">고양이·강아지</a> · <a href="/book-cou-kwave-christmas.html">K-한류 크리스마스</a> ·
   <a href="/book-cou-winter.html">첫눈·겨울</a> 편에 있습니다.</p>
 </article>
-""".format(g=GR_VI, u=UP_URL, up=UP_PRICE, upno=UP_NO, bkno=BOOKK_NO, faq=details_html(K_FAQ))
+""".format(g=GR_VI, u=UP_URL, uc=UP_CONTENT, up=UP_PRICE, upno=UP_NO, bkno=BOOKK_NO, faq=details_html(K_FAQ))
 
 write(K_PATH, head(K_TITLE, K_DESC, K_PATH, "ko", K_HREF, "ko_KR", "cou-vietnamese-cover.jpg",
                    1200, 1200, "쿠우와 함께하는 베트남어 첫 한글 + 한국생활 색칠 표지", K_GRAPH)
