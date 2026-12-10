@@ -19,6 +19,7 @@ GR_JA = "https://gomgomhimusic.gumroad.com/l/learn-hangul-korean-daily-life-japa
 GR_ZH = "https://gomgomhimusic.gumroad.com/l/learn-hangul-korean-daily-life-simplified-chinese"
 GR_MN = "https://gomgomhimusic.gumroad.com/l/learn-hangul-korean-daily-life-mongolian"
 GR_VI = "https://gomgomhimusic.gumroad.com/l/learn-hangul-korean-daily-life-vietnamese"
+PAYHIP = "https://payhip.com/b/G9TtW"  # 2026-12-10 OME(@ome5) Payhip 상점 등록분(US$4.99)
 
 SRC = io.open(os.path.join(ROOT, "book-cou-pets.html"), encoding="utf-8").read()
 HEADER = SRC[SRC.index('<a class="skip"'):SRC.index("</header>") + len("</header>")]
@@ -178,7 +179,7 @@ K_FAQ = [
     ("몇 쪽이고 어떤 판형인가요?",
      "A4(210×297mm) 100쪽, 내지 흑백입니다. 한 면에 한 장면, 뒷면은 빈 면이라 색칠이 다음 장으로 배지 않습니다. 16장면을 하루 한 장씩 채우면 24일, 한 달 남짓이면 책을 스스로 다 채웁니다."),
     ("어디서 살 수 있고 얼마인가요?",
-     "2026년 12월 10일 기준 — Gumroad US$4.99 판매 중(https://gomgomhimusic.gumroad.com/l/learn-hangul-korean-daily-life-japanese, 결제 즉시 PDF 내려받기)입니다. 부크크 종이책(A4 100쪽, 15,900원)은 부크크가 2026-12-10부터 종이책 등록을 하루 1권으로 제한해 접수 차례를 기다리고 있고, 유페이퍼 전자책은 이번에는 등록하지 않았습니다. 가격과 판매 상태는 각 판매처 표시를 따릅니다."),
+     "2026년 12월 10일 기준 — Gumroad US$4.99 판매 중(https://gomgomhimusic.gumroad.com/l/learn-hangul-korean-daily-life-japanese, 결제 즉시 PDF 내려받기)과 Payhip({p}, 같은 가격·같은 PDF)에서 판매 중입니다. 부크크 종이책(A4 100쪽, 15,900원)은 부크크가 2026-12-10부터 종이책 등록을 하루 1권으로 제한해 접수 차례를 기다리고 있고, 유페이퍼 전자책은 이번에는 등록하지 않았습니다. 가격과 판매 상태는 각 판매처 표시를 따릅니다."),
     ("아이와 어른이 함께 쓸 수 있나요?",
      "됩니다. 한 면에 낱말 두 개·문장 하나·색칠 그림 하나로 구성되어 있어, 어른은 문장을 소리 내어 읽고 아이는 색칠과 따라 쓰기를 맡는 식으로 함께 쓸 수 있습니다. 한글을 처음 접하는 성인 학습자도 혼자 하루 10분씩 쓸 수 있습니다."),
     ("인쇄해서 학급이나 가정에서 나눠 써도 되나요?",
@@ -236,7 +237,7 @@ k_body = """
         <li><b>대상</b><span>일본에서 온 유학생·근로자·주재원 가족 · 한국어 교사</span></li>
         <li><b>언어</b><span>한국어 + 일본어 병기 (모든 낱말에 뜻·로마자)</span></li>
         <li><b>출간</b><span>2026년 12월 10일</span></li>
-        <li><b>구매</b><span><a href="{g}" target="_blank" rel="noopener">Gumroad US$4.99 (판매 중)</a> · 부크크 종이책 15,900원 (등록 준비)</span></li>
+        <li><b>구매</b><span><a href="{g}" target="_blank" rel="noopener">Gumroad US$4.99 (판매 중)</a> · <a href="{p}" target="_blank" rel="noopener">Payhip US$4.99 (판매 중)</a> · 부크크 종이책 15,900원 (등록 준비)</span></li>
         <li><b>분류</b><span>유아·아동 › 학습/교양 · 외국어 › 한국어 / 해외: Korean alphabet for Japanese speakers</span></li>
       </ul>
       <p class="note" style="margin-top:16px"><b>English</b> — 영문 소개는
@@ -254,6 +255,7 @@ k_body = """
     장면은 실제로 자주 가는 곳으로만 골랐습니다 — 편의점에서 영수증을 받고, 지하철에서 갈아타고, 회사에서 월급날을 이야기합니다.</p>
     <div class="btnrow" style="margin:14px 0 0">
       <a class="btn primary" href="{g}" target="_blank" rel="noopener">Gumroad · US$4.99 바로 받기</a>
+      <a class="btn ghost" href="{p}" target="_blank" rel="noopener">Payhip · US$4.99</a>
       <a class="btn ghost" href="/books.html">책 목록에서 다른 판본 보기</a>
     </div>
   </div>
@@ -333,6 +335,7 @@ k_body = """
     <thead><tr><th>판본</th><th>가격</th><th>상태(2026-12-10)</th></tr></thead>
     <tbody>
       <tr><td><a href="{g}" target="_blank" rel="noopener">Gumroad PDF (해외·출력용)</a></td><td>US$4.99</td><td>판매 중 · 결제 즉시 내려받기</td></tr>
+      <tr><td><a href="{p}" target="_blank" rel="noopener">Payhip PDF (해외·출력용)</a></td><td>US$4.99</td><td>판매 중 · 결제 즉시 내려받기</td></tr>
       <tr><td>부크크 종이책 (A4 100쪽)</td><td>15,900원</td><td>등록 준비 — 부크크 종이책 일일 등록 한도(2026-12-10 정책 변경)로 접수 차례 대기</td></tr>
     </tbody>
   </table></div>
@@ -348,7 +351,7 @@ k_body = """
   <a href="/book-cou-vietnamese.html">베트남어</a> ·
   <a href="/book-cou-pets.html">고양이·강아지</a> 편에 있습니다.</p>
 </article>
-""".format(g=GR_JA, faq=details_html(K_FAQ))
+""".format(g=GR_JA, p=PAYHIP, faq=details_html(K_FAQ))
 
 write(K_PATH, head(K_TITLE, K_DESC, K_PATH, "ko", K_HREF, "ko_KR", "cou-japanese-cover.jpg",
                    1200, 1200, "쿠우와 함께하는 일본어 첫 한글 + 한국생활 색칠 표지", K_GRAPH)
@@ -376,7 +379,7 @@ E_FAQ = [
     ("How many pages and what size?",
      "A4 (210 × 297 mm), 100 pages, black-and-white interior. One scene per page with a blank page behind it, so markers never bleed through. One page a day fills the book in twenty-four days."),
     ("Where can I buy it and how much?",
-     "As of 10 December 2026: US$4.99 on Gumroad (https://gomgomhimusic.gumroad.com/l/learn-hangul-korean-daily-life-japanese), an instant PDF download. A Korean paperback (A4, 100 pages, 15,900 KRW) is being prepared for Bookk; Bookk limited paperback submissions to one a day from 10 December 2026, so it waits its turn. Prices follow each store's page."),
+     "As of 10 December 2026: US$4.99 on Gumroad (https://gomgomhimusic.gumroad.com/l/learn-hangul-korean-daily-life-japanese), an instant PDF download, and US$4.99 on Payhip ({p}) for the same PDF. A Korean paperback (A4, 100 pages, 15,900 KRW) is being prepared for Bookk; Bookk limited paperback submissions to one a day from 10 December 2026, so it waits its turn. Prices follow each store's page."),
     ("Can I print it for a class or my family?",
      "Yes. Print the PDF on A4 at home, or use it on a tablet. Sharing within a family or a classroom is fine; reselling the file or publishing it as your own is not."),
 ]
@@ -429,7 +432,7 @@ e_body = """
         <li><b>Format</b><span>A4 (210 × 297 mm) · 100 pages · PDF · black-and-white line art, color cover</span></li>
         <li><b>Languages</b><span>Korean + Japanese (every word with a Japanese meaning and a romanized pronunciation)</span></li>
         <li><b>Published</b><span>10 December 2026</span></li>
-        <li><b>Buy</b><span><a href="{g}" target="_blank" rel="noopener">Gumroad · US$4.99 (on sale)</a> · Korean paperback 15,900 KRW (Bookk, being prepared)</span></li>
+        <li><b>Buy</b><span><a href="{g}" target="_blank" rel="noopener">Gumroad · US$4.99 (on sale)</a> · <a href="{p}" target="_blank" rel="noopener">Payhip · US$4.99 (on sale)</a> · Korean paperback 15,900 KRW (Bookk, being prepared)</span></li>
         <li><b>Category</b><span>Education › Language learning · Korean for Japanese speakers · Coloring workbook</span></li>
       </ul>
       <p class="note" style="margin-top:16px">한국어 소개는 <a href="/book-cou-japanese.html">book-cou-japanese.html</a>에 있습니다.
@@ -446,6 +449,7 @@ e_body = """
     Ten minutes a day; the sixteen-scene tracker shows how far you have come.</p>
     <div class="btnrow" style="margin:14px 0 0">
       <a class="btn primary" href="{g}" target="_blank" rel="noopener">Get it on Gumroad · US$4.99</a>
+      <a class="btn ghost" href="{p}" target="_blank" rel="noopener">Payhip · US$4.99</a>
       <a class="btn ghost" href="/en-books.html">All books</a>
     </div>
   </div>
@@ -516,6 +520,7 @@ e_body = """
     <thead><tr><th>Edition</th><th>Price</th><th>Status (10 December 2026)</th></tr></thead>
     <tbody>
       <tr><td><a href="{g}" target="_blank" rel="noopener">Gumroad PDF</a></td><td>US$4.99</td><td>On sale · instant download</td></tr>
+      <tr><td><a href="{p}" target="_blank" rel="noopener">Payhip PDF</a></td><td>US$4.99</td><td>On sale · instant download</td></tr>
       <tr><td>Bookk paperback (A4, 100 pages)</td><td>15,900 KRW</td><td>Being prepared — Bookk limited paperback submissions to one a day from 10 December 2026</td></tr>
     </tbody>
   </table></div>
@@ -527,7 +532,7 @@ e_body = """
   <p style="margin-top:26px">Every title is listed on the <a href="/en-books.html">book list</a>; the author page is
   <a href="/author-oh-myeongeun.html">here</a>.</p>
 </article>
-""".format(g=GR_JA, faq=details_html(E_FAQ))
+""".format(g=GR_JA, p=PAYHIP, faq=details_html(E_FAQ))
 
 write(E_PATH, head(E_TITLE, E_DESC, E_PATH, "en", E_HREF, "en_US", "cou-japanese-cover.jpg",
                    1200, 1200, "Learn Hangul & Korean Daily Life with COU Panda — Japanese Edition cover", E_GRAPH)
