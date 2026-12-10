@@ -612,7 +612,7 @@ B_ROWS = [
      "Kindle $9.99 · Paperback $24.99 (아마존)",
      '<a href="%s" target="_blank" rel="noopener">Kindle</a> · <a href="%s" target="_blank" rel="noopener">Paperback</a> · <a href="/en-iphone-repair.html">영문 페이지</a>' % (AMZ["tech_k"], AMZ["tech_p"])),
     ("Hanok Mornings", "컬러링북 · 한옥 골목 48장 · 108쪽 · 페이지마다 한국어 단어 하나",
-     "아마존 Paperback US$9.99 · Gumroad PDF US$6.99 · Payhip(Cozy Korea 계열) US$6.99",
+     "아마존 Paperback US$9.99 · Gumroad 인쇄용 PDF US$6.99",
      '<a href="%s" target="_blank" rel="noopener">아마존</a> · <a href="%s" target="_blank" rel="noopener">Gumroad PDF</a> · <a href="/hanok-mornings.html">국문 페이지</a> · <a href="/en-hanok-mornings.html">영문</a>' % (AMZ["hanok"], G["hanok"])),
     ("Read Korea in Color", "그림사전 컬러링북 · 장면 50 · 낱말 400 · 110쪽 (영문판)",
      "Payhip US$9.99 · Gumroad US$9.99",
