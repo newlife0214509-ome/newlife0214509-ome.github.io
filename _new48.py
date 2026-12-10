@@ -113,7 +113,7 @@ def head(title, desc, path, lang, hreflang, og_locale, og_image, og_w, og_h, og_
 <meta name="geo.position" content="36.797896;127.105141">
 <link rel="icon" href="/images/fixu-logo.jpg">
 <link rel="apple-touch-icon" href="/images/fixu-logo.jpg">
-<link rel="stylesheet" href="/assets/style.css?v=20261204a">
+<link rel="stylesheet" href="/assets/style.css?v=20261211a">
 <script type="application/ld+json">
 {ld}
 </script>
