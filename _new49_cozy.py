@@ -212,7 +212,7 @@ K_FAQ = [
     ("그림 뒤에 무엇이 있나요?",
      "그림이 끝나면 짧은 한국어 힐링 문구 한 줄이 회색으로 놓인 면이 따라옵니다. 마커 잉크가 배어 나와도 다음 그림이 아니라 이 문구 면으로 가도록 만든 구성입니다. 여는 페이지에는 색을 미리 시험해 보는 칸도 있습니다."),
     ("인쇄는 어떻게 하나요?",
-     "PDF를 100% 배율(‘페이지에 맞추기’ 해제)로 A4나 US Letter 흰 종이에 인쇄하세요. 가는 선에는 색연필이 가장 부드럽게 올라가고, 마커를 쓸 때는 페이지 아래에 여분 종이 한 장을 받치면 충분합니다."),
+     "US Letter(8.5×11) 흰 종이에 100% 배율로 인쇄하세요. A4로 뽑을 때는 ‘페이지에 맞추기’를 켜야 좌우가 잘리지 않습니다(약 97%). 가는 선에는 색연필이 가장 부드럽게 올라가고, 마커를 쓸 때는 페이지 아래에 여분 종이 한 장을 받치면 충분합니다."),
     ("한국어를 배울 수 있나요?",
      "색칠하면서 자연스럽게 만나도록 했습니다. 장면마다 한국어 제목이 붙어 있고, 여는 페이지에서 한옥(hanok)·마당(madang)·진돗개(jindotgae)·고양이(goyangi)·찻집(chatjip)·등불(deungbul)·서점(seojeom)·온돌(ondol) 여덟 낱말을 로마자와 뜻으로 익힙니다. 교재가 아니라, 교재가 되다 만 색칠북입니다."),
     ("어디서 살 수 있고 얼마인가요?",
@@ -282,7 +282,7 @@ k_body = """
         <li><b>대상</b><span>어른 · 청소년 · 어른과 함께 칠하는 아이</span></li>
         <li><b>언어</b><span>영문 본문 + 장면마다 한글 제목(여는 페이지에 한국어 낱말 8개)</span></li>
         <li><b>상표</b><span>쿠우(COU) 캐릭터 국내 상표 제40-2407604호</span></li>
-        <li><b>출간</b><span>2026년 12월 11일 (Gumroad PDF)</span></li>
+        <li><b>출간</b><span>2026년 12월 11일 (Gumroad·Payhip PDF)</span></li>
         <li><b>구매</b><span><a href="{gr}" target="_blank" rel="noopener">Gumroad US$6.99 (판매 중)</a> · <a href="{ph}" target="_blank" rel="noopener">Payhip US$6.99 (판매 중)</a> · 아마존 KDP 종이책 US$9.99 (등록 준비)</span></li>
         <li><b>분류</b><span>취미·실용 › 컬러링북 · 어린이/청소년 › 색칠공부 / 해외: Coloring books for grown-ups · South Korea</span></li>
       </ul>
@@ -342,7 +342,7 @@ k_body = """
 
   <h2>인쇄해서 칠하기</h2>
   <ul>
-    <li><b>100% 배율</b> — 인쇄 창에서 ‘페이지에 맞추기’를 끄고 A4나 US Letter 흰 종이에 그대로 뽑습니다. 8.5×11인치라 A4보다 조금 작게 들어갑니다.</li>
+    <li><b>100% 배율</b> — US Letter(8.5×11) 흰 종이에 그대로 뽑습니다. A4로 뽑을 때는 ‘페이지에 맞추기’를 켜야 좌우가 잘리지 않습니다(약 97%).</li>
     <li><b>색연필</b> — 가는 선에는 색연필이 가장 부드럽게 올라갑니다.</li>
     <li><b>마커</b> — 그림 뒤가 문구 면이라 조금 배어도 다음 그림으로 가지 않습니다. 아래에 여분 종이 한 장이면 충분합니다.</li>
     <li><b>태블릿</b> — 0.9MB의 가벼운 파일이라 폰·태블릿에서도 바로 열립니다.</li>
@@ -418,7 +418,7 @@ E_FAQ = [
     ("What is on the back of each picture?",
      "A page holding one short Korean healing phrase in light grey. So a little marker show-through lands on a phrase, not on the next drawing. The opening pages include a color-test strip as well."),
     ("How do I print it?",
-     "Print at 100% scale (turn off \"fit to page\") on A4 or US Letter white paper. Colored pencils give the softest result on these fine lines; with markers, a spare sheet behind the page is plenty."),
+     "Print on US Letter (8.5 × 11) white paper at 100% scale. On A4, keep \"fit to page\" on so the sides are not clipped (about 97%). Colored pencils give the softest result on these fine lines; with markers, a spare sheet behind the page is plenty."),
     ("Can I learn some Korean from it?",
      "A little, without trying. Every scene carries its Korean title, and the how-to-use page teaches eight words with romanization — hanok, madang, jindotgae, goyangi, chatjip, deungbul, seojeom, ondol. It is a small Korean lesson that happens to be a coloring book."),
     ("Where can I buy it and how much?",
@@ -489,7 +489,7 @@ e_body = """
         <li><b>For</b><span>Adults, teens, and children coloring with a grown-up</span></li>
         <li><b>Language</b><span>English text, with the Korean title of every scene (eight Korean words on the how-to-use page)</span></li>
         <li><b>Trademark</b><span>COU the panda — Korean trademark registration no. 40-2407604</span></li>
-        <li><b>Published</b><span>11 December 2026 (PDF on Gumroad)</span></li>
+        <li><b>Published</b><span>11 December 2026 (PDF on Gumroad and Payhip)</span></li>
         <li><b>Buy</b><span><a href="{gr}" target="_blank" rel="noopener">Gumroad · US$6.99 (on sale)</a> · <a href="{ph}" target="_blank" rel="noopener">Payhip · US$6.99 (on sale)</a> · Amazon KDP paperback US$9.99 (being prepared)</span></li>
         <li><b>Category</b><span>Crafts, Hobbies &amp; Home › Coloring Books for Grown-Ups · Children's › Coloring Books · Travel › South Korea</span></li>
       </ul>
@@ -548,7 +548,7 @@ e_body = """
 
   <h2>Printing it at home</h2>
   <ul>
-    <li><b>100% scale</b> — turn off "fit to page" and print on A4 or US Letter white paper. US Letter is the exact size; A4 prints it a touch smaller.</li>
+    <li><b>100% scale</b> — US Letter is the exact size, so print at 100%. On A4, keep "fit to page" on or the sides will be clipped.</li>
     <li><b>Colored pencils</b> — the softest result on these fine lines.</li>
     <li><b>Markers</b> — the back of each picture is a phrase page, so a little show-through never lands on another drawing. A spare sheet behind the page is plenty.</li>
     <li><b>Tablet</b> — the file is 0.9 MB, so it opens straight on a phone or tablet.</li>
