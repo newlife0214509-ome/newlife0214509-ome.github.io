@@ -9,7 +9,7 @@
 사실 근거(모두 사이트에 이미 실려 있던 확인값):
 - CHOSEOL 영문 Kindle US$4.99 ASIN B0HTKHCX8T · Paperback US$12.99 ASIN B0HV2M4N6R
   ISBN 979-8-14872-663-0, 132편 6부 172쪽, 2026-12-07 출간.
-- 초설 OST 1집: 9곡 31분 59초 MP3 320kbps + 라이너노트, Gumroad US$9.99, 2026-12-07 판매 개시.
+- 초설 OST 1집: 9곡 31분 59초 MP3 320kbps + 라이너노트, Gumroad US$6.99, 2026-12-07 판매 개시.
 - Hanok Mornings: Paperback US$9.99, 108쪽, ISBN 979-8-14981-591-3, ASIN B0HV5G8HG6, 48장 1단어.
 - 아이폰 수리 엔지니어링: 전자책 유페이퍼 15,900원 책키 356487 판매 중(2026-12-21 공식 출간일),
   종이책 부크크 27,000원 718390 2026-12-09 판매 개시(ISBN 979-11-12-39421-7). 영문판 iPhone Repair Engineering은 KDP In review.
