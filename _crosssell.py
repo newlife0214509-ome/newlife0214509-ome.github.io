@@ -91,7 +91,7 @@ HANOK_KO = dict(
 TECH_EN = dict(
     title="iPhone Repair Engineering",
     hook="How iPhones fail and how to decide: 25 chapters, 50 diagrams, 66 tables — not a teardown manual.",
-    price="Kindle US$9.99 · Paperback US$24.99 — in review at Amazon KDP (7 Dec 2026)",
+    price="Kindle US$8.99 · Paperback US$24.99 — Amazon KDP",
     img=("/assets/book-iphone-repair-en-cover.jpg", 900, 1440,
          "Cover of iPhone Repair Engineering by Myeongeun Oh"),
     buys=[],

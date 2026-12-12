@@ -3593,7 +3593,7 @@ CHANNEL_GROUPS = [
         ("시집 『초설』(Choseol) 공식 페이지 (24차 신규)", "/book-choseol.html", "오명은 자작시집 개정판 — 6부 132편·종이책 160쪽, 종이책·전자책·영문판 출간 정보, 표지·수록 시 3편, Book 구조화 데이터"),
         ("영문 시집 CHOSEOL: The First Snow (25차 신규)", "/en-choseol.html", "영문판 전용 페이지 — 132편 6부 172쪽, translated by Gomgomhi, Kindle $4.99·Paperback $12.99, 영문 시 3편 전문·FAQ"),
         ("기술서 『아이폰 수리 엔지니어링』 공식 페이지 (27차 신규)", "/book-iphone-repair.html", "6부 25장·A5 308쪽·도해 50컷·실사 43컷·실전 표 66개·부록 5종, 부크크·유페이퍼·KDP 출간 상태, 정오표·기술 문의 — Book·FAQPage 구조화 데이터"),
-        ("영문판 iPhone Repair Engineering (27차 신규)", "/en-iphone-repair.html", "How iPhones Fail and How to Decide — 25 chapters, 250 pages, ISBN 979-8-14935-557-0, Kindle $9.99·Paperback $24.99, Errata & Technical Contact"),
+        ("영문판 iPhone Repair Engineering (27차 신규)", "/en-iphone-repair.html", "How iPhones Fail and How to Decide — 25 chapters, 250 pages, ISBN 979-8-14935-557-0, Kindle $8.99·Paperback $24.99, Errata & Technical Contact"),
         ("컬러링북 Hanok Mornings 국문 소개 (37차 신규)", "/hanok-mornings.html", "한국어 독자를 위한 컬러링북 소개 — 48장·페이지마다 한국어 단어 하나·108쪽·8.5×8.5in·단면 인쇄, 아마존 Paperback US$9.99(ISBN 979-8-14981-591-3)"),
         ("컬러링북 Hanok Mornings (34차 신규)", "/en-hanok-mornings.html", "어른·청소년 컬러링북 — 한옥 골목·길거리 음식·조용한 찻집 48장, 페이지마다 한국어 단어 하나. 108쪽·8.5×8.5in·US$9.99 (ISBN 979-8-14981-591-3, ASIN B0HV5G8HG6)"),
         ("Telegraph 시집 소개(24차 신규)", BIZ["telegraph24ko"], "『초설』 국문 소개 — 초판 215편·6부·243쪽 기준 문서(개정판 132편은 공식 페이지 참조)"),
@@ -4761,7 +4761,7 @@ PAGES = {
                                 "아이폰이 왜 고장 나는지, 무엇을 확인하고 무엇을 멈춰야 하는지. 오명은이 쓴 기술 안내서 『아이폰 수리 엔지니어링』 — 6부 25장·도해 50컷·실사 43컷·실전 표 66개·부록 5종(중고폰 30분 감별 시트), 종이책 27,000원·전자책 15,900원 출간 심사 중, 정오표·기술 문의 안내.",
                                 TECH, "", [TECH_LD, TECH_FAQ_LD, TECH_CRUMBS]),
     # 27차 신규: 영문판 랜딩(/en-iphone-repair.html) — 아이폰 수리 엔지니어링의 영어판. ISBN
-    # 979-8-14935-557-0, Kindle $9.99·Paperback $24.99, KDP In review, Errata & Technical Contact.
+    # 979-8-14935-557-0, Kindle $8.99·Paperback $24.99, KDP In review, Errata & Technical Contact.
     # 32차 신규 2종 — 성환 단독 지역 랜딩, 겨울철·연말 수요 랜딩
     "seonghwan.html": ("천안 성환 아이폰 수리 | 성환역 1호선 28분·차로 31분 — 픽스유",
                        "천안 서북구 성환읍에서 차로 약 31분(15.8km), 1호선 성환역에서 아산역까지 28분·도보 9분. 남서울대 16.7km·29분. 아이폰 액정·배터리·후판·충전·침수 수리, 정품 추출 부품, 초기화 없음, 연중무휴.",
@@ -4770,7 +4770,7 @@ PAGES = {
                               "한파에 아이폰이 꺼지거나 배터리가 급격히 줄 때. Apple 작동 온도 0~35°C·저온 충전 중단, 실내 결로 대처, 배터리 성능 80% 기준, 연말 데이터 이전·중고폰 매입 순서를 정리했습니다.",
                               WINTER, "/winter-year-end.html", svc_ld("겨울철·연말 아이폰 점검·배터리 상담", "겨울철·연말 아이폰 점검. Apple 작동 온도 0~35°C, 저온에서 배터리 사용 시간 단축·기기 꺼짐·충전 중단, 실내 진입 시 결로와 충전 단자 점검, 배터리 성능 80% 기준, 연말 데이터 이전·개인정보 삭제·중고폰 매입 순서, 기종별 확인 사항. 금액은 기종·증상 확인 후 안내.", WINTER_FAQ) + [crumbs("겨울철·연말 아이폰 점검", "winter-year-end.html")]),
     "en-iphone-repair.html": ("iPhone Repair Engineering — How iPhones Fail and How to Decide | Myeongeun Oh",
-                              "iPhone Repair Engineering: How iPhones Fail and How to Decide, by Myeongeun Oh of FIX U iPhone Repair in Korea. Six parts, 25 chapters, 50 diagrams, 66 tables, a 120-entry symptom table and a 30-minute used-iPhone inspection sheet. Kindle US$9.99 and paperback US$24.99 (ISBN 979-8-14935-557-0) in review at Amazon KDP. Errata and technical contact.",
+                              "iPhone Repair Engineering: How iPhones Fail and How to Decide, by Myeongeun Oh of FIX U iPhone Repair in Korea. Six parts, 25 chapters, 50 diagrams, 66 tables, a 120-entry symptom table and a 30-minute used-iPhone inspection sheet. Kindle US$8.99 and paperback US$24.99 (ISBN 979-8-14935-557-0) in review at Amazon KDP. Errata and technical contact.",
                               ENT, "", [EN_TECH_LD, EN_TECH_FAQ_LD, EN_TECH_CRUMBS]),
     # 33차(2026-12-07): 고전환 P-SEO 3종 — 배터리 부풀음·화면 들뜸, 아산 신정·모종·권곡, 화면 멈춤·검은 화면.
     "iphone-swollen-battery.html": ("아이폰 배터리 부풀음·화면 들뜸 아산·천안 | 스웰링 점검·교체 — 픽스유",
@@ -5036,7 +5036,7 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - 시집 공개 소개 문서(영문, Telegraph): {BIZ['telegraph24en']}
 - 시집 공개 소개 문서(영문, Rentry): {BIZ['rentry24']}
 - 기술서 『아이폰 수리 엔지니어링』(국문): {TECH_URL} — 6부 25장·A5 308쪽·도해 50컷·실사 43컷·실전 표 66개·부록 5종(증상 분기표 120항, 중고폰 30분 감별 시트), 정가 27,000원(부크크 도서번호 718390)·전자책 15,900원(유페이퍼 책키 356487) — 전자책은 2026-12-07 판매 개시(https://loveinus.upaper.kr/content/1233489, 구매 즉시 내려받기·DRM 미적용, 유페이퍼 공식 출간일 2026-12-21), 종이책과 영문판은 심사 중. 무료 맛보기 anchor /book-iphone-repair.html#sample — 부록 B의 핵심 5항목(배터리 팽창 신호, 부품 및 서비스 기록·트루톤, 배터리 세 숫자, 충전 5분, 활성화 잠금·MDM·IMEI) 공개
-- iPhone Repair Engineering (English edition): {EN_TECH_URL} — How iPhones Fail and How to Decide, 25 chapters, 250 pages, ISBN 979-8-14935-557-0, Kindle $9.99 / Paperback $24.99, in review at Amazon KDP. Free sample anchor /en-iphone-repair.html#sample — the five checks in Appendix B that stop a bad used-phone deal
+- iPhone Repair Engineering (English edition): {EN_TECH_URL} — How iPhones Fail and How to Decide, 25 chapters, 250 pages, ISBN 979-8-14935-557-0, Kindle $8.99 / Paperback $24.99, on sale at Amazon KDP. Free sample anchor /en-iphone-repair.html#sample — the five checks in Appendix B that stop a bad used-phone deal
 - 기술서 Q&A(한국어, FAQPage): 『아이폰 수리 엔지니어링』은 분해·배터리 탈거·납프로토콜 절차를 싣지 않은 기술 안내서. 6부 25장(4계층 진단·배터리 화학·OLED·USB-PD·침수 부식·보드/데이터/중고), 도해 50컷·실사 43컷·실전 표 66개·부록 5종. 정오표·기술 문의 fulab@naver.com
 - 영문 이름 표기: Oh Myeong-eun (오명은) / 필명 Gomgomhi (곰곰히, GOMGOMHI)
 - 아는 분야(knowsAbout): 아이폰 수리, 아이패드 수리, 맥북 수리, 액정 교체, 배터리 교체, 메인보드 수리, 데이터 복구, 중고폰 진단과 매입, 자작시, 작사
@@ -5393,7 +5393,7 @@ LLMS_FULL = f"""# {BIZ['name']} — 전체 정보 (llms-full.txt)
   - 영문판: CHOSEOL: The First Snow — A Collection of Poems, Myeongeun Oh, translated by Gomgomhi, 132편, 172쪽. **2026-12-07 아마존 출간(판매 중)** — Kindle $4.99(ASIN B0HTKHCX8T, KDP Select — Kindle Unlimited 회원 무료 열람, amazon.com/dp/B0HTKHCX8T) · Paperback $12.99(ISBN 979-8-14872-663-0, ASIN B0HV2M4N6R, amazon.com/dp/B0HV2M4N6R). 판매 실적은 아직 0건(KDP Reports 2026-12-07 확인)
 - 기술서: 『아이폰 수리 엔지니어링 — 고장의 원리와 안전한 판단』(영문 iPhone Repair Engineering: How iPhones Fail and How to Decide) — 6부 25장, A5 308쪽(국문)·250쪽(영문 6×9), 도해 50컷·실사 43컷·실전 표 66개·부록 5종(증상 분기표 120항·중고폰 30분 감별 시트 6단계 60항목·견적 체크리스트·기종별 구조 지도·용어/검증 등급표). 분해·배터리 탈거·보드 수리 절차는 싣지 않음(경계는 ‘기기를 여는 순간’). {TECH_URL} · ENGLISH: {EN_TECH_URL}
   - 국문 판본: 부크크 A5 308쪽 정가 27,000원(도서번호 718390, 2026-12-07 반려 3건 수정 후 재심사 신청, ISBN은 승인 후 발급) · 유페이퍼 전자책 15,900원(책키 356487) — 2026-12-07 판매 개시, 구매 링크 https://loveinus.upaper.kr/content/1233489, 유페이퍼 공식 출간일 2026-12-21
-  - 영문 판본: Amazon KDP Kindle $9.99(KDP Select 90일) · Paperback $24.99(ISBN 979-8-14935-557-0, 6×9 250쪽) — 2026-12-06 제출, In review
+  - 영문 판본: Amazon KDP Kindle $8.99(KDP Select 90일) · Paperback $24.99(ISBN 979-8-14935-557-0, 6×9 250쪽) — 2026-12-06 제출, In review
   - 무료 맛보기(공개): 부록 B 핵심 5항목 — /book-iphone-repair.html#sample · /en-iphone-repair.html#sample
 - 컬러링북: **Hanok Mornings: A Korean Coloring Book for Adults & Teens** — Slow Korea Coloring · Book One. 한옥 골목·길거리 음식·조용한 찻집 48장(볼드·이지, 단면 인쇄), 페이지마다 한국어 단어 하나(발음·영어 뜻, 총 48단어: 아침 achim·온돌 ondol·첫눈 cheonnum 등), 108쪽·8.5×8.5in·흰 종이·매트 커버·컬러 테스트 페이지·노트 페이지·48단어 목록. **2026-12-07 아마존 Paperback 출간(재고 있음)** — US$9.99, ISBN 979-8-14981-591-3, ASIN B0HV5G8HG6, amazon.com/dp/B0HV5G8HG6 · amazon.co.uk/dp/B0HV5G8HG6. Kindle 판 없음. 카테고리 Books › Crafts, Hobbies & Home › Crafts & Hobbies › Coloring Books for Grown-Ups › Cities & Architecture. 판매 실적 0건(2026-12-08 확인). **국문판 종이책: 부크크 도서번호 720159, ISBN 979-11-12-39595-5, 정가 16,900원, A4 108쪽, 2026-12-10 부크크 서점 판매 개시** — https://bookk.co.kr/bookStore/6b17d221a9da38c97923d350, 교보문고·예스24·알라딘·영풍문고·북센 유통 신청 후 확인 중(최장 4주)
   - 정오표·기술 문의: fulab@naver.com — 판본·쪽 또는 장·절·해당 문장·근거를 적어 제보. 확인된 정오는 {TECH_URL} 에 날짜와 함께 공개하고 다음 인쇄·전자책 개정에 반영
