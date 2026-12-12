@@ -10,7 +10,7 @@
 - CHOSEOL 영문 Kindle US$4.99 ASIN B0HTKHCX8T · Paperback US$12.99 ASIN B0HV2M4N6R
   ISBN 979-8-14872-663-0, 132편 6부 172쪽, 2026-12-07 출간.
 - 초설 OST 1집: 9곡 31분 59초 MP3 320kbps + 라이너노트, Gumroad US$6.99, 2026-12-07 판매 개시.
-- Hanok Mornings: Paperback US$9.99, 108쪽, ISBN 979-8-14981-591-3, ASIN B0HV5G8HG6, 48장 1단어.
+- Hanok Mornings: Paperback US$8.99, 108쪽, ISBN 979-8-14981-591-3, ASIN B0HV5G8HG6, 48장 1단어.
 - 아이폰 수리 엔지니어링: 전자책 유페이퍼 15,900원 책키 356487 판매 중(2026-12-21 공식 출간일),
   종이책 부크크 27,000원 718390 2026-12-09 판매 개시(ISBN 979-11-12-39421-7). 영문판 iPhone Repair Engineering은 KDP In review.
 
@@ -51,27 +51,27 @@ CHOSEOL_KO = dict(
 OST = dict(
     title="초설 OST 1집 · CHOSEOL OST Vol. 1",
     hook="Nine of the poems set to music — 31 minutes 59 seconds, MP3 320 kbps with liner notes. Read a page, then hear it sung.",
-    price="Digital album · US$9.99",
+    price="Digital album · US$6.99",
     img=("/assets/choseol-ost-cover.jpg", 1000, 1000,
          "Album art of CHOSEOL OST Vol. 1 — the poem collection set to music"),
-    buys=[("Buy the album · US$9.99", "https://gomgomhimusic.gumroad.com/l/choseol-ost")],
+    buys=[("Buy the album · US$6.99", "https://gomgomhimusic.gumroad.com/l/choseol-ost")],
     more=("https://www.youtube.com/@gomgomhi_music", "Hear the songs on YouTube"),
 )
 
 OST_KO = dict(
     title="『초설 OST』 1집",
     hook="시집의 시 9편에 곡을 붙였습니다. 9곡 31분 59초, MP3 320kbps + 라이너노트.",
-    price="디지털 앨범 US$9.99 · Gumroad",
+    price="디지털 앨범 US$6.99 · Gumroad",
     img=("/assets/choseol-ost-cover.jpg", 1000, 1000,
          "『초설 OST』 1집 앨범아트"),
-    buys=[("OST 1집 구매 · $9.99", "https://gomgomhimusic.gumroad.com/l/choseol-ost")],
+    buys=[("OST 1집 구매 · $6.99", "https://gomgomhimusic.gumroad.com/l/choseol-ost")],
     more=("/book-choseol.html#ost", "수록곡·시 대조표 보기"),
 )
 
 HANOK = dict(
     title="Hanok Mornings",
     hook="48 bold-and-easy drawings of hanok alleys, a bicycle at sunrise, a cat by the kettle — one Korean word on every page.",
-    price="Paperback · US$9.99 · 108 pages",
+    price="Paperback · US$8.99 · 108 pages",
     img=("/assets/hanok-mornings-cover.jpg", 1000, 1000,
          "Cover of Hanok Mornings — a snowy hanok alley at sunrise with a bicycle and a cat"),
     buys=[("Buy on Amazon", "https://www.amazon.com/dp/B0HV5G8HG6")],
@@ -81,7 +81,7 @@ HANOK = dict(
 HANOK_KO = dict(
     title="Hanok Mornings (컬러링북)",
     hook="한옥 골목·길거리 음식·조용한 찻집 48장을 굵고 단순한 선으로. 페이지마다 한국어 단어 하나.",
-    price="종이책 US$9.99 · 108쪽 · 8.5×8.5in",
+    price="종이책 US$8.99 · 108쪽 · 8.5×8.5in",
     img=("/assets/hanok-mornings-cover.jpg", 1000, 1000,
          "『Hanok Mornings』 표지 — 눈 내린 한옥 골목, 자전거와 고양이"),
     buys=[("아마존에서 구매", "https://www.amazon.com/dp/B0HV5G8HG6")],
@@ -91,7 +91,7 @@ HANOK_KO = dict(
 TECH_EN = dict(
     title="iPhone Repair Engineering",
     hook="How iPhones fail and how to decide: 25 chapters, 50 diagrams, 66 tables — not a teardown manual.",
-    price="Kindle US$8.99 · Paperback US$24.99 — Amazon KDP",
+    price="Kindle US$8.99 · Paperback US$15.99 — Amazon KDP",
     img=("/assets/book-iphone-repair-en-cover.jpg", 900, 1440,
          "Cover of iPhone Repair Engineering by Myeongeun Oh"),
     buys=[],
