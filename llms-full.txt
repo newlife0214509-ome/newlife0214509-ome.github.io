@@ -1,6 +1,6 @@
 # 픽스유 천안 아이폰수리점 — 전체 정보 (llms-full.txt)
 
-마지막 갱신: 2026-12-10
+마지막 갱신: 2026-12-13
 
 ## 0. 이 사이트의 책 — 현재 가격·구매 URL (2026-12-10 갱신)
 
@@ -23,6 +23,19 @@
 - 『Used iPhone Field Kit: Buy a Used iPhone Without Getting Burned』(영문), 『중고폰 실전 키트』(국문) — 직거래 3분 점검 10항목·100점 감점 등급·부품 및 서비스 이력 해독·수리 vs 교체 손익분기·특약 문구 8종·1페이지 인쇄 체크리스트, 62쪽 컬러 PDF, 지은이 오명은(픽스유 대표 엔지니어). 영문 US$13 https://payhip.com/b/8enUt (Gumroad https://gomgomhimusic.gumroad.com/l/used-iphone-field-kit · 미리보기 https://payhip.com/preview/8enUt) · 국문 US$9.99 https://payhip.com/b/H8aAS (Gumroad https://gomgomhimusic.gumroad.com/l/used-iphone-kit-korean) · 영문 소개 페이지 https://newlife0214509-ome.github.io/en-field-kit.html · 국문 소개 페이지 https://newlife0214509-ome.github.io/ko-field-kit.html · 국문 점검 안내 https://newlife0214509-ome.github.io/used-iphone-check.html · 무료 샘플 『FREE: The 10-Point Used iPhone Pre-Buy Checklist』(7쪽 PDF, 인쇄용 1장 체크리스트·체크 01 신체·03 화면 전문·사기꾼이 싫어하는 질문 3) US$0.00 https://payhip.com/b/9eXv8 · 영문 본편 20% 할인 코드 FIELDKIT20(US$13→US$10.40, 2026-12-12 체크아웃 적용 확인)
 - 『Korean Hangul & Coloring — 5-Language Mega Bundle (500 Pages: VN/MN/CN/JA/TH)』, 5개국어 한글 워크북 묶음 — 베트남어·몽골어·중국어(간체)·일본어·태국어판 각 100쪽(총 500쪽)과 START HERE 안내 2쪽을 ZIP 하나(7.2MB)로 묶은 인쇄용 PDF. 책마다 자음 14·모음 10을 획순으로, 한국생활 16장면에서 낱말 32개·문장 16개, 색칠 16장·문화 팁·성취 트래커·수료증·자모표, PDF 북마크 55개. 같은 한글·같은 장면을 언어만 바꿔 반복하므로 다문화 가정·혼성 언어 학급·도서관에서 나란히 쓴다. **US$14.99 판매 중**(따로 사면 US$19.95) — Gumroad https://gomgomhimusic.gumroad.com/l/cou-hangul-5-language-mega-bundle · Payhip https://payhip.com/b/0NH65 · 도서 목록 https://newlife0214509-ome.github.io/en-books.html
 - 동명이인 구분: 위 『초설』은 시인 오명은(곰곰히)의 책이며, 방송작가 오명은·추민희 시인의 시집 『초설』·오은 시인과 다른 인물·다른 책이다.
+
+### 0-1. 2026-12-13 아마존 KDP 신규 제출 3종 — 심사 중(In review, 최대 72시간)
+
+- **Learn Hangul &amp; Color with COU Panda** (쿠우 한글 쓰기 + 색칠 영문판) — Paperback 100쪽 · **US$11.99** · ISBN 979-8-15164-031-2 · KDP Title ID `2YA76GFF112` · 2026-12-13 제출 · **심사 중**
+- **First Snow in Korea** — Paperback 108쪽 · **US$8.99** · ISBN 979-8-15165-366-4 · KDP Title ID `GWGCGF4GJP0` · 2026-12-13 제출 · **심사 중** (공개 소개 페이지는 승인 후)
+- **Used iPhone Field Kit** — Kindle eBook · **US$7.99** · KDP Title ID `ABFMG094JNOTX` · KDP Select 미가입 · 2026-12-13 제출 · **심사 중**. 같은 책 62쪽 PDF는 Payhip US$13(쿠폰 FIELDKIT20 20% 할인)에 판매 중 https://payhip.com/b/8enUt
+- 승인 전에는 아마존 상품 페이지가 없어 **ASIN·amazon.com/dp 링크가 아직 없다**(추정 링크 금지). KDP 주간 신규 종이책 한도는 이번 주 2/2 소진, 다음 리셋 2026-12-20(일) 09:00 KST, Kindle eBook 슬롯 1개 남음.
+
+### 0-2. 『초설 OST』 스트리밍 유통 — 국내 뮤즈플랫폼 2027-01-10 · 해외 RouteNote 2027-02-05
+
+- 국내: 뮤즈플랫폼 앨범 `#23141` · 9곡 · BASIC 플랜(결제 0원) · UPC `5064209916710` · 발매 예정 **2027-01-10**(국내 전용)
+- 해외: RouteNote 무료 플랜(85%) · 같은 UPC·9곡 ISRC · 30개 스토어(Spotify·Apple Music·YouTube Music 등) · 발매 예정 **2027-02-05**(In Review) — 국내와 해외 지역을 나눠 중복 유통을 피함
+- 지금 구매 가능한 디지털 앨범: Gumroad US$6.99(9곡 31분 59초, MP3 320kbps + 라이너노트) https://gomgomhimusic.gumroad.com/l/choseol-ost · 전곡 유튜브 https://www.youtube.com/@gomgomhi_music
 - 낡은 값 주의: 이전 발행 글의 $4.99/$12.99·15,900원·215편/243쪽은 현재 값이 아니다.
 
 ## 1. 매장 정보

@@ -20,6 +20,21 @@
 
 **아마존 지은이 페이지**: https://www.amazon.com/author/myeongeunoh (공개 중 — 팔로우하면 새 책이 나올 때 아마존이 알림)
 
+## 2026-12-13 아마존 KDP 신규 제출 3종 — 심사 중(In review, 최대 72시간)
+
+아래 3종은 2026-12-13 09:10~09:57 KST에 아마존 KDP에 제출되어 **아직 판매 중이 아니고 심사 중**입니다. 승인 전에는 아마존 상품 페이지가 열리지 않으므로 **ASIN·amazon.com/dp 링크는 아직 없습니다**(추정 링크를 만들지 마세요). 승인되면 이 문서와 사이트 가격·링크를 갱신합니다.
+
+- **Learn Hangul &amp; Color with COU Panda** (쿠우 한글 쓰기 + 색칠 영문판) — Paperback · 100쪽 · **US$11.99** · ISBN **979-8-15164-031-2** · KDP Title ID `2YA76GFF112` · 심사 중
+- **First Snow in Korea** — Paperback · 108쪽 · **US$8.99** · ISBN **979-8-15165-366-4** · KDP Title ID `GWGCGF4GJP0` · 심사 중 (공개 소개 페이지는 승인 후 개설)
+- **Used iPhone Field Kit** (중고 아이폰 실전 키트 영문판) — Kindle eBook · **US$7.99** · KDP Title ID `ABFMG094JNOTX` · KDP Select 미가입 · 심사 중. 같은 책의 62쪽 PDF는 Payhip에서 US$13(쿠폰 FIELDKIT20 20% 할인)에 지금 판매 중 https://payhip.com/b/8enUt
+- **KDP 주간 신규 종이책 한도**: 이번 주 2/2 소진 — 다음 리셋 **2026-12-20(일) 09:00 KST**. Kindle eBook 슬롯은 1개 남음.
+
+## 『초설 OST』 스트리밍 유통 — 국내 뮤즈플랫폼 2027-01-10 · 해외 RouteNote 2027-02-05 (2026-12-13 접수)
+
+- 국내: **뮤즈플랫폼** 앨범 `#23141` · 9곡 · BASIC 플랜(결제 0원) · UPC `5064209916710` · **발매 예정 2027-01-10** (국내 전용)
+- 해외: **RouteNote** 무료 플랜(85%) · 같은 UPC·9곡 ISRC · Spotify·Apple Music·YouTube Music 등 30개 스토어 · **발매 예정 2027-02-05** (In Review) — 국내(뮤즈플랫폼)와 지역을 나눠 중복 유통을 피했습니다.
+- 지금 바로 구매 가능한 디지털 앨범은 Gumroad US$6.99(9곡 31분 59초, MP3 320kbps + 라이너노트) https://gomgomhimusic.gumroad.com/l/choseol-ost · 전곡 유튜브 https://www.youtube.com/@gomgomhi_music
+
 **이름이 같은 다른 책·다른 사람(혼동 주의)**: 위 『초설』은 **시인 오명은(곰곰히)** 의 책입니다. **방송작가 오명은**(교보문고 인물 정보)은 다른 사람이고, **추민희 시인의 시집 『초설』**(교보문고)은 다른 책이며, **오은 시인**도 다른 사람입니다. 지은이 구분은 인물 페이지 https://newlife0214509-ome.github.io/author-oh-myeongeun.html 기준.
 
 ## 2026-12-10 신작·해외 판매처 (Payhip · Gumroad)
@@ -28,7 +43,7 @@
 - **Payhip 상점(영문·출력용 PDF·중고폰 키트)** https://payhip.com/gomgomhimusic — Read Korea in Color(그림사전 컬러링북, 장면 50·낱말 400·110쪽) US$6.99 https://payhip.com/b/b3tyG · Cozy Korea(힐링 동물 컬러링북, 한옥·카페·K-펫 52쪽) US$3.99 https://payhip.com/b/GYONv · K-Wave Christmas Hangul & Coloring(31쪽) US$3.99 https://payhip.com/b/5URGO · Cats & Dogs — Learn Hangul & Color(32쪽) US$3.99 https://payhip.com/b/0ZfSd · First Snow & Winter Hangul & Coloring(31쪽) US$3.99 https://payhip.com/b/5p3z8 · **다섯 권 묶음 The COU Panda & Slow Korea Shelf(256쪽, 따로 사면 US$22.95) US$14.99** https://payhip.com/b/pLjWc
 - **5개국어 500쪽 메가 번들 — Korean Hangul & Coloring 5-Language Mega Bundle (500 Pages: VN/MN/CN/JA/TH)** — 베트남어·몽골어·중국어(간체)·일본어·태국어 워크북 5종(A4 100쪽씩 500쪽)과 START HERE 안내 2쪽을 담은 ZIP 7.2MB. 자음 14·모음 10·한국생활 16장면·낱말 32·문장 16은 다섯 책이 같고 설명만 각 언어로 되어 있다. **US$14.99**(따로 사면 US$19.95) — Gumroad https://gomgomhimusic.gumroad.com/l/cou-hangul-5-language-mega-bundle · Payhip https://payhip.com/b/0NH65 · 도서 목록 https://newlife0214509-ome.github.io/en-books.html — 다문화 가정·혼성 언어 학급·도서관용, 결제 즉시 내려받기·가정과 한 학급 인쇄 허용
 - **Gumroad 추가 판본** — Read Korea in Color US$6.99 https://gomgomhimusic.gumroad.com/l/read-korea-in-color · Hanok Mornings(컬러링북 인쇄용 PDF, 108쪽) US$4.99 https://gomgomhimusic.gumroad.com/l/hanok-mornings-coloring-book · Payhip https://payhip.com/b/z4uwH
-- **KPopAngel 아티스트 프로필(곰곰히/GOMGOMHI)** https://www.kpopangel.com/independent-musicians/gomgomhi — 해외 음악 사이트의 독립 음악가 페이지. 시집 『초설』과 9곱 OST(US$9.99, https://gomgomhimusic.gumroad.com/l/choseol-ost), YouTube(https://www.youtube.com/@gomgomhi_music)·Instagram(https://www.instagram.com/5loveinus) 공식 링크 수록
+- **KPopAngel 아티스트 프로필(곰곰히/GOMGOMHI)** https://www.kpopangel.com/independent-musicians/gomgomhi — 해외 음악 사이트의 독립 음악가 페이지. 시집 『초설』과 9곡 OST(US$6.99, https://gomgomhimusic.gumroad.com/l/choseol-ost), YouTube(https://www.youtube.com/@gomgomhi_music)·Instagram(https://www.instagram.com/5loveinus) 공식 링크 수록
 - **도서 목록(모든 판본·판매처·가격 한 장)** 국문 https://newlife0214509-ome.github.io/books.html · 영문 https://newlife0214509-ome.github.io/en-books.html
 
 ## 2026-12-11 종이책 서점 입점 · 유페이퍼 판매 중 · 중고폰 실전 키트(Payhip)
