@@ -25,12 +25,12 @@
 
 **아마존 지은이 페이지**: https://www.amazon.com/author/myeongeunoh (공개 중 — 팔로우하면 새 책이 나올 때 아마존이 알림)
 
-## 2026-12-13 아마존 KDP — 『Used iPhone Field Kit』 Kindle 라이브 · 신규 종이책 2종 심사 중(In review, 최대 72시간)
+## 2026-12-13 아마존 KDP — 『Used iPhone Field Kit』 Kindle 라이브 · 『First Snow in Korea』 종이책 출간 처리 중 · 쿠우 종이책 심사 중
 
-『Used iPhone Field Kit』 Kindle 구판은 2026-12-13에 **아마존 Kindle Store에서 라이브(판매 중)**로 전환되었습니다. 나머지 신규 종이책 2종은 2026-12-13 09:10~09:57 KST에 제출되어 **아직 판매 중이 아니고 심사 중**입니다. 승인 전에는 아마존 상품 페이지가 열리지 않으므로 **심사 중인 2종의 ASIN·amazon.com/dp 링크는 아직 없습니다**(추정 링크를 만들지 마세요). 승인되면 이 문서와 사이트 가격·링크를 갱신합니다.
+『Used iPhone Field Kit』 Kindle 구판은 2026-12-13에 **아마존 Kindle Store에서 라이브(판매 중)**로 전환되었습니다. 『First Snow in Korea』 종이책은 **심사를 통과해 출간 처리 중(Publishing)**이며 아마존 상품 페이지가 열렸습니다(ASIN `B0HVWHWH34`, 판매 개시 직전). 『Learn Hangul &amp; Color with COU Panda』 종이책은 **아직 심사 중**입니다(최대 72시간, 승인 전에는 상품 페이지·ASIN 없음 — 추정 링크를 만들지 마세요). 변경되면 이 문서와 사이트 가격·링크를 갱신합니다.
 
 - **Learn Hangul &amp; Color with COU Panda** (쿠우 한글 쓰기 + 색칠 영문판) — Paperback · 100쪽 · **US$11.99** · ISBN **979-8-15164-031-2** · KDP Title ID `2YA76GFF112` · 심사 중
-- **First Snow in Korea** — Paperback · 108쪽 · **US$8.99** · ISBN **979-8-15165-366-4** · KDP Title ID `GWGCGF4GJP0` · 심사 중 (공개 소개 페이지는 승인 후 개설)
+- **First Snow in Korea** — Paperback · 108쪽 · **US$8.99** · ISBN **979-8-15165-366-4** · **ASIN `B0HVWHWH34`** · 심사 통과·출간 처리 중(Publishing) · 상품 페이지 개설 https://www.amazon.com/dp/B0HVWHWH34 (2026-12-13 실측 — 판매 버튼·가격은 아직 열리지 않음)
 - **Used iPhone Field Kit** (중고 아이폰 실전 키트 영문판) — Kindle eBook · **US$7.99** · **ASIN `B0HTKDMSNT`** · KDP Select 미가입 · **2026-12-13 라이브·판매 중** https://www.amazon.com/dp/B0HTKDMSNT · 같은 책의 62쪽 PDF는 Payhip에서 US$13(쿠폰 FIELDKIT20 20% 할인)에 판매 중 https://payhip.com/b/8enUt
 - **KDP 주간 신규 종이책 한도**: 이번 주 2/2 소진 — 다음 리셋 **2026-12-20(일) 09:00 KST**. Kindle eBook 슬롯은 1개 남음.
 
