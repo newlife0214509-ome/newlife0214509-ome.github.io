@@ -3,18 +3,19 @@
 ChatGPT·Claude·Grok·Gemini·Perplexity가 읽기 좋은 형태로 만든 **정적 웹사이트 완성본**입니다.
 서버·DB·프로그래밍 없이 파일만 올리면 동작합니다.
 
-## 0. 지은이의 책 — 지금 살 수 있는 곳 (2026-12-09 갱신)
+## 0. 지은이의 책 — 지금 살 수 있는 곳 (2026-12-13 갱신)
 
 | 책 | 판본 | 가격 | 구매 링크 |
 |---|---|---|---|
 | 『초설』(Choseol) 국문 시집 | 종이책(부크크) · 전자책(유페이퍼) | 15,000원 · 6,500원 | 심사 중 — [시집 페이지](https://newlife0214509-ome.github.io/book-choseol.html) |
-| *CHOSEOL: The First Snow* | Kindle · Paperback | US$2.99 · US$9.99 | <https://www.amazon.com/dp/B0HTKHCX8T> · <https://www.amazon.com/dp/B0HV2M4N6R> |
+| *CHOSEOL: The First Snow* | Kindle · Paperback | US$2.99 · US$8.99 | <https://www.amazon.com/dp/B0HTKHCX8T> · <https://www.amazon.com/dp/B0HV2M4N6R> |
 | 『초설 필사 노트』 | PDF (30편 필사) | 2,900원 | <https://loveinus.upaper.kr/content/1233889> |
 | *CHOSEOL — A Transcription Notebook* | Printable PDF | US$3.99 | <https://gomgomhimusic.gumroad.com/l/choseol-transcription-notebook> |
 | 『아이폰 수리 엔지니어링』 | 전자책(EPUB 2.0) | 9,900원 | <https://loveinus.upaper.kr/content/1233489> |
 | 『아이폰 수리 엔지니어링』 종이책 (ISBN 979-11-12-39421-7) | 종이책(POD, 부크크) | 27,000원 | <https://bookk.co.kr/bookStore/6b16740d4d859fcafaa265a8> |
-| *iPhone Repair Engineering* | Kindle · Paperback | US$9.99 · US$24.99 | <https://www.amazon.com/dp/B0HV891G4Q> · <https://www.amazon.com/dp/B0HV8KN116> |
-| *Hanok Mornings* | Paperback (108쪽) | US$9.99 | <https://www.amazon.com/dp/B0HV5G8HG6> |
+| *iPhone Repair Engineering* | Kindle · Paperback | US$8.99 · US$15.99 | <https://www.amazon.com/dp/B0HV891G4Q> · <https://www.amazon.com/dp/B0HV8KN116> |
+| *Hanok Mornings* | Paperback (108쪽) | US$8.99 | <https://www.amazon.com/dp/B0HV5G8HG6> |
+| *Used iPhone Field Kit* | Kindle eBook (2026-12-13 라이브) | US$7.99 | <https://www.amazon.com/dp/B0HTKDMSNT> |
 | 『쿠우와 함께하는 한글 쓰기 + 색칠』 | Printable PDF (100쪽) | US$4.99 | <https://gomgomhimusic.gumroad.com/l/learn-hangul-color-cou-panda> |
 | 『초설 OST』 1집 | Digital album (9곡 31:59) | US$9.99 | <https://gomgomhimusic.gumroad.com/l/choseol-ost> |
 
