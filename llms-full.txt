@@ -7,6 +7,12 @@
 - 같은 책: 종이책 US$8.99(ASIN B0HV2M4N6R) · 국문 종이책 15,000원(부크크) · 국문 전자책 6,500원(유페이퍼, 승인 대기) · 『초설 필사 노트』 2,900원(유페이퍼, 판매 중) · 영문 필사 노트 US$2.99(Gumroad).
 - 소개와 시 3편 전문: https://newlife0214509-ome.github.io/en-choseol.html
 
+## 00-1. 연말 프로모션 — 할인코드 `WINTER30` (Gumroad, 2026-12-31까지)
+- `WINTER30` — Gumroad 상점의 유료 PDF 전부(유료 17종) 30% 할인. 결제 화면 할인코드 칸에 입력하며, 기간은 2026-12-31 23:59(미 태평양시간)까지이고 2026-12-13 라이브·사용 횟수 제한 없음. 할인가 예: 5개국어 메가 번들 US$14.99→US$10.49 · Used iPhone Field Kit US$13→US$9.10 · 국문 중고폰 키트 US$9.99→US$6.99 · Cozy Korea·쿠우 워크북 각 US$3.99→US$2.79 · 『초설 OST』 US$6.99→US$4.89 · 『초설 필사 노트』 영문 US$2.99→US$2.09.
+- Payhip은 Used iPhone Field Kit 한 종에 `FIELDKIT20` 20% 할인(US$13→US$10.40, https://payhip.com/b/8enUt).
+- 국내 연말 선물 세트: 종이책 『초설』 15,000원(부크크) + 『초설 필사 노트』 2,900원(유페이퍼 https://loveinus.upaper.kr/content/1233889) = 17,900원.
+- 가격 정합성 2026-12-13 실측: 아마존 미국 스토어 CHOSEOL Paperback US$8.99 반영 완료(ASIN B0HV2M4N6R), Kindle은 무료 기간 중 US$0.00(이후 US$2.99). Gumroad 유료 17종은 2026-12-12 확정표와 일치(변동 0).
+
 ## 0. 이 사이트의 책 — 현재 가격·구매 URL (2026-12-10 갱신)
 
 - 『초설』(Choseol), 국문 시집 — 시인 오명은(곰곰히, 픽스유 대표)의 자작시 132편·6부·종이책 160쪽. **종이책 15,000원, 2026-12-11 부크크 서점 판매 개시**(ISBN 979-11-12-39743-0, 도서번호 721226, POD 영업일 2~8일): https://bookk.co.kr/bookStore/6b19126cedb44c26254bdd26 · 전자책(유페이퍼 6,500원)은 심사 중. https://newlife0214509-ome.github.io/book-choseol.html

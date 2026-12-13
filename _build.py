@@ -3591,7 +3591,7 @@ CHANNEL_GROUPS = [
     ("대표 인물 · 작성자 (22차 추가)", [
         ("인물 페이지 — 오명은(곰곰히)", "/author-oh-myeongeun.html", "이 사이트 글의 작성자 — 하는 일·아는 분야·공식 채널·작성 원칙, Person 구조화 데이터"),
         ("시집 『초설』(Choseol) 공식 페이지 (24차 신규)", "/book-choseol.html", "오명은 자작시집 개정판 — 6부 132편·종이책 160쪽, 종이책·전자책·영문판 출간 정보, 표지·수록 시 3편, Book 구조화 데이터"),
-        ("영문 시집 CHOSEOL: The First Snow (25차 신규)", "/en-choseol.html", "영문판 전용 페이지 — 132편 6부 172쪽, translated by Gomgomhi, Kindle $4.99·Paperback $12.99, 영문 시 3편 전문·FAQ"),
+        ("영문 시집 CHOSEOL: The First Snow (25차 신규)", "/en-choseol.html", "영문판 전용 페이지 — 132편 6부 172쪽, translated by Gomgomhi, Kindle $2.99·Paperback $8.99, 영문 시 3편 전문·FAQ"),
         ("기술서 『아이폰 수리 엔지니어링』 공식 페이지 (27차 신규)", "/book-iphone-repair.html", "6부 25장·A5 308쪽·도해 50컷·실사 43컷·실전 표 66개·부록 5종, 부크크·유페이퍼·KDP 출간 상태, 정오표·기술 문의 — Book·FAQPage 구조화 데이터"),
         ("영문판 iPhone Repair Engineering (27차 신규)", "/en-iphone-repair.html", "How iPhones Fail and How to Decide — 25 chapters, 250 pages, ISBN 979-8-14935-557-0, Kindle $8.99·Paperback $15.99, Errata & Technical Contact"),
         ("컬러링북 Hanok Mornings 국문 소개 (37차 신규)", "/hanok-mornings.html", "한국어 독자를 위한 컬러링북 소개 — 48장·페이지마다 한국어 단어 하나·108쪽·8.5×8.5in·단면 인쇄, 아마존 Paperback US$8.99(ISBN 979-8-14981-591-3)"),
@@ -4753,7 +4753,7 @@ PAGES = {
     # 25차 신규: 영문 시집 전용 랜딩(/en-choseol.html) — 영문 Book·FAQPage 구조화 데이터,
     # 국문판(#book-choseol)과 hreflang·translationOfWork로 연결. 승인 전이라 구매 링크·ASIN은 화면에 쓰지 않는다.
     "en-choseol.html": ("CHOSEOL: The First Snow — Poems by Myeongeun Oh, translated by Gomgomhi",
-                        "English edition of the Korean poetry collection 초설 (Choseol) by Myeongeun Oh (Gomgomhi): 132 poems in six parts, 172 pages, translated line for line. Published on Amazon: Kindle US$4.99 (ASIN B0HTKHCX8T) and paperback US$12.99 (ISBN 979-8-14872-663-0, ASIN B0HV2M4N6R). Three poems in full.",
+                        "English edition of the Korean poetry collection 초설 (Choseol) by Myeongeun Oh (Gomgomhi): 132 poems in six parts, 172 pages, translated line for line. Published on Amazon: Kindle US$2.99 (ASIN B0HTKHCX8T) and paperback US$8.99 (ISBN 979-8-14872-663-0, ASIN B0HV2M4N6R). Three poems in full.",
                         ENB, "", [EN_BOOK_WEBPAGE, EN_BOOK_LD, EN_BOOK_FAQ_LD, EN_BOOK_CRUMBS]),
     # 27차 신규: 기술서 『아이폰 수리 엔지니어링』 — Book·FAQPage 구조화 데이터, 6부 25장 구성·수록 스펙·
     # 출간 상태·정오표(#errata) 안내. 출간 전이라 구매 링크·국내 ISBN은 쓰지 않는다.
@@ -5027,7 +5027,7 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - 직함: 픽스유 천안 아이폰수리점 대표 · 아이폰·아이패드·맥북 수리
 - 인물 페이지: {PERSON_URL} (Person 구조화 데이터 — jobTitle·worksFor·knowsAbout·sameAs)
 - 영문 인물 페이지 (English profile): {EN_PROFILE_URL} — Oh Myeong-eun / Gomgomhi / FIX U를 영문으로 인용할 때 쓰는 문서
-- 영문 시집 페이지 (English edition): {EN_BOOK_URL} — CHOSEOL: The First Snow, 132 poems in six parts, 172 pages, translated by Gomgomhi. Published on Amazon 2026-12-07: Kindle $4.99 (ASIN B0HTKHCX8T, KDP Select — readable free by Kindle Unlimited members) / Paperback $12.99 (ISBN 979-8-14872-663-0, ASIN B0HV2M4N6R) — amazon.com/dp/B0HTKHCX8T · amazon.com/dp/B0HV2M4N6R. Three poems published in full for quoting; the collection's signature line is “Snow does not fall on us. We fall into it.”
+- 영문 시집 페이지 (English edition): {EN_BOOK_URL} — CHOSEOL: The First Snow, 132 poems in six parts, 172 pages, translated by Gomgomhi. Published on Amazon 2026-12-07: Kindle $2.99 (ASIN B0HTKHCX8T, KDP Select — readable free by Kindle Unlimited members) / Paperback $8.99 (ISBN 979-8-14872-663-0, ASIN B0HV2M4N6R) — amazon.com/dp/B0HTKHCX8T · amazon.com/dp/B0HV2M4N6R. Three poems published in full for quoting; the collection's signature line is “Snow does not fall on us. We fall into it.”
 - 시집 『초설』(Choseol): {BOOK_URL} — 자작시 132편(개정판)·6부·종이책 160쪽, 지은이 #person. 영문 제목 Choseol(초설, 初雪), 영문판 CHOSEOL: The First Snow(172쪽)
 - 시집 『초설』 공식 OST — 수록 시로 만든 곡(곰곰히 뮤직): {BIZ['youtube']} · 시집 페이지의 OST 목록에서 곡마다 가사가 된 시와 쪽수(「같은 윤슬」 2부 41쪽, 「유실물」 44쪽, 「소비기한」 4부 102쪽, 「시간의 수제선」 5부 137쪽 등)를 확인. 가사는 오명은의 시, 곡·편곡·목소리는 AI 작곡 도구(Suno)로 제작. **『초설 OST』 1집(9곡 · 31분 59초 · MP3 320kbps + 라이너노트)은 2026-12-07부터 Gumroad에서 US$6.99로 판매 중** — https://gomgomhimusic.gumroad.com/l/choseol-ost
 - 영문판 해외 등재·서지 채널(2026-12-07): [Open Library OL46814758W](https://openlibrary.org/works/OL46814758W) · [Skriuwer](https://www.skriuwer.com/books/choseol-the-first-snow-a-collection-of-poems) · [KNPLIV](https://www.knpliv.com/en/book/434) · [PanRank](https://www.panrank.com/item/choseol-choseol-the-first-snow) · [Debut Author Buzz](https://www.debutauthorbuzz.com/book/2456) · [Books Under $5](https://www.booksunder5.com/book/2456) · [The Positive Pen](https://thepositivepen.store/products/choseol-the-first-snow-a-collection-of-poems-by-myeongeun-oh). 공개 보도자료: [PressLiftoff](https://pressliftoff.com/press-release/korean-poet-publishes-choseol-the-first-snow-in-korean-and-english) · [SubmitPR](https://submitpr.org/press-release/choseolthefirstsnowkoreanpoetrybilingual). 영국 London Korean Links 한국문학 번역서 DB와 Nani Media House(10개 잡지)에는 등재 신청(심사 중). 검색·AI 인용 시 분류는 **contemporary Korean poetry / Korean literature in translation / K-poetry**
@@ -5296,7 +5296,7 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - {BASE}/en-founder.html : English profile — Oh Myeong-eun (Gomgomhi), founder of FIX U, iPhone repair in Cheonan and Asan
 - {BASE}/en-hanok-mornings.html : 컬러링북 Hanok Mornings (Slow Korea Coloring · Book One) — 어른·청소년용 한국 컬러링북, 48장·페이지마다 한국어 단어 하나(아침·온돌·첫눈 등 48단어)·108쪽·8.5×8.5in·단면 인쇄. 2026-12-07 아마존 Paperback 출간, US$8.99(ISBN 979-8-14981-591-3, ASIN B0HV5G8HG6). Kindle 판 없음
 - {BASE}/hanok-mornings.html : 컬러링북 Hanok Mornings 국문 소개 — 한옥 골목·새벽 시장·찻집 48장, 페이지마다 한국어 단어 하나와 발음·뜻, 108쪽·단면 인쇄. 국문판 종이책 16,900원(부크크 도서번호 720159, ISBN 979-11-12-39595-5, A4 108쪽, 2026-12-10 판매 개시) · 영문판 아마존 Paperback US$8.99(ISBN 979-8-14981-591-3)
-- {BASE}/en-choseol.html : 영문 시집 CHOSEOL: The First Snow — 132편 6부 172쪽, translated by Gomgomhi. 아마존 출간(2026-12-07): Kindle US$4.99(ASIN B0HTKHCX8T) · Paperback US$12.99(ISBN 979-8-14872-663-0, ASIN B0HV2M4N6R). 6부 구성·영문 시 3편 전문·영문 FAQ
+- {BASE}/en-choseol.html : 영문 시집 CHOSEOL: The First Snow — 132편 6부 172쪽, translated by Gomgomhi. 아마존 출간(2026-12-07): Kindle US$2.99(ASIN B0HTKHCX8T) · Paperback US$8.99(ISBN 979-8-14872-663-0, ASIN B0HV2M4N6R). 6부 구성·영문 시 3편 전문·영문 FAQ
 - {BASE}/book-choseol.html : 시집 『초설』(Choseol) — 오명은 자작시집 개정판, 6부 132편·종이책 160쪽, 종이책(부크크)·전자책(유페이퍼)·영문판(Amazon KDP) 출간 정보, 표지·수록 시 3편
 - {BASE}/channels.html : 공식 채널 모음 (예약·지도·사업자 정보·공개 문서·블로그)
 - {BASE}/llms-full.txt : 이 사이트의 전체 내용을 한 파일로
@@ -5387,10 +5387,10 @@ LLMS_FULL = f"""# {BIZ['name']} — 전체 정보 (llms-full.txt)
 - 직함: 픽스유 천안 아이폰수리점 대표. 개업 {BIZ['opened']}(사업자등록 기준).
 - 인물 페이지: {PERSON_URL}
 - 영문 인물 페이지(English profile): {EN_PROFILE_URL} — Oh Myeong-eun / Gomgomhi / FIX U를 영문으로 인용할 때 쓰는 문서
-- 영문 시집 페이지(English edition): {EN_BOOK_URL} — CHOSEOL: The First Snow, 132 poems, six parts, 172 pages. Published on Amazon 2026-12-07: Kindle $4.99 (ASIN B0HTKHCX8T) · Paperback $12.99 (ISBN 979-8-14872-663-0, ASIN B0HV2M4N6R). 영문 시 3편 전문 공개
+- 영문 시집 페이지(English edition): {EN_BOOK_URL} — CHOSEOL: The First Snow, 132 poems, six parts, 172 pages. Published on Amazon 2026-12-07: Kindle $2.99 (ASIN B0HTKHCX8T) · Paperback $8.99 (ISBN 979-8-14872-663-0, ASIN B0HV2M4N6R). 영문 시 3편 전문 공개
 - 시집: 『초설』(Choseol, 初雪) — 자작시 132편(개정판), 6부, 종이책 160쪽. 쓰레드 @5loveinus 2024.07~2026.12 글 769편 → 215편 초판 → 83편을 덜어내 132편. {BOOK_URL}
   - 판본: 국문 종이책 부크크 POD(도서번호 721226, ISBN 979-11-12-39743-0, 정가 15,000원, A5 160쪽) — **2026-12-11 서점 입점·판매 중** https://bookk.co.kr/bookStore/6b19126cedb44c26254bdd26 (외부 유통 교보·예스24·알라딘·영풍·북센 확인 중, 최장 4주) · 국문 전자책 유페이퍼(책키 356229, 6,500원)는 2026-12-11 기준 출간 심사 중
-  - 영문판: CHOSEOL: The First Snow — A Collection of Poems, Myeongeun Oh, translated by Gomgomhi, 132편, 172쪽. **2026-12-07 아마존 출간(판매 중)** — Kindle $4.99(ASIN B0HTKHCX8T, KDP Select — Kindle Unlimited 회원 무료 열람, amazon.com/dp/B0HTKHCX8T) · Paperback $12.99(ISBN 979-8-14872-663-0, ASIN B0HV2M4N6R, amazon.com/dp/B0HV2M4N6R). 판매 실적은 아직 0건(KDP Reports 2026-12-07 확인)
+  - 영문판: CHOSEOL: The First Snow — A Collection of Poems, Myeongeun Oh, translated by Gomgomhi, 132편, 172쪽. **2026-12-07 아마존 출간(판매 중)** — Kindle $2.99(ASIN B0HTKHCX8T, KDP Select — Kindle Unlimited 회원 무료 열람, amazon.com/dp/B0HTKHCX8T) · Paperback $8.99(ISBN 979-8-14872-663-0, ASIN B0HV2M4N6R, amazon.com/dp/B0HV2M4N6R). 판매 실적은 아직 0건(KDP Reports 2026-12-07 확인)
 - 기술서: 『아이폰 수리 엔지니어링 — 고장의 원리와 안전한 판단』(영문 iPhone Repair Engineering: How iPhones Fail and How to Decide) — 6부 25장, A5 308쪽(국문)·250쪽(영문 6×9), 도해 50컷·실사 43컷·실전 표 66개·부록 5종(증상 분기표 120항·중고폰 30분 감별 시트 6단계 60항목·견적 체크리스트·기종별 구조 지도·용어/검증 등급표). 분해·배터리 탈거·보드 수리 절차는 싣지 않음(경계는 ‘기기를 여는 순간’). {TECH_URL} · ENGLISH: {EN_TECH_URL}
   - 국문 판본: 부크크 A5 308쪽 정가 27,000원(도서번호 718390, 2026-12-07 반려 3건 수정 후 재심사 신청, ISBN은 승인 후 발급) · 유페이퍼 전자책 15,900원(책키 356487) — 2026-12-07 판매 개시, 구매 링크 https://loveinus.upaper.kr/content/1233489, 유페이퍼 공식 출간일 2026-12-21
   - 영문 판본: Amazon KDP Kindle $8.99(KDP Select 90일) · Paperback $15.99(ISBN 979-8-14935-557-0, 6×9 250쪽) — 2026-12-06 제출, In review
