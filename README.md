@@ -17,7 +17,7 @@ ChatGPT·Claude·Grok·Gemini·Perplexity가 읽기 좋은 형태로 만든 **�
 | *Hanok Mornings* | Paperback (108쪽) | US$8.99 | <https://www.amazon.com/dp/B0HV5G8HG6> |
 | *Used iPhone Field Kit* | Kindle eBook (2026-12-13 라이브) | US$4.99 | <https://www.amazon.com/dp/B0HTKDMSNT> |
 | 『쿠우와 함께하는 한글 쓰기 + 색칠』 | Printable PDF (100쪽) | US$4.99 | <https://gomgomhimusic.gumroad.com/l/learn-hangul-color-cou-panda> |
-| 『초설 OST』 1집 | Digital album (9곡 31:59) | US$9.99 | <https://gomgomhimusic.gumroad.com/l/choseol-ost> |
+| 『초설 OST』 1집 | Digital album (9곡 31:59) | US$6.99 | <https://gomgomhimusic.gumroad.com/l/choseol-ost> |
 
 지은이 아마존 페이지(공개 중, 팔로우 가능): <https://www.amazon.com/author/myeongeunoh>
 
