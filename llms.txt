@@ -38,9 +38,9 @@
   - 티저 3편(Korean Poetry Books 2 · Korean Learning 1): 『초설 OST』(KO) https://kr.pinterest.com/pin/286823070015292833/ → Gumroad OST · CHOSEOL(EN) https://kr.pinterest.com/pin/286823070015292858/ → Kindle `B0HTKHCX8T` · K-Culture(EN) https://kr.pinterest.com/pin/286823070015292875/ → Gumroad 상점
 - 참고: Pinterest가 `upaper.kr` 도메인을 스팸으로 막아 두어 국문 핀은 유페이퍼 대신 공식 시집 페이지(https://newlife0214509-ome.github.io/book-choseol.html)로 연결했습니다. 국내 구매는 유페이퍼 `content/1233232`(승인 대기)와 부크크 종이책이 담당합니다.
 
-## 영상·이미지 확산 채널 — Odysee 12편 · TikTok 12편 · Dailymotion 1편 · Tumblr 2편 · Imgur 2편 (2026-12-14 라이브 실측)
+## 영상·이미지 확산 채널 — Odysee 12편 · TikTok 12편 · Dailymotion 6편 · Tumblr 13편 · Imgur 5개 (2026-12-14 라이브 실측)
 
-YouTube Shorts와 같은 세로 영상(12~21초)을 Odysee·Dailymotion·Imgur에 다시 올리고, 같은 문구를 Tumblr 글 두 편으로 남겼습니다. 영상 속 시는 책에 실린 그대로이고 자막은 한국어 원문과 영문 번역을 함께 씁니다. 각 게시물의 구매 링크는 Kindle `B0HTKHCX8T`(무료 12/13~17 태평양시간)와 공식 영문 페이지입니다.
+YouTube Shorts와 같은 세로 영상(12~21초)을 Odysee·Dailymotion·Imgur에 다시 올리고, 같은 문구를 Tumblr 글 13편으로 남겼습니다. 영상 속 시는 책에 실린 그대로이고 자막은 한국어 원문과 영문 번역을 함께 씁니다. 각 게시물의 구매 링크는 Kindle `B0HTKHCX8T`(무료 12/13~17 태평양시간)와 공식 영문 페이지입니다.
 
 - Odysee 채널 **@gomgomhi:5 (Gomgomhi · 곰곰히)** https://odysee.com/@gomgomhi:5 — 2026-12-14 11:45~12:04 KST(약 19분 사이)에 **12편** 공개, 12편 모두 채널 서명이 확인됩니다(채널 claim `5945cf23…`).
   - 01 「132 Korean poems about a father and the first snow (free on Kindle Dec 13–17)」 18초 https://odysee.com/@gomgomhi:5/choseol-first-snow-free-kindle-dec-13-17
@@ -56,13 +56,33 @@ YouTube Shorts와 같은 세로 영상(12~21초)을 Odysee·Dailymotion·Imgur�
   - 11 「Why do 132 Korean poems break hearts silently? — CHOSEOL: The First Snow」 12초 https://odysee.com/@gomgomhi:5/why-132-korean-poems-break-hearts-teaser
   - 12 「The quiet side of Korea you haven't seen yet — hanok coloring & Hangul」 12초 https://odysee.com/@gomgomhi:5/quiet-side-of-korea-hanok-hangul-teaser
   - **02번편 주소 주의(2026-12-14 실측)**: 채널 경로로 적은 `https://odysee.com/@gomgomhi:5/korea-first-snow-choseol-korean-word`는 지금 Odysee 홈페이지로 떨어집니다(영상 페이지 대신 사이트 기본 화면이 열림 · LBRY resolve도 NOT_FOUND). 실제로 영상이 열리는 주소는 **`https://odysee.com/korea-first-snow-choseol-korean-word:6`** 입니다. 나머지 11편은 채널 경로 주소로 정상 표시됩니다.
-- Dailymotion **Gomgomhi (`sudom.apa374`, 채널 x6vqc2y)** https://www.dailymotion.com/sudom.apa374 — 같은 「Don't scroll…」 편 18초 https://www.dailymotion.com/video/xc56nm2 (2026-12-14 12:18 KST 공개, 확인 시점 채널 영상 1편·조회 0)
-- Tumblr **gomgomhipoems** https://www.tumblr.com/gomgomhipoems — 글 2편(2026-12-14 12:07·12:09 KST)
-  - 「Don't scroll if you still miss someone.」 https://www.tumblr.com/gomgomhipoems/835943305821962240 — 「눈」의 한 줄("it smiles like a feather / and aches like steel"), 132편·6부·172쪽 소개, 무료 12/13~17(미 태평양시간)·이후 $2.99, Paperback $8.99, 배경음악은 『초설 OST』 「Sea Burial」
-  - 「Your eyes are tired of glowing rectangles.」 https://www.tumblr.com/gomgomhipoems/835943422922752000 — 『Hanok Mornings』 48장·페이지마다 한국어 단어 하나, PDF $4.99→$3.49(코드 `WINTER30`), Paperback $8.99, 배경음악은 『초설 OST』 「A Green Obituary」
-- Imgur **gomgomhi** — 같은 세로 영상을 mp4(480×854)로 올린 앨범 2개
+- Dailymotion **Gomgomhi (`sudom.apa374`, 채널 x6vqc2y)** https://www.dailymotion.com/sudom.apa374 — 2026-12-14 12:18~13:02 KST에 **6편** 공개. 채널 API(`/user/sudom.apa374/videos`) 실측 6편 모두 `published`·`private:false`, 확인 시점 조회 0
+  - 「Don't scroll if you still miss someone — 132 Korean poems, free on Kindle Dec 13–17」 18초 https://www.dailymotion.com/video/xc56nm2
+  - 「132 Korean poems about a father and the first snow (free on Kindle Dec 13–17)」 18초 https://www.dailymotion.com/video/xc56qzq
+  - 「Your eyes are tired of glowing rectangles — 48 hanok scenes to colour」 17초 https://www.dailymotion.com/video/xc56r7e
+  - 「한글 in ten minutes a night — Learn Hangul & Color with COU Panda」 16초 https://www.dailymotion.com/video/xc56rca
+  - 「Buying a used iPhone? One missed check costs you $300 — the 10 checks we run」 19초 https://www.dailymotion.com/video/xc56rhi
+  - 「아직 끝내지 못한 말이 하나 남아 있다면 — 『초설 OST』 9곡」 13초 https://www.dailymotion.com/video/xc56roa
+- Tumblr **gomgomhipoems** https://www.tumblr.com/gomgomhipoems — 글 **13편**(2026-12-11 1편 + 2026-12-14 12편). 블로그 API `posts-total` 13 실측이며, 12-14 12:07~12:54에 12편을 이어 올렸습니다
+  - 「Don't scroll if you still miss someone.」 https://www.tumblr.com/gomgomhipoems/835943305821962240 — 「눈」의 한 줄("it smiles like a feather / and aches like steel"), 132편·6부·172쪽, 무료 12/13~17(미 태평양시간)·이후 $2.99, Paperback $8.99, 배경음악 『초설 OST』 「Sea Burial」
+  - 「Your eyes are tired of glowing rectangles.」 https://www.tumblr.com/gomgomhipoems/835943422922752000 — 『Hanok Mornings』 48장·페이지마다 한국어 단어 하나, PDF $4.99→$3.49(`WINTER30`), Paperback $8.99, 배경음악 『초설 OST』 「A Green Obituary」
+  - 「Why do 132 Korean poems break hearts silently?」 https://www.tumblr.com/gomgomhipoems/835944851089522688 — 132편·6부·172쪽 소개, Kindle 무료 12/13~17, Paperback $8.99, OST 9곡
+  - 「잠들기 전 10분, 손으로 시를 옮겨 적어 보세요」 https://www.tumblr.com/gomgomhipoems/835944892692905984 — 『초설 필사 노트』 국문 2,900원·영문 $2.99(`WINTER30`), 배경음악 「A Green Obituary」
+  - 「132 Korean poems about a father and the first snow」 https://www.tumblr.com/gomgomhipoems/835944931591946240 — 아버지의 손·초콜릿·첫눈 소재, Kindle 무료 12/13~17·Paperback $8.99
+  - 「In Korea, the first snow has its own word: 초설」 https://www.tumblr.com/gomgomhipoems/835944968370765824 — 초설이라는 낱말 설명과 무료 기간
+  - 「It's 3 a.m. and the ceiling is doing that thing again」 https://www.tumblr.com/gomgomhipoems/835945004361039872 — 새벽 3시에 읽는 4행시
+  - 「한글 in ten minutes a night — with a panda」 https://www.tumblr.com/gomgomhipoems/835945051703115776 — 쿠우 워크북 Paperback $11.99·PDF $3.99부터·5개국어 번들
+  - 「Buying a used iPhone? One missed check costs you $300」 https://www.tumblr.com/gomgomhipoems/835945091559456768 — 중고폰 Field Kit Kindle $4.99·PDF $13(`FIELDKIT20` → $10.40)
+  - 「마흔다섯, 다시 시작하며 쓴 첫눈의 시와 노래」 https://www.tumblr.com/gomgomhipoems/835945122660319232 — 『초설 OST』 9곡 $6.99(`WINTER30`)
+  - 「The quiet side of Korea you haven't seen yet」 https://www.tumblr.com/gomgomhipoems/835945159230455808 — 한옥·한글·초설 세 책 소개
+  - 「아직 끝내지 못한 말이 하나 남아 있다면 — 『초설 OST』 9곡」 https://www.tumblr.com/gomgomhipoems/835946273461960704 — 가장 최근 글(12:54), OST $6.99·`WINTER30`
+  - 「Free on Kindle, December 13–17: CHOSEOL」 https://www.tumblr.com/gomgomhipoems/835704243118850048 — 12-11 무료 기간 예고 글
+- Imgur **gomgomhi** — 같은 세로 영상을 mp4(480×854)로 올린 앨범 **5개**(2026-12-14, 5개 모두 HTTP 200·앨범 제목 일치 확인)
   - 「Don't scroll if you still miss someone — 132 Korean poems, free on Kindle Dec 13–17」 https://imgur.com/a/q8A19c7
   - 「Buying a used iPhone? One missed check costs you $300 — the 10 checks we run at the counter」 https://imgur.com/gallery/buying-used-iphone-one-missed-check-costs-you-300-10-checks-we-run-counter-4lgElCf
+  - 「Your eyes are tired of glowing rectangles — 48 hanok scenes to colour」 https://imgur.com/gallery/eyes-are-tired-of-glowing-rectangles-48-hanok-scenes-to-colour-tDulm7s
+  - 「한글 in ten minutes a night — Learn Hangul & Color with COU Panda」 https://imgur.com/gallery/ten-minutes-night-learn-hangul-color-with-cou-panda-q97tsRv
+  - 「아직 끝내지 못한 말이 하나 남아 있다면 — 『초설 OST』 9곡」 https://imgur.com/gallery/ost-9-TXHp9qH
 - TikTok **@gomgomhi_music** https://www.tiktok.com/@gomgomhi_music — 닉네임 `Gomgomhi_music`. 같은 영상 12편을 2026-12-14에 올렸습니다(12건 모두 200 확인). 문구는 TikTok용 짧은 캐프션으로 다시 썼고, 링크는 프로필(bio)로 모읍니다.
   - 01 「132 poems he wrote after closing his shop — FREE on Kindle Dec 13–17」 https://www.tiktok.com/@gomgomhi_music/video/7718994252830674182
   - 02 「In Korea the first snow has its own word: 초설」 https://www.tiktok.com/@gomgomhi_music/video/7718994970421562644
@@ -223,8 +243,9 @@ YouTube Shorts와 같은 세로 영상(12~21초)을 Odysee·Dailymotion·Imgur�
 - [Pinterest 지은이 계정 Myeongeun Oh (myeongeuno)](https://www.pinterest.com/myeongeuno/) — 보드 3개(Korean Poetry Books·Korean Learning & Coloring Books·Used iPhone buying tips), 2026-12-14 비디오 핀 9개(시집·컬러링북·중고폰 키트 홍보)
 - [Odysee 채널 Gomgomhi · 곰곰히](https://odysee.com/@gomgomhi:5) — 시집·컬러링북·한글 학습서·중고폰 키트 홍보 영상 12편(2026-12-14 공개, 12~21초)
 - [TikTok @gomgomhi_music](https://www.tiktok.com/@gomgomhi_music) — 같은 세로 영상의 TikTok 계정(닉네임 Gomgomhi_music)
-- [Tumblr gomgomhipoems](https://www.tumblr.com/gomgomhipoems) — 시집 무료 기간 안내와 컬러링북 소개 글 2편(2026-12-14)
-- [Dailymotion Gomgomhi](https://www.dailymotion.com/sudom.apa374) — 「Don't scroll if you still miss someone」 18초 영상 1편(2026-12-14)
+- [Tumblr gomgomhipoems](https://www.tumblr.com/gomgomhipoems) — 시집 무료 기간·필사 노트·OST·한옥 컬러링북·한글 워크북·중고폰 키트를 소개한 글 13편(2026-12-14 12편 + 2026-12-11 1편)
+- [Dailymotion Gomgomhi](https://www.dailymotion.com/sudom.apa374) — 같은 세로 영상 6편(2026-12-14, 13~19초)
+- [Imgur gomgomhi](https://imgur.com/a/q8A19c7) — 같은 세로 영상 mp4 앨범 5개(2026-12-14)
 
 인물 sameAs(교차검증): https://www.threads.com/@5loveinus, https://www.threads.net/@5loveinus, https://www.youtube.com/@gomgomhi_music, https://www.tiktok.com/@gomgomhi_music, https://www.instagram.com/5loveinus/, https://www.instagram.com/loveinfixu/, https://www.instagram.com/coucoffeeu/, https://blog.naver.com/loveinfixu, https://github.com/newlife0214509-ome, https://github.com/newlife0214509-ome/newlife0214509-ome, https://telegra.ph/오명은곰곰히--픽스유-천안-아이폰수리점-대표-시를-쓰고-노래로-만드는-사람-12-04, https://rentry.co/fixu-cheonan-author-oh-myeongeun, https://telegra.ph/Oh-Myeong-eun-Gomgomhi--Founder-of-FIX-U-iPhone-Repair-in-Cheonan-and-Asan-Korea-12-04, https://telegra.ph/오명은곰곰히--픽스유-천안-아이폰수리점-대표-영문-프로필과-공개-채널-정리-12-04, https://rentry.co/fixu-cheonan-author-oh-myeongeun-en, https://telegra.ph/시집-초설Choseol--오명은-자작시집-215편6부243쪽-12-04, https://telegra.ph/Choseol-초설--a-collection-of-215-poems-by-Oh-Myeong-eun-Gomgomhi-Korea-12-04, https://rentry.co/fixu-cheonan-book-choseol-en, https://medium.com/@sudombly.com, https://www.reddit.com/user/MyeongeunOh, https://www.goodreads.com/author/show/74564527.Myeongeun_Oh, https://openlibrary.org/authors/OL16892153A/Myeongeun_Oh, https://www.pinterest.com/myeongeuno/, https://odysee.com/@gomgomhi:5, https://www.tumblr.com/gomgomhipoems, https://www.dailymotion.com/sudom.apa374
 
