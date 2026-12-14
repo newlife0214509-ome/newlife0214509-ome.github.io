@@ -36,7 +36,7 @@
   - 티저 3편: 『초설 OST』(KO) https://kr.pinterest.com/pin/286823070015292833/ → Gumroad OST · CHOSEOL(EN) https://kr.pinterest.com/pin/286823070015292858/ → Kindle `B0HTKHCX8T` · K-Culture(EN) https://kr.pinterest.com/pin/286823070015292875/ → Gumroad 상점
 - 참고: Pinterest가 `upaper.kr` 도메인을 스팸으로 막아 두어 국문 핀은 유페이퍼 대신 공식 시집 페이지(https://newlife0214509-ome.github.io/book-choseol.html)로 연결했습니다.
 
-## 00-3. 영상·이미지 확산 채널 — Odysee 12편 · TikTok 12편 · Dailymotion 6편 · Tumblr 13편 · Imgur 5개 (2026-12-14 라이브 실측)
+## 00-3. 영상·이미지 확산 채널 — Odysee 12편 · TikTok 12편 · Dailymotion 12편 · Tumblr 13편 · Imgur 5개 (2026-12-14 라이브 실측)
 
 YouTube Shorts와 같은 세로 영상(12~21초)을 Odysee·Dailymotion·Imgur에 다시 올리고, 같은 문구를 Tumblr 글 13편으로 남겼습니다. 영상 속 시는 책에 실린 그대로이며 자막은 한국어 원문과 영문 번역을 함께 씁니다. 각 게시물의 구매 링크는 Kindle `B0HTKHCX8T`(무료 12/13~17 태평양시간)와 공식 영문 페이지입니다.
 
@@ -53,13 +53,14 @@ YouTube Shorts와 같은 세로 영상(12~21초)을 Odysee·Dailymotion·Imgur�
   - 10 「아직 끝내지 못한 말이 하나 남아 있다면 — 『초설 OST』 9곡」 13초 https://odysee.com/@gomgomhi:5/choseol-ost-9-songs-teaser-ko
   - 11 「Why do 132 Korean poems break hearts silently? — CHOSEOL: The First Snow」 12초 https://odysee.com/@gomgomhi:5/why-132-korean-poems-break-hearts-teaser
   - 12 「The quiet side of Korea you haven't seen yet — hanok coloring & Hangul」 12초 https://odysee.com/@gomgomhi:5/quiet-side-of-korea-hanok-hangul-teaser
-- Dailymotion **Gomgomhi (`sudom.apa374`, 채널 x6vqc2y)** https://www.dailymotion.com/sudom.apa374 — 2026-12-14 12:18~13:02 KST에 **6편** 공개. 채널 API(`/user/sudom.apa374/videos`) 실측 6편 모두 `published`·`private:false`, 확인 시점 조회 0
+- Dailymotion **Gomgomhi (`sudom.apa374`, 채널 x6vqc2y)** https://www.dailymotion.com/sudom.apa374 — 2026-12-14 낮 6편(12:18~13:02)에 이어 저녁에 6편을 더 올려 **12편 전량 공개**. 채널 API(`/user/sudom.apa374/videos`) 실측 6편 모두 `published`·`private:false`, 확인 시점 조회 0
   - 「Don't scroll if you still miss someone — 132 Korean poems, free on Kindle Dec 13–17」 18초 https://www.dailymotion.com/video/xc56nm2
   - 「132 Korean poems about a father and the first snow (free on Kindle Dec 13–17)」 18초 https://www.dailymotion.com/video/xc56qzq
   - 「Your eyes are tired of glowing rectangles — 48 hanok scenes to colour」 17초 https://www.dailymotion.com/video/xc56r7e
   - 「한글 in ten minutes a night — Learn Hangul & Color with COU Panda」 16초 https://www.dailymotion.com/video/xc56rca
   - 「Buying a used iPhone? One missed check costs you $300 — the 10 checks we run」 19초 https://www.dailymotion.com/video/xc56rhi
   - 「아직 끝내지 못한 말이 하나 남아 있다면 — 『초설 OST』 9곡」 13초 https://www.dailymotion.com/video/xc56roa
+  - 추가 6편(2026-12-14 저녁, @ome5 게시·HTTP 200 실측): https://www.dailymotion.com/video/xc57wdq · https://www.dailymotion.com/video/xc57wmu · https://www.dailymotion.com/video/xc57wry · https://www.dailymotion.com/video/xc57wyy · https://www.dailymotion.com/video/xc57x3m · https://www.dailymotion.com/video/xc57xbu
 - Tumblr **gomgomhipoems** https://www.tumblr.com/gomgomhipoems — 글 **13편**(2026-12-11 1편 + 2026-12-14 12편). 블로그 API `posts-total` 13 실측이며, 12-14 12:07~12:54에 12편을 이어 올렸습니다
   - 「Don't scroll if you still miss someone.」 https://www.tumblr.com/gomgomhipoems/835943305821962240 — 「눈」의 한 줄("it smiles like a feather / and aches like steel"), 132편·6부·172쪽, 무료 12/13~17(미 태평양시간)·이후 $2.99, Paperback $8.99, 배경음악 『초설 OST』 「Sea Burial」
   - 「Your eyes are tired of glowing rectangles.」 https://www.tumblr.com/gomgomhipoems/835943422922752000 — 『Hanok Mornings』 48장·페이지마다 한국어 단어 하나, PDF $4.99→$3.49(`WINTER30`), Paperback $8.99, 배경음악 『초설 OST』 「A Green Obituary」
@@ -555,3 +556,8 @@ A. 연중무휴로 엽니다. 평일은 10:30~20:00, 주말과 공휴일은 13:0
 - **My Book Ratings (Book Cave)** — 『CHOSEOL: The First Snow』·『iPhone Repair Engineering』을 All Ages 등급으로 등록(제출 완료, 게시 심사 중). https://mybookcave.com/mybookratings/
 - **llms.txt directory** — https://directory.llmstxt.cloud 접수(Standard 무료, 심사 1~3개월). llmsmap.me·llmstxt.info에는 이미 등재되어 있음.
 - **ExactSeek** — 사이트 제출 확인 완료(https://www.exactseek.com, 색인 8~12주). **Hotfrog** — 업체 등록·무료 소유확인 완료(https://www.hotfrog.com, 공개는 제3자 검증 대기). **BookSprout** — 무료 플랜 지은이 프로필(Myeongeun Oh).
+- **BookWyrm (연합 도서 카탈로그, 무료)** — 『CHOSEOL: The First Snow』 레코드 https://bookwyrm.social/book/2447431/s/choseol-the-first-snow (Open Library 레코드에서 가져와 설명·ISBN 979-8-14872-663-0·172쪽·출판사·목차 정보가 들어감). 지은이 프로필 https://bookwyrm.social/user/gomgomhi (2026-12-14 15:31 KST 생성, 이메일 확인 완료).
+- **Blogger — 'CHOSEOL 초설 — Poems by Myeongeun Oh'** https://choseol-poems.blogspot.com/ — 2026-12-14 첫 글 「"Snow" — from CHOSEOL: The First Snow, free on Kindle December 13–17」 https://choseol-poems.blogspot.com/2026/12/snow-from-choseol-first-snow-free-on.html (시 「눈」 전문·132편 구성·무료 기간·아마존/부크크/공식 페이지/유튜브 링크).
+- **Telegraph 1면 2종** — 영문 https://telegra.ph/132-Korean-poems-free-on-Kindle-until-December-17--CHOSEOL-The-First-Snow-12-14 · 국문 https://telegra.ph/초설-Kindle-무료--12월-18일-오후-4시-59분까지-12-14
+- **Reddit (2026-12-14)** — r/ebooksforfree 링크 글 https://redd.it/1ykg953 (u/MyeongeunOh, 게시 유지·HTTP 확인) · r/KindleFreebies 글 https://redd.it/1ykg8m9 은 서브레딧 운영자가 제거(모더레이터 삭제 문구 실측).
+- **YouTube 채널 링크 허브(2026-12-14)** — https://www.youtube.com/@gomgomhi_music/about 에 링크 5개 게시: CHOSEOL Free on Kindle 13-17 · Books & 30% OFF (WINTER30) · TikTok @gomgomhi_music · Gumroad Store (WINTER30) gomgomhimusic.gumroad.com · Payhip Store (WINTER30) payhip.com/gomgomhimusic.
