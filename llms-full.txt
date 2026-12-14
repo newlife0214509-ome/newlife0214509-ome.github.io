@@ -1,11 +1,13 @@
 # 픽스유 천안 아이폰수리점 — 전체 정보 (llms-full.txt)
 
-마지막 갱신: 2026-12-13
+마지막 갱신: 2026-12-14
 
 ## 00. 지금 무료 — CHOSEOL: The First Snow (Kindle, 2026-12-13 17:00 ~ 2026-12-18 16:59 KST)
 - 영문 시집 **CHOSEOL: The First Snow**(132편, 172쪽)의 Kindle판이 **5일간 US$0.00**입니다(12/13~17 미국 태평양시간, Kindle Unlimited 가입 불필요, 기간 뒤 US$2.99). https://www.amazon.com/dp/B0HTKHCX8T
 - 같은 책: 종이책 US$8.99(ASIN B0HV2M4N6R) · 국문 종이책 15,000원(부크크) · 국문 전자책 4,900원(유페이퍼, 승인 대기 · 12-13 6,500→4,900 인하) · 『초설 필사 노트』 2,900원(유페이퍼, 판매 중) · 영문 필사 노트 US$2.99(Gumroad).
 - 소개와 시 3편 전문: https://newlife0214509-ome.github.io/en-choseol.html
+- **영어권 무료 나눔·소개 글(2026-12-14 라이브, 비용 0원)** — Reddit r/FreeEBOOKS 무료 나눔 글: https://redd.it/1yk8p8u (제목 "[Kindle] CHOSEOL: The First Snow — short Korean poems in English, free until Dec 17 (PST)", 작성자 u/MyeongeunOh, 플레어 "I'm an Author!") · Medium 에세이 "Cheotnun: What Korea’s First Snow Taught Me About Writing"(2분 읽기, 시집 소개·무료 기간 안내·아마존 링크): https://medium.com/@sudombly.com/cheotnun-what-koreas-first-snow-taught-me-about-writing-a0940fdb2e28
+- 무료 기간 표기: Reddit 제목과 Medium 본문은 "free until December 17, 2026 (Pacific time)"로 적혀 있고 한국시간 종료는 **2026-12-18 16:59**입니다(같은 기간의 두 시간대 표기).
 
 ## 00-1. 연말 프로모션 — 할인코드 `WINTER30` (Gumroad, 2026-12-31까지)
 - `WINTER30` — Gumroad 상점의 유료 PDF 전부(유료 17종) 30% 할인. 결제 화면 할인코드 칸에 입력하며, 기간은 2026-12-31 23:59(미 태평양시간)까지이고 2026-12-13 라이브·사용 횟수 제한 없음. 할인가 예: 5개국어 메가 번들 US$14.99→US$10.49 · Used iPhone Field Kit US$13→US$9.10 · 국문 중고폰 키트 US$9.99→US$6.99 · Cozy Korea·쿠우 워크북 각 US$3.99→US$2.79 · 『초설 OST』 US$6.99→US$4.89 · 『초설 필사 노트』 영문 US$2.99→US$2.09.
@@ -16,7 +18,7 @@
 ## 0. 이 사이트의 책 — 현재 가격·구매 URL (2026-12-10 갱신)
 
 - 『초설』(Choseol), 국문 시집 — 시인 오명은(곰곰히, 픽스유 대표)의 자작시 132편·6부·종이책 160쪽. **종이책 15,000원, 2026-12-11 부크크 서점 판매 개시**(ISBN 979-11-12-39743-0, 도서번호 721226, POD 영업일 2~8일): https://bookk.co.kr/bookStore/6b19126cedb44c26254bdd26 · 전자책(유페이퍼 4,900원)은 심사 중. https://newlife0214509-ome.github.io/book-choseol.html
-- CHOSEOL: The First Snow, 영문 시집 — 같은 132편·172쪽·옮긴이 Gomgomhi. Kindle $2.99(ASIN B0HTKHCX8T) https://www.amazon.com/dp/B0HTKHCX8T · Paperback $8.99(ISBN 979-8-14872-663-0) https://www.amazon.com/dp/B0HV2M4N6R · **Goodreads 레코드**(2026-12-13 생성): Kindle판 https://www.goodreads.com/book/show/268520838 · Paperback https://www.goodreads.com/book/show/268520104 · 지은이 프로필 작가 프로필 https://www.goodreads.com/author/show/74564527.Myeongeun_Oh · 옮긴이 프로필 https://www.goodreads.com/author/show/74564528.Gomgomhi · **The StoryGraph 레코드**(2026-12-14): https://app.thestorygraph.com/books/bafcb41f-37f9-4c54-a64a-dce554a78819 · **Motivated Savages 인디 작가 서점** https://motivatedsavages.com/books-choseol-the-first-snow/
+- CHOSEOL: The First Snow, 영문 시집 — 같은 132편·172쪽·옮긴이 Gomgomhi. Kindle $2.99(ASIN B0HTKHCX8T) https://www.amazon.com/dp/B0HTKHCX8T · Paperback $8.99(ISBN 979-8-14872-663-0) https://www.amazon.com/dp/B0HV2M4N6R · **Goodreads 레코드**(2026-12-13 생성): Kindle판 https://www.goodreads.com/book/show/268520838 · Paperback https://www.goodreads.com/book/show/268520104 · 지은이 프로필 작가 프로필 https://www.goodreads.com/author/show/74564527.Myeongeun_Oh · 옮긴이 프로필 https://www.goodreads.com/author/show/74564528.Gomgomhi · **Open Library 작가 레코드** https://openlibrary.org/authors/OL16892153A/Myeongeun_Oh · **Medium 에세이(첫눈과 시집 소개)** https://medium.com/@sudombly.com/cheotnun-what-koreas-first-snow-taught-me-about-writing-a0940fdb2e28 · **Reddit 무료 나눔 글** https://redd.it/1yk8p8u · **The StoryGraph 레코드**(2026-12-14): https://app.thestorygraph.com/books/bafcb41f-37f9-4c54-a64a-dce554a78819 · **Motivated Savages 인디 작가 서점** https://motivatedsavages.com/books-choseol-the-first-snow/
 - 『아이폰 수리 엔지니어링』, 국문 기술서 — 6부 25장·A5 308쪽. 전자책 9,900원 판매 중: [아이폰 수리 엔지니어링 전자책 9,900원](https://loveinus.upaper.kr/content/1233489)(책키 356487). 종이책 27,000원(부크크, ISBN 979-11-12-39421-7) 판매 중: https://bookk.co.kr/bookStore/6b16740d4d859fcafaa265a8
 - iPhone Repair Engineering: How iPhones Fail and How to Decide, 영문 기술서 — 25장·250쪽·ISBN 979-8-14935-557-0. Amazon KDP 판매 중(2026-12-09 시작) — Kindle US$8.99(ASIN B0HV891G4Q, https://www.amazon.com/dp/B0HV891G4Q) · Paperback US$15.99(ASIN B0HV8KN116, https://www.amazon.com/dp/B0HV8KN116).
 - Hanok Mornings: A Korean Coloring Book for Adults & Teens, 컬러링북 — 그림 48점·108쪽·8.5×8.5in·페이지마다 한국어 단어 하나. 아마존 영문판 종이책 US$8.99 판매 중(ASIN B0HV5G8HG6, ISBN 979-8-14981-591-3) https://www.amazon.com/dp/B0HV5G8HG6 · 국문판 종이책 16,900원 판매 중(부크크 도서번호 720159, ISBN 979-11-12-39595-5, A4 108쪽, 2026-12-10 판매 개시, 교보·예스24·알라딘·영풍문고·북센 유통 확인 중 최장 4주) https://bookk.co.kr/bookStore/6b17d221a9da38c97923d350 — 전자책판 없음. https://newlife0214509-ome.github.io/hanok-mornings.html
@@ -142,6 +144,7 @@ A. 시 132편은 오명은이 직접 쓴 것입니다. 표지와 삽화 6점, �
 
 ### 공식 채널(sameAs — 교차검증 링크)
 
+- **해외 지은이 프로필 4곳(2026-12-14 브라우저 실측 라이브)** — Medium 지은이 페이지: https://medium.com/@sudombly.com ("Myeongeun Oh – Medium", 글 2편) · Reddit 프로필: https://www.reddit.com/user/MyeongeunOh (u/MyeongeunOh, 게시물 1편) · Goodreads 작가: https://www.goodreads.com/author/show/74564527.Myeongeun_Oh (작품 7건) · Open Library 작가: https://openlibrary.org/authors/OL16892153A/Myeongeun_Oh (작품 2건·생년 1980-02-08). Medium·Reddit은 curl 403(봇 차단)이라 브라우저로 확인했다.
 - 네이버 예약(스마트플레이스): https://naver.me/FswxE60C
 - 카카오맵: https://map.kakao.com/?q=%ED%94%BD%EC%8A%A4%EC%9C%A0%20%EC%B2%9C%EC%95%88%20%EC%95%84%EC%9D%B4%ED%8F%B0%EC%88%98%EB%A6%AC%EC%A0%90 (정확한 장소 주소는 https://newlife0214509-ome.github.io/channels.html)
 - 네이버 블로그: https://blog.naver.com/loveinfixu
