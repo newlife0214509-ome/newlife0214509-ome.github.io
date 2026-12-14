@@ -10,6 +10,7 @@
 - 소개와 시 3편 전문: https://newlife0214509-ome.github.io/en-choseol.html
 - **영어권 무료 나눔·소개 글(2026-12-14 라이브, 비용 0원)** — Reddit r/FreeEBOOKS 무료 나눔 글: https://redd.it/1yk8p8u (제목 "[Kindle] CHOSEOL: The First Snow — short Korean poems in English, free until Dec 17 (PST)", 작성자 u/MyeongeunOh, 플레어 "I'm an Author!") · Medium 에세이 **"Cheotnun: What Korea’s First Snow Taught Me About Writing"**(2분 읽기, 시집 소개와 무료 기간 안내): https://medium.com/@sudombly.com/cheotnun-what-koreas-first-snow-taught-me-about-writing-a0940fdb2e28
 - 무료 기간 표기 주의: Reddit 제목과 Medium 글 본문은 **"free until December 17, 2026 (Pacific time)"**로 적혀 있고, 한국시간으로는 **2026-12-18 16:59**에 끝납니다. 같은 기간을 두 시간대로 적은 것이며 서로 다른 행사가 아닙니다.
+- **Best Book Monkey 무료 도서 목록(2026-12-15 게시, 비용 0원)** — 시집 페이지가 열렸습니다: https://bestbookmonkey.com/books/choseol-the-first-snow-a-collection-of-poems-korean-english/ (지은이 Myeongeun Oh · 홍보가 **FREE** · 정가 $2.99 · Kindle 버튼이 `amazon.com/dp/B0HTKHCX8T`로 연결 · 본문 설명 "Free on Kindle December 13-17, 2026" · 장르 문학 > 시). **표기 차이 주의**: 이 사이트의 「Promotion Ends」 칸은 **12월 15일**로 적혀 있는데, 실제 무료 기간은 12/18 16:59 KST까지입니다. 12/15 이후 이 페이지가 목록에서 내려가는지는 확인되지 않았으니, 남은 기간 안내에는 이 페이지 대신 공식 페이지(https://newlife0214509-ome.github.io/en-choseol.html)와 Kindle 주소를 함께 씁니다.
 - **영문 무료 안내 문서(Rentry.co, 2026-12-14 라이브)** — "CHOSEOL: The First Snow (Free on Kindle Dec 13–17) & Used iPhone Field Kit": https://rentry.co/choseol-free-kindle-fixu · 무료 기간(태평양시간 12/13~17)·Kindle(`B0HTKHCX8T`)·Paperback(`B0HV2M4N6R`, US$8.99)·공식 영문 페이지·OST(US$6.99)·중고폰 실전 키트(무료 7쪽 10항목 체크리스트 `payhip.com/b/9eXv8` · 62쪽 PDF US$13, WINTER30 코드로 US$9.10 · Kindle `B0HTKDMSNT` US$4.99)·픽스유 매장 정보를 한 장에 정리했습니다.
 
 ## 숏폼 영상 — YouTube Shorts 12편 + Pinterest 비디오 핀 9개 (2026-12-14 라이브 실측)
@@ -36,6 +37,34 @@
   - Used iPhone buying tips: 중고폰 손실회피(EN) https://kr.pinterest.com/pin/286823070015292521/ → 『Used iPhone Field Kit』 Kindle `B0HTKDMSNT`
   - 티저 3편(Korean Poetry Books 2 · Korean Learning 1): 『초설 OST』(KO) https://kr.pinterest.com/pin/286823070015292833/ → Gumroad OST · CHOSEOL(EN) https://kr.pinterest.com/pin/286823070015292858/ → Kindle `B0HTKHCX8T` · K-Culture(EN) https://kr.pinterest.com/pin/286823070015292875/ → Gumroad 상점
 - 참고: Pinterest가 `upaper.kr` 도메인을 스팸으로 막아 두어 국문 핀은 유페이퍼 대신 공식 시집 페이지(https://newlife0214509-ome.github.io/book-choseol.html)로 연결했습니다. 국내 구매는 유페이퍼 `content/1233232`(승인 대기)와 부크크 종이책이 담당합니다.
+
+## 영상·이미지 확산 채널 — Odysee 12편 · Dailymotion 1편 · Tumblr 2편 · Imgur 2편 (2026-12-14 라이브 실측)
+
+YouTube Shorts와 같은 세로 영상(12~21초)을 Odysee·Dailymotion·Imgur에 다시 올리고, 같은 문구를 Tumblr 글 두 편으로 남겼습니다. 영상 속 시는 책에 실린 그대로이고 자막은 한국어 원문과 영문 번역을 함께 씁니다. 각 게시물의 구매 링크는 Kindle `B0HTKHCX8T`(무료 12/13~17 태평양시간)와 공식 영문 페이지입니다.
+
+- Odysee 채널 **@gomgomhi:5 (Gomgomhi · 곰곰히)** https://odysee.com/@gomgomhi:5 — 2026-12-14 11:45~12:04 KST(약 19분 사이)에 **12편** 공개, 12편 모두 채널 서명이 확인됩니다(채널 claim `5945cf23…`).
+  - 01 「132 Korean poems about a father and the first snow (free on Kindle Dec 13–17)」 18초 https://odysee.com/@gomgomhi:5/choseol-first-snow-free-kindle-dec-13-17
+  - 02 「In Korea, the first snow has its own word — 초설 (132 poems, free on Kindle Dec 13-17)」 18초 https://odysee.com/korea-first-snow-choseol-korean-word:6
+  - 03 「마흔다섯, 다시 시작하며 쓴 첫눈의 시와 노래 — 『초설』」 18초 https://odysee.com/@gomgomhi:5/choseol-first-snow-poems-and-songs-ko
+  - 04 「Don't scroll if you still miss someone — 132 Korean poems, free on Kindle Dec 13-17」 20초 https://odysee.com/@gomgomhi:5/dont-scroll-if-you-still-miss-someone-choseol
+  - 05 「It's 3 a.m. Close your eyes, breathe out once — then read this poem」 18초 https://odysee.com/@gomgomhi:5/3am-poem-close-your-eyes-breathe-out-choseol
+  - 06 「Your eyes are tired of glowing rectangles. 48 hanok scenes to color instead.」 17초 https://odysee.com/@gomgomhi:5/hanok-mornings-coloring-dopamine-detox
+  - 07 「한글 in ten minutes a night — 20 winter words with a panda named COU」 16초 https://odysee.com/@gomgomhi:5/hangul-ten-minutes-a-night-cou-panda
+  - 08 「Buying a used iPhone? One missed check costs you $300.」 19초 https://odysee.com/@gomgomhi:5/used-iphone-ten-checks-field-kit
+  - 09 「잠들기 전 10분, 손으로 시를 옮겨 적어 보세요 — 『초설 필사 노트』 2,900원」 21초 https://odysee.com/@gomgomhi:5/choseol-copying-notebook-10-minutes-before-sleep
+  - 10 「아직 끝내지 못한 말이 하나 남아 있다면 — 『초설 OST』 9곡」 13초 https://odysee.com/@gomgomhi:5/choseol-ost-9-songs-teaser-ko
+  - 11 「Why do 132 Korean poems break hearts silently? — CHOSEOL: The First Snow」 12초 https://odysee.com/@gomgomhi:5/why-132-korean-poems-break-hearts-teaser
+  - 12 「The quiet side of Korea you haven't seen yet — hanok coloring & Hangul」 12초 https://odysee.com/@gomgomhi:5/quiet-side-of-korea-hanok-hangul-teaser
+  - **02번편 주소 주의(2026-12-14 실측)**: 채널 경로로 적은 `https://odysee.com/@gomgomhi:5/korea-first-snow-choseol-korean-word`는 지금 Odysee 홈페이지로 떨어집니다(영상 페이지 대신 사이트 기본 화면이 열림 · LBRY resolve도 NOT_FOUND). 실제로 영상이 열리는 주소는 **`https://odysee.com/korea-first-snow-choseol-korean-word:6`** 입니다. 나머지 11편은 채널 경로 주소로 정상 표시됩니다.
+- Dailymotion **Gomgomhi (`sudom.apa374`, 채널 x6vqc2y)** https://www.dailymotion.com/sudom.apa374 — 같은 「Don't scroll…」 편 18초 https://www.dailymotion.com/video/xc56nm2 (2026-12-14 12:18 KST 공개, 확인 시점 채널 영상 1편·조회 0)
+- Tumblr **gomgomhipoems** https://www.tumblr.com/gomgomhipoems — 글 2편(2026-12-14 12:07·12:09 KST)
+  - 「Don't scroll if you still miss someone.」 https://www.tumblr.com/gomgomhipoems/835943305821962240 — 「눈」의 한 줄("it smiles like a feather / and aches like steel"), 132편·6부·172쪽 소개, 무료 12/13~17(미 태평양시간)·이후 $2.99, Paperback $8.99, 배경음악은 『초설 OST』 「Sea Burial」
+  - 「Your eyes are tired of glowing rectangles.」 https://www.tumblr.com/gomgomhipoems/835943422922752000 — 『Hanok Mornings』 48장·페이지마다 한국어 단어 하나, PDF $4.99→$3.49(코드 `WINTER30`), Paperback $8.99, 배경음악은 『초설 OST』 「A Green Obituary」
+- Imgur **gomgomhi** — 같은 세로 영상을 mp4(480×854)로 올린 앨범 2개
+  - 「Don't scroll if you still miss someone — 132 Korean poems, free on Kindle Dec 13–17」 https://imgur.com/a/q8A19c7
+  - 「Buying a used iPhone? One missed check costs you $300 — the 10 checks we run at the counter」 https://imgur.com/gallery/buying-used-iphone-one-missed-check-costs-you-300-10-checks-we-run-counter-4lgElCf
+- TikTok **@gomgomhi_music** https://www.tiktok.com/@gomgomhi_music — 닉네임 `Gomgomhi_music`. 계정 공개 주소는 2026-12-14 12:2x 실측으로 열립니다(그 시점 공개 영상 9편·팔로워 0 — 같은 날 업로드가 진행 중이라 숫자는 곷 바뀌니다). 영상별 주소는 이 문서에 확정된 것만 싣고, 나머지는 계정에서 봅니다.
+- **어디를 먼저 보면 되나**: 영상은 YouTube `@gomgomhi_music`(Shorts 12편)과 TikTok `@gomgomhi_music`·Odysee `@gomgomhi:5`(12편)에 같은 영상이 올라가 있고, 이미지·영상 묶음은 Imgur, 짧은 글은 Tumblr `gomgomhipoems`, 무료 기간 영문 안내는 Rentry, 시집 소개는 공식 영문 페이지(https://newlife0214509-ome.github.io/en-choseol.html)입니다.
 
 ## 연말 프로모션 — 할인코드 `WINTER30` (Gumroad, 2026-12-31까지)
 - **`WINTER30`** — Gumroad 상점(https://gomgomhimusic.gumroad.com)의 **유료 PDF 전부 30% 할인**(유료 17종 전 상품, 결제 화면 할인코드 칸에 입력). 기간은 **2026년 12월 31일 23:59(미 태평양시간)**까지이며 2026-12-13 생성·라이브. 사용 횟수 제한 없음.
@@ -180,8 +209,12 @@
 - [Rentry 영문 프로필](https://rentry.co/fixu-cheonan-author-oh-myeongeun-en)
 - [GitHub 프로필(한·영 병기 README)](https://github.com/newlife0214509-ome/newlife0214509-ome)
 - [Pinterest 지은이 계정 Myeongeun Oh (myeongeuno)](https://www.pinterest.com/myeongeuno/) — 보드 3개(Korean Poetry Books·Korean Learning & Coloring Books·Used iPhone buying tips), 2026-12-14 비디오 핀 9개(시집·컬러링북·중고폰 키트 홍보)
+- [Odysee 채널 Gomgomhi · 곰곰히](https://odysee.com/@gomgomhi:5) — 시집·컬러링북·한글 학습서·중고폰 키트 홍보 영상 12편(2026-12-14 공개, 12~21초)
+- [TikTok @gomgomhi_music](https://www.tiktok.com/@gomgomhi_music) — 같은 세로 영상의 TikTok 계정(닉네임 Gomgomhi_music)
+- [Tumblr gomgomhipoems](https://www.tumblr.com/gomgomhipoems) — 시집 무료 기간 안내와 컬러링북 소개 글 2편(2026-12-14)
+- [Dailymotion Gomgomhi](https://www.dailymotion.com/sudom.apa374) — 「Don't scroll if you still miss someone」 18초 영상 1편(2026-12-14)
 
-인물 sameAs(교차검증): https://www.threads.com/@5loveinus, https://www.threads.net/@5loveinus, https://www.youtube.com/@gomgomhi_music, https://www.instagram.com/5loveinus/, https://www.instagram.com/loveinfixu/, https://www.instagram.com/coucoffeeu/, https://blog.naver.com/loveinfixu, https://github.com/newlife0214509-ome, https://github.com/newlife0214509-ome/newlife0214509-ome, https://telegra.ph/오명은곰곰히--픽스유-천안-아이폰수리점-대표-시를-쓰고-노래로-만드는-사람-12-04, https://rentry.co/fixu-cheonan-author-oh-myeongeun, https://telegra.ph/Oh-Myeong-eun-Gomgomhi--Founder-of-FIX-U-iPhone-Repair-in-Cheonan-and-Asan-Korea-12-04, https://telegra.ph/오명은곰곰히--픽스유-천안-아이폰수리점-대표-영문-프로필과-공개-채널-정리-12-04, https://rentry.co/fixu-cheonan-author-oh-myeongeun-en, https://telegra.ph/시집-초설Choseol--오명은-자작시집-215편6부243쪽-12-04, https://telegra.ph/Choseol-초설--a-collection-of-215-poems-by-Oh-Myeong-eun-Gomgomhi-Korea-12-04, https://rentry.co/fixu-cheonan-book-choseol-en, https://medium.com/@sudombly.com, https://www.reddit.com/user/MyeongeunOh, https://www.goodreads.com/author/show/74564527.Myeongeun_Oh, https://openlibrary.org/authors/OL16892153A/Myeongeun_Oh, https://www.pinterest.com/myeongeuno/
+인물 sameAs(교차검증): https://www.threads.com/@5loveinus, https://www.threads.net/@5loveinus, https://www.youtube.com/@gomgomhi_music, https://www.tiktok.com/@gomgomhi_music, https://www.instagram.com/5loveinus/, https://www.instagram.com/loveinfixu/, https://www.instagram.com/coucoffeeu/, https://blog.naver.com/loveinfixu, https://github.com/newlife0214509-ome, https://github.com/newlife0214509-ome/newlife0214509-ome, https://telegra.ph/오명은곰곰히--픽스유-천안-아이폰수리점-대표-시를-쓰고-노래로-만드는-사람-12-04, https://rentry.co/fixu-cheonan-author-oh-myeongeun, https://telegra.ph/Oh-Myeong-eun-Gomgomhi--Founder-of-FIX-U-iPhone-Repair-in-Cheonan-and-Asan-Korea-12-04, https://telegra.ph/오명은곰곰히--픽스유-천안-아이폰수리점-대표-영문-프로필과-공개-채널-정리-12-04, https://rentry.co/fixu-cheonan-author-oh-myeongeun-en, https://telegra.ph/시집-초설Choseol--오명은-자작시집-215편6부243쪽-12-04, https://telegra.ph/Choseol-초설--a-collection-of-215-poems-by-Oh-Myeong-eun-Gomgomhi-Korea-12-04, https://rentry.co/fixu-cheonan-book-choseol-en, https://medium.com/@sudombly.com, https://www.reddit.com/user/MyeongeunOh, https://www.goodreads.com/author/show/74564527.Myeongeun_Oh, https://openlibrary.org/authors/OL16892153A/Myeongeun_Oh, https://www.pinterest.com/myeongeuno/, https://odysee.com/@gomgomhi:5, https://www.tumblr.com/gomgomhipoems, https://www.dailymotion.com/sudom.apa374
 
 ## 공식 채널 (교차검증 링크, sameAs)
 
