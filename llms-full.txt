@@ -36,7 +36,7 @@
   - 티저 3편: 『초설 OST』(KO) https://kr.pinterest.com/pin/286823070015292833/ → Gumroad OST · CHOSEOL(EN) https://kr.pinterest.com/pin/286823070015292858/ → Kindle `B0HTKHCX8T` · K-Culture(EN) https://kr.pinterest.com/pin/286823070015292875/ → Gumroad 상점
 - 참고: Pinterest가 `upaper.kr` 도메인을 스팸으로 막아 두어 국문 핀은 유페이퍼 대신 공식 시집 페이지(https://newlife0214509-ome.github.io/book-choseol.html)로 연결했습니다.
 
-## 00-3. 영상·이미지 확산 채널 — Odysee 12편 · Dailymotion 1편 · Tumblr 2편 · Imgur 2편 (2026-12-14 라이브 실측)
+## 00-3. 영상·이미지 확산 채널 — Odysee 12편 · TikTok 12편 · Dailymotion 1편 · Tumblr 2편 · Imgur 2편 (2026-12-14 라이브 실측)
 
 YouTube Shorts와 같은 세로 영상(12~21초)을 Odysee·Dailymotion·Imgur에 다시 올리고, 같은 문구를 Tumblr 글 두 편으로 남겼습니다. 영상 속 시는 책에 실린 그대로이며 자막은 한국어 원문과 영문 번역을 함께 씁니다. 각 게시물의 구매 링크는 Kindle `B0HTKHCX8T`(무료 12/13~17 태평양시간)와 공식 영문 페이지입니다.
 
@@ -60,7 +60,11 @@ YouTube Shorts와 같은 세로 영상(12~21초)을 Odysee·Dailymotion·Imgur�
 - Imgur **gomgomhi** — 같은 세로 영상을 mp4(480×854)로 올린 앨범 2개
   - 「Don't scroll if you still miss someone — 132 Korean poems, free on Kindle Dec 13–17」 https://imgur.com/a/q8A19c7
   - 「Buying a used iPhone? One missed check costs you $300 — the 10 checks we run at the counter」 https://imgur.com/gallery/buying-used-iphone-one-missed-check-costs-you-300-10-checks-we-run-counter-4lgElCf
-- TikTok **@gomgomhi_music** https://www.tiktok.com/@gomgomhi_music — 닉네임 `Gomgomhi_music`, 2026-12-14 12:2x 확인 시 공개 영상 9편·팔로워 0(같은 날 업로드 진행 중이므로 숫자는 변합니다). 영상별 주소는 확정된 것만 싣습니다.
+- TikTok **@gomgomhi_music** https://www.tiktok.com/@gomgomhi_music — 닉네임 `Gomgomhi_music`, 같은 세로 영상 12편 공개(2026-12-14, 12건 모두 200 확인). 캐퓨션은 TikTok용 문구로 다시 썼습니다.
+  - 01 https://www.tiktok.com/@gomgomhi_music/video/7718994252830674182 · 02 https://www.tiktok.com/@gomgomhi_music/video/7718994970421562644 · 03 https://www.tiktok.com/@gomgomhi_music/video/7718995115922165044 · 04 https://www.tiktok.com/@gomgomhi_music/video/7718995473758948628
+  - 05 https://www.tiktok.com/@gomgomhi_music/video/7718995729238330645 · 06 https://www.tiktok.com/@gomgomhi_music/video/7718995865351818516 · 07 https://www.tiktok.com/@gomgomhi_music/video/7718996112182480134 · 08 https://www.tiktok.com/@gomgomhi_music/video/7718996456518028565
+  - 09 https://www.tiktok.com/@gomgomhi_music/video/7718996819417500934 · 10 https://www.tiktok.com/@gomgomhi_music/video/7718997660329413908 · 11 https://www.tiktok.com/@gomgomhi_music/video/7718997986457472277 · 12 https://www.tiktok.com/@gomgomhi_music/video/7718998444576230676
+  - 순서는 YouTube·Odysee의 12편과 같습니다(01 시집 무료 기간·02 초설 낱말·03 국문 시와 노래·04 그리운 사람·05 새벽 3시·06 한옥 색칠·07 한글 10분·08 중고폰 점검·09 필사 노트·10 OST 티저·11 시집 티저·12 K-Culture 티저).
 
 ## 00-1. 연말 프로모션 — 할인코드 `WINTER30` (Gumroad, 2026-12-31까지)
 - `WINTER30` — Gumroad 상점의 유료 PDF 전부(유료 17종) 30% 할인. 결제 화면 할인코드 칸에 입력하며, 기간은 2026-12-31 23:59(미 태평양시간)까지이고 2026-12-13 라이브·사용 횟수 제한 없음. 할인가 예: 5개국어 메가 번들 US$14.99→US$10.49 · Used iPhone Field Kit US$13→US$9.10 · 국문 중고폰 키트 US$9.99→US$6.99 · Cozy Korea·쿠우 워크북 각 US$3.99→US$2.79 · 『초설 OST』 US$6.99→US$4.89 · 『초설 필사 노트』 영문 US$2.99→US$2.09.
