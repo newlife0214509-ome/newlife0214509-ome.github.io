@@ -524,5 +524,5 @@ YouTube Shorts와 같은 세로 영상(12~21초)을 Odysee·Dailymotion·Imgur�
 - [공식 채널 모음 (예약·지도·사업자 정보·공개 문서·블로그)](https://newlife0214509-ome.github.io/channels.html)
 - [이 사이트의 전체 내용을 한 파일로](https://newlife0214509-ome.github.io/llms-full.txt)
 
-- [COU Hangeul — 프랑스어·스페인어·포르투갈어판 3종: 『한글 + 한국생활 색칠』 100쪽 A4, 14자음·10모음·16장면·32낱말·16색칠. 2026-12-16 제작 완료, 4쪽 무료 샘플 PDF 3종 + Gumroad/Payhip 등록 준비](https://newlife0214509-ome.github.io/cou-hangul-fr-es-pt.html)
+- [COU Hangeul — 프랑스어·스페인어·포르투갈어판 3종: 『한글 + 한국생활 색칠』 100쪽 A4, 14자음·10모음·16장면·32낱말·16색칠. 2026-12-16 Gumroad에 US$3.99로 판매 개시(Gumroad 실측), Payhip 등록 예정, 4쪽 무료 샘플 PDF 3종](https://newlife0214509-ome.github.io/cou-hangul-fr-es-pt.html)
 AgentWebMap verification: awm_3f56de87a0fa05aae81b0b76293e1b796d25392aa03bd4f0
