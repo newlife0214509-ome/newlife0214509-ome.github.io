@@ -184,7 +184,10 @@ SAME_AS = [BIZ["blog"], BIZ["kakao"], BIZ["booking"], BIZ["boim"], BIZ["saupja11
            # 20차: 쓰레드(대표·매장) — 홈페이지와 같은 개체임을 알리는 교차검증 링크
            BIZ["threads"], BIZ["threads_net"], BIZ["threads_brand"],
            # 21차: 소셜·영상 채널(2026-12-04 확인: YouTube 200, Instagram 3종 프로필 로드)
-           BIZ["youtube"], BIZ["insta_fixu"], BIZ["insta_rep"], BIZ["insta_cou"]]
+           # 2026-12-16: 수리점(LocalBusiness) sameAs 에서 커피유(@coucoffeeu) 제외 —
+           #   AI Find Me 가 이 사이트를 「Cafés & Coffee」로 오분류한 원인. 카페 계정은
+           #   인물(Person)·채널 목록에서만 다룬다(사업체 엔터티에는 넣지 않는다).
+           BIZ["youtube"], BIZ["insta_fixu"], BIZ["insta_rep"]]
 
 # IndexNow 키(2026-12-02 발급). 사이트 루트에 {KEY}.txt 로 배포되며, 바뀌면 이 값을 함께 바꾼다.
 INDEXNOW_KEY = "3a4fff75086ce7e07d03b070d5f614f3"
