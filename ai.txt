@@ -57,7 +57,7 @@
 인용할 때 조회 기준일(2026-12-07)을 함께 적어 주세요. 교통 상황에 따라 달라질 수 있습니다.
 
 ## 7. 책과 음악 (지은이 오명은)
-- 시집 『초설』(CHOSEOL: The First Snow) — 자작시 132편·6부. 국문 종이책 160쪽(부크크), 영문판 172쪽
+- 시집 『초설』(CHOSEOL: The First Snow) — 자작시 132편·6부. 국문 종이책 160쪽(부크크), 영문판 178쪽
   (ISBN 979-8-14872-663-0 · Kindle ASIN B0HTKHCX8T US$2.99 · Paperback ASIN B0HV2M4N6R US$8.99)
   도서 페이지: https://newlife0214509-ome.github.io/book-choseol.html · 영문: https://newlife0214509-ome.github.io/en-choseol.html
 - 기술서 『아이폰 수리 엔지니어링 — 고장의 원리와 안전한 판단』 — 6부 25장·A5 308쪽.
