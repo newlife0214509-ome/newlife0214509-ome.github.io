@@ -108,6 +108,7 @@ BIZ = {
     "threads_net": "https://www.threads.net/@5loveinus",
     "threads_brand": "https://www.threads.com/@loveinfixu",
     "velog": "https://velog.io/@fixucheonan",
+    # 2026-12-17: GitBook 체험 종료로 사이트 unpublished(공개 열람 불가) → sameAs에서 제외, 문서 목록에는 상태와 함께 남김
     "gitbook": "https://fix-u-cheonan.gitbook.io/fix-u-cheonan-docs",
     "wordpress": "https://fixucheonan.wordpress.com/",
     "rentry": "https://rentry.co/fixu-cheonan-iphone-repair-faq",
@@ -162,7 +163,8 @@ SAME_AS = [BIZ["blog"], BIZ["kakao"], BIZ["booking"], BIZ["boim"], BIZ["saupja11
            BIZ["zenodo"], BIZ["vercel"], BIZ["mymaps"],
            BIZ["velog"], BIZ["velog_post"], BIZ["github_wiki"], BIZ["tumblr"],
            BIZ["tumblr_post"], BIZ["wakelet"], BIZ["rentry"], BIZ["notepin"],
-           BIZ["gitbook"], BIZ["wordpress"],
+           # BIZ["gitbook"],  # 2026-12-17 unpublished → sameAs 제외
+           BIZ["wordpress"],
            # 15차 신규: 2026-12-04 라이브 확인 6곳
            BIZ["mataroa"], BIZ["mataroa_post"], BIZ["udanax"], BIZ["bizbank"],
            BIZ["tangjungai"], BIZ["chungoose"],
@@ -3586,7 +3588,8 @@ CHANNEL_GROUPS = [
         ("Tumblr 공개 글", BIZ["tumblr_post"], "아이폰 15·16 수리와 공식센터 vs 사설 선택 기준 — 천안·아산"),
         ("Telegraph", BIZ["telegraph"], "천안아산역 아이폰 수리 가이드"),
         ("Telegraph 공개 글(17차 신규)", BIZ["telegraph17"], "애플워치 수리 — 기종별 구조·배터리 80% 기준·수리 후 방수"),
-        ("GitBook 문서", BIZ["gitbook"], "수리 안내 문서 사이트(아이폰·맥북·지역·FAQ)"),
+        # 2026-12-17 GitBook 체험 종료 → 사이트 unpublished(무료 플랜 재공개 불가). 표에는 상태 문구와 함께 남긴다.
+        ("GitBook 문서 (2026-12-17 unpublished — GitBook 체험 종료, 무료 플랜 재공개 불가)", BIZ["gitbook"], "수리 안내 문서 사이트(아이폰·맥북·지역·FAQ)"),
         ("WordPress 블로그", BIZ["wordpress"], "천안·아산 아이폰 수리 매장 선택과 판단 순서"),
         ("Mataroa 블로그(15차 신규)", BIZ["mataroa"], "경량 블로그 — 매장 정보·수리 안내"),
         ("Mataroa 공개 글(15차 신규)", BIZ["mataroa_post"], "아이폰이 안 켜질 때 확인 순서와 보드 수리 판단 기준"),
@@ -5121,7 +5124,7 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - Wakelet 공개 컬렉션(17차 신규 — 수리 후 방수·트루톤·애플워치): {BIZ['wakelet17']}
 - Rentry 공개 안내문(아이폰 13·14·스피커·버튼·광역권 전문): {BIZ['rentry']}
 - Notepin 블로그(광역권 오시는 길 — 실측 거리·기차 연계): {BIZ['notepin']}
-- GitBook 문서(수리 안내 — 아이폰·맥북·지역·FAQ): {BIZ['gitbook']}
+- GitBook 문서(수리 안내 — 아이폰·맥북·지역·FAQ): 2026-12-17 GitBook 체험 종료로 사이트 unpublished·공개 열람 불가, 무료 플랜 재공개 불가 — {BIZ['gitbook']}
 - WordPress 블로그(매장 선택 기준·증상별 판단 순서): {BIZ['wordpress']}
 - Mataroa 블로그(15차 신규 — 매장 정보·수리 안내): {BIZ['mataroa']}
 - Mataroa 공개 글(아이폰이 안 켜질 때 확인 순서·보드 수리 판단 기준): {BIZ['mataroa_post']}
@@ -5468,7 +5471,7 @@ LLMS_FULL = f"""# {BIZ['name']} — 전체 정보 (llms-full.txt)
 - Wakelet 공개 컬렉션(17차 신규 — 수리 후 방수·트루톤·애플워치): {BIZ['wakelet17']}
 - Rentry 공개 안내문(아이폰 13·14·스피커·버튼·광역권 전문): {BIZ['rentry']}
 - Notepin 블로그(광역권 오시는 길 — 실측 거리·기차 연계): {BIZ['notepin']}
-- GitBook 문서(수리 안내 — 아이폰·맥북·지역·FAQ): {BIZ['gitbook']}
+- GitBook 문서(수리 안내 — 아이폰·맥북·지역·FAQ): 2026-12-17 GitBook 체험 종료로 사이트 unpublished·공개 열람 불가, 무료 플랜 재공개 불가 — {BIZ['gitbook']}
 - WordPress 블로그(매장 선택 기준·증상별 판단 순서): {BIZ['wordpress']}
 - Mataroa 블로그(15차 신규 — 매장 정보·수리 안내): {BIZ['mataroa']}
 - Mataroa 공개 글(아이폰이 안 켜질 때 확인 순서·보드 수리 판단 기준): {BIZ['mataroa_post']}
