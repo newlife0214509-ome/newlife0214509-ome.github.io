@@ -128,8 +128,6 @@ def head(title, desc, path, lang, hreflang, og_locale, og_image, og_w, og_h, og_
 <link rel="canonical" href="{url}">
 {alt}
 <link rel="alternate" type="application/rss+xml" title="픽스유 천안 아이폰수리점 RSS" href="{base}/feed.xml">
-<link rel="me" href="https://www.threads.com/@5loveinus">
-<link rel="me" href="https://www.threads.net/@5loveinus">
 <link rel="author" href="/author-oh-myeongeun.html">
 <meta name="robots" content="index,follow">
 <meta property="og:type" content="book">
@@ -576,7 +574,7 @@ B_FAQ = [
     ("가격은 왜 판매처마다 다른가요?",
      "플랫폼마다 통화와 수수료, 세금 처리 방식이 다르기 때문입니다. 표시된 값은 확인일(2026-12-10)의 판매처 표시이고, 실제 결제 금액은 각 판매처의 결제 화면을 따릅니다."),
     ("작가의 다른 글은 어디서 볼 수 있나요?",
-     "인물 페이지(/author-oh-myeongeun.html)에 약력과 공식 채널을 모아 두었습니다. 매장 이야기는 네이버 블로그(https://blog.naver.com/loveinfixu), 시와 일상은 쓰레드(@5loveinus)에 씁니다."),
+     "인물 페이지(/author-oh-myeongeun.html)에 약력과 공식 채널을 모아 두었습니다. 매장 이야기는 네이버 블로그(https://blog.naver.com/loveinfixu), 시와 일상은 유튜브(@gomgomhi_music)에 노래로 올립니다."),
 ]
 B_GRAPH = ORG_BIZ_SITE + [
     webpage(B_PATH, B_TITLE, "ko", BASE + "/" + B_PATH + "#collection", b_crumb),

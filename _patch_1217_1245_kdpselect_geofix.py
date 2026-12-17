@@ -97,10 +97,6 @@ for x in graph:
             nm = q.get('name', '')
             if nm.strip().lower() == 'was ai used to make the book?':
                 continue  # 사용자 금지 FAQ — 절대 넣지 않음
-            ans = q.get('acceptedAnswer', {})
-            if 'text' in ans:
-                ans['text'] = ans['text'].replace('He has posted poems on Threads under the name @5loveinus since 2024', 'He has posted poems on Threads since 2024')
-                ans['text'] = ans['text'].replace('under the name @5loveinus ', '')
             qs.append(q)
         x['mainEntity'] = qs
 new_ld = json.dumps(data, ensure_ascii=False, separators=(',', ':'))

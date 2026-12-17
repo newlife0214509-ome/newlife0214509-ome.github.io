@@ -121,7 +121,7 @@ EN_BOOK_FAQ = [
     ("Who is the author?",
      "Myeongeun Oh (오명은) writes in Asan, South Korea, where he runs FIX U, an independent iPhone, iPad and "
      "MacBook repair shop in Baebang-eup about seven minutes on foot from Cheonan-Asan Station. He has posted "
-     "poems on Threads under the name @5loveinus since 2024 and turns some of them into songs on YouTube "
+     "poems on Threads since 2024 and turns some of them into songs on YouTube "
      "(@gomgomhi_music). Gomgomhi (곰곰히, “thinking something over, slowly”) is his pen name. CHOSEOL: The First "
      "Snow is his first collection."),
     ("Where can I buy it, and when does it come out?",
@@ -263,7 +263,7 @@ ENB = f"""
   <p><em>Choseol</em> (초설, 初雪) is the first snow. First snow does not fall on us, he wrote one winter night;
   we fall into it. The poems in this book begin that way — not with something arriving in the world, but with the
   world coming quietly down into a person and taking its place there.</p>
-  <p>They were chosen from 769 posts the author published on Threads (@5loveinus) between 22 July 2024 and
+  <p>They were chosen from 769 posts the author published on Threads between 22 July 2024 and
   3 December 2026: a paragraph at dawn before the shop opened, four lines at midnight after it closed, a
   photograph of snow on a ginkgo road, a greeting, a prayer. Serialized fiction, shop notices, notes on music and
   photographs were set aside, leaving 215 poems; the draft was then read again and 83 pieces closer to a diary
@@ -319,8 +319,7 @@ ENB = f"""
   <h2>About the author</h2>
   <p>Myeongeun Oh writes in Asan, South Korea, where he runs <strong>FIX U Cheonan iPhone Repair</strong>, an
   independent iPhone, iPad and MacBook repair shop in Baebang-eup about seven minutes on foot from Cheonan-Asan
-  Station. He has posted poems on Threads as <a href="{BIZ['threads']}" target="_blank" rel="noopener me">@5loveinus</a>
-  since 2024 and turns some of them into songs on YouTube
+  Station. He posted poems on Threads from July 2024 to December 2026 — 769 posts — and turns some of them into songs on YouTube
   <a href="{BIZ['youtube']}" target="_blank" rel="noopener me">@gomgomhi_music</a>. Gomgomhi — “thinking something
   over, slowly” — is the pen name he uses for poems and songs. <em>CHOSEOL: The First Snow</em> is his first
   collection.</p>
@@ -328,7 +327,6 @@ ENB = f"""
     <li>English profile — <a href="/en-founder.html">Oh Myeong-eun (Gomgomhi)</a></li>
     <li>Korean profile — <a href="/author-oh-myeongeun.html">오명은 (곰곰히)</a></li>
     <li>The Korean edition — <a href="/book-choseol.html">초설 (Choseol), 132 poems, 160 pages</a></li>
-    <li>Poems and everyday writing — <a href="{BIZ['threads']}" target="_blank" rel="noopener me">Threads @5loveinus</a></li>
     <li>Songs made from the poems — <a href="{BIZ['youtube']}" target="_blank" rel="noopener me">YouTube @gomgomhi_music</a></li>
   </ul>
 

@@ -80,7 +80,7 @@ BOOK_LD = {
     "url": BOOK_URL,
     "datePublished": "2026-12-04",
     "genre": "시",
-    "abstract": ("오명은(곰곰히)이 2024년 7월부터 2026년 12월까지 쓰레드 @5loveinus에 올린 글 769편에서 "
+    "abstract": ("오명은(곰곰히)이 2024년 7월부터 2026년 12월까지 쓰레드에 올린 글 769편에서 "
                  "시로 남은 215편으로 초판을 만들고, 다시 83편을 덜어내 132편으로 정선한 자작시집 개정판. "
                  "6부 160쪽, 한국어. 영문판 CHOSEOL: The First Snow(172쪽)는 2026년 12월 7일 "
                  "아마존 Kindle(ASIN B0HTKHCX8T)과 종이책(ISBN 979-8-14872-663-0)으로 출간되었다."),
@@ -148,7 +148,7 @@ BOOK_CRUMBS = {
 # 답은 모두 이 사이트·등록본에서 확인한 값만 쓴다(판매량·별점·수상·국내 ISBN은 쓰지 않는다).
 BOOK_FAQ = [
     ("『초설』은 어떤 시집인가요?",
-     "오명은(곰곰히)이 2024년 7월 22일부터 2026년 12월 3일까지 쓰레드 @5loveinus에 올린 글 769편에서 "
+     "오명은(곰곰히)이 2024년 7월 22일부터 2026년 12월 3일까지 쓰레드에 올린 글 769편에서 "
      "시로 남은 132편을 골라 여섯 부로 묶은 자작시집입니다. 6부 132편, 종이책 160쪽(A5), 한국어입니다. "
      "2026년 12월 7일 현재 영문판은 아마존에서 출간되어 판매 중이고, 국문 종이책(부크크)·전자책(유페이퍼)은 출간 심사 중입니다."),
     ("제목 ‘초설’은 무슨 뜻인가요?",
@@ -199,8 +199,7 @@ BOOK = f"""
     </figure>
     <div>
       <h1>초설 (Choseol) — 오명은 자작시집</h1>
-      <p class="lead">2024년 7월 22일부터 2026년 12월 3일까지 쓰레드 <a href="{BIZ['threads']}" target="_blank" rel="noopener me">@5loveinus</a>에
-      올린 글 769편 가운데 시로 남은 <strong>132편</strong>을 골라 여섯 부로 묶은 자작시집입니다.
+      <p class="lead">2024년 7월 22일부터 2026년 12월 3일까지 쓰레드에 올린 글 769편 가운데 시로 남은 <strong>132편</strong>을 골라 여섯 부로 묶은 자작시집입니다.
       제목 <strong>『초설』</strong>은 첫눈의 이름입니다. 6부 · 종이책 160쪽 · 한국어.</p>
       <ul class="info-list">
         <li><b>제목</b><span>초설 (Choseol · 初雪)</span></li>
@@ -213,8 +212,7 @@ BOOK = f"""
         <li><b>구매</b><span><a href="https://www.amazon.com/dp/B0HTKHCX8T" target="_blank" rel="noopener">Kindle $4.99</a> · <a href="https://www.amazon.com/dp/B0HV2M4N6R" target="_blank" rel="noopener">Paperback $12.99</a> (Amazon)</span></li>
       </ul>
       <p class="note" style="margin-top:16px"><b>English</b> — <em>Choseol</em> (초설, “First Snow”) is a collection of
-      132 poems by Oh Myeong-eun (pen name Gomgomhi), selected from 769 posts he published on Threads
-      (@5loveinus) between July 2024 and December 2026. Six parts, 160 pages, in Korean. An English edition,
+      132 poems by Oh Myeong-eun (pen name Gomgomhi), selected from 769 posts he published on Threads between July 2024 and December 2026. Six parts, 160 pages, in Korean. An English edition,
       <em>CHOSEOL: The First Snow — A Collection of Poems</em> (172 pages), is published on Amazon:
       <a href="https://www.amazon.com/dp/B0HTKHCX8T" target="_blank" rel="noopener">Kindle $4.99</a> ·
       <a href="https://www.amazon.com/dp/B0HV2M4N6R" target="_blank" rel="noopener">Paperback $12.99</a>.
@@ -289,13 +287,11 @@ BOOK = f"""
 
   <h2>지은이</h2>
   <p>오명은은 충남 아산시 배방읍에서 아이폰·아이패드·맥북 수리점 <strong>픽스유 천안 아이폰수리점</strong>을
-  운영하는 대표입니다. 곰곰히는 시를 쓰고 그 시로 노래를 만들 때 쓰는 필명으로, 쓰레드 프로필에
-  <strong>“곰곰히 = 곰곰이 + 천천히”</strong>라고 적어 두었습니다. 2024년부터 쓴 시로 만든 노래는 유튜브
+  운영하는 대표입니다. 곰곰히는 시를 쓰고 그 시로 노래를 만들 때 쓰는 필명으로, ‘곰곰이’에 ‘천천히’를 더한 뜻입니다. 2024년부터 쓴 시로 만든 노래는 유튜브
   <a href="{BIZ['youtube']}" target="_blank" rel="noopener me">@gomgomhi_music</a>에 있습니다.</p>
   <ul class="check">
     <li>인물 페이지 — <a href="/author-oh-myeongeun.html">오명은(곰곰히)</a> : 하는 일과 공식 채널, 글을 쓰는 방식</li>
     <li>영문 프로필 — <a href="/en-founder.html">Oh Myeong-eun (Gomgomhi)</a> : English profile</li>
-    <li>시와 일상 — <a href="{BIZ['threads']}" target="_blank" rel="noopener me">쓰레드 @5loveinus</a></li>
     <li>자작시로 만든 노래 — <a href="{BIZ['youtube']}" target="_blank" rel="noopener me">유튜브 @gomgomhi_music</a></li>
     <li>공식 채널 전체 — <a href="/channels.html">채널 모음</a></li>
   </ul>

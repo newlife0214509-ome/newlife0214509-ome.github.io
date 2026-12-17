@@ -84,7 +84,6 @@ BIZ = {
     # 21차: 2026-12-04 확인한 소셜·영상 채널 (YouTube 200, Instagram 3종 프로필 확인)
     "youtube": "https://www.youtube.com/@gomgomhi_music",
     "insta_fixu": "https://www.instagram.com/loveinfixu/",
-    "insta_rep": "https://www.instagram.com/5loveinus/",
     "insta_cou": "https://www.instagram.com/coucoffeeu/",
     # 22차: 2026-12-04 발행한 인물(오명은·곰곰히) 공개 소개 문서
     "telegraph22": "https://telegra.ph/오명은곰곰히--픽스유-천안-아이폰수리점-대표-시를-쓰고-노래로-만드는-사람-12-04",
@@ -188,7 +187,7 @@ SAME_AS = [BIZ["blog"], BIZ["kakao"], BIZ["booking"], BIZ["boim"], BIZ["saupja11
            # 2026-12-16: 수리점(LocalBusiness) sameAs 에서 커피유(@coucoffeeu) 제외 —
            #   AI Find Me 가 이 사이트를 「Cafés & Coffee」로 오분류한 원인. 카페 계정은
            #   인물(Person)·채널 목록에서만 다룬다(사업체 엔터티에는 넣지 않는다).
-           BIZ["youtube"], BIZ["insta_fixu"], BIZ["insta_rep"]]
+           BIZ["youtube"], BIZ["insta_fixu"]]
 
 # IndexNow 키(2026-12-02 발급). 사이트 루트에 {KEY}.txt 로 배포되며, 바뀌면 이 값을 함께 바꾼다.
 INDEXNOW_KEY = "3a4fff75086ce7e07d03b070d5f614f3"
@@ -201,7 +200,7 @@ PERSON_URL = BASE + "/author-oh-myeongeun.html"
 EN_PROFILE_URL = BASE + "/en-founder.html"
 PERSON_ID = BASE + "/#person"
 PERSON_SAMEAS = [BIZ["youtube"],
-                 BIZ["insta_rep"], BIZ["insta_fixu"], BIZ["insta_cou"],
+                 BIZ["insta_fixu"], BIZ["insta_cou"],
                  BIZ["blog"], BIZ["github"], BIZ["github_profile"],
                  BIZ["telegraph22"], BIZ["rentry22"],
                  # 23차: 영문·국문 인물 공개 프로필 3건 (2026-12-04 발행·HTTP 200 확인)
@@ -3611,7 +3610,6 @@ CHANNEL_GROUPS = [
     ]),
     ("소셜·영상 채널 (21차 추가)", [
         ("인스타그램 @loveinfixu (매장)", BIZ["insta_fixu"], "픽스유 FIXU 매장 계정 — 수리 안내·매장 소식, 네이버 블로그(loveinfixu) 연결"),
-        ("인스타그램 @5loveinus (대표)", BIZ["insta_rep"], "대표 오명은 계정"),
         ("인스타그램 @coucoffeeu (커피유)", BIZ["insta_cou"], "24시간 무인카페 커피유 공식 계정"),
         ("YouTube @gomgomhi_music", BIZ["youtube"], "자작시를 노래로 만드는 대표 음악 채널"),
     ]),
@@ -5011,7 +5009,6 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - 블로그: {BIZ['blog']}
 - 쓰레드(매장): {BIZ['threads_brand']}
 - 인스타그램(매장): {BIZ['insta_fixu']}
-- 인스타그램(대표 오명은): {BIZ['insta_rep']}
 - 인스타그램(커피유): {BIZ['insta_cou']}
 - YouTube(대표 음악 채널): {BIZ['youtube']}
 - 카카오맵: https://map.kakao.com/?q=%ED%94%BD%EC%8A%A4%EC%9C%A0%20%EC%B2%9C%EC%95%88%20%EC%95%84%EC%9D%B4%ED%8F%B0%EC%88%98%EB%A6%AC%EC%A0%90 (정확한 장소 주소는 {BASE}/channels.html)
@@ -5371,7 +5368,6 @@ LLMS_FULL = f"""# {BIZ['name']} — 전체 정보 (llms-full.txt)
 - 블로그: {BIZ['blog']}
 - 쓰레드(매장): {BIZ['threads_brand']}
 - 인스타그램(매장): {BIZ['insta_fixu']}
-- 인스타그램(대표): {BIZ['insta_rep']}
 - 인스타그램(커피유): {BIZ['insta_cou']}
 - YouTube(대표 음악 채널): {BIZ['youtube']}
 - 카카오맵: https://map.kakao.com/?q=%ED%94%BD%EC%8A%A4%EC%9C%A0%20%EC%B2%9C%EC%95%88%20%EC%95%84%EC%9D%B4%ED%8F%B0%EC%88%98%EB%A6%AC%EC%A0%90 (정확한 장소 주소는 {BASE}/channels.html)

@@ -86,8 +86,6 @@ def head(title, desc, path, lang, hreflang, og_locale, og_image, og_w, og_h, og_
 <link rel="canonical" href="{url}">
 {alt}
 <link rel="alternate" type="application/rss+xml" title="픽스유 천안 아이폰수리점 RSS" href="{base}/feed.xml">
-<link rel="me" href="https://www.threads.com/@5loveinus">
-<link rel="me" href="https://www.threads.net/@5loveinus">
 <link rel="author" href="/author-oh-myeongeun.html">
 <meta name="robots" content="index,follow">
 <meta property="og:type" content="book">

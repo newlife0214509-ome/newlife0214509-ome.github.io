@@ -2,7 +2,7 @@
 """23차: 영문 인물 허브 /en-founder.html — 오명은(Oh Myeong-eun / 곰곰히 GOMGOMHI) 영문 프로필.
 
 근거(2026-12-04 확인): 22차 인물 페이지와 같은 사실만 쓴다.
-- 쓰레드 @5loveinus 프로필: 이름 오명은, 소개 "곰곰히 = 곰곰이+천천히", 링크 5개.
+- 쓰레드 프로필: 이름 오명은, 소개 "곰곰히 = 곰곰이+천천히", 링크 5개.
 - YouTube @gomgomhi_music 채널 소개 "2024년부터 써온 자작시를 노래로 만듭니다." + 영상 제목.
 - 매장 정보는 BIZ(사업자등록 기준) 값만 사용.
 확인되지 않은 학력·수상·경력 연수·자격·매출은 쓰지 않는다. 금액도 쓰지 않는다.
@@ -17,7 +17,7 @@ EN_FAQ = [
      "about seven minutes on foot from Cheonan-Asan Station. He repairs devices himself and, under the pen name "
      "Gomgomhi, writes poems and turns them into songs."),
     ("What does the name Gomgomhi mean?",
-     "Gomgomhi (곰곰히) is his pen name. On his Threads profile (@5loveinus) he explains it as "
+     "Gomgomhi (곰곰히) is his pen name. He explains it as "
      "“곰곰히 = 곰곰이 + 천천히” — thinking something over carefully, and slowly. The same profile describes his "
      "writing as words that resonate, the way rainwater gathers to make a sea."),
     ("Where is FIX U and how do I get there?",
@@ -35,8 +35,8 @@ EN_FAQ = [
      "shop first tries to recover the data without erasing it, and tells the customer when a repair cannot be done "
      "without losing data before any work starts."),
     ("Where can I find his poems and songs?",
-     "Songs made from his own poems are on YouTube at @gomgomhi_music, and poems and everyday writing are on Threads "
-     "at @5loveinus. The channels are listed on this page and on the channel list of the official site."),
+     "Songs made from his own poems are on YouTube at @gomgomhi_music, and the poems themselves are collected in the book "
+     "CHOSEOL: The First Snow. The channels are listed on this page and on the channel list of the official site."),
 ]
 
 EN_FAQ_LD = {
@@ -77,10 +77,8 @@ EN_CRUMBS = {
 _EN_LINKS = [
     ("Official website (FIX U)", BASE + "/", "Store information, repair guides and directions"),
     ("Korean profile (오명은)", "/author-oh-myeongeun.html", "The same person's profile in Korean"),
-    ("Threads @5loveinus (personal)", BIZ["threads"], "Poems, everyday writing and shop stories"),
     ("Threads @loveinfixu (shop)", BIZ["threads_brand"], "The shop's own account"),
     ("YouTube @gomgomhi_music", BIZ["youtube"], "Songs made from his own poems since 2024"),
-    ("Instagram @5loveinus (personal)", BIZ["insta_rep"], "Personal account"),
     ("Instagram @loveinfixu (shop)", BIZ["insta_fixu"], "Shop account"),
     ("Instagram @coucoffeeu (Coffee U)", BIZ["insta_cou"], "The café he also runs"),
     ("Naver blog (shop)", BIZ["blog"], "Shop news and repair notes"),
@@ -167,7 +165,7 @@ ENF = f"""
   written since 2024.” He writes the lyrics from his own poems and builds the songs around them. Tracks include
   “Sigan-ui Sujeseon”, “Gaebapbaragi-byeol”, “Goyang-i-byeol”, “Ujung-yuri”, “Mulbineul-cheoreom”, “Neo-ui Jari”,
   “Ppuri-buteo” and “Sobigihan”.</p>
-  <p>On Threads <a href="{BIZ['threads']}" target="_blank" rel="noopener me">@5loveinus</a> he explains the pen name
+  <p>In his Threads profile — where he posted poems from July 2024 to December 2026 — he explained the pen name
   as <strong>“곰곰히 = 곰곰이 + 천천히”</strong> — thinking something over carefully, and slowly — and describes his
   writing, in translation, as <em>“words that resonate, the way rainwater gathers to make a sea — poems by the owner
   of FIX U, the iPhone repair shop in Cheonan and Asan.”</em> In December 2026 he gathered the poems from that
