@@ -547,4 +547,6 @@ YouTube Shorts와 같은 세로 영상(12~21초)을 Odysee·Dailymotion·Imgur�
 
 - [COU Hangeul — 프랑스어·스페인어·포르투갈어판 3종: 『한글 + 한국생활 색칠』 100쪽 A4, 14자음·10모음·16장면·32낱말·16색칠. 2026-12-16 Gumroad·Payhip 두 곳에서 US$3.99로 판매 중(FR https://payhip.com/b/a8tJo · ES https://payhip.com/b/bZ0yv · PT https://payhip.com/b/g6Q87), WINTER30 코드로 US$2.79, 4쪽 무료 샘플 PDF 3종. 이로써 쿠우 워크북은 베트남어·몽골어·중국어·일본어·태국어·프랑스어·스페인어·포르투갈어 8개 언어](https://newlife0214509-ome.github.io/cou-hangul-fr-es-pt.html)
 - [COU Hangeul 일본어판 『クウといっしょに はじめてのハングル＋韓国生活ぬりえ』 — 100쪽 A4, 14자음·10모음·16장면·32낱말·16색칠. 2026-12-16 Payhip 본문 PDF를 자모 교정본으로 교체(업로드 파일 SHA256 원본 일치 실측), US$3.99](https://payhip.com/b/G9TtW)
+- [초설 영문판 8개 언어권 동시 게시 (2026-12-17 14:40~15:10 KST, 전부 비로그인 200): graph.org 이탈리아어·인도네시아어·베트남어·중국어·러시아어·터키어 6건, Rentry 폴란드어·네덜란드어·이탈리아어 3건, dpaste 베트남어·러시아어 2건, bpa.st 중국어·인도네시아어 2건. Kindle 무료 마감 2026-12-18 16:59 KST(현지 시각 병기), 이후 US$2.99, 페이퍼백 178쪽 US$8.99, 무료 3편 PDF. 같은 날 GitHub Gist 다국어 인덱스 1건과 티스토리(fixu-cheonan.tistory.com/2) 국문 글 1건 추가](https://newlife0214509-ome.github.io/en-choseol.html)
+
 AgentWebMap verification: awm_3f56de87a0fa05aae81b0b76293e1b796d25392aa03bd4f0

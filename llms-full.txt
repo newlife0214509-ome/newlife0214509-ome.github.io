@@ -613,3 +613,17 @@ Three 100-page A4 workbooks in the COU panda series, written for learners whose 
 
 ### COU Hangeul — Japanese edition, Payhip file replaced (2026-12-16)
 The PDF sold on Payhip for the Japanese edition (https://payhip.com/b/G9TtW — 『クウといっしょに はじめてのハングル＋韓国生活ぬりえ』, US$3.99, A4 100 pages) was replaced on 16 December 2026 with the jamo-corrected rebuild; the uploaded file's SHA256 was checked against the source PDF and matches. Buyers after the replacement receive the corrected file. The public page was verified the same day: title, US$3.99, 100 pages, 1MB PDF, Visible/Active.
+
+### CHOSEOL: eight more language pages, a multilingual index, and a Korean blog post (2026-12-17)
+
+On 17 December 2026 the English edition of CHOSEOL: The First Snow was described in eight more languages, none of which had carried the book before. All pages were checked with a non-request browser session and returned HTTP 200.
+
+graph.org: Italian https://graph.org/CHOSEOL-The-First-Snow-132-poesie-coreane-gratis-su-Kindle-fino-al-18-dicembre-12-17 , Indonesian https://graph.org/CHOSEOL-The-First-Snow-132-puisi-Korea-gratis-di-Kindle-sampai-18-Desember-12-17 , Vietnamese https://graph.org/CHOSEOL-The-First-Snow-132-b%C3%A0i-th%C6%A1-H%C3%A0n-Qu%E1%BB%91c-mi%E1%BB%85n-ph%C3%AD-tr%C3%AAn-Kindle-%C4%91%E1%BA%BFn-18-th%C3%A1ng-12-12-17 , Chinese https://graph.org/CHOSEOL-The-First-Snow132-%E9%A6%96%E9%9F%A9%E5%9B%BD%E8%AF%97%E5%9C%A8-Kindle-%E5%85%8D%E8%B4%B9%E8%AF%BB%E5%88%B0-12-%E6%9C%88-18-%E6%97%A5-12-17 , Russian https://graph.org/CHOSEOL-The-First-Snow-132-korejskih-stihotvoreniya-besplatno-na-Kindle-do-18-dekabrya-12-17 , Turkish https://graph.org/CHOSEOL-The-First-Snow-132-Kore-%C5%9Fiiri-18-Aral%C4%B1ka-kadar-Kindleda-%C3%BCcretsiz-12-17 .
+
+Rentry: Polish https://rentry.co/choseol-first-snow-pl , Dutch https://rentry.co/choseol-first-snow-nl , Italian https://rentry.co/choseol-first-snow-it . dpaste: Vietnamese https://dpaste.com/GW6HX6UJD , Russian https://dpaste.com/9ULKNETEP . bpa.st: Chinese https://bpa.st/MLCNK , Indonesian https://bpa.st/Z3KJM .
+
+A public Gist gathers the eight pages with the official links: https://gist.github.com/newlife0214509-ome/cdc81dbc451f562ac98050eb683b69a6
+
+The Korean-language description was published on the shop blog, TISTORY: https://fixu-cheonan.tistory.com/2 (17 December 2026, 14:29 KST). It tells the same facts in Korean: 132 poems, six parts, 178 pages, free on Kindle until 18 December 2026 16:59 KST, then US$2.99, paperback US$8.99, free three-poem sample PDF, and the separate Korean edition.
+
+On AllAuthor the book entry 113001 was updated to the seventh edition facts: description replaced, page count 167 changed to 178, Kindle price 2.99, paperback link to B0HV2M4N6R added.
