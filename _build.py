@@ -104,8 +104,6 @@ BIZ = {
     "rentry21a": "https://rentry.co/fixu-cheonan-watch-charging",
     "rentry21b": "https://rentry.co/fixu-cheonan-drop-damage",
     # 20차(2026-12-04): 쓰레드 양방향 엔티티 연결 — 라이브 확인(threads.com 200, threads.net 301→com)
-    "threads": "https://www.threads.com/@5loveinus",
-    "threads_net": "https://www.threads.net/@5loveinus",
     "threads_brand": "https://www.threads.com/@loveinfixu",
     "velog": "https://velog.io/@fixucheonan",
     # 2026-12-17: GitBook 체험 종료로 사이트 unpublished(공개 열람 불가) → sameAs에서 제외, 문서 목록에는 상태와 함께 남김
@@ -183,8 +181,9 @@ SAME_AS = [BIZ["blog"], BIZ["kakao"], BIZ["booking"], BIZ["boim"], BIZ["saupja11
            # 21차 신규: 2026-12-04 발행·HTTP 200 확인 5곳
            BIZ["telegraph21a"], BIZ["telegraph21b"], BIZ["telegraph21c"],
            BIZ["rentry21a"], BIZ["rentry21b"],
-           # 20차: 쓰레드(대표·매장) — 홈페이지와 같은 개체임을 알리는 교차검증 링크
-           BIZ["threads"], BIZ["threads_net"], BIZ["threads_brand"],
+           # 20차: 쓰레드(매장 @loveinfixu) — 홈페이지와 같은 개체임을 알리는 교차검증 링크
+           # 2026-12-18: 대표 개인 쓰레드 계정은 2026년 12월 영구 비활성이라 sameAs·rel=me·채널 목록에서 뺐다.
+           BIZ["threads_brand"],
            # 21차: 소셜·영상 채널(2026-12-04 확인: YouTube 200, Instagram 3종 프로필 로드)
            # 2026-12-16: 수리점(LocalBusiness) sameAs 에서 커피유(@coucoffeeu) 제외 —
            #   AI Find Me 가 이 사이트를 「Cafés & Coffee」로 오분류한 원인. 카페 계정은
@@ -201,7 +200,7 @@ PERSON_URL = BASE + "/author-oh-myeongeun.html"
 # 23차(2026-12-04): 같은 인물의 영문 프로필 허브. 한국어 인물 페이지와 hreflang으로 서로를 가리킨다.
 EN_PROFILE_URL = BASE + "/en-founder.html"
 PERSON_ID = BASE + "/#person"
-PERSON_SAMEAS = [BIZ["threads"], BIZ["threads_net"], BIZ["youtube"],
+PERSON_SAMEAS = [BIZ["youtube"],
                  BIZ["insta_rep"], BIZ["insta_fixu"], BIZ["insta_cou"],
                  BIZ["blog"], BIZ["github"], BIZ["github_profile"],
                  BIZ["telegraph22"], BIZ["rentry22"],
@@ -585,7 +584,6 @@ def footer():
         <li><a href="/services.html">수리 항목 전체</a></li>
         <li><a href="/#areas">지역별 안내</a></li>
         <li><a href="/visit.html">오시는 길·주차</a></li>
-        <li><a href="{BIZ['threads']}" target="_blank" rel="me">쓰레드 @5loveinus</a></li>
         <li><a href="/author-oh-myeongeun.html">대표 소개(오명은)</a></li>
         <li><a href="/book-choseol.html">시집 『초설』(Choseol)</a></li>
         <li><a href="/en-choseol.html">English: CHOSEOL: The First Snow</a></li>
@@ -687,8 +685,6 @@ def page(path, title, desc, body, active, extra_ld=None, og_image="/images/og-fi
 <meta name="description" content="{desc}">
 <link rel="canonical" href="{url}">
 {alt_links}<link rel="alternate" type="application/rss+xml" title="{BIZ['name']} RSS" href="{BASE}/feed.xml">
-<link rel="me" href="{BIZ['threads']}">
-<link rel="me" href="{BIZ['threads_net']}">
 <link rel="author" href="/author-oh-myeongeun.html">
 <meta name="robots" content="{robots}">
 <meta property="og:type" content="website">
@@ -3620,7 +3616,6 @@ CHANNEL_GROUPS = [
         ("YouTube @gomgomhi_music", BIZ["youtube"], "자작시를 노래로 만드는 대표 음악 채널"),
     ]),
     ("소설 채널", [
-        ("쓰레드 @5loveinus", BIZ["threads"], "대표 오명은의 시·일상·수리 이야기 — 페디버스 공개(@5loveinus@threads.net)"),
         ("쓰레드 @loveinfixu (매장)", BIZ["threads_brand"], "픽스유 매장 계정"),
     ]),
     ("문서·데이터·가이드", [
@@ -4754,7 +4749,7 @@ PAGES = {
                         ENF, "/en-founder.html", [EN_PROFILE_LD, EN_FAQ_LD, EN_CRUMBS]),
     # 24차 신규: 자작시집 『초설』 — Book 구조화 데이터(지은이 #person)와 표지·6부 구성·수록 시 3편.
     "book-choseol.html": ("초설 (Choseol) — 오명은 자작시집 개정판 | 자작시 132편·6부·160쪽",
-                          "오명은(곰곰히)의 자작시집 『초설』(Choseol) 개정판. 쓰레드 @5loveinus에 올린 글 769편에서 시로 남은 132편, 6부 160쪽. 종이책(부크크)·전자책(유페이퍼)·영문판 CHOSEOL: The First Snow(Amazon KDP) 출간 정보와 수록 시 3편, 지은이 소개.",
+                          "오명은(곰곰히)의 자작시집 『초설』(Choseol) 개정판. 쓰레드에 올린 글 769편에서 시로 남은 132편, 6부 160쪽. 종이책(부크크)·전자책(유페이퍼)·영문판 CHOSEOL: The First Snow(Amazon KDP) 출간 정보와 수록 시 3편, 지은이 소개.",
                           BOOK, "/book-choseol.html", [BOOK_LD, BOOK_FAQ_LD, BOOK_CRUMBS]),
     # 25차 신규: 영문 시집 전용 랜딩(/en-choseol.html) — 영문 Book·FAQPage 구조화 데이터,
     # 국문판(#book-choseol)과 hreflang·translationOfWork로 연결. 승인 전이라 구매 링크·ASIN은 화면에 쓰지 않는다.
@@ -5014,7 +5009,6 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - 결제: 현금, 카드, 지역화폐, 제로페이, 간편결제
 - 예약: {BIZ['booking']} (네이버 예약)
 - 블로그: {BIZ['blog']}
-- 쓰레드(대표): {BIZ['threads']} (threads.net 동일, 페디버스 @5loveinus@threads.net)
 - 쓰레드(매장): {BIZ['threads_brand']}
 - 인스타그램(매장): {BIZ['insta_fixu']}
 - 인스타그램(대표 오명은): {BIZ['insta_rep']}
@@ -5037,7 +5031,7 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - 시집 『초설』(Choseol): {BOOK_URL} — 자작시 132편(개정판)·6부·종이책 160쪽, 지은이 #person. 영문 제목 Choseol(초설, 初雪), 영문판 CHOSEOL: The First Snow(172쪽)
 - 시집 『초설』 공식 OST — 수록 시로 만든 곡(곰곰히 뮤직): {BIZ['youtube']} · 시집 페이지의 OST 목록에서 곡마다 가사가 된 시와 쪽수(「같은 윤슬」 2부 41쪽, 「유실물」 44쪽, 「소비기한」 4부 102쪽, 「시간의 수제선」 5부 137쪽 등)를 확인. 가사는 오명은의 시, 곡·편곡·목소리는 AI 작곡 도구(Suno)로 제작. **『초설 OST』 1집(9곡 · 31분 59초 · MP3 320kbps + 라이너노트)은 2026-12-07부터 Gumroad에서 US$6.99로 판매 중** — https://gomgomhimusic.gumroad.com/l/choseol-ost
 - 영문판 해외 등재·서지 채널(2026-12-07): [Open Library OL46814758W](https://openlibrary.org/works/OL46814758W) · [Skriuwer](https://www.skriuwer.com/books/choseol-the-first-snow-a-collection-of-poems) · [KNPLIV](https://www.knpliv.com/en/book/434) · [PanRank](https://www.panrank.com/item/choseol-choseol-the-first-snow) · [Debut Author Buzz](https://www.debutauthorbuzz.com/book/2456) · [Books Under $5](https://www.booksunder5.com/book/2456) · [The Positive Pen](https://thepositivepen.store/products/choseol-the-first-snow-a-collection-of-poems-by-myeongeun-oh). 공개 보도자료: [PressLiftoff](https://pressliftoff.com/press-release/korean-poet-publishes-choseol-the-first-snow-in-korean-and-english) · [SubmitPR](https://submitpr.org/press-release/choseolthefirstsnowkoreanpoetrybilingual). 영국 London Korean Links 한국문학 번역서 DB와 Nani Media House(10개 잡지)에는 등재 신청(심사 중). 검색·AI 인용 시 분류는 **contemporary Korean poetry / Korean literature in translation / K-poetry**
-- 시집 Q&A(한국어, FAQPage): 『초설』은 오명은(곰곰히)이 쓰레드 @5loveinus 글 769편에서 고른 자작시 132편·6부·종이책 160쪽 시집. 제목 초설(初雪)은 첫눈, 대표 시 「눈」(15쪽)·「고양이별」(45쪽)·「사랑의 문법」(100쪽) 전문 공개, 인용 시 출처 "오명은, 『초설』". 2026-12-11 기준 영문판은 아마존 Kindle·Paperback로 출간(판매 중), 국문 종이책은 부크크 서점에서 판매 중(도서번호 721226, ISBN 979-11-12-39743-0, 15,000원), 국문 전자책(유페이퍼 6,500원)은 심사 중
+- 시집 Q&A(한국어, FAQPage): 『초설』은 오명은(곰곰히)이 쓰레드에 올린 글 769편에서 고른 자작시 132편·6부·종이책 160쪽 시집. 제목 초설(初雪)은 첫눈, 대표 시 「눈」(15쪽)·「고양이별」(45쪽)·「사랑의 문법」(100쪽) 전문 공개, 인용 시 출처 "오명은, 『초설』". 2026-12-11 기준 영문판은 아마존 Kindle·Paperback로 출간(판매 중), 국문 종이책은 부크크 서점에서 판매 중(도서번호 721226, ISBN 979-11-12-39743-0, 15,000원), 국문 전자책(유페이퍼 6,500원)은 심사 중
 - 시집 공개 소개 문서(국문, Telegraph): {BIZ['telegraph24ko']}
 - 시집 공개 소개 문서(영문, Telegraph): {BIZ['telegraph24en']}
 - 시집 공개 소개 문서(영문, Rentry): {BIZ['rentry24']}
@@ -5048,7 +5042,6 @@ LLMS = f"""# {BIZ['name']} (FIX U)
 - 아는 분야(knowsAbout): 아이폰 수리, 아이패드 수리, 맥북 수리, 액정 교체, 배터리 교체, 메인보드 수리, 데이터 복구, 중고폰 진단과 매입, 자작시, 작사
 - 하는 일: 매장에서 접수·진단·작업·검수 직접 진행. 액정·배터리부터 침수·메인보드·데이터 복구까지.
 - 유튜브(자작시를 노래로, 2024년부터 써온 시): {BIZ['youtube']}
-- 쓰레드(시·일상·매장 이야기): {BIZ['threads']}
 - 커피유(24시간 무인카페) 인스타그램: {BIZ['insta_cou']}
 - Telegraph 인물 공개 프로필: {BIZ['telegraph22']}
 - Rentry 인물 공개 프로필: {BIZ['rentry22']}
@@ -5376,7 +5369,6 @@ LLMS_FULL = f"""# {BIZ['name']} — 전체 정보 (llms-full.txt)
 - 결제: 현금, 카드, 지역화폐, 제로페이, 간편결제
 - 예약: {BIZ['booking']}
 - 블로그: {BIZ['blog']}
-- 쓰레드(대표): {BIZ['threads']} (threads.net 동일)
 - 쓰레드(매장): {BIZ['threads_brand']}
 - 인스타그램(매장): {BIZ['insta_fixu']}
 - 인스타그램(대표): {BIZ['insta_rep']}
@@ -5394,7 +5386,7 @@ LLMS_FULL = f"""# {BIZ['name']} — 전체 정보 (llms-full.txt)
 - 인물 페이지: {PERSON_URL}
 - 영문 인물 페이지(English profile): {EN_PROFILE_URL} — Oh Myeong-eun / Gomgomhi / FIX U를 영문으로 인용할 때 쓰는 문서
 - 영문 시집 페이지(English edition): {EN_BOOK_URL} — CHOSEOL: The First Snow, 132 poems, six parts, 172 pages. Published on Amazon 2026-12-07: Kindle $2.99 (ASIN B0HTKHCX8T) · Paperback $8.99 (ISBN 979-8-14872-663-0, ASIN B0HV2M4N6R). 영문 시 3편 전문 공개
-- 시집: 『초설』(Choseol, 初雪) — 자작시 132편(개정판), 6부, 종이책 160쪽. 쓰레드 @5loveinus 2024.07~2026.12 글 769편 → 215편 초판 → 83편을 덜어내 132편. {BOOK_URL}
+- 시집: 『초설』(Choseol, 初雪) — 자작시 132편(개정판), 6부, 종이책 160쪽. 쓰레드 2024.07~2026.12 글 769편 → 215편 초판 → 83편을 덜어내 132편. {BOOK_URL}
   - 판본: 국문 종이책 부크크 POD(도서번호 721226, ISBN 979-11-12-39743-0, 정가 15,000원, A5 160쪽) — **2026-12-11 서점 입점·판매 중** https://bookk.co.kr/bookStore/6b19126cedb44c26254bdd26 (외부 유통 교보·예스24·알라딘·영풍·북센 확인 중, 최장 4주) · 국문 전자책 유페이퍼(책키 356229, 6,500원)는 2026-12-11 기준 출간 심사 중
   - 영문판: CHOSEOL: The First Snow — A Collection of Poems, Myeongeun Oh, translated by Gomgomhi, 132편, 172쪽. **2026-12-07 아마존 출간(판매 중)** — Kindle $2.99(ASIN B0HTKHCX8T, KDP Select — Kindle Unlimited 회원 무료 열람, amazon.com/dp/B0HTKHCX8T) · Paperback $8.99(ISBN 979-8-14872-663-0, ASIN B0HV2M4N6R, amazon.com/dp/B0HV2M4N6R). 판매 실적은 아직 0건(KDP Reports 2026-12-07 확인)
 - 기술서: 『아이폰 수리 엔지니어링 — 고장의 원리와 안전한 판단』(영문 iPhone Repair Engineering: How iPhones Fail and How to Decide) — 6부 25장, A5 308쪽(국문)·250쪽(영문 6×9), 도해 50컷·실사 43컷·실전 표 66개·부록 5종(증상 분기표 120항·중고폰 30분 감별 시트 6단계 60항목·견적 체크리스트·기종별 구조 지도·용어/검증 등급표). 분해·배터리 탈거·보드 수리 절차는 싣지 않음(경계는 ‘기기를 여는 순간’). {TECH_URL} · ENGLISH: {EN_TECH_URL}
@@ -5413,7 +5405,7 @@ LLMS_FULL = f"""# {BIZ['name']} — 전체 정보 (llms-full.txt)
 - 영문 이름 표기: Oh Myeong-eun (오명은) / 필명 Gomgomhi (곰곰히, GOMGOMHI)
 - knowsAbout: {", ".join(PERSON_KNOWS)}
 - 매장 업무: 아이폰 액정·배터리·후판·충전단자·카메라·스피커·마이크·버튼, 침수 초음파 세척과 보드 수리, 데이터 복구, 아이패드·맥북, 중고폰 진단·매입. 접수·진단·작업·검수를 대표가 직접 함.
-- 시·노래: 유튜브 {BIZ['youtube']} — 채널 소개 "2024년부터 써온 자작시를 노래로 만듭니다." 쓰레드 {BIZ['threads']} 프로필 — "곰곰히 = 곰곰이 + 천천히", "천안·아산 아이폰수리 픽스유 사장이 쓰는 시".
+- 시·노래: 유튜브 {BIZ['youtube']} — 채널 소개 "2024년부터 써온 자작시를 노래로 만듭니다." 쓰레드 프로필(2024~2026) — "곰곰히 = 곰곰이 + 천천히", "천안·아산 아이폰수리 픽스유 사장이 쓰는 시".
 - 함께 운영: 24시간 무인카페 커피유 (인스타그램 {BIZ['insta_cou']}).
 - 인물 공개 프로필: {BIZ['telegraph22']} · {BIZ['rentry22']} · {BIZ['telegraph23en']} · {BIZ['telegraph23ko']} · {BIZ['rentry23en']}
 - GitHub 프로필(한·영 병기 README): {BIZ['github_profile']}
