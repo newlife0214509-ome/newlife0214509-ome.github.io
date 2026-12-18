@@ -1,0 +1,81 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": "https://newlife0214509-ome.github.io/#business",
+  "name": "픽스유 천안 아이폰수리점",
+  "alternateNames": [
+    "FIX U",
+    "FIX U Cheonan iPhone Repair",
+    "픽스유",
+    "픽스유 천안 아이폰수리점 (FIX U)"
+  ],
+  "url": "https://newlife0214509-ome.github.io/",
+  "description": "iPhone, iPad and MacBook repair shop in Baebang-eup, Asan-si, Korea. Screen, battery, back glass, charging port, camera, speaker, water damage and data recovery. One shop, one owner, since 2025.",
+  "founder": {
+    "@type": "Person",
+    "name": "오명은",
+    "alternateName": "Myeongeun Oh",
+    "jobTitle": "Owner and repair engineer",
+    "url": "https://newlife0214509-ome.github.io/author-oh-myeongeun.html"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "광장로 177-10, 펜타폴리스 2층 202호",
+    "addressLocality": "배방읍, 아산시",
+    "addressRegion": "충청남도",
+    "postalCode": "31470",
+    "addressCountry": "KR"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 36.797896,
+    "longitude": 127.105141
+  },
+  "contactPoints": [
+    {
+      "@type": "ContactPoint",
+      "telephone": "+82-10-8222-8289",
+      "contactType": "customer service",
+      "availableLanguage": ["ko", "en"],
+      "areaServed": "KR"
+    },
+    {
+      "@type": "ContactPoint",
+      "email": "fulab@naver.com",
+      "contactType": "business",
+      "availableLanguage": ["ko", "en"]
+    }
+  ],
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "10:30",
+      "closes": "20:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Saturday", "Sunday", "PublicHolidays"],
+      "opens": "13:00",
+      "closes": "18:00"
+    }
+  ],
+  "sameAs": [
+    "https://github.com/newlife0214509-ome",
+    "https://blog.naver.com/loveinfixu",
+    "https://www.youtube.com/@gomgomhi_music",
+    "https://www.tiktok.com/@gomgomhi_music",
+    "https://www.amazon.com/author/myeongeunoh"
+  ],
+  "knowsAbout": [
+    "iPhone repair",
+    "iPad repair",
+    "MacBook repair",
+    "screen replacement",
+    "battery replacement",
+    "back glass repair",
+    "water damage",
+    "data recovery",
+    "used iPhone inspection"
+  ]
+}

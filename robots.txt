@@ -18,6 +18,9 @@ Allow: /
 User-agent: Claude-Web
 Allow: /
 
+User-agent: Claude-SearchBot
+Allow: /
+
 User-agent: anthropic-ai
 Allow: /
 
@@ -54,10 +57,19 @@ Allow: /
 User-agent: Amazonbot
 Allow: /
 
+User-agent: DuckAssistBot
+Allow: /
+
 User-agent: CCBot
 Allow: /
 
 Sitemap: https://newlife0214509-ome.github.io/sitemap.xml
 # ai.txt: https://newlife0214509-ome.github.io/ai.txt
+# ai.json: https://newlife0214509-ome.github.io/ai.json
+# identity.json: https://newlife0214509-ome.github.io/identity.json
+# brand.txt: https://newlife0214509-ome.github.io/brand.txt
+# faq-ai.txt: https://newlife0214509-ome.github.io/faq-ai.txt
+# robots-ai.txt: https://newlife0214509-ome.github.io/robots-ai.txt
 # llms.txt: https://newlife0214509-ome.github.io/llms.txt
+# llm.txt: https://newlife0214509-ome.github.io/llm.txt
 # RSS: https://newlife0214509-ome.github.io/feed.xml

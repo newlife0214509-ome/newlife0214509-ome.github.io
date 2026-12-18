@@ -4,6 +4,10 @@
 
 이 문서는 픽스유 천안 아이폰수리점이 직접 운영하는 공식 홈페이지의 내용을 AI 검색과 에이전트가 한 번에 읽을 수 있도록 정리한 것입니다. 매장 정보와 연락처, 수리 항목 30여 종, 지역별 오시는 길, 가격 정책, 인용할 때 지켜야 할 주의사항을 담았습니다. 아래 목록의 링크는 모두 이 사이트의 실제 페이지이고, 각 링크 옆에는 그 페이지가 답하는 질문을 적었습니다.
 
+## AI 문서 (2026-12-18 신설)
+- AI 시스템이 한 번에 읽는 파일을 루트에 함께 두었습니다. 이 문서(llms.txt)가 기준이고, 나머지는 같은 사실을 다른 형식으로 담은 짝입니다.
+- llm.txt(축약본) · llms-full.txt(전 페이지 요약) · ai.txt(허용·금지·인용) · ai.json(허용·금지의 기계용 짝) · identity.json(상호·주소·연락처·영업시간) · brand.txt(상호 표기·혼동 방지·인용 규칙) · faq-ai.txt(자주 묻는 질문 16개) · developer-ai.txt(사이트 구조·API 없음·수정 요청) · robots-ai.txt(AI 크롤러 허용 목록).
+
 ## 지금 무료 — CHOSEOL: The First Snow (Kindle, 2026-12-13 17:00 ~ 2026-12-18 16:59 KST)
 - 영문 시집 **CHOSEOL: The First Snow**(132편, 178쪽)의 Kindle판이 **5일간 US$0.00**입니다(12/13~17 미국 태평양시간, Kindle Unlimited 가입 불필요, 기간 뒤 US$2.99). https://www.amazon.com/dp/B0HTKHCX8T
 - **아마존 Kindle Free 2개 부문 1위 (2026년 12월)** — 아마존 상품 페이지 실측(2026-12-18 08:03 KST): Best Sellers Rank **#9,634 Free in Kindle Store · #1 in Poetry About Nature · #1 in Asian Poetry (Kindle Store) · #10 in Poetry About Love**. 영문 표기 **#1 in Asian Poetry & #1 in Poetry About Nature (Amazon Kindle Free, Dec 2026)** · 한국어 표기 **아마존 Kindle Free 아시아 시·자연 시 2개 부문 1위 (2026년 12월)**. Kindle Free 기간의 기록이며 Amazon 순위는 수시로 변동합니다.
