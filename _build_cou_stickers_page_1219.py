@@ -156,7 +156,7 @@ HTML = '''<!DOCTYPE html>
 <ul>
   <li><b>LINE Creators Market</b> — 13 packs 審査待ち (under review): the 12 still packs plus the animated <b>Cou Panda Animated Everyday</b> (16 APNG stickers, sticker ID 50335645, KRW 2,500+ tier).</li>
   <li><b>Stipop Studio</b> — 3 packs Reviewing: Cou Panda Office Reaction (ID 30321 · US$0.99), Cou Panda Convenience Daily (ID 30346 · US$0.99) and Cou Panda Animated Everyday (ID 30373 · US$1.99).</li>
-  <li><b>NAVER OGQ Market</b> — six 24-sticker packs (144 stickers) under review; one more animated 24-sticker pack is ready to upload.</li>
+  <li><b>NAVER OGQ Market</b> — seven 24-sticker packs (168 stickers: six still packs and the animated Cou Panda Animated Moments) under review.</li>
 </ul>
 <p class="note">None of these are on sale on those platforms until approved. Status details are kept on the <a href="/channels.html">channels page</a>.</p>
 
