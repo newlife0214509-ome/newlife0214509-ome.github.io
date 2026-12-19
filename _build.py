@@ -42,7 +42,7 @@ BIZ = {
     "github_guide": "https://github.com/newlife0214509-ome/cheonan-asan-iphone-repair-guide",
     "telegraph": "https://telegra.ph/%EC%B2%9C%EC%95%88%EC%95%84%EC%82%B0%EC%97%AD-%EC%95%84%EC%9D%B4%ED%8F%B0-%EC%88%98%EB%A6%AC--%EC%97%AD%EC%97%90%EC%84%9C-%EB%8F%84%EB%B3%B4-7%EB%B6%84-%EA%B3%B5%EC%8B%9D%EC%84%BC%ED%84%B0%EC%99%80-%EC%88%98%EB%A6%AC%EC%A0%90-%EA%B3%A0%EB%A5%B4%EB%8A%94-%EA%B8%B0%EC%A4%80-12-02",
     "devto": "https://dev.to/fixucheonan/ceonanasaneseo-aiponi-manggajyeosseul-ddae-surijeome-matgigi-jeon-hwaginhaneun-daseos-gaji-32k6",
-    "substack": "https://fixurepair.substack.com/p/f0d",
+    # 2026-12-19: fixurepair.substack.com 계정 정지(404)·이의신청 검토 중 → sameAs 제외
     "tistory": "https://fixu-cheonan.tistory.com/",
     "tistory_post": "https://fixu-cheonan.tistory.com/1",
     "biz114": "https://biz114.co.kr/biz/7096600651",

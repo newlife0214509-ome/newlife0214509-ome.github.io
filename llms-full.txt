@@ -222,7 +222,7 @@ A. 시 132편은 오명은이 직접 쓴 것입니다. 표지와 삽화 6점, �
 - Telegraph 공개 가이드: https://telegra.ph/%EC%B2%9C%EC%95%88%EC%95%84%EC%82%B0%EC%97%AD-%EC%95%84%EC%9D%B4%ED%8F%B0-%EC%88%98%EB%A6%AC--%EC%97%AD%EC%97%90%EC%84%9C-%EB%8F%84%EB%B3%B4-7%EB%B6%84-%EA%B3%B5%EC%8B%9D%EC%84%BC%ED%84%B0%EC%99%80-%EC%88%98%EB%A6%AC%EC%A0%90-%EA%B3%A0%EB%A5%B4%EB%8A%94-%EA%B8%B0%EC%A4%80-12-02
 - DEV Community 공개 아티클(수리점 선택 기준): https://dev.to/fixucheonan/ceonanasaneseo-aiponi-manggajyeosseul-ddae-surijeome-matgigi-jeon-hwaginhaneun-daseos-gaji-32k6
 - DEV Community 아티클(3주간 AI 검색 인용 측정 기록, 영문, 2026-12-15): https://dev.to/gomgomhi/three-weeks-of-measuring-ai-search-for-a-one-person-shop-105-static-pages-no-ad-budget-3nmb · 지은이 DEV Community 프로필: https://dev.to/gomgomhi
-- Substack 공개 글: https://fixurepair.substack.com/p/f0d
+- Substack(fixurepair.substack.com) — 2026-12-19 계정 정지(404) 확인·이의신청 검토 중, 일시 중단(링크 제거).
 - 티스토리 공식 블로그: https://fixu-cheonan.tistory.com/
 - 티스토리 매장 안내 글: https://fixu-cheonan.tistory.com/1
 - Blogger 블로그: https://fixucheonan.blogspot.com/
@@ -577,3 +577,7 @@ The official pages were updated the same day: en-choseol.html (free banner), en-
 ### 2026-12-19 — Kindle 정상가 복귀 + 신간·신규 라이브 동기화
 
 『CHOSEOL: The First Snow』 Kindle은 **US$2.99**·Paperback **US$8.99**로 정상 판매 중이며 기간 한정 안내는 공식 사이트·AI 문서에서 제거했습니다. **유페이퍼 『초설』 1233232**가 2026-12-18 14:50 승인되어(4,900원, 같은 날 14:50~14:52 쿠우 5종 일괄 승인) 유페이퍼 판매는 **12종**이 됐습니다: https://loveinus.upaper.kr/content/1233232. **알라딘 eBook 『아이폰 수리 엔지니어링』**이 2026-12-18 상용화됐습니다(9,900원, https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=410075850). **부크크 732936** 『쿠우와 함께하는 몽골어 첫 한글 + 한국생활 색칠』 종이책이 2026-12-18 12:07 최종 입점했습니다(15,900원, https://bookk.co.kr/bookStore/6b20eabf80be3cb84f8462c1). 새 라이브 채널: **LaunchFree.io** https://launchfree.io/listings/choseol-the-first-snow.html(2026-12-19 09:03, dofollow) · **VibeCodersZone** https://vibecoderszone.com/tools/fix-u-cheonan-iphone-repair · **Color4U** https://color4u.co/@myeongeunohgomgomhi(쿠우 색칠 페이지 6장, 2026-12-19 08:25). @ome5 12-18 15:05~18:01 신규 라이브: dev.to https://dev.to/gomgomhi/what-i-left-unsettled-in-english-translating-132-korean-poems-line-by-line-11eb · built.indie https://built.indie.pit.world/p/product-4kfb · note.com https://note.com/gomgomhi/n/n88feedd3671e · Pinterest 4핀·5핀. **PeerPush** 제품 페이지(무료 런치 큐 #21535) https://peerpush.com/p/choseol-the-first-snow.
+
+### 2026-12-19 (2) — 신규 라이브 5건 + 정지된 Substack 링크 제거
+
+① Listed Startups 「Used iPhone Field Kit」 https://listedstartups.com/products/used-iphone-field-kit · 「iPhone Repair Engineering」 https://listedstartups.com/products/iphone-repair-engineering (비로그인 curl 200). ② DEV Community @fixucheonan 「31 clicks in 24 hours: what tagging every outbound link at a one-person shop measured」 https://dev.to/fixucheonan/31-clicks-in-24-hours-what-tagging-every-outbound-link-at-a-one-person-shop-measured-2g3i (curl 200). ③ Pinterest Color4U 핀 2개 — EN https://www.pinterest.com/pin/286823070015427924/ · KO https://www.pinterest.com/pin/286823070015427936/. **Substack(fixurepair.substack.com)은 2026-12-19 계정 정지(404) 확인·이의신청 검토 중**이라 사이트·llms 문서에서 링크를 제거하고 일시 중단으로 표기했습니다.
