@@ -121,15 +121,25 @@ PACKS = [
     ("Cou Panda: 1020 Gen Z Exam & Part-Time & Meme Digital Sticker Pack (16 Kawaii PNGs)",
      "Exam cram night · exam pass jump · exam result meltdown · part-time counter wave · part-time soul drain · payday treasure box · headphones vibe · mirror selfie · tanghulu and bubble tea · suspicious squint · laser focus · thumbs up happy tears · class yawn doze · vacation bag toss · 10-minute dash · 3 AM phone giggle · transparent PNG 1024 px with ivory-white die-cut border + white-border chat 512 px (32 PNG files in two sets)",
      "5asRL", None, "GENZ99"),
+    # --- 2026-12-20 15:45 추가: 새싹 쿠우 게이머 · 쇼핑 · 반려동물 집사 ---
+    ("Cou Sprout: Gamer &amp; All-Nighter &amp; Midnight Snack Digital Sticker Pack (16 Kawaii PNGs)",
+     "Headset focus · victory crown trophy · defeat rain cloud · lag rage glare · 2 AM cup noodle · chicken cola tray · energy cans spark · click frenzy · queue doze · gacha jackpot · empty wallet · nice play wink · stretch break · sunrise shock · blanket burrow · one more game · transparent PNG 1024 px with ivory-white die-cut border + white-border chat 512 px (32 PNG files in two sets)",
+     "steWT", None, "GAMER99"),
+    ("Cou Sprout: Shopping Haul &amp; Flex &amp; Smart Thrifty Digital Sticker Pack (16 Kawaii PNGs)",
+     "Cart overload push · checkout button hesitation · flex haul runway pose · empty piggy bank shock · delivery box mountain · unboxing glow · thrift coin star piggy bank · sold out despair · bargain tag wink · impulse buy regret · half price free shipping dance · empty cart meditation · wishlist treasure hunt · one plus one double ice cream · payday online shopping · long receipt ribbon · transparent PNG 1024 px with ivory-white die-cut border + white-border chat 512 px (32 PNG files in two sets)",
+     "WfrlG", None, "SHOP99"),
+    ("Cou Sprout: Pet Butler Digital Sticker Pack (16 Kawaii Pet PNGs)",
+     "Walk leash pull · cat knead on my belly · squeeze treat joy · lint roller fur · cat box claim · muddy paw wipe · post-walk sploot · pet selfie · begging puppy eyes · vet day nerves · welcome home puppy · lap cat sleep · cat head bunt · night zoomies · bath shake splash · gotcha day cake · transparent PNG 1024 px + white-background JPG 1024 px + white-border die-cut 512 px + preview sheet",
+     "M3XWF", None, "PAW99"),
 ]
 
 # Gumroad: 12-19 첫 12팩 모두 라이브(겨울·온천 12-20 12:20 KST · 군대·충성 12-20 14:40 KST). 대기 중인 팩 없음.
 GUMROAD_WAITING = {}
 
-TITLE = "COU Panda Digital Sticker Packs — 29 packs for GoodNotes, iPad and chat | Gomgomhi"
-DESC = ("29 COU Panda digital sticker packs by Myeongeun Oh (Gomgomhi): the 38-sticker pack, eleven seasonal 16-sticker "
-        "editions and seventeen new 20 December editions (Tokyo, Kyoto, Dubai, K-POP, K-Food, Sprout, Indonesia, Brazil, "
-        "Mexico, Office Woman, Family, Gen Z, Men). US$2.99 on Payhip, US$0.99 with the launch code.")
+TITLE = "COU Panda Digital Sticker Packs — 32 packs for GoodNotes, iPad and chat | Gomgomhi"
+DESC = ("32 COU Panda digital sticker packs by Myeongeun Oh (Gomgomhi): the 38-sticker pack, eleven seasonal 16-sticker "
+        "editions and twenty new 20 December editions (Tokyo, Kyoto, Dubai, K-POP, K-Food, Sprout, Indonesia, Brazil, "
+        "Mexico, Gamer, Shopping, Pet Butler, Office Woman, Family, Gen Z, Men). US$2.99 on Payhip, US$0.99 with the launch code.")
 OGIMG = BASE + "/assets/cou-sticker-pack-preview.png"
 
 rows = []
@@ -149,12 +159,15 @@ rows_html = "\n".join(rows)
 
 # <head> 9.3KB 상한 유지: 12-20 신규 17종(position 13~29)은 ItemList 이름을 짧게 쓴다(상품명 전문은 각 행·JSON-LD 밖에 있음).
 SHORT_NAMES = {
-    13: "Tokyo Stroll & Sweets", 14: "Kyoto Kimono & Matcha", 15: "Thailand & Taiwan Lucky",
-    16: "Dubai & Middle East", 17: "K-POP Concert & Lightstick", 18: "Global K-Food & Mukbang",
-    19: "Sprout: Heart-Comfort & Healing", 20: "Sprout Romance", 21: "Sprout 365 Everyday",
-    22: "Indonesia Ramadan & Bali", 23: "Brazil Carnival & Football", 24: "Mexico Taco, Mariachi & Fiesta",
-    25: "Sprout: Global Humor", 26: "203040 Men's Moments", 27: "2030 Office Woman",
+    2: "Cou Panda Christmas 16 Kawaii PNGs", 3: "Cou Panda Oshogatsu New Year 16 Kawaii PNGs",
+    7: "Cou Panda Chuseok Autumn Moon 16 Kawaii PNGs",
+    13: "Tokyo Stroll", 14: "Kyoto Kimono", 15: "Thailand & Taiwan",
+    16: "Dubai", 17: "K-POP", 18: "K-Food",
+    19: "Sprout Healing", 20: "Sprout Romance", 21: "Sprout 365",
+    22: "Indonesia", 23: "Brazil", 24: "Mexico",
+    25: "Sprout Humor", 26: "203040 Men", 27: "2030 Office Woman",
     28: "405060 Family", 29: "1020 Gen Z",
+    30: "Sprout Gamer", 31: "Sprout Shopping", 32: "Sprout Pet Butler",
 }
 items = []
 for i, (name, inside, ph, gm, code) in enumerate(PACKS, 1):
@@ -229,8 +242,8 @@ HTML = '''<!DOCTYPE html>
 <div class="wrap breadcrumb"><a href="/">Home</a> › <a href="/en-books.html">Books</a> › COU Panda digital sticker packs</div>
 <article class="wrap">
 
-<h1>COU Panda Digital Sticker Packs — 29 packs for GoodNotes, iPad and chat</h1>
-<p class="lead">Twenty-nine digital sticker packs made from the COU Panda illustrations. The first twelve were released on 19 December 2026: the 38-sticker <b>Cou Panda Digital Sticker Pack</b> and eleven 16-sticker seasonal and everyday editions — Christmas, Oshogatsu (Japanese New Year), Office &amp; Toilet reactions, Convenience Store &amp; Daily, Lunar New Year &amp; Seollal, Chuseok, Spring Sakura Picnic, Summer Beach &amp; Fireworks, Autumn Maple &amp; Reading, Winter Snow &amp; Onsen and Military &amp; Salute. Seventeen more 16-sticker editions went live on 20 December 2026: <b>Tokyo Stroll &amp; Sweets</b>, <b>Kyoto Kimono &amp; Matcha</b>, <b>Thailand &amp; Taiwan Lucky</b>, <b>Dubai &amp; Middle East</b>, <b>K-POP Concert &amp; Lightstick</b>, <b>Global K-Food &amp; Mukbang</b>, the four Sprout packs — <b>Heart-Comfort &amp; Healing</b>, <b>Sprout Romance</b>, <b>Sprout 365</b> and <b>Global Humor &amp; High-Tension Reaction</b> — <b>Indonesia Ramadan &amp; Bali Hallyu</b>, <b>Brazil Carnival &amp; Football</b>, <b>Mexico Taco, Mariachi &amp; Fiesta</b>, <b>203040 Men's Hoesik, Gym &amp; Dad Joke</b>, <b>2030 Office Woman &amp; Gatsaeng</b>, <b>405060 Family Group Chat &amp; Filial Love</b> and <b>1020 Gen Z Exam, Part-Time &amp; Meme</b>. Each pack is <b>US$2.99</b> on Payhip; the launch code entered at checkout brings it to <b>US$0.99</b> (first 100 orders, one code per pack). All twelve packs from 19 December are also live on Gumroad (the Winter Snow &amp; Onsen pack since 20 December 12:20 KST and Military &amp; Salute since 14:40 KST), with the same launch code: US$2.99 → US$0.99 (first 100 orders).</p>
+<h1>COU Panda Digital Sticker Packs — 32 packs for GoodNotes, iPad and chat</h1>
+<p class="lead">Thirty-two digital sticker packs made from the COU Panda illustrations. The first twelve were released on 19 December 2026: the 38-sticker <b>Cou Panda Digital Sticker Pack</b> and eleven 16-sticker seasonal and everyday editions — Christmas, Oshogatsu (Japanese New Year), Office &amp; Toilet reactions, Convenience Store &amp; Daily, Lunar New Year &amp; Seollal, Chuseok, Spring Sakura Picnic, Summer Beach &amp; Fireworks, Autumn Maple &amp; Reading, Winter Snow &amp; Onsen and Military &amp; Salute. Twenty more 16-sticker editions went live on 20 December 2026: <b>Tokyo Stroll &amp; Sweets</b>, <b>Kyoto Kimono &amp; Matcha</b>, <b>Thailand &amp; Taiwan Lucky</b>, <b>Dubai &amp; Middle East</b>, <b>K-POP Concert &amp; Lightstick</b>, <b>Global K-Food &amp; Mukbang</b>, the four Sprout packs — <b>Heart-Comfort &amp; Healing</b>, <b>Sprout Romance</b>, <b>Sprout 365</b> and <b>Global Humor &amp; High-Tension Reaction</b> — <b>Indonesia Ramadan &amp; Bali Hallyu</b>, <b>Brazil Carnival &amp; Football</b>, <b>Mexico Taco, Mariachi &amp; Fiesta</b>, <b>203040 Men's Hoesik, Gym &amp; Dad Joke</b>, <b>2030 Office Woman &amp; Gatsaeng</b>, <b>405060 Family Group Chat &amp; Filial Love</b>, <b>1020 Gen Z Exam, Part-Time &amp; Meme</b>, and three more Sprout editions — <b>Gamer &amp; All-Nighter &amp; Midnight Snack</b>, <b>Shopping Haul, Flex &amp; Smart Thrifty</b> and <b>Pet Butler</b>. Each pack is <b>US$2.99</b> on Payhip; the launch code entered at checkout brings it to <b>US$0.99</b> (first 100 orders, one code per pack). All twelve packs from 19 December are also live on Gumroad (the Winter Snow &amp; Onsen pack since 20 December 12:20 KST and Military &amp; Salute since 14:40 KST), with the same launch code: US$2.99 → US$0.99 (first 100 orders).</p>
 %(cou_tabs)s
 
 <h2 id="cou-packs-12">The original 12 COU Panda sticker packs (19 December 2026)</h2>
@@ -241,13 +254,13 @@ HTML = '''<!DOCTYPE html>
 %(rows)s
   </tbody>
 </table></div>
-<p class="note" style="margin-top:12px">Prices and codes are as displayed on the live product pages. The first 12 packs were checked on 19 December 2026 (16:30 KST), the six travel and K-Wave packs on 20 December 2026 (09:45 KST), the three Sprout packs and Indonesia on 20 December 2026 (10:40 KST), Brazil on 20 December 2026 (10:50 KST), Mexico, Sprout Humor and 203040 Men on 20 December 2026 (11:55 KST, reader), and Office Woman, 405060 Family, 1020 Gen Z and the Gumroad edition of Winter Snow &amp; Onsen on 20 December 2026 (14:05 KST, browser); the Gumroad editions of the Wallpapers 30-Pack, the 2027 Planner, the 30-Second Defect Check, the Vietnamese Classroom Pack and Military &amp; Salute were checked on 20 December 2026 around 14:55 KST (curl 200). Each pack holds transparent 1000 to 1024 px PNG stickers (300 dpi) plus a 512 px white-border die-cut set for dark-mode chat, with a preview sheet. The stickers carry no text, so they work in any language; the art is AI-generated, then cut out and cleaned by hand. Cou Panda is Myeongeun Oh's registered trademark character (Korean trademark registration no. 40-2407604). Links from this page carry UTM tags so the owner can see which page sends the visits.</p>
+<p class="note" style="margin-top:12px">Prices and codes are as displayed on the live product pages. The first 12 packs were checked on 19 December 2026 (16:30 KST), the six travel and K-Wave packs on 20 December 2026 (09:45 KST), the three Sprout packs and Indonesia on 20 December 2026 (10:40 KST), Brazil on 20 December 2026 (10:50 KST), Mexico, Sprout Humor and 203040 Men on 20 December 2026 (11:55 KST, reader), Office Woman, 405060 Family, 1020 Gen Z and the Gumroad edition of Winter Snow &amp; Onsen on 20 December 2026 (14:05 KST, browser), and the three late Sprout editions — Gamer, Shopping and Pet Butler — on 20 December 2026 (15:41 KST, browser 200 · US$2.99 · launch code to US$0.99); the Gumroad editions of the Wallpapers 30-Pack, the 2027 Planner, the 30-Second Defect Check, the Vietnamese Classroom Pack and Military &amp; Salute were checked on 20 December 2026 around 14:55 KST (curl 200). Each pack holds transparent 1000 to 1024 px PNG stickers (300 dpi) plus a 512 px white-border die-cut set for dark-mode chat, with a preview sheet. The stickers carry no text, so they work in any language; the art is AI-generated, then cut out and cleaned by hand. Cou Panda is Myeongeun Oh's registered trademark character (Korean trademark registration no. 40-2407604). Links from this page carry UTM tags so the owner can see which page sends the visits.</p>
 
-<h2 id="cou-review-status">Also submitted for review — not on sale yet (20 December 2026, 14:55 KST)</h2>
+<h2 id="cou-review-status">Also submitted for review — not on sale yet (20 December 2026, 15:45 KST)</h2>
 <ul>
   <li><b>LINE Creators Market</b> · 50 packs are 審査待ち (under review). Packs 35 to 50 were added on 20 December 2026, using all 30 of 30 daily submissions: <b>2030 Office Woman</b> (50371503, pack 35), <b>405060 Family</b> (50371901, pack 36), <b>Cou Panda 1020 Gen Z</b> (50372563, pack 37), <b>Cou Sprout: Gamer</b> (50372779, pack 38), <b>Cou Sprout: Shopping Haul</b> (50373015, pack 39), <b>Pet Butler</b> (50373434, pack 40), <b>Healing &amp; Deep Sleep</b> (50373656, pack 41), <b>Yes No OK Decline</b> (50373871, pack 42), <b>Sorry &amp; Apology</b> (50374106, pack 43), <b>Pout &amp; Grumpy</b> (50374383, pack 44), <b>Crying &amp; Emotional</b> (50374895, pack 45), <b>Good Morning &amp; Night</b> (50375144, pack 46), <b>Shy &amp; Thank You</b> (50375363, pack 47), <b>Stock &amp; Crypto</b> (50376824, pack 48), <b>Clinic &amp; Checkup</b> (50377253, pack 49) and <b>Drive &amp; Parking</b> (50377477, pack 50). Also in review: Mexico (50370155, pack 32), Sprout Humor (50370434, pack 33), 203040 Men (50371000, pack 34), Tokyo (50338452), Kyoto (50338655), Dubai &amp; Middle East (50365309), Thailand &amp; Taiwan (50365616), K-POP (50365815), K-Food &amp; Mukbang (50366124) and <b>Cou Sprout: Heart-Comfort</b> (50367209, pack 25), <b>Sprout Romance</b> (50367508, pack 26), <b>Sprout 365</b> (50368009, pack 27) and <b>Indonesia</b> (50368499, pack 28). Packs 51 on follow after the midnight reset on 21 December 2026.</li>
-  <li><b>Stipop Studio</b> · 26 packs are Reviewing: Office Reaction (ID 30321 · US$0.99), Convenience Daily (30346 · US$0.99), Animated Everyday (30373 · US$1.99), Dubai Middle East (31101 · US$0.99), Thailand &amp; Taiwan (31109), K-POP (31133), K-Food (31158), Sprout Heart Comfort (31168), Sprout Romance (31182), Sprout 365 Everyday (31191), Indonesia Ramadan (31205), Brazil Carnival (31213), Philippines Fiesta (31223), Paris K-Beauty (31248), Mexico (31266), Sprout Humor (31279), 203040 Men's Moments (31289), Office Woman (31301), 405060 Family Love (31332), 1020 Gen Z Moments (31341), Clinic &amp; Recovery (31397), Drive &amp; Parking (31408), World Food Tour (31424) and Dessert &amp; Eats (31433).</li>
-  <li><b>NAVER OGQ Market</b> · volumes 1 to 25 (24 stickers each) have been emailed to the store's NAVER mailbox (the latest are Vol.23 World Food &amp; Cafe Dessert at 13:45 KST, Vol.24 Lifestyle Care &amp; Culture Space at 13:53 KST and Vol.25 Developer &amp; Home at 14:51 KST, Naver Mail uid 2114). No pack has been approved yet.</li>
+  <li><b>Stipop Studio</b> · 30 packs are Reviewing: Office Reaction (ID 30321 · US$0.99), Convenience Daily (30346 · US$0.99), Animated Everyday (30373 · US$1.99), Dubai Middle East (31101 · US$0.99), Thailand &amp; Taiwan (31109), K-POP (31133), K-Food (31158), Sprout Heart Comfort (31168), Sprout Romance (31182), Sprout 365 Everyday (31191), Indonesia Ramadan (31205), Brazil Carnival (31213), Philippines Fiesta (31223), Paris K-Beauty (31248), Mexico (31266), Sprout Humor (31279), 203040 Men's Moments (31289), Office Woman (31301), 405060 Family Love (31332), 1020 Gen Z Moments (31341), Clinic &amp; Recovery (31397), Drive &amp; Parking (31408), World Food Tour (31424), Dessert &amp; Eats (31433), Life Shopping Care (31442 · pack 27), Culture Space (31450 · pack 28), Developer IT Meme (31459 · pack 29) and Solo Home Chores (31468 · pack 30). Packs 31 and 32 (Overseas Travel &amp; Airport · Church Faith) are being submitted.</li>
+  <li><b>NAVER OGQ Market</b> · volumes 1 to 26 (24 stickers each) have been emailed to the store's NAVER mailbox (the latest are Vol.23 World Food &amp; Cafe Dessert at 13:45 KST, Vol.24 Lifestyle Care &amp; Culture Space at 13:53 KST, Vol.25 Developer &amp; Home at 14:51 KST, and Vol.26 Overseas Travel &amp; Airport plus Church Faith at 15:35 KST, Naver Mail uid 2114 · 2115). Vol.27 Catholic · Temple · Peace is being sent. No pack has been approved yet.</li>
 </ul>
 <p class="note">None of these are on sale on those platforms until approved. Status details are kept on the <a href="/channels.html">channels page</a>, and the Korean story-and-tabs view of the whole Cou line is on the <a href="/#cou">main home page</a>.</p>
 

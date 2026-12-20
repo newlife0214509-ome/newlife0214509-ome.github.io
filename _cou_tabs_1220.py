@@ -282,6 +282,39 @@ def section_ko():
         [pay("https://payhip.com/b/5asRL", "index_genz_1020", "Payhip US$0.99"),
          soon("genz-booth", "BOOTH 준비 중", "booth soon"), store()],
         [note("genz-booth", SOON_BOOTH)])
+    c_gamer = card(
+        "🌱 NEW · 12/20 라이브", "mint",
+        "새싹 쿠우: 게이머·밤샘·야식·게임 리액션", "Cou Sprout: Gamer &amp; All-Nighter · 16종",
+        "헤드폰 끼고 집중 · 승리 왕관 트로피 · 패배 비구름 · 렉 분노 · 새벽 2시 컵라면 · 치킨 콜라 쟁반 · 에너지 드링크 · 광클 연타 · 매칭 졸음 · 가챠 잭팟 · 빈 지갑 · 나이스 플레이 · 스트레칭 · 일출 깜짝 · 담요 속 게임 · 한 판만",
+        'US$2.99 · 런칭 코드 <b>GAMER99</b> → <span class="cou-99">US$0.99</span> (선착순 100명)',
+        "LINE 38호 <b>심사 대기</b>(審査待ち · 50372779)",
+        "/assets/cou-tab-gamer.jpg",
+        "새싹 쿠우 게이머·밤샘·야식·게임 리액션 16종 미리보기",
+        [pay("https://payhip.com/b/steWT", "index_gamer", "Payhip US$0.99"),
+         soon("gamer-booth", "BOOTH 준비 중", "booth soon"), store()],
+        [note("gamer-booth", SOON_BOOTH)])
+    c_shop = card(
+        "🌱 NEW · 12/20 라이브", "mint",
+        "새싹 쿠우: 쇼핑·플렉스·택배 언박싱·짠테크", "Cou Sprout: Shopping Haul &amp; Thrifty · 16종",
+        "카트 산더미 · 결제 버튼 앞 고민 · 플렉스 런웨이 포즈 · 텅 빈 저금통 · 택배 상자 산 · 언박싱 설렘 · 별 코인 저축 · 완판 절망 · 알뜰 발견 · 충동구매 후회 · 반값·무료배송 환호 · 빈 카트 명상 · 위시리스트 망원경 · 1+1 아이스크림 · 월급날 온라인 쇼핑 · 긴 영수증",
+        'US$2.99 · 런칭 코드 <b>SHOP99</b> → <span class="cou-99">US$0.99</span> (선착순 100명)',
+        "LINE 39호 <b>심사 대기</b>(審査待ち · 50373015)",
+        "/assets/cou-tab-shopping.jpg",
+        "새싹 쿠우 쇼핑·플렉스·택배 언박싱·짠테크 16종 미리보기",
+        [pay("https://payhip.com/b/WfrlG", "index_shopping", "Payhip US$0.99"),
+         soon("shop-booth", "BOOTH 준비 중", "booth soon"), store()],
+        [note("shop-booth", SOON_BOOTH)])
+    c_pet = card(
+        "🌱 NEW · 12/20 라이브", "mint",
+        "새싹 쿠우: 반려동물·댕냥이 집사", "Cou Sprout: Pet Butler · 16종",
+        "산책 줄 당김 · 냥이 꾹꾹이 · 짜먹는 간식 · 털 돌돌이 · 고양이 박스 점령 · 흙발 닦기 · 산책 후 뻗음 · 반려동물 셀피 · 간식 눈빛 · 동물병원 긴장 · 현관 환영 · 무릎 위 냥잠 · 머리 박치기 · 새벽 우다다 · 목욕 후 물기 흔들기 · 입양 기념일 케이크",
+        'US$2.99 · 런칭 코드 <b>PAW99</b> → <span class="cou-99">US$0.99</span> (선착순 100명)',
+        "LINE 40호 <b>심사 대기</b>(審査待ち · 50373434)",
+        "/assets/cou-tab-pet.jpg",
+        "새싹 쿠우 반려동물·댕냥이 집사 16종 미리보기",
+        [pay("https://payhip.com/b/M3XWF", "index_pet_butler", "Payhip US$0.99"),
+         soon("pet-booth", "BOOTH 준비 중", "booth soon"), store()],
+        [note("pet-booth", SOON_BOOTH)])
     c_winter = card(
         "❄️ 겨울·온천 · Payhip · Gumroad 라이브", "sun",
         "쿠우 겨울·눈·온천·힐링", "Cou Panda Cozy Winter Snow &amp; Onsen · 16종",
@@ -305,11 +338,12 @@ def section_ko():
         "응원봉과 치맥 사이에서 쿠우가 한국의 신나는 밤과 맛있는 낮을 오갑니다. K-한류의 열기와 K-푸드의 정을 16컷씩 담았어요.",
         c_kpop + "\n" + c_kfood, kwave_shorts)
 
-    # --- 탭 3b: 세대별·일상 (2026-12-20 14:00 추가 — 겨울·온천 Gumroad 라이브 · 2030 직장인 · 405060 가족 · 1020 Z세대)
+    # --- 탭 3b: 세대별·일상 (2026-12-20 14:00 추가 — 겨울·온천 Gumroad 라이브 · 2030 직장인 · 405060 가족 · 1020 Z세대
+    #     2026-12-20 15:45 추가 — 새싹 쿠우 게이머 GAMER99 · 쇼핑 SHOP99 · 반려동물 집사 PAW99)
     p_daily = _panel(
         "cou-panel-daily", "cou-tab-daily", False,
-        "같은 하루도 나이와 처지에 따라 다른 말이 필요합니다. 겨울·온천의 포근함, 2030 직장인의 칼퇴와 갓생, 203040 남성의 회식과 아재개그, 405060 가족의 안부와 효도, 1020 Z세대의 시험·알바·밈까지 세대별 일상 16종 에디션을 모았어요.",
-        c_winter + "\n" + c_office + "\n" + c_men + "\n" + c_family + "\n" + c_genz)
+        "같은 하루도 나이와 처지에 따라 다른 말이 필요합니다. 겨울·온천의 포근함, 2030 직장인의 칼퇴와 갓생, 203040 남성의 회식과 아재개그, 405060 가족의 안부와 효도, 1020 Z세대의 시험·알바·밈, 게이머의 밤샘·야식·게임 리액션, 쇼핑·플렉스·짠테크, 반려동물 집사의 하루까지 세대별·취미별 일상 16종 에디션을 모았어요.",
+        c_winter + "\n" + c_office + "\n" + c_men + "\n" + c_family + "\n" + c_genz + "\n" + c_gamer + "\n" + c_shop + "\n" + c_pet)
 
     # --- 탭 4: 플래너·올인원 번들
     c_mega = card(
@@ -358,11 +392,11 @@ def section_ko():
         c_mega + "\n" + c_planner + "\n" + c_wall + "\n" + c_hub)
 
     platform = '''    <div class="cou-platform" id="cou-platform-status">
-      <h3>LINE · OGQ · Stipop 심사 현황 <small style="font-weight:600;color:#8a7784;font-size:13px">(2026-12-20 14:55 기준)</small></h3>
+      <h3>LINE · OGQ · Stipop 심사 현황 <small style="font-weight:600;color:#8a7784;font-size:13px">(2026-12-20 15:45 기준)</small></h3>
       <ul>
         <li><b>LINE Creators Market</b>: <b>50팩 심사 대기</b>(審査待ち). 12월 20일 35~50호를 하루 만에 더했습니다: 35호 2030 여성 직장인(50371503) · 36호 405060 가족(50371901) · 37호 1020 Z세대(50372563) · 38호 게이머·밤샘·야식(50372779) · 39호 쇼핑·플렉스·텅장(50373015) · 40호 반려동물 집사(50373434) · 41호 힐링·딥슬립(50373656) · 42호 예스·노·오케이·거절(50373871) · 43호 미안해·사과·화해(50374106) · 44호 삐짐·화남·투정(50374383) · 45호 오열·눈물·감동(50374895) · 46호 굿모닝·굿나잇(50375144) · 47호 수줍·고마워(50375363) · 48호 주식·코인·투자 희비(50376824) · 49호 병원·치과·검진(50377253) · 50호 드라이브·주차·안전운전(50377477). 같은 날 제출한 멕시코(50370155) · 새싹 유머·텐션(50370434) · 203040 남성(50371000) · 도쿄(50338452) · 교토(50338655) · 두바이·중동(50365309) · 태국·대만(50365616) · K-POP(50365815) · K-푸드(50366124) · 새싹 25~28호(50367209 · 50367508 · 50368009 · 50368499)도 심사 중. 오늘 일일 제출 한도 30/30회를 다 써 51호부터는 12월 21일 00:00 리셋 뒤 이어 올립니다</li>
-        <li><b>Stipop Studio</b>: <b>26팩 Reviewing</b> · Office Reaction(30321) · Convenience Daily(30346) · Animated Everyday(30373) · Dubai Middle East(31101) · Thailand &amp; Taiwan(31109) · K-POP(31133) · K-Food(31158) · Sprout Heart Comfort(31168) · Sprout Romance(31182) · Sprout 365 Everyday(31191) · Indonesia Ramadan(31205) · Brazil Carnival(31213) · Philippines Fiesta(31223) · Paris K-Beauty(31248) · Mexico(31266) · Sprout Humor(31279) · 203040 Men's Moments(31289) · Cou Sprout Office Woman(31301) · 405060 Family Love(31332) · 1020 Gen Z Moments(31341) · Clinic &amp; Recovery(31397) · Drive &amp; Parking(31408) · World Food Tour(31424) · Dessert &amp; Eats(31433)</li>
-        <li><b>NAVER OGQ Market</b>: <b>Vol.1~25 발송 완료</b>(각 24종 · 누적 600종). Vol.23 월드푸드·카페디저트 24종은 12월 20일 13:45 KST, Vol.24 생활케어·문화·우주 24종은 13:53 KST, Vol.25 개발자·IT·AI 직장인 12종 + 자취·집안일·분리수거 12종 24종은 14:51 KST에 발송해 네이버 메일함(fulab@naver.com) 수신(uid 2114)을 확인했습니다. 아직 승인된 팩은 없습니다</li>
+        <li><b>Stipop Studio</b>: <b>30팩 Reviewing</b> · Office Reaction(30321) · Convenience Daily(30346) · Animated Everyday(30373) · Dubai Middle East(31101) · Thailand &amp; Taiwan(31109) · K-POP(31133) · K-Food(31158) · Sprout Heart Comfort(31168) · Sprout Romance(31182) · Sprout 365 Everyday(31191) · Indonesia Ramadan(31205) · Brazil Carnival(31213) · Philippines Fiesta(31223) · Paris K-Beauty(31248) · Mexico(31266) · Sprout Humor(31279) · 203040 Men's Moments(31289) · Cou Sprout Office Woman(31301) · 405060 Family Love(31332) · 1020 Gen Z Moments(31341) · Clinic &amp; Recovery(31397) · Drive &amp; Parking(31408) · World Food Tour(31424) · Dessert &amp; Eats(31433) · Life Shopping Care(31442 · 27차) · Culture Space(31450 · 28차) · Developer IT Meme(31459 · 29차) · Solo Home Chores(31468 · 30차) · 31·32차(해외여행·공항 · 교회·기독교 안부) 제출 진행 중</li>
+        <li><b>NAVER OGQ Market</b>: <b>Vol.1~26 발송 완료</b>(각 24종 · 누적 624종). Vol.23 월드푸드·카페디저트 24종은 12월 20일 13:45 KST, Vol.24 생활케어·문화·우주 24종은 13:53 KST, Vol.25 개발자·IT·AI 직장인 12종 + 자취·집안일·분리수거 12종은 14:51 KST, Vol.26 해외여행·공항 12종 + 교회·기독교 안부 12종 24종은 15:35 KST에 발송해 네이버 메일함(fulab@naver.com) 수신(uid 2115)을 확인했습니다. Vol.27 성당·사찰·평화 24종은 발송 진행 중입니다. 아직 승인된 팩은 없습니다</li>
       </ul>
       <p>심사가 끝나면 각 스토어에 차례로 공개됩니다. 자세한 현황은 <a href="/channels.html">공식 채널 페이지</a>에서 확인하실 수 있어요.</p>
     </div>
@@ -607,6 +641,39 @@ def section_en():
         [pay("https://payhip.com/b/5asRL", "cou_page_genz_1020", "Payhip US$0.99"),
          soon("genz-booth", "BOOTH soon", "booth soon"), store()],
         [note("genz-booth", SOON_BOOTH)])
+    c_gamer = card(
+        "🌱 NEW · live 20 Dec 2026", "mint",
+        "Cou Sprout: Gamer &amp; All-Nighter &amp; Midnight Snack", "Cou Sprout: Gamer &amp; All-Nighter Digital Sticker Pack · 16 PNGs",
+        "Headset focus · victory crown trophy · defeat rain cloud · lag rage glare · 2 AM cup noodle · chicken cola tray · energy cans spark · click frenzy · queue doze · gacha jackpot · empty wallet · nice play wink · stretch break · sunrise shock · blanket burrow · one more game",
+        'US$2.99 · launch code <b>GAMER99</b> → <span class="cou-99">US$0.99</span> (first 100 orders)',
+        "LINE pack 38 under review (審査待ち · sticker ID 50372779)",
+        "/assets/cou-tab-gamer.jpg",
+        "Cou Sprout Gamer and All-Nighter and Midnight Snack 16-sticker preview sheet",
+        [pay("https://payhip.com/b/steWT", "cou_page_gamer", "Payhip US$0.99"),
+         soon("gamer-booth", "BOOTH soon", "booth soon"), store()],
+        [note("gamer-booth", SOON_BOOTH)])
+    c_shop = card(
+        "🌱 NEW · live 20 Dec 2026", "mint",
+        "Cou Sprout: Shopping Haul, Flex &amp; Smart Thrifty", "Cou Sprout: Shopping Haul &amp; Thrifty Digital Sticker Pack · 16 PNGs",
+        "Cart overload push · checkout button hesitation · flex haul runway pose · empty piggy bank shock · delivery box mountain · unboxing glow · thrift coin star piggy bank · sold out despair · bargain tag wink · impulse buy regret · half price free shipping dance · empty cart meditation · wishlist treasure hunt · one plus one double ice cream · payday online shopping · long receipt ribbon",
+        'US$2.99 · launch code <b>SHOP99</b> → <span class="cou-99">US$0.99</span> (first 100 orders)',
+        "LINE pack 39 under review (審査待ち · sticker ID 50373015)",
+        "/assets/cou-tab-shopping.jpg",
+        "Cou Sprout Shopping Haul and Flex and Smart Thrifty 16-sticker preview sheet",
+        [pay("https://payhip.com/b/WfrlG", "cou_page_shopping", "Payhip US$0.99"),
+         soon("shop-booth", "BOOTH soon", "booth soon"), store()],
+        [note("shop-booth", SOON_BOOTH)])
+    c_pet = card(
+        "🌱 NEW · live 20 Dec 2026", "mint",
+        "Cou Sprout: Pet Butler", "Cou Sprout: Pet Butler Digital Sticker Pack · 16 Kawaii Pet PNGs",
+        "Walk leash pull · cat knead on my belly · squeeze treat joy · lint roller fur · cat box claim · muddy paw wipe · post-walk sploot · pet selfie · begging puppy eyes · vet day nerves · welcome home puppy · lap cat sleep · cat head bunt · night zoomies · bath shake splash · gotcha day cake",
+        'US$2.99 · launch code <b>PAW99</b> → <span class="cou-99">US$0.99</span> (first 100 orders)',
+        "LINE pack 40 under review (審査待ち · sticker ID 50373434)",
+        "/assets/cou-tab-pet.jpg",
+        "Cou Sprout Pet Butler 16-sticker preview sheet",
+        [pay("https://payhip.com/b/M3XWF", "cou_page_pet_butler", "Payhip US$0.99"),
+         soon("pet-booth", "BOOTH soon", "booth soon"), store()],
+        [note("pet-booth", SOON_BOOTH)])
     c_winter = card(
         "❄️ Winter &amp; Onsen · live on Payhip and Gumroad", "sun",
         "Cou Panda Cozy Winter Snow &amp; Onsen", "Cou Panda Cozy Winter Snow &amp; Onsen Digital Sticker Pack: 16 Kawaii PNGs",
@@ -630,11 +697,12 @@ def section_en():
         "Between lightsticks and chimaek, Cou dances through Korea's loudest night and tastiest day. Sixteen stickers each for the K-Wave and K-Food lines.",
         c_kpop + "\n" + c_kfood, kwave_shorts)
 
-    # --- tab 3b: Generations & Everyday (added 2026-12-20 14:00 — Winter Onsen live on Gumroad, 2030 Office Woman, 405060 Family, 1020 Gen Z)
+    # --- tab 3b: Generations & Everyday (added 2026-12-20 14:00 — Winter Onsen live on Gumroad, 2030 Office Woman, 405060 Family, 1020 Gen Z
+    #     2026-12-20 15:45 added — Cou Sprout Gamer GAMER99 · Shopping SHOP99 · Pet Butler PAW99)
     p_daily = _panel(
         "cou-panel-daily", "cou-tab-daily", False,
-        "The same day needs different words at every stage of life. The warmth of Winter and Onsen, the clock-out and gatsaeng of the 2030 office worker, the 203040 men's hoesik and dad jokes, the 405060 family good-morning and filial love, and the 1020 Gen Z exams, part-time shifts and memes: sixteen-sticker editions for each generation.",
-        c_winter + "\n" + c_office + "\n" + c_men + "\n" + c_family + "\n" + c_genz)
+        "The same day needs different words at every stage of life. The warmth of Winter and Onsen, the clock-out and gatsaeng of the 2030 office worker, the 203040 men's hoesik and dad jokes, the 405060 family good-morning and filial love, the 1020 Gen Z exams, part-time shifts and memes, the gamer's all-nighter and midnight snacks, the shopping haul and smart thrifty life, and the pet butler's day with a puppy and a cat: sixteen-sticker editions for every generation and hobby.",
+        c_winter + "\n" + c_office + "\n" + c_men + "\n" + c_family + "\n" + c_genz + "\n" + c_gamer + "\n" + c_shop + "\n" + c_pet)
 
     c_mega = card(
         "🎁 All-in-One · live on Payhip and Gumroad", "lilac",
@@ -682,11 +750,11 @@ def section_en():
         c_mega + "\n" + c_planner + "\n" + c_wall + "\n" + c_hub)
 
     platform = '''    <div class="cou-platform" id="cou-platform-status">
-      <h3>LINE · OGQ · Stipop review status <small style="font-weight:600;color:#8a7784;font-size:13px">(as of 20 December 2026, 14:55 KST)</small></h3>
+      <h3>LINE · OGQ · Stipop review status <small style="font-weight:600;color:#8a7784;font-size:13px">(as of 20 December 2026, 15:45 KST)</small></h3>
       <ul>
         <li><b>LINE Creators Market</b>: <b>50 packs under review (審査待ち)</b>. Packs 35 to 50 were added on 20 December 2026: 35 Office Woman (50371503) · 36 405060 Family (50371901) · 37 1020 Gen Z (50372563) · 38 Gamer &amp; All-Nighter (50372779) · 39 Shopping Haul &amp; Thrifty (50373015) · 40 Pet Butler (50373434) · 41 Healing &amp; Deep Sleep (50373656) · 42 Yes No OK Decline (50373871) · 43 Sorry &amp; Apology (50374106) · 44 Pout &amp; Grumpy (50374383) · 45 Crying &amp; Emotional (50374895) · 46 Good Morning &amp; Night (50375144) · 47 Shy &amp; Thank You (50375363) · 48 Stock &amp; Crypto (50376824) · 49 Clinic &amp; Checkup (50377253) · 50 Drive &amp; Parking (50377477). Also in review from the same day: Mexico (50370155) · Sprout Humor (50370434) · 203040 Men (50371000) · Tokyo (50338452) · Kyoto (50338655) · Dubai &amp; Middle East (50365309) · Thailand &amp; Taiwan (50365616) · K-POP (50365815) · K-Food &amp; Mukbang (50366124) and Sprout packs 25 to 28 (50367209 · 50367508 · 50368009 · 50368499). Today's 30 of 30 daily submissions are used; packs from 51 on follow after the midnight reset on 21 December 2026</li>
-        <li><b>Stipop Studio</b>: <b>26 packs Reviewing</b> · Office Reaction (30321) · Convenience Daily (30346) · Animated Everyday (30373) · Dubai Middle East (31101) · Thailand &amp; Taiwan (31109) · K-POP (31133) · K-Food (31158) · Sprout Heart Comfort (31168) · Sprout Romance (31182) · Sprout 365 Everyday (31191) · Indonesia Ramadan (31205) · Brazil Carnival (31213) · Philippines Fiesta (31223) · Paris K-Beauty (31248) · Mexico (31266) · Sprout Humor (31279) · 203040 Men's Moments (31289) · Office Woman (31301) · 405060 Family Love (31332) · 1020 Gen Z Moments (31341) · Clinic &amp; Recovery (31397) · Drive &amp; Parking (31408) · World Food Tour (31424) · Dessert &amp; Eats (31433)</li>
-        <li><b>NAVER OGQ Market</b>: <b>Vol.1 to 25 sent</b> (24 stickers each · 600 stickers in all). Vol.23 World Food &amp; Cafe Dessert was emailed on 20 December 2026 at 13:45 KST, Vol.24 Lifestyle Care &amp; Culture Space at 13:53 KST and Vol.25 Developer &amp; IT Office plus Home &amp; Chores (24 stickers) at 14:51 KST, all received in the store's NAVER mailbox (fulab@naver.com · uid 2114). No pack has been approved yet</li>
+        <li><b>Stipop Studio</b>: <b>30 packs Reviewing</b> · Office Reaction (30321) · Convenience Daily (30346) · Animated Everyday (30373) · Dubai Middle East (31101) · Thailand &amp; Taiwan (31109) · K-POP (31133) · K-Food (31158) · Sprout Heart Comfort (31168) · Sprout Romance (31182) · Sprout 365 Everyday (31191) · Indonesia Ramadan (31205) · Brazil Carnival (31213) · Philippines Fiesta (31223) · Paris K-Beauty (31248) · Mexico (31266) · Sprout Humor (31279) · 203040 Men's Moments (31289) · Office Woman (31301) · 405060 Family Love (31332) · 1020 Gen Z Moments (31341) · Clinic &amp; Recovery (31397) · Drive &amp; Parking (31408) · World Food Tour (31424) · Dessert &amp; Eats (31433) · Life Shopping Care (31442 · pack 27) · Culture Space (31450 · pack 28) · Developer IT Meme (31459 · pack 29) · Solo Home Chores (31468 · pack 30) · packs 31 and 32 (Overseas Travel &amp; Airport · Church Faith) are being submitted</li>
+        <li><b>NAVER OGQ Market</b>: <b>Vol.1 to 26 sent</b> (24 stickers each · 624 stickers in all). Vol.23 World Food &amp; Cafe Dessert was emailed on 20 December 2026 at 13:45 KST, Vol.24 Lifestyle Care &amp; Culture Space at 13:53 KST, Vol.25 Developer &amp; IT Office plus Home &amp; Chores at 14:51 KST and Vol.26 Overseas Travel &amp; Airport plus Church Faith (24 stickers) at 15:35 KST, all received in the store's NAVER mailbox (fulab@naver.com · uid 2114 · 2115). Vol.27 Catholic · Temple · Peace (24 stickers) is being sent. No pack has been approved yet</li>
       </ul>
       <p>None of these are on sale on those platforms until approved. Status details are kept on the <a href="/channels.html">channels page</a>.</p>
     </div>

@@ -698,9 +698,9 @@ The official pages were updated the same day: en-choseol.html (free banner), en-
 
 **4. KDP Live 2종 · In review 2종 (2026-12-20 · KDP 자동메일 실측 · 주간 출간 한도 100% 소진)**
 
-- 『초설(初雪)』 한일대역 일본어판 · Kindle · Amazon.co.jp · Title ID A3M06XH7ATK2IU · **Live** · KDP Select 등록 확정 · ¥680 · 70% 인세 · 11:12:45 KST KDP 「Your book is available in the Kindle Store!」 메일 확인(Naver Mail uid 2099) · 09:30 제출
-- MacBook & iPad Used Buyer Field Kit · Kindle eBook · Title ID A2RR7445OEFFK0 · **Live** · $3.99 · 70% 인세 $2.77 · KDP Select 미가입(비독점) · 11:42:45 KST KDP 메일 확인(uid 2102)
-- Hangul Warm-Ups · Paperback 8.5×11 110쪽 · Title ID 0796NTK99EQ · ISBN 9798154427736 · In review · $12.99 · 60% 인세 $4.95
+- 『초설(初雪)』 한일대역 일본어판 · Kindle · Amazon.co.jp · Title ID A3M06XH7ATK2IU · ASIN B0HV2Z85FP · **Live** · KDP Select 등록 확정 · ¥680 · 70% 인세 · 11:12:45 KST KDP 「Your book is available in the Kindle Store!」 메일 확인(Naver Mail uid 2099) · 09:30 제출
+- MacBook & iPad Used Buyer Field Kit · Kindle eBook · Title ID A2RR7445OEFFK0 · ASIN B0HTQT9R3Y · **Live** · $3.99 · 70% 인세 $2.77 · KDP Select 미가입(비독점) · 11:42:45 KST KDP 메일 확인(uid 2102)
+- Hangul Warm-Ups · Paperback 8.5×11 110쪽 · Title ID 0796NTK99EQ · ASIN B0HWZNKHXS · ISBN 9798154427736 · In review · $12.99 · 60% 인세 $4.95
 - K-Culture Calm · Paperback 8.5×8.5 108쪽 · Title ID 85K9AQNCX11 · ISBN 9798154433881 · In review · $12.99 · 60% 인세 $4.95
 
 **5. 반영 페이지**
@@ -731,9 +731,9 @@ The official pages were updated the same day: en-choseol.html (free banner), en-
 
 **3. Amazon KDP Live 3종 · In review 1종 (KDP 자동메일 실측 · Naver Mail)**
 
-- 『초설(初雪)』 한일대역 일본어판 Kindle · Amazon.co.jp ¥680 · KDP Select · Title ID A3M06XH7ATK2IU · **Live** (11:12:45 KST · uid 2099)
-- MacBook & iPad Used Buyer Field Kit Kindle eBook · $3.99 · Title ID A2RR7445OEFFK0 · **Live** (11:42:45 KST · uid 2102)
-- 『Hangul Warm-Ups』 Paperback 8.5×11 110쪽 · ISBN 9798154427736 · $12.99 · 60% 인세 $4.95 · Title ID 0796NTK99EQ · **Live** (12:17:15 KST KDP 「Your paperback book has been published!」 메일 · uid 2109 · Amazon.com 재고 표시까지 최대 3일)
+- 『초설(初雪)』 한일대역 일본어판 Kindle · Amazon.co.jp ¥680 · KDP Select · Title ID A3M06XH7ATK2IU · ASIN B0HV2Z85FP · **Live** (11:12:45 KST · uid 2099)
+- MacBook & iPad Used Buyer Field Kit Kindle eBook · $3.99 · Title ID A2RR7445OEFFK0 · ASIN B0HTQT9R3Y · **Live** (11:42:45 KST · uid 2102)
+- 『Hangul Warm-Ups』 Paperback 8.5×11 110쪽 · ISBN 9798154427736 · $12.99 · 60% 인세 $4.95 · Title ID 0796NTK99EQ · ASIN B0HWZNKHXS · **Live** (12:17:15 KST KDP 「Your paperback book has been published!」 메일 · uid 2109 · Amazon.com 재고 표시까지 최대 3일)
 - K-Culture Calm · Paperback 8.5×8.5 108쪽 · ISBN 9798154433881 · $12.99 · Title ID 85K9AQNCX11 · In review
 
 **4. 스티커·이모티콘 심사 현황 (2026-12-20 14:05 기준)**
@@ -765,3 +765,28 @@ The official pages were updated the same day: en-choseol.html (free banner), en-
 **3. 반영 페이지**
 
 - cou-stickers.html(29팩 표 군대·충성 Gumroad 링크 · 탭 2027 플래너·배경화면 Gumroad 버튼 · 디지털 팩 표 3종 Gumroad 링크 · #cou-review-status Stipop 26 · OGQ Vol.25) · index.html#cou(플래너·배경화면 Gumroad 버튼 · 밴드 2개 갱신) · books.html#cou-digital-packs-1219 · books.html#fixu-checklists-1219 · books.html#cou-vn-classroom-1220 · en-books.html · channels.html#sab-1220-morning(Gumroad 5행 추가) · channels.html#cou-sticker-reviews-1219 · ko-field-kit.html · en-iphone-repair.html · book-cou-vietnamese.html · en-cou-vietnamese.html · llms.txt · llms-full.txt · sitemap.xml
+
+### 2026-12-20 (6) · KDP Live ASIN 3종(初雪 B0HV2Z85FP · MacBook & iPad Field Kit B0HTQT9R3Y · Hangul Warm-Ups B0HWZNKHXS) · Payhip 쿠우 스티커팩 3종(GAMER99 · SHOP99 · PAW99 · 누적 32팩) · 스티커 현황 LINE 50팩 · Stipop 30팩 · OGQ Vol.1~26 발송 완료
+
+**1. Amazon KDP Live ASIN 3종 (2026-12-20 64회차 14:30 통합 점검 · 이쪽 15:44 KST 아마존 상품 페이지 확인)**
+
+- 🇯🇵 『初雪: 静かな夜に届く 132の韓国詩』 (일본어판) · Kindle · Amazon.co.jp ¥680 · KDP Select · ASIN B0HV2Z85FP (Title ID A3M06XH7ATK2IU) https://www.amazon.co.jp/dp/B0HV2Z85FP
+- 🛠️ MacBook & iPad Used Buyer Field Kit · Kindle · $3.99 · ASIN B0HTQT9R3Y (Title ID A2RR7445OEFFK0) https://www.amazon.com/dp/B0HTQT9R3Y
+- 📘 Hangul Warm-Ups · Paperback 8.5×11 110쪽 · ISBN 9798154427736 · $12.99 · ASIN B0HWZNKHXS (Title ID 0796NTK99EQ) https://www.amazon.com/dp/B0HWZNKHXS
+- K-Culture Calm (Title ID 85K9AQNCX11)만 In review 유지 · Live 3종 대상 Pinterest 직링크 핀 3건(…451052 · …451081 · …451110) 발행
+
+**2. Payhip 쿠우 스티커팩 3종 라이브 (이쪽 브라우저 15:41 KST 200 · 정가 US$2.99 → 런칭 코드 US$0.99 · 선착순 100명 · 누적 32팩)**
+
+- 🎮 Cou Sprout: Gamer & All-Nighter & Midnight Snack Digital Sticker Pack (16 Kawaii PNGs) https://payhip.com/b/steWT · GAMER99 → US$0.99 · ZIP 10MB · LINE 38호 50372779 심사 대기
+- 🛍️ Cou Sprout: Shopping Haul & Flex & Smart Thrifty Digital Sticker Pack (16 Kawaii PNGs) https://payhip.com/b/WfrlG · SHOP99 → US$0.99 · ZIP 10MB · LINE 39호 50373015 심사 대기
+- 🐶 Cou Sprout: Pet Butler Digital Sticker Pack (16 Kawaii Pet PNGs) https://payhip.com/b/M3XWF · PAW99 → US$0.99 · ZIP 15MB · LINE 40호 50373434 심사 대기
+
+**3. 스티커·이모티콘 심사 현황 (2026-12-20 15:45 기준)**
+
+- LINE Creators Market: **50팩 審査待ち** (12-20 35~50호 추가 · 오늘 30/30회 한도 소진 · 51호부터 12-21 00:00 리셋 뒤)
+- Stipop Studio: **30팩 Reviewing** (30321 · 30346 · 30373 · 31101 · 31109 · 31133 · 31158 · 31168 · 31182 · 31191 · 31205 · 31213 · 31223 · 31248 · 31266 Mexico · 31279 Sprout Humor · 31289 203040 Men's Moments · 31301 Office Woman · 31332 405060 Family Love · 31341 1020 Gen Z Moments · 31397 Clinic & Recovery · 31408 Drive & Parking · 31424 World Food Tour · 31433 Dessert & Eats · 31442 Life Shopping Care(27차 14:54) · 31450 Culture Space(28차 15:03) · 31459 Developer IT Meme(29차 15:15) · 31468 Solo Home Chores(30차 15:24)) · 31·32차(해외여행·공항 · 교회·기독교 안부) 제출 진행 중
+- NAVER OGQ Market: **Vol.1~26 발송 완료** (각 24종 · Vol.26 해외여행·공항 12 + 교회·기독교 안부 12 = 24종 · 15:35 KST uid 2115 · 누적 624종 · Vol.27 성당·사찰·평화 24종 진행 중 · 승인된 팩 0)
+
+**4. 반영 페이지**
+
+- cou-stickers.html(32팩 · 신규 3행 · 세대별·일상 탭 카드 3종 Gamer/Shopping/Pet Butler · #cou-review-status 15:45) · index.html#cou(밴드 신작 20종 · 탭 재생성) · books.html#cou-sticker-packs-1220(20종) · en-books.html#cou-sticker-packs-1220(20종) · books/en-books KDP 문단 ASIN 3종 · channels.html#sab-1220-morning(Payhip 3행 · KDP ASIN · 스티커 현황) · channels.html#cou-sticker-reviews-1219(Stipop 30 · OGQ Vol.26) · llms.txt · llms-full.txt · assets/cou-tab-gamer.jpg · cou-tab-shopping.jpg · cou-tab-pet.jpg
