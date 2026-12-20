@@ -412,6 +412,7 @@ YouTube Shorts와 같은 세로 영상(12~21초)을 Odysee·Dailymotion·Imgur�
 - [애플워치 충전·배터리](https://newlife0214509-ome.github.io/apple-watch-charging.html) — 빨간 번개·검은 화면 신호, Apple 지원 108927 순서(정품 마그네틱 케이블·어댑터·자석 정렬·청소·교차 확인·최대 30분 충전·강제 재시동), 급속 충전은 호환 충전기와 18W 이상 USB-C 어댑터, 80%에서 멈추는 최적화된 배터리 충전·충전 한도(105106), 성능 최대치 확인과 80% 미만 서비스(122789·105080), 충전 접점·코일 점검.
 - [아이폰 낙하 충격](https://newlife0214509-ome.github.io/iphone-drop-damage.html) — 떨어뜨린 직후 대처(충전·발열 확인, 파편 테이프, 백업), 증상별 의심 부위(액정·터치·카메라 OIS·진동·스피커·안테나·충전·Face ID·보드), 겉은 멀쩡한 내부 손상(하우징 휨·나사·커넥터·미세 균열·코일·실링), 집에서 하는 5분 점검, 수리 범위와 인도, 고칠지 바꿀지 비교.
 - [보험 청구 서류](https://newlife0214509-ome.github.io/insurance.html) — 여행자보험·일상생활배상책임보험 청구용 수리 서류 발급(통신사 보험 제외).
+- [전국 택배수리](https://newlife0214509-ome.github.io/mail-in-repair.html) — 전국에서 택배로 아이폰·아이패드·맥북 수리 접수. 매장으로 보낼 때는 고객 부담(선불 · 우체국·편의점·일반 택배), 수리 후 반송은 픽스유 전액 부담. 접수·상담 → 기기 발송 → 매장 입고·정밀 점검 및 견적 안내 → 수리 완료 후 작동 테스트 영상 발송 → 수리비 계좌이체(현금입금 · 현금영수증·세금계산서 발급 가능) 확인 → 당일 또는 익영업일 반송. 수리 기간 영업일 기준 약 3~4일, 메인보드 등 고난도 수리는 약 1주일. 받는 곳 충남 아산시 배방읍 광장로 177-10 펜타폴리스 2층 202호(오명은) · 010-8222-8289 · https://naver.me/FswxE60C.
 
 ## 지역별 안내
 
@@ -505,6 +506,7 @@ YouTube Shorts와 같은 세로 영상(12~21초)을 Odysee·Dailymotion·Imgur�
 - [천안아산역 아이폰 수리 (도보 약 7분) · 공식센터 비교](https://newlife0214509-ome.github.io/cheonan-asan-station.html)
 - [천안 성환읍·성환역 아이폰 수리 (차로 31분, 1호선 성환역→아산역 28분)](https://newlife0214509-ome.github.io/seonghwan.html)
 - [겨울철 아이폰 꺼짐·배터리 급방전 · 연말 중고폰 정리 (Apple 작동 온도·결로 대처·매입 순서)](https://newlife0214509-ome.github.io/winter-year-end.html)
+- [전국 택배수리 — 아이폰·아이패드·맥북 수리 (보내실 때 고객 선불, 수리 후 반송 픽스유 부담, 작동 테스트 영상, 계좌이체)](https://newlife0214509-ome.github.io/mail-in-repair.html)
 - [아이폰 배터리 부풀음·화면 들뜸 (스웰링 신호·안전 수칙·함께 보는 부위)](https://newlife0214509-ome.github.io/iphone-swollen-battery.html)
 - [천안 쌍용동·백석동 아이폰 수리 (차로 11~13분)](https://newlife0214509-ome.github.io/ssangyong-baekseok.html)
 - [천안 두정동·성정동 아이폰 수리 (차로 20분 안팎)](https://newlife0214509-ome.github.io/dujeong.html)
@@ -568,5 +570,7 @@ YouTube Shorts와 같은 세로 영상(12~21초)을 Odysee·Dailymotion·Imgur�
 - 2026-12-19 (11) · **천안 맥북 수리 SEO·GEO 보강(@ome5 23:28 보고)**: `천안 맥북 수리` 키워드가 네이버·구글 모두 비어 있다는 보고를 받아 `macbook.html`·`macbook-repair.html`의 `<title>`·`<h1>` 앞에 `천안 맥북 수리`를 반영하고 FAQPage+본문 FAQ에 천안 위치·준비 질문을 추가(macbook.html 2문항 · macbook-repair.html 1문항)했습니다. `cheonan-iphone-repair.html` 본문에 맥북 수리 연결 문단 1개를 보강해 `/macbook.html`·`/macbook-repair.html`로 내부 링크했습니다. sitemap lastmod 2026-12-19 · IndexNow 4곳 HTTP 200.
 
 - 2026-12-20 (1) · **@ome5 23:55 · 00:27 야간 완료분(이쪽 curl·브라우저 실측 04:02~04:03 KST)**: 야간 피크타임 S·A·B 6건 · Pinterest 4핀(① CHOSEOL 킨들 2관왕 + Early Shelf 무료 리뷰 pin/286823070015438001 → amazon.com/dp/B0HTKHCX8T · ② 쿠우 춘절·설 pin/286823070015438041 → payhip.com/b/ZCl8B LUNAR99 · ③ 쿠우 군대·충성 pin/286823070015438079 → payhip.com/b/9JMaV MILITARY99 · ④ 쿠우 추석 한가위 pin/286823070015438125 → payhip.com/b/1EF3m MOON99) + note.com 제8기사 https://note.com/gomgomhi/n/n35f292c4c3de (일본어 · 12-20 09:05 『初雪』 일본어판 예고 · RKDTX · 도쿄 sZyKo TOKYO99 · 교토 874dF KYOTO99) + dev.to 배터리 글 https://dev.to/gomgomhi/iphone-and-macbook-battery-health-vs-cycle-count-why-85-health-still-shuts-down-under-load-5f32 (85% 배터리가 부하에서 꺼지는 이유) · 서평·작가 채널 · BookBub 무료 작가 프로필(Pending Approval · 도서 3종) · BookSirens 무료 DIY 플랜(『CHOSEOL』 20부 무료 ARC 제출) · The Early Shelf 『CHOSEOL』 https://theearlyshelf.com/book/choseol-the-first-snow-9mum (0/20 · 브라우저 렌더 확인) · 신규 Payhip https://payhip.com/b/wmyIf 『Cou Panda Hangul Classroom Pack | 42p Student Worksheets + Teacher Guide | Vietnamese Edition』 (US$14.99 · VNCLASS99 → US$9.99 · 42쪽 · ZIP 3MB · 교실 라이선스)
+
+- 2026-12-20 (2) · **전국 택배수리 안내 페이지 신설(`mail-in-repair.html`)**: 회장님 확정 조건 — 매장으로 보낼 때 택배비 고객 부담(선불, 우체국·편의점·일반 택배, 뽁뽁이 등 완충 포장 권장), 수리 완료 후 반송은 픽스유 전액 부담 · 진행 순서(접수·상담 → 기기 발송 → 매장 입고·정밀 점검 및 견적 안내 → 수리 완료 후 작동 테스트 영상 발송 → 수리비 입금 확인 → 픽스유 부담 반송 발송) · 결제 계좌이체(현금입금), 현금영수증·세금계산서 발급 가능 · 수리 기간 영업일 기준 약 3~4일, 메인보드 등 고난도 수리는 약 1주일 · 주의사항(데이터 백업·유심/케이스 분리·완충 포장·파손 주의 표기) · sitemap.xml 추가 · index·services·visit 내부 링크 · validate_site PROBLEMS 0 · IndexNow 4곳 HTTP 200.
 
 AgentWebMap verification: awm_3f56de87a0fa05aae81b0b76293e1b796d25392aa03bd4f0
