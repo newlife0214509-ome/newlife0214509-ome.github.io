@@ -107,11 +107,22 @@ def section_ko():
         [pay("https://payhip.com/b/BxSzZ", "index_sprout_365", "Payhip US$0.99"),
          soon("sprout-365-booth", "BOOTH 준비 중", "booth soon"), store()],
         [note("sprout-365-booth", SOON_BOOTH)])
+    c_humor = card(
+        "🌱 NEW · 12/20 라이브", "mint",
+        "새싹 쿠우: 글로벌 유머·텐션 폭발", "Cou Sprout: Global Humor &amp; High-Tension Reaction · 16종",
+        "배꼽 잡고 뒹굴 웃음 · 입 벌린 충격 · 둥근 안경 쓰고 짜릿한 미소 · 팝콘 몰입 · 식은땀 · 볼 빵빵 뾰로통 · 미러볼 디스코 · 선글라스 엄지척 · 무지개 아래 황홀 기절 · 큰 컵 원샷 · 베개에 얼굴 묻고 발 버둥 · 까치발 기립 박수 · 금빛 별 세례 환호 · 탐정 돋보기 · 영혼 빠져나가기 · 로켓 발사",
+        'US$2.99 · 런칭 코드 <b>HUMOR99</b> → <span class="cou-99">US$0.99</span> (선착순 100명)',
+        "LINE 33호 <b>심사 대기</b>(審査待ち · 50370434)",
+        "/assets/cou-tab-humor.jpg",
+        "새싹 쿠우 글로벌 유머·텐션 폭발 16종 미리보기",
+        [pay("https://payhip.com/b/lhRuK", "index_sprout_humor", "Payhip US$0.99"),
+         soon("sprout-u-booth", "BOOTH 준비 중", "booth soon"), store()],
+        [note("sprout-u-booth", SOON_BOOTH)])
     p_sprout = _panel(
         "cou-panel-sprout", "cou-tab-sprout", True,
-        "머리 위 두 갈래 새싹이 기쁠 땐 쫑긋 · 위로가 필요할 땐 살며시 기대어 감정을 대신 말해요. 오늘 가장 가까운 마음을 골라 눌러 주세요. 12월 20일 감동·위로 · 심쿵 로맨스 · 365 일상·기념일 세 팩이 모두 Payhip에 라이브입니다.",
-        c1 + "\n" + c2 + "\n" + c3,
-        '\n        <p class="cou-foot">🌱 머리 위 두 갈래 초록 새싹이 감정에 따라 쫑긋 솟거나 살며시 처지고 하트로 휘어지는 새싹 특화 에디션이에요. 감동·위로 · 심쿵 로맨스 · 365 일상·기념일 세 팩이 라이브이고 다음 새싹 에디션도 차례로 준비 중입니다.</p>')
+        "머리 위 두 갈래 새싹이 기쁠 땐 쫑긋 · 위로가 필요할 땐 살며시 기대어 감정을 대신 말해요. 오늘 가장 가까운 마음을 골라 눌러 주세요. 12월 20일 감동·위로 · 심쿵 로맨스 · 365 일상·기념일 · 글로벌 유머·텐션 네 팩이 모두 Payhip에 라이브입니다.",
+        c1 + "\n" + c2 + "\n" + c3 + "\n" + c_humor,
+        '\n        <p class="cou-foot">🌱 머리 위 두 갈래 초록 새싹이 감정에 따라 쫑긋 솟거나 살며시 처지고 하트로 휘어지는 새싹 특화 에디션이에요. 감동·위로 · 심쿵 로맨스 · 365 일상·기념일 · 글로벌 유머·텐션 네 팩이 라이브이고 다음 새싹 에디션도 차례로 준비 중입니다.</p>')
 
     # --- 탭 2: 세계여행
     c_tokyo = card(
@@ -174,6 +185,16 @@ def section_ko():
         [pay("https://payhip.com/b/NY9OP", "index_brazil", "Payhip US$0.99"),
          soon("brazil-booth", "BOOTH 준비 중", "booth soon"), store()],
         [note("brazil-booth", SOON_BOOTH)])
+    c_mexico = card(
+        "🇲🇽 멕시코 · 12/20 라이브", "sun",
+        "쿠우 멕시코 타코·마리아치·피에스타", "Cou Panda Mexico Taco Mariachi and Fiesta Edition · 16종",
+        "파스텔 솜브레로·사라페 · 마리아치 기타 · 타코 · 과카몰리와 나초 · 피냐타 · 파펠 피카도 · 선인장 화분 · 메리골드 화환 · 아홀로틀 인형 · 츄러스와 핫초코 · 마야 피라미드 · 칸쿤 해먹 낮잠 · 타말레와 부리토 · 아미고 인사 · 피에스타 불꽃놀이 · 별빛 굿나잇",
+        'US$2.99 · 런칭 코드 <b>MEXICO99</b> → <span class="cou-99">US$0.99</span> (선착순 100명)',
+        "LINE 32호 <b>심사 대기</b>(審査待ち · 50370155)",
+        "/assets/cou-tab-mexico.jpg", "쿠우 멕시코 타코·마리아치·피에스타 16종 미리보기",
+        [pay("https://payhip.com/b/XC6VB", "index_mexico", "Payhip US$0.99"),
+         soon("mexico-booth", "BOOTH 준비 중", "booth soon"), store()],
+        [note("mexico-booth", SOON_BOOTH)])
     travel_shorts = ('\n        <div class="cou-shorts">\n'
                      '          <h3>▶ 쿠우 팬더나라 천국 · 유튜브 쇼츠</h3>\n'
                      '          <p>무지개 구름 위에서 날개 달고 노는 8초 천국 영상이에요. 영상을 본 뒤 스티커가 더 궁금해지면 위의 카드에서 바로 받아 보세요.</p>\n'
@@ -186,8 +207,8 @@ def section_ko():
                      + '\n          </div>\n        </div>')
     p_travel = _panel(
         "cou-panel-travel", "cou-tab-travel", False,
-        "쿠우가 도쿄의 벚꽃길 · 교토의 대나무 숲 · 방콕의 송크란 · 타이베이의 홍등 · 두바이의 사막 · 인도네시아의 라마단과 발리 · 브라질의 카니발과 삼바까지 여행을 다녀왔어요. 각 나라의 달콤하고 신나고 행운 가득한 순간을 16컷에 담았습니다.",
-        c_tokyo + "\n" + c_kyoto + "\n" + c_thai + "\n" + c_dubai + "\n" + c_indo + "\n" + c_brazil, travel_shorts)
+        "쿠우가 도쿄의 벚꽃길 · 교토의 대나무 숲 · 방콕의 송크란 · 타이베이의 홍등 · 두바이의 사막 · 인도네시아의 라마단과 발리 · 브라질의 카니발과 삼바 · 멕시코의 타코와 마리아치까지 여행을 다녀왔어요. 각 나라의 달콤하고 신나고 행운 가득한 순간을 16컷에 담았습니다.",
+        c_tokyo + "\n" + c_kyoto + "\n" + c_thai + "\n" + c_dubai + "\n" + c_indo + "\n" + c_brazil + "\n" + c_mexico, travel_shorts)
 
     # --- 탭 3: K-한류·K-푸드
     c_kpop = card(
@@ -210,6 +231,16 @@ def section_ko():
         [pay("https://payhip.com/b/ta876", "index_kfood", "Payhip US$0.99"),
          soon("kfood-booth", "BOOTH 준비 중", "booth soon"), store()],
         [note("kfood-booth", SOON_BOOTH)])
+    c_men = card(
+        "👨 203040 남성 · 12/20 라이브", "sun",
+        "쿠우 203040 남성·회식·헬스·아재개그", "Cou Panda 203040 Men's Hoesik Gym &amp; Dad Joke · 16종",
+        "헬스 덤벨 근육 자랑 · 프로틴 원샷 · 회식 비어 건배 · 귀가 길 졸음 · 월요일 출근길 · 아재개그 윙크 · 썰렁 개그에 질색 · 사우나 휴식 · 캠핑 낚시 멍때리기 · 축구 전력 질주 · 야구 배트 스윙 · 소파에 뒹굴 · 식은땀 간절한 부탁 · 보너스 하트 눈 · 짬뽕 · 금요일 퇴근 하이파이브",
+        'US$2.99 · 런칭 코드 <b>MEN99</b> → <span class="cou-99">US$0.99</span> (선착순 100명)',
+        "LINE 34호 <b>심사 대기</b>(審査待ち · 50371000)",
+        "/assets/cou-tab-men.jpg", "쿠우 203040 남성·회식·헬스·아재개그 16종 미리보기",
+        [pay("https://payhip.com/b/uqTjQ", "index_men_203040", "Payhip US$0.99"),
+         soon("men-booth", "BOOTH 준비 중", "booth soon"), store()],
+        [note("men-booth", SOON_BOOTH)])
     kwave_shorts = ('\n        <div class="cou-shorts">\n'
                     '          <h3>▶ 쿠우 팬더나라 천국 · 유튜브 쇼츠</h3>\n'
                     '          <p>벚꽃과 남산타워, 하트 응원봉과 음표가 가득한 한국 K-POP 천국 편이에요.</p>\n'
@@ -219,8 +250,8 @@ def section_ko():
                     + '\n          </div>\n        </div>')
     p_kwave = _panel(
         "cou-panel-kwave", "cou-tab-kwave", False,
-        "응원봉과 치맥 사이에서 쿠우가 한국의 신나는 밤과 맛있는 낮을 오갑니다. K-한류의 열기와 K-푸드의 정을 16컷씩 담았어요.",
-        c_kpop + "\n" + c_kfood, kwave_shorts)
+        "응원봉과 치맥 사이에서 쿠우가 한국의 신나는 밤과 맛있는 낮을 오갑니다. K-한류의 열기 · K-푸드의 정 · 203040 남성의 회식·헬스·아재개그 일상까지 16컷씩 담았어요.",
+        c_kpop + "\n" + c_kfood + "\n" + c_men, kwave_shorts)
 
     # --- 탭 4: 플래너·올인원 번들
     c_mega = card(
@@ -266,11 +297,11 @@ def section_ko():
         c_mega + "\n" + c_planner + "\n" + c_wall + "\n" + c_hub)
 
     platform = '''    <div class="cou-platform" id="cou-platform-status">
-      <h3>LINE · OGQ · Stipop 심사 현황 <small style="font-weight:600;color:#8a7784;font-size:13px">(2026-12-20 오전 기준)</small></h3>
+      <h3>LINE · OGQ · Stipop 심사 현황 <small style="font-weight:600;color:#8a7784;font-size:13px">(2026-12-20 11:55 기준)</small></h3>
       <ul>
-        <li><b>LINE Creators Market</b>: 25~28호 모두 심사 대기(審査待ち): 새싹 감동·위로(50367209) · 새싹 심쿵 로맨스(50367508) · 새싹 365(50368009) · 인도네시아(50368499). 12월 20일 제출한 도쿄(50338452) · 교토(50338655) · 두바이·중동(50365309) · 태국·대만(50365616) · K-POP(50365815) · K-푸드(50366124)도 심사 중</li>
-        <li><b>Stipop Studio</b>: Reviewing: Office Reaction(30321) · Convenience Daily(30346) · Animated Everyday(30373) · Dubai Middle East(31101) · Thailand &amp; Taiwan(31109) · K-POP(31133) · K-Food · 새싹 · 인도네시아 차례로 제출</li>
-        <li><b>NAVER OGQ Market</b>: Vol.8(두바이·방콕·타이베이 24종) · Vol.9(K-POP·K-푸드 24종) · Vol.10(새싹 24종) 메일 발송 완료 · 앞선 7팩은 심사 중</li>
+        <li><b>LINE Creators Market</b>: <b>39팩 심사 대기</b>(審査待ち). 12월 20일 37~39호를 더했습니다: 1020 Z세대(50372563) · 게이머·밤샘·야식(50372779) · 쇼핑·플렉스·텅장(50373015). 같은 날 제출한 멕시코(50370155) · 새싹 유머·텐션(50370434) · 203040 남성(50371000) · 도쿄(50338452) · 교토(50338655) · 두바이·중동(50365309) · 태국·대만(50365616) · K-POP(50365815) · K-푸드(50366124) · 새싹 25~28호(50367209 · 50367508 · 50368009 · 50368499)도 심사 중. 40~44호(반려동물·집사 · 힐링·딥슬립 · Yes or No · Sorry &amp; Apology · Angry &amp; Grumpy) 제출 진행 중</li>
+        <li><b>Stipop Studio</b>: <b>14팩 Reviewing</b> · Office Reaction(30321) · Convenience Daily(30346) · Animated Everyday(30373) · Dubai Middle East(31101) · Thailand &amp; Taiwan(31109) · K-POP(31133) · K-Food(31158) · Sprout Heart Comfort(31168) · Sprout Romance(31182) · Sprout 365 Everyday(31191) · Indonesia Ramadan(31205) · Brazil Carnival(31213) · Philippines Fiesta(31223) · Paris K-Beauty(31248). 15~16차 멕시코 · 새싹 유머·텐션 제출 진행 중</li>
+        <li><b>NAVER OGQ Market</b>: <b>Vol.1~17 발송 완료</b>(각 24종). Vol.17 쇼핑·예스노는 12월 20일 11:50 KST에 발송했고 Vol.18 사과·반려동물 24종은 Gmail 발송 승인 대기 중입니다. 아직 승인된 팩은 없습니다</li>
       </ul>
       <p>심사가 끝나면 각 스토어에 차례로 공개됩니다. 자세한 현황은 <a href="/channels.html">공식 채널 페이지</a>에서 확인하실 수 있어요.</p>
     </div>
@@ -349,11 +380,22 @@ def section_en():
         [pay("https://payhip.com/b/BxSzZ", "cou_page_sprout_365", "Payhip US$0.99"),
          soon("sprout-365-booth", "BOOTH soon", "booth soon"), store()],
         [note("sprout-365-booth", SOON_BOOTH)])
+    c_humor = card(
+        "🌱 NEW · live 20 Dec 2026", "mint",
+        "Cou Sprout: Global Humor &amp; High-Tension Reaction", "Cou Sprout Global Humor High-Tension Reaction Digital Sticker Pack: 16 Kawaii PNGs",
+        "Rolling belly laugh · jaw-drop shock · scheming round glasses · popcorn watch · cold sweat shiver · puffed cheeks pout · disco ball dance · cool shades thumbs up · rainbow happy faint · energy chug · pillow kick · standing ovation · golden star shower · detective lens · soul float · rocket launch",
+        'US$2.99 · launch code <b>HUMOR99</b> → <span class="cou-99">US$0.99</span> (first 100 orders)',
+        "LINE pack 33 under review (審査待ち · sticker ID 50370434)",
+        "/assets/cou-tab-humor.jpg",
+        "Cou Sprout Global Humor and High-Tension Reaction 16-sticker preview sheet",
+        [pay("https://payhip.com/b/lhRuK", "cou_page_sprout_humor", "Payhip US$0.99"),
+         soon("sprout-u-booth", "BOOTH soon", "booth soon"), store()],
+        [note("sprout-u-booth", SOON_BOOTH)])
     p_sprout = _panel(
         "cou-panel-sprout", "cou-tab-sprout", True,
-        "Two living sprouts on his head perk up with joy and lean in softly when you need comfort. Pick the feeling closest to your heart today. Three Sprout packs are live on Payhip: Heart-Comfort &amp; Healing, Sprout Romance and Sprout 365.",
-        c1 + "\n" + c2 + "\n" + c3,
-        '\n        <p class="cou-foot">🌱 Every Sprout edition shows the two green leaves on top of Cou\'s head in every single sticker, bending into a heart or drooping gently to match the mood. Heart-Comfort &amp; Healing, Sprout Romance and Sprout 365 are live on Payhip.</p>')
+        "Two living sprouts on his head perk up with joy and lean in softly when you need comfort. Pick the feeling closest to your heart today. Four Sprout packs are live on Payhip: Heart-Comfort &amp; Healing, Sprout Romance, Sprout 365 and Global Humor &amp; High-Tension Reaction.",
+        c1 + "\n" + c2 + "\n" + c3 + "\n" + c_humor,
+        '\n        <p class="cou-foot">🌱 Every Sprout edition shows the two green leaves on top of Cou\'s head in every single sticker, bending into a heart or drooping gently to match the mood. Heart-Comfort &amp; Healing, Sprout Romance, Sprout 365 and Global Humor &amp; High-Tension Reaction are live on Payhip.</p>')
 
     c_tokyo = card(
         "🇯🇵 Tokyo · live 20 Dec 2026", "mint",
@@ -415,6 +457,16 @@ def section_en():
         [pay("https://payhip.com/b/NY9OP", "cou_page_brazil", "Payhip US$0.99"),
          soon("brazil-booth", "BOOTH soon", "booth soon"), store()],
         [note("brazil-booth", SOON_BOOTH)])
+    c_mexico = card(
+        "🇲🇽 Mexico · live 20 Dec 2026", "sun",
+        "Cou Panda Mexico Taco, Mariachi &amp; Fiesta Edition", "Cou Panda Mexico Taco Mariachi and Fiesta Edition Digital Sticker Pack: 16 Kawaii PNGs",
+        "Pastel sombrero &amp; serape · mariachi guitar · tacos in both paws · guacamole &amp; nachos · star pinata · papel picado jump · cactus pot hug · marigold garland · axolotl plush · churros &amp; hot chocolate · Maya pyramid · Cancun hammock nap · tamale &amp; burrito · amigo finger heart · fiesta fireworks · starlight goodnight",
+        'US$2.99 · launch code <b>MEXICO99</b> → <span class="cou-99">US$0.99</span> (first 100 orders)',
+        "LINE pack 32 under review (審査待ち · sticker ID 50370155)",
+        "/assets/cou-tab-mexico.jpg", "Cou Panda Mexico Taco Mariachi and Fiesta Edition 16-sticker preview sheet",
+        [pay("https://payhip.com/b/XC6VB", "cou_page_mexico", "Payhip US$0.99"),
+         soon("mexico-booth", "BOOTH soon", "booth soon"), store()],
+        [note("mexico-booth", SOON_BOOTH)])
     travel_shorts = ('\n        <div class="cou-shorts">\n'
                      '          <h3>▶ Cou Panda Paradise · YouTube Shorts</h3>\n'
                      '          <p>Eight-second paradise clips of Cou flying above a rainbow cloud. Watch first, then pick the matching sticker pack above.</p>\n'
@@ -427,8 +479,8 @@ def section_en():
                      + '\n          </div>\n        </div>')
     p_travel = _panel(
         "cou-panel-travel", "cou-tab-travel", False,
-        "Cou travelled from the cherry blossom streets of Tokyo and the bamboo groves of Kyoto to Songkran in Thailand, the red lanterns of Jiufen, the desert of Dubai, Ramadan and Bali in Indonesia and the carnival and samba of Brazil. Each country gets 16 sweet and lucky moments.",
-        c_tokyo + "\n" + c_kyoto + "\n" + c_thai + "\n" + c_dubai + "\n" + c_indo + "\n" + c_brazil, travel_shorts)
+        "Cou travelled from the cherry blossom streets of Tokyo and the bamboo groves of Kyoto to Songkran in Thailand, the red lanterns of Jiufen, the desert of Dubai, Ramadan and Bali in Indonesia, the carnival and samba of Brazil and the tacos and mariachi of Mexico. Each country gets 16 sweet and lucky moments.",
+        c_tokyo + "\n" + c_kyoto + "\n" + c_thai + "\n" + c_dubai + "\n" + c_indo + "\n" + c_brazil + "\n" + c_mexico, travel_shorts)
 
     c_kpop = card(
         "🎤 K-POP · live 20 Dec 2026", "lilac",
@@ -450,6 +502,16 @@ def section_en():
         [pay("https://payhip.com/b/ta876", "cou_page_kfood", "Payhip US$0.99"),
          soon("kfood-booth", "BOOTH soon", "booth soon"), store()],
         [note("kfood-booth", SOON_BOOTH)])
+    c_men = card(
+        "👨 203040 Men · live 20 Dec 2026", "sun",
+        "Cou Panda 203040 Men's Hoesik, Gym &amp; Dad Joke", "Cou Panda 203040 Men's Hoesik Gym &amp; Dad Joke Digital Sticker Pack: 16 Kawaii PNGs",
+        "Gym dumbbell curl · protein shake chug · hoesik beer toast · sleepy ride home · Monday commute · dad joke wink · dad joke cringe · sauna refresh · campfire fishing · soccer sprint · baseball swing · sofa lazy · cold sweat please · bonus heart eyes · spicy jjamppong · Friday high five jump",
+        'US$2.99 · launch code <b>MEN99</b> → <span class="cou-99">US$0.99</span> (first 100 orders)',
+        "LINE pack 34 under review (審査待ち · sticker ID 50371000)",
+        "/assets/cou-tab-men.jpg", "Cou Panda 203040 Men's Hoesik Gym and Dad Joke 16-sticker preview",
+        [pay("https://payhip.com/b/uqTjQ", "cou_page_men_203040", "Payhip US$0.99"),
+         soon("men-booth", "BOOTH soon", "booth soon"), store()],
+        [note("men-booth", SOON_BOOTH)])
     kwave_shorts = ('\n        <div class="cou-shorts">\n'
                     '          <h3>▶ Cou Panda Paradise · YouTube Shorts</h3>\n'
                     '          <p>A Korea K-POP paradise clip with cherry blossoms, N Seoul Tower, heart lightsticks and music notes.</p>\n'
@@ -459,8 +521,8 @@ def section_en():
                     + '\n          </div>\n        </div>')
     p_kwave = _panel(
         "cou-panel-kwave", "cou-tab-kwave", False,
-        "Between lightsticks and chimaek, Cou dances through Korea's loudest night and tastiest day. Sixteen stickers each for the K-Wave and K-Food lines.",
-        c_kpop + "\n" + c_kfood, kwave_shorts)
+        "Between lightsticks and chimaek, Cou dances through Korea's loudest night and tastiest day. Sixteen stickers each for the K-Wave, K-Food and 203040 Men's hoesik, gym and dad joke lines.",
+        c_kpop + "\n" + c_kfood + "\n" + c_men, kwave_shorts)
 
     c_mega = card(
         "🎁 All-in-One · live 19 Dec 2026", "lilac",
@@ -505,11 +567,11 @@ def section_en():
         c_mega + "\n" + c_planner + "\n" + c_wall + "\n" + c_hub)
 
     platform = '''    <div class="cou-platform" id="cou-platform-status">
-      <h3>LINE · OGQ · Stipop review status <small style="font-weight:600;color:#8a7784;font-size:13px">(as of 20 December 2026, morning KST)</small></h3>
+      <h3>LINE · OGQ · Stipop review status <small style="font-weight:600;color:#8a7784;font-size:13px">(as of 20 December 2026, 11:55 KST)</small></h3>
       <ul>
-        <li><b>LINE Creators Market</b>: packs 25 to 28 are 審査待ち (under review): Sprout Heart-Comfort (50367209) · Sprout Romance (50367508) · Sprout 365 (50368009) · Indonesia (50368499). The 20 December editions also in review include Tokyo (50338452), Kyoto (50338655), Dubai &amp; Middle East (50365309), Thailand &amp; Taiwan (50365616), K-POP (50365815) and K-Food &amp; Mukbang (50366124).</li>
-        <li><b>Stipop Studio</b>: Reviewing: Office Reaction (30321) · Convenience Daily (30346) · Animated Everyday (30373) · Dubai Middle East (31101) · Thailand &amp; Taiwan (31109) · K-POP (31133) · K-Food, Sprout and Indonesia submissions follow in order.</li>
-        <li><b>NAVER OGQ Market</b>: Vol.8 (Dubai · Bangkok · Taipei, 24 stickers), Vol.9 (K-POP · K-Food, 24) and Vol.10 (Sprout, 24) were emailed to the store's NAVER mailbox on 20 December 2026; seven earlier packs are under review.</li>
+        <li><b>LINE Creators Market</b>: <b>39 packs under review (審査待ち)</b>. Packs 37 to 39 were added on 20 December 2026: 1020 Gen Z (50372563) · Gamer &amp; All-Nighter (50372779) · Shopping Haul &amp; Thrifty (50373015). Also in review from the same day: Mexico (50370155) · Sprout Humor (50370434) · 203040 Men (50371000) · Tokyo (50338452) · Kyoto (50338655) · Dubai &amp; Middle East (50365309) · Thailand &amp; Taiwan (50365616) · K-POP (50365815) · K-Food &amp; Mukbang (50366124) and Sprout packs 25 to 28 (50367209 · 50367508 · 50368009 · 50368499). Packs 40 to 44 (Pet Butler · Healing Sleep · Yes or No · Sorry &amp; Apology · Angry &amp; Grumpy) are being submitted in order.</li>
+        <li><b>Stipop Studio</b>: <b>14 packs Reviewing</b> · Office Reaction (30321) · Convenience Daily (30346) · Animated Everyday (30373) · Dubai Middle East (31101) · Thailand &amp; Taiwan (31109) · K-POP (31133) · K-Food (31158) · Sprout Heart Comfort (31168) · Sprout Romance (31182) · Sprout 365 Everyday (31191) · Indonesia Ramadan (31205) · Brazil Carnival (31213) · Philippines Fiesta (31223) · Paris K-Beauty (31248). Packs 15 and 16 (Mexico · Sprout Humor) are being submitted next.</li>
+        <li><b>NAVER OGQ Market</b>: <b>Vol.1 to 17 sent</b> (24 stickers each). Vol.17 Shopping &amp; Yes/No was emailed on 20 December 2026 at 11:50 KST and Vol.18 Sorry &amp; Pet Butler is waiting for Gmail send approval. No pack has been approved yet.</li>
       </ul>
       <p>None of these are on sale on those platforms until approved. Status details are kept on the <a href="/channels.html">channels page</a>.</p>
     </div>

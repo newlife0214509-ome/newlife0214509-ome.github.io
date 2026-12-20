@@ -660,11 +660,11 @@ The official pages were updated the same day: en-choseol.html (free banner), en-
 - **쿠우 한글 워크시트 교실 라이선스 패키지 · 베트남어판(2026-12-20 00:27 @ome5 보고 · 이쪽 브라우저 실측 04:03 KST 200)** https://payhip.com/b/wmyIf · 「Cou Panda Hangul Classroom Pack | 42p Student Worksheets + Teacher Guide | Vietnamese Edition」 · **US$14.99** · 런칭 코드 **VNCLASS99** → **US$9.99**(US$5 할인 · 첫 100명 · 체크아웃 실측 완료) · 42쪽 A4 = 학생용 워크시트 32쪽(자음 14 · 모음 10 획순과 따라쓰기 · 대표 받침 7 · TOPIK I 초급 낱말 51개와 문장 15개 · 낱말마다 베트남어 뜻 · 쿠우 미니 복습 9쪽 · 수료증) + 교사용 지도안·정답 10쪽(45분·60분 수업안 · 베트남 학습자용 발음 안내 10개 · 전체 정답 · 8주 커리큘럼 · 교실 라이선스 전문) · 무료 5쪽 샘플 PDF(1,347,642B) · ZIP 3,036,798B(3파일: Student-Printable-Worksheets-32p.pdf · Teacher-Guide-and-Answer-Key-10p.pdf · README.txt · testzip 이상 없음) · 커버 1280×720 PNG · 교실 라이선스(한 교사가 한 학급·한 학원 무제한 인쇄 · 화면 투사 가능 · 재판매·온라인 재배포 금지) · 카테고리 Education > Classroom(In Review)
 - 반영 페이지: channels.html#sab-night-1219-2355 · cou-stickers.html#cou-pins-1219-2355 · books.html#cou-vn-classroom-1220 · en-books.html#cou-vn-classroom-1220 · book-cou-vietnamese.html#vn-classroom-1220 · en-cou-vietnamese.html#vn-classroom-1220
 
-### 2026-12-20 (2) · 12-20 오전 신규 라이브: Payhip 쿠우 스티커팩 11종 · built.indie · Pinterest 6핀 · KDP In review 4종 · note.com 제9기사 · dev.to 5315825
+### 2026-12-20 (2) · 12-20 신규 라이브: Payhip 쿠우 스티커팩 14종 · built.indie · Pinterest 6핀 · KDP Live 2종 · In review 2종 · note.com 제9기사 · dev.to 5315825
 
-2026-12-20 오전 @ome5 비서가 전한 신규 라이브를 이쪽 reader(r.jina.ai)·브라우저·비로그인 curl로 10:34~10:40 KST에 확인하고 공식 사이트에 반영했습니다.
+2026-12-20 @ome5 비서가 전한 신규 라이브를 이쪽 reader(r.jina.ai)·브라우저·비로그인 curl로 10:34~11:55 KST에 확인하고 공식 사이트에 반영했습니다.
 
-**1. Payhip 쿠우 스티커팩 11종 (정가 US$2.99 · 런칭 코드 → US$0.99 · 선착순 100명)**
+**1. Payhip 쿠우 스티커팩 14종 (정가 US$2.99 · 런칭 코드 → US$0.99 · 선착순 100명)**
 
 - https://payhip.com/b/sZyKo · Cou Panda Kawaii Tokyo Stroll &amp; Sweets Sticker Pack: 16 PNGs · US$2.99 · 런칭 코드 TOKYO99 → US$0.99 (US$2 할인 · 선착순 100명) · 이쪽 reader 10:36 KST 200 · Cherry blossom avenue walk · rolled crepe bite · Tokyo Tower night view · matcha parfait · retro streetcar window · tiny bookstore · caramel pudding · flower market bouquet · calico cat hello · sunset bench · strawberry shortcake · crescent moon night walk · 16 designs · transparent PNG 1024×1024 300 dpi + white-border die-cut 512
 - https://payhip.com/b/874dF · Cou Panda Kawaii Kyoto Kimono &amp; Matcha Sticker Pack: 16 PNGs · US$2.99 · 런칭 코드 KYOTO99 → US$0.99 (US$2 할인 · 선착순 100명) · 이쪽 reader 10:36 KST 200 · Kimono bow · matcha teacup · three-color dango · torii walk · bamboo breath · nerikiri wagashi · paper umbrella · stone lane lookback · matcha ice cream · tatami nap · uji kintoki shaved ice · lantern evening · moon night greeting · 16 designs · transparent PNG 1024×1024 300 dpi + white-border die-cut 512
@@ -677,10 +677,13 @@ The official pages were updated the same day: en-choseol.html (free banner), en-
 - https://payhip.com/b/BxSzZ · Cou Sprout 365: Everyday &amp; Anniversary Digital Sticker Pack (16 Kawaii PNGs) · US$2.99 · 런칭 코드 SPROUT365 → US$0.99 (US$2 할인 · 선착순 100명) · 이쪽 reader 10:36 KST 200 · LINE 27호 50368009 심사 대기 · Happy birthday cupcake · perfect OK sign · gatsaeng morning start · weekend blanket burrito · rainy day mood · pass and promotion luck · really?! surprise! · fighting! you can do it · wait a moment please · totally my style · be rich! golden piggy · let us go travel! · beat the Monday blues · good morning sunshine · my small happiness · always thank you · transparent PNG 1000×1000 + white-bg JPG 1000×1000 + white-border die-cut 512 + preview sheet
 - https://payhip.com/b/pt5v9 · Cou Panda Indonesia Ramadan and Bali Hallyu Edition Digital Sticker Pack: 16 Kawaii PNGs · US$2.99 · 런칭 코드 INDO99 → US$0.99 (US$2 할인 · 선착순 100명) · 이쪽 reader 10:36 KST 200 · LINE 28호 50368499 심사 대기 · Ramadan crescent lantern · kolak takjil · Eid ketupat · batik shirt · nasi goreng · chicken satay · Bali temple gate · Bali beach surf · frangipani crown · Komodo dragon plush · orangutan plush hug · Javanese coffee · Hallyu heart greeting · rainbow cloud rest · wayang kulit puppet · becak ride · transparent PNG 1024×1024 with ivory-white die-cut border + white-border chat 512 (32 PNG files)
 - https://payhip.com/b/NY9OP · Cou Panda Brazil Carnival and Football Edition Digital Sticker Pack: 16 Kawaii PNGs · US$2.99 · 런칭 코드 BRAZIL99 → US$0.99 (US$2 할인 · 선착순 100명) · 이쪽 reader 10:50 KST 200 · Rio carnival feather headdress · samba dance · maracas · football dribble · goal celebration · golden trophy · green and yellow supporter scarf · Copacabana beach · acai bowl · Brazilian cheese bread pao de queijo · macaw plush · toucan plush · Iguazu Falls · Brazilian coffee · warm heart hug · cheer reaction · transparent PNG 1024×1024 with ivory-white die-cut border + white-border chat 512 (32 PNG files)
+- https://payhip.com/b/XC6VB · Cou Panda Mexico Taco Mariachi and Fiesta Edition Digital Sticker Pack: 16 Kawaii PNGs · US$2.99 · 런칭 코드 MEXICO99 → US$0.99 (US$2 할인 · 선착순 100명) · 이쪽 reader 11:55 KST 200 · LINE 32호 50370155 심사 대기 · Pastel sombrero and rainbow serape wave · mariachi guitar in a turquoise traje · tacos in both paws · guacamole and nachos · star pinata · papel picado jump · terracotta cactus pot hug · marigold garland · pink axolotl plush · churros and hot chocolate · Maya step pyramid · Cancun hammock nap · tamale and burrito · amigo finger heart · fiesta fireworks · starlight goodnight · transparent PNG 1024×1024 with ivory-white die-cut border + white-border chat 512 (32 PNG files)
+- https://payhip.com/b/lhRuK · Cou Sprout: Global Humor &amp; High-Tension Reaction Digital Sticker Pack (16 Kawaii PNGs) · US$2.99 · 런칭 코드 HUMOR99 → US$0.99 (US$2 할인 · 선착순 100명) · 이쪽 reader 11:55 KST 200 · LINE 33호 50370434 심사 대기 · Rolling belly laugh on a cushion · jaw-drop shock with spiky sprout · scheming round glasses smirk · popcorn watch · cold sweat shiver · puffed cheeks pout · disco ball dance · cool shades thumbs up · rainbow happy faint · big drink chug · pillow kick · tiptoe standing ovation · golden star shower · detective magnifying glass · soul float · rocket launch · transparent PNG 1024×1024 with ivory-white die-cut border + white-border chat 512 (32 PNG files)
+- https://payhip.com/b/uqTjQ · Cou Panda 203040 Men's Hoesik Gym &amp; Dad Joke Digital Sticker Pack: 16 Kawaii PNGs · US$2.99 · 런칭 코드 MEN99 → US$0.99 (US$2 할인 · 선착순 100명) · 이쪽 reader 11:55 KST 200 · LINE 34호 50371000 심사 대기 · Gym dumbbell curl · protein shake chug · hoesik beer toast · sleepy ride home · Monday commute · dad joke wink · dad joke cringe · sauna refresh · campfire fishing stare · soccer sprint · baseball swing · sofa lazy · cold sweat please · bonus heart eyes · spicy jjamppong · Friday high five jump · transparent PNG 1024×1024 with ivory-white die-cut border + white-border chat 512 (32 PNG files)
 
-- 국문 이름: 도쿄 산책·스위츠(TOKYO99) · 교토 기모노·말차(KYOTO99) · 태국·대만 송크란·행운(LUCKY99) · 두바이·중동(DUBAI99) · K-POP 콘서트·응원봉(KPOP99) · K-푸드·먹방(KFOOD99) · 새싹 감동·위로(SPROUT99) · 새싹 심쿵 로맨스(ROMANCE99) · 새싹 365(SPROUT365) · 인도네시아 라마단·발리·한류(INDO99) · 브라질 카니발·삼바·축구(BRAZIL99)
+- 국문 이름: 도쿄 산책·스위츠(TOKYO99) · 교토 기모노·말차(KYOTO99) · 태국·대만 송크란·행운(LUCKY99) · 두바이·중동(DUBAI99) · K-POP 콘서트·응원봉(KPOP99) · K-푸드·먹방(KFOOD99) · 새싹 감동·위로(SPROUT99) · 새싹 심쿵 로맨스(ROMANCE99) · 새싹 365(SPROUT365) · 인도네시아 라마단·발리·한류(INDO99) · 브라질 카니발·삼바·축구(BRAZIL99) · 멕시코 타코·마리아치·피에스타(MEXICO99) · 새싹 글로벌 유머·텐션(HUMOR99) · 203040 남성·회식·헬스·아재개그(MEN99)
 - 투명 PNG 1000~1024 px(300 dpi) + 512 px 흰 테두리 다이컷(새싹 감동·위로 · 새싹 365는 흰 배경 JPG 1000 px 포함) · 쿠우는 오명은의 등록상표 캐릭터(상표등록 제40-2407604호)
-- LINE Creators Market 심사 대기: 새싹 감동·위로 50367209(25호) · 새싹 심쿵 로맨스 50367508(26호) · 새싹 365 50368009(27호) · 인도네시아 50368499(28호)
+- LINE Creators Market 심사 대기: 새싹 감동·위로 50367209(25호) · 새싹 심쿵 로맨스 50367508(26호) · 새싹 365 50368009(27호) · 인도네시아 50368499(28호) · 멕시코 50370155(32호) · 새싹 유머·텐션 50370434(33호) · 203040 남성 50371000(34호) · 1020 Z세대 50372563(37호) · 게이머 50372779(38호) · 쇼핑 50373015(39호) · 총 39팩 · 40~44호 제출 진행 중
 
 **2. 홍보 2건 (이쪽 비로그인 curl 200)**
 
@@ -693,13 +696,19 @@ The official pages were updated the same day: en-choseol.html (free banner), en-
 - Pinterest 영상 핀 3편(보드 Cou Panda Digital Stickers · 2026-12-20 09:20 @ome5 보고 · 이쪽 curl 10:34 KST 200): https://www.pinterest.com/pin/286823070015446869/ 두바이·중동(1,394,952B) · https://www.pinterest.com/pin/286823070015446918/ 태국·대만(1,384,064B · 링크 → payhip.com/b/3sj8t LUCKY99) · https://www.pinterest.com/pin/286823070015446986/ K-POP(1,360,233B) · 같은 영상이 유튜브 쇼츠에도 공개(0B0e8v2QngU · NZaPM1fJlvw · QRC15FbKVGU)
 - Pinterest 신작 핀 3건(2026-12-20 09:57 · 09:58 @ome5 보고 · 이쪽 curl 10:34 KST 200): https://www.pinterest.com/pin/e1_AfqPShz73vXrcPZLuSAVEAy8Lec5PpxSrEF3fiWZIoBorOami9C0/ 베트남 교실팩 wmyIf(1,349,336B) · https://www.pinterest.com/pin/e1_AfqPShwMVssfVPAnmer9h-luYoy78ly1ftDrOSwvTcrpqi-3i8oD/ K-Food ta876(1,349,242B) · https://www.pinterest.com/pin/e1_AfqPShwTlRUty2kyw30EWje0dr5e6_pNWK112lTmdue_kIX_rkW-/ K-POP y7SXR(1,355,471B) · 비로그인 HTML 200 확인(JS 렌더 페이지)
 
-**4. KDP In review 4종 (2026-12-20 @ome5 보고 · 주간 출간 한도 100% 소진)**
+**4. KDP Live 2종 · In review 2종 (2026-12-20 · KDP 자동메일 실측 · 주간 출간 한도 100% 소진)**
 
-- 『초설(初雪)』 한일대역 일본어판 · Kindle · Amazon.co.jp · Title ID A3M06XH7ATK2IU · In review · ¥680 · 70% 인세 · KDP Select 가입 · 09:30 제출 · 72시간 내 심사 후 Live 전환 시 ASIN 발급 예정
-- MacBook & iPad Used Buyer Field Kit · Kindle eBook · Title ID A2RR7445OEFFK0 · In review · $3.99 · 70% 인세 $2.77 · KDP Select 미가입(비독점)
+- 『초설(初雪)』 한일대역 일본어판 · Kindle · Amazon.co.jp · Title ID A3M06XH7ATK2IU · **Live** · KDP Select 등록 확정 · ¥680 · 70% 인세 · 11:12:45 KST KDP 「Your book is available in the Kindle Store!」 메일 확인(Naver Mail uid 2099) · 09:30 제출
+- MacBook & iPad Used Buyer Field Kit · Kindle eBook · Title ID A2RR7445OEFFK0 · **Live** · $3.99 · 70% 인세 $2.77 · KDP Select 미가입(비독점) · 11:42:45 KST KDP 메일 확인(uid 2102)
 - Hangul Warm-Ups · Paperback 8.5×11 110쪽 · Title ID 0796NTK99EQ · ISBN 9798154427736 · In review · $12.99 · 60% 인세 $4.95
 - K-Culture Calm · Paperback 8.5×8.5 108쪽 · Title ID 85K9AQNCX11 · ISBN 9798154433881 · In review · $12.99 · 60% 인세 $4.95
 
 **5. 반영 페이지**
 
-- channels.html#sab-1220-morning · cou-stickers.html#cou (23팩 · 탭 섹션 · #cou-pins-1220-1000) · index.html#cou (탭 섹션) · books.html#cou-sticker-packs-1220 · en-books.html#cou-sticker-packs-1220 · llms.txt · llms-full.txt
+- channels.html#sab-1220-morning · cou-stickers.html#cou (26팩 · 탭 섹션 · #cou-pins-1220-1000) · index.html#cou (탭 섹션) · books.html#cou-sticker-packs-1220 · en-books.html#cou-sticker-packs-1220 · llms.txt · llms-full.txt
+
+**6. 스티커·이모티콘 심사 현황 (2026-12-20 11:55 기준)**
+
+- LINE Creators Market: **39팩 審査待ち** (37~39호 50372563 1020 Z세대 · 50372779 게이머 · 50373015 쇼핑 · 40~44호 반려동물·힐링·Yes/No·Sorry·Angry 제출 진행 중)
+- Stipop Studio: **14팩 Reviewing** (30321 · 30346 · 30373 · 31101 · 31109 · 31133 · 31158 · 31168 · 31182 · 31191 · 31205 · 31213 · 31223 · 31248 · 15~16차 멕시코·새싹 유머·텐션 제출 진행 중)
+- NAVER OGQ Market: **Vol.1~17 발송 완료** (각 24종 · Vol.17 쇼핑·예스노 11:50 KST 발송 · Vol.18 사과·반려동물은 Gmail 발송 승인 대기 · 승인된 팩 0)
