@@ -164,6 +164,16 @@ def section_ko():
         [pay("https://payhip.com/b/pt5v9", "index_indonesia", "Payhip US$0.99"),
          soon("indo-booth", "BOOTH 준비 중", "booth soon"), store()],
         [note("indo-booth", SOON_BOOTH)])
+    c_brazil = card(
+        "🇧🇷 브라질 · 12/20 라이브", "sun",
+        "쿠우 브라질 카니발·삼바·축구", "Cou Panda Brazil Carnival &amp; Football Edition · 16종",
+        "카니발 깃털 머리장식 · 삼바 댄스 · 마라카스 · 축구 드리블 · 골 세리머니 · 황금 트로피 · 초록·노랑 응원 스카프 · 코파카바나 해변 · 아사이 볼 · 빵 드 케이주 · 마코 앵무 인형 · 왕부리 새 인형 · 이과수 폭포 · 브라질 커피 · 따뜻한 포옹 · 응원 반응",
+        'US$2.99 · 런칭 코드 <b>BRAZIL99</b> → <span class="cou-99">US$0.99</span> (선착순 100명)',
+        None,
+        "/assets/cou-tab-brazil.jpg", "쿠우 브라질 카니발·삼바·축구 16종 미리보기",
+        [pay("https://payhip.com/b/NY9OP", "index_brazil", "Payhip US$0.99"),
+         soon("brazil-booth", "BOOTH 준비 중", "booth soon"), store()],
+        [note("brazil-booth", SOON_BOOTH)])
     travel_shorts = ('\n        <div class="cou-shorts">\n'
                      '          <h3>▶ 쿠우 팬더나라 천국 · 유튜브 쇼츠</h3>\n'
                      '          <p>무지개 구름 위에서 날개 달고 노는 8초 천국 영상이에요. 영상을 본 뒤 스티커가 더 궁금해지면 위의 카드에서 바로 받아 보세요.</p>\n'
@@ -176,8 +186,8 @@ def section_ko():
                      + '\n          </div>\n        </div>')
     p_travel = _panel(
         "cou-panel-travel", "cou-tab-travel", False,
-        "쿠우가 도쿄의 벚꽃길 · 교토의 대나무 숲 · 방콕의 송크란 · 타이베이의 홍등 · 두바이의 사막 · 인도네시아의 라마단과 발리까지 여행을 다녀왔어요. 각 나라의 달콤하고 신나고 행운 가득한 순간을 16컷에 담았습니다.",
-        c_tokyo + "\n" + c_kyoto + "\n" + c_thai + "\n" + c_dubai + "\n" + c_indo, travel_shorts)
+        "쿠우가 도쿄의 벚꽃길 · 교토의 대나무 숲 · 방콕의 송크란 · 타이베이의 홍등 · 두바이의 사막 · 인도네시아의 라마단과 발리 · 브라질의 카니발과 삼바까지 여행을 다녀왔어요. 각 나라의 달콤하고 신나고 행운 가득한 순간을 16컷에 담았습니다.",
+        c_tokyo + "\n" + c_kyoto + "\n" + c_thai + "\n" + c_dubai + "\n" + c_indo + "\n" + c_brazil, travel_shorts)
 
     # --- 탭 3: K-한류·K-푸드
     c_kpop = card(
@@ -395,6 +405,16 @@ def section_en():
         [pay("https://payhip.com/b/pt5v9", "cou_page_indonesia", "Payhip US$0.99"),
          soon("indo-booth", "BOOTH soon", "booth soon"), store()],
         [note("indo-booth", SOON_BOOTH)])
+    c_brazil = card(
+        "🇧🇷 Brazil · live 20 Dec 2026", "sun",
+        "Cou Panda Brazil Carnival &amp; Football Edition", "Cou Panda Brazil Carnival and Football Edition · 16 PNGs",
+        "Carnival feather headdress · samba dance · maracas · football dribble · goal celebration · golden trophy · supporter scarf · Copacabana beach · acai bowl · cheese bread · macaw plush · toucan plush · Iguazu Falls · Brazilian coffee · warm heart hug · cheer reaction",
+        'US$2.99 · launch code <b>BRAZIL99</b> → <span class="cou-99">US$0.99</span> (first 100 orders)',
+        None,
+        "/assets/cou-tab-brazil.jpg", "Cou Panda Brazil Carnival and Football Edition 16-sticker preview",
+        [pay("https://payhip.com/b/NY9OP", "cou_page_brazil", "Payhip US$0.99"),
+         soon("brazil-booth", "BOOTH soon", "booth soon"), store()],
+        [note("brazil-booth", SOON_BOOTH)])
     travel_shorts = ('\n        <div class="cou-shorts">\n'
                      '          <h3>▶ Cou Panda Paradise · YouTube Shorts</h3>\n'
                      '          <p>Eight-second paradise clips of Cou flying above a rainbow cloud. Watch first, then pick the matching sticker pack above.</p>\n'
@@ -407,8 +427,8 @@ def section_en():
                      + '\n          </div>\n        </div>')
     p_travel = _panel(
         "cou-panel-travel", "cou-tab-travel", False,
-        "Cou travelled from the cherry blossom streets of Tokyo and the bamboo groves of Kyoto to Songkran in Thailand, the red lanterns of Jiufen, the desert of Dubai and Ramadan and Bali in Indonesia. Each country gets 16 sweet and lucky moments.",
-        c_tokyo + "\n" + c_kyoto + "\n" + c_thai + "\n" + c_dubai + "\n" + c_indo, travel_shorts)
+        "Cou travelled from the cherry blossom streets of Tokyo and the bamboo groves of Kyoto to Songkran in Thailand, the red lanterns of Jiufen, the desert of Dubai, Ramadan and Bali in Indonesia and the carnival and samba of Brazil. Each country gets 16 sweet and lucky moments.",
+        c_tokyo + "\n" + c_kyoto + "\n" + c_thai + "\n" + c_dubai + "\n" + c_indo + "\n" + c_brazil, travel_shorts)
 
     c_kpop = card(
         "🎤 K-POP · live 20 Dec 2026", "lilac",

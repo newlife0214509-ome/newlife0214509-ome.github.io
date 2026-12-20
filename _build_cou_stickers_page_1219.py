@@ -98,15 +98,18 @@ PACKS = [
     ("Cou Panda Indonesia Ramadan and Bali Hallyu Edition Digital Sticker Pack: 16 Kawaii PNGs",
      "Ramadan crescent lantern · kolak takjil · Eid ketupat · batik shirt · nasi goreng · chicken satay · Bali temple gate · Bali beach surf · frangipani crown · Komodo dragon plush · orangutan plush hug · Javanese coffee · Hallyu heart greeting · rainbow cloud rest · wayang kulit puppet · becak ride · transparent PNG 1024 px with ivory-white die-cut border + white-border chat 512 px (32 PNG files in two sets)",
      "pt5v9", None, "INDO99"),
+    ("Cou Panda Brazil Carnival and Football Edition Digital Sticker Pack: 16 Kawaii PNGs",
+     "Rio carnival feather headdress · samba dance · maracas · football dribble · goal celebration · golden trophy · green and yellow supporter scarf · Copacabana beach · acai bowl · Brazilian cheese bread pao de queijo · macaw plush · toucan plush · Iguazu Falls · Brazilian coffee · warm heart hug · cheer reaction · transparent PNG 1024 px with ivory-white die-cut border + white-border chat 512 px (32 PNG files in two sets)",
+     "NY9OP", None, "BRAZIL99"),
 ]
 
 # Gumroad 예약 출간(12월 20일 12:10 · 12:15 KST)은 겨울·군대 2종뿐이다.
 GUMROAD_SCHEDULED = {"WINTER99": "12:10", "MILITARY99": "12:15"}
 
-TITLE = "COU Panda Digital Sticker Packs — 22 packs for GoodNotes, iPad and chat | Gomgomhi"
-DESC = ("22 COU Panda digital sticker packs by Myeongeun Oh (Gomgomhi): a 38-sticker pack, eleven 16-sticker seasonal "
-        "editions and ten new 20 December editions (Tokyo, Kyoto, Thailand & Taiwan, Dubai & Middle East, K-POP, K-Food, "
-        "Sprout Heart-Comfort, Sprout Romance, Sprout 365, Indonesia) — US$2.99 on Payhip, US$0.99 with the launch code "
+TITLE = "COU Panda Digital Sticker Packs — 23 packs for GoodNotes, iPad and chat | Gomgomhi"
+DESC = ("23 COU Panda digital sticker packs by Myeongeun Oh (Gomgomhi): a 38-sticker pack, eleven 16-sticker seasonal "
+        "editions and eleven new 20 December editions (Tokyo, Kyoto, Thailand & Taiwan, Dubai & Middle East, K-POP, K-Food, "
+        "Sprout Heart-Comfort, Sprout Romance, Sprout 365, Indonesia, Brazil) — US$2.99 on Payhip, US$0.99 with the launch code "
         "at checkout. Transparent PNG + white-border die-cut sets.")
 OGIMG = BASE + "/assets/cou-sticker-pack-preview.png"
 
@@ -196,8 +199,8 @@ HTML = '''<!DOCTYPE html>
 <div class="wrap breadcrumb"><a href="/">Home</a> › <a href="/en-books.html">Books</a> › COU Panda digital sticker packs</div>
 <article class="wrap">
 
-<h1>COU Panda Digital Sticker Packs — 22 packs for GoodNotes, iPad and chat</h1>
-<p class="lead">Twenty-two digital sticker packs made from the COU Panda illustrations. The first twelve were released on 19 December 2026: the 38-sticker <b>Cou Panda Digital Sticker Pack</b> and eleven 16-sticker seasonal and everyday editions — Christmas, Oshogatsu (Japanese New Year), Office &amp; Toilet reactions, Convenience Store &amp; Daily, Lunar New Year &amp; Seollal, Chuseok, Spring Sakura Picnic, Summer Beach &amp; Fireworks, Autumn Maple &amp; Reading, Winter Snow &amp; Onsen and Military &amp; Salute. Ten more 16-sticker editions went live on 20 December 2026: <b>Tokyo Stroll &amp; Sweets</b>, <b>Kyoto Kimono &amp; Matcha</b>, <b>Thailand &amp; Taiwan Lucky</b>, <b>Dubai &amp; Middle East</b>, <b>K-POP Concert &amp; Lightstick</b>, <b>Global K-Food &amp; Mukbang</b>, the three Sprout packs — <b>Heart-Comfort &amp; Healing</b>, <b>Sprout Romance</b> and <b>Sprout 365</b> — and <b>Indonesia Ramadan &amp; Bali Hallyu</b>. Each pack is <b>US$2.99</b> on Payhip; the launch code entered at checkout brings it to <b>US$0.99</b> (first 100 orders, one code per pack).</p>
+<h1>COU Panda Digital Sticker Packs — 23 packs for GoodNotes, iPad and chat</h1>
+<p class="lead">Twenty-three digital sticker packs made from the COU Panda illustrations. The first twelve were released on 19 December 2026: the 38-sticker <b>Cou Panda Digital Sticker Pack</b> and eleven 16-sticker seasonal and everyday editions — Christmas, Oshogatsu (Japanese New Year), Office &amp; Toilet reactions, Convenience Store &amp; Daily, Lunar New Year &amp; Seollal, Chuseok, Spring Sakura Picnic, Summer Beach &amp; Fireworks, Autumn Maple &amp; Reading, Winter Snow &amp; Onsen and Military &amp; Salute. Eleven more 16-sticker editions went live on 20 December 2026: <b>Tokyo Stroll &amp; Sweets</b>, <b>Kyoto Kimono &amp; Matcha</b>, <b>Thailand &amp; Taiwan Lucky</b>, <b>Dubai &amp; Middle East</b>, <b>K-POP Concert &amp; Lightstick</b>, <b>Global K-Food &amp; Mukbang</b>, the three Sprout packs — <b>Heart-Comfort &amp; Healing</b>, <b>Sprout Romance</b> and <b>Sprout 365</b> — <b>Indonesia Ramadan &amp; Bali Hallyu</b> and <b>Brazil Carnival &amp; Football</b>. Each pack is <b>US$2.99</b> on Payhip; the launch code entered at checkout brings it to <b>US$0.99</b> (first 100 orders, one code per pack).</p>
 %(cou_tabs)s
 
 <h2 id="cou-packs-12">The original 12 COU Panda sticker packs (19 December 2026)</h2>
@@ -208,7 +211,7 @@ HTML = '''<!DOCTYPE html>
 %(rows)s
   </tbody>
 </table></div>
-<p class="note" style="margin-top:12px">Prices and codes are as displayed on the live product pages. The first 12 packs were checked on 19 December 2026 (16:30 KST), the six travel and K-Wave packs on 20 December 2026 (09:45 KST) and the three Sprout packs and Indonesia on 20 December 2026 (10:40 KST). Each pack holds transparent 1000 to 1024 px PNG stickers (300 dpi) plus a 512 px white-border die-cut set for dark-mode chat, with a preview sheet. The stickers carry no text, so they work in any language; the art is AI-generated, then cut out and cleaned by hand. Cou Panda is Myeongeun Oh's registered trademark character (Korean trademark registration no. 40-2407604). Links from this page carry UTM tags so the owner can see which page sends the visits.</p>
+<p class="note" style="margin-top:12px">Prices and codes are as displayed on the live product pages. The first 12 packs were checked on 19 December 2026 (16:30 KST), the six travel and K-Wave packs on 20 December 2026 (09:45 KST) the three Sprout packs and Indonesia on 20 December 2026 (10:40 KST) and Brazil on 20 December 2026 (10:50 KST). Each pack holds transparent 1000 to 1024 px PNG stickers (300 dpi) plus a 512 px white-border die-cut set for dark-mode chat, with a preview sheet. The stickers carry no text, so they work in any language; the art is AI-generated, then cut out and cleaned by hand. Cou Panda is Myeongeun Oh's registered trademark character (Korean trademark registration no. 40-2407604). Links from this page carry UTM tags so the owner can see which page sends the visits.</p>
 
 <h2 id="cou-review-status">Also submitted for review — not on sale yet (20 December 2026)</h2>
 <ul>
