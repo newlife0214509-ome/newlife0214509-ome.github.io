@@ -790,3 +790,33 @@ The official pages were updated the same day: en-choseol.html (free banner), en-
 **4. 반영 페이지**
 
 - cou-stickers.html(32팩 · 신규 3행 · 세대별·일상 탭 카드 3종 Gamer/Shopping/Pet Butler · #cou-review-status 15:45) · index.html#cou(밴드 신작 20종 · 탭 재생성) · books.html#cou-sticker-packs-1220(20종) · en-books.html#cou-sticker-packs-1220(20종) · books/en-books KDP 문단 ASIN 3종 · channels.html#sab-1220-morning(Payhip 3행 · KDP ASIN · 스티커 현황) · channels.html#cou-sticker-reviews-1219(Stipop 30 · OGQ Vol.26) · llms.txt · llms-full.txt · assets/cou-tab-gamer.jpg · cou-tab-shopping.jpg · cou-tab-pet.jpg
+
+### 2026-12-20 (7) · 스티커 심사 현황 동기화 — Stipop 35팩 Reviewing(31~35차 31480 · 31487 · 31499 · 31508 · 31517 추가) · OGQ Vol.1~27 발송 완료(누적 648종) · feed.xml에 오늘 라이브 KDP 3종·Gumroad 8종 등재 · 교차 추천 CTA 보강
+
+**1. Stipop Studio 35팩 Reviewing (2026-12-20 16:30 기준 · 각 16종 700×700 PNG · Paid US$0.99 · English)**
+
+- 31차 **31480** Cou Sprout Flight & Duty Free (해외여행·공항 · 15:37 KST)
+- 32차 **31487** Cou Sprout Church & Blessing (교회·기독교 안부 · 15:45 KST)
+- 33차 **31499** Cou Sprout Catholic & Rosary (성당·묵주 · 16:01 KST)
+- 34차 **31508** Cou Sprout Temple & Lotus (사찰·연꽃 · 16:11 KST)
+- 35차 **31517** Cou Sprout Peace & Comfort (평화·안부 · 16:21 KST) · 승인된 팩 0
+
+**2. NAVER OGQ Market Vol.1~27 발송 완료**
+
+- Vol.27 성당·사찰·평화 24종(성당 8 · 사찰 8 · 평화 안부 8) · 2026-12-20 15:40 KST 발송 · fulab@naver.com INBOX uid 2116 · 누적 648종 · 승인된 팩 0
+
+**3. feed.xml 보강 (RSS item 11건 추가 · lastBuildDate Sun, 20 Dec 2026 16:40:00 +0900)**
+
+- KDP Live 3종: 『初雪: 静かな夜に届く 132の韓国詩』 일본어판 Kindle Amazon.co.jp ¥680 (B0HV2Z85FP · 11:12 KST) · MacBook & iPad Used Buyer Field Kit Kindle $3.99 (B0HTQT9R3Y · 11:42 KST) · Hangul Warm-Ups Paperback 110쪽 $12.99 (B0HWZNKHXS · 12:17 KST)
+- Gumroad 신작 8종: WALL99 · CHECK99 · VNCLASS99 · PLAN2027 · MILITARY99 · MEGA399 · BGM499 · WINTER99 (정가 → 런칭 코드 할인 · 첫 100명)
+
+**4. 교차 추천 CTA 보강**
+
+- book-choseol.html · en-choseol.html: 일본어판 『初雪』(B0HV2Z85FP · Amazon.co.jp ¥680 · KDP Select · 11:12 KST 라이브) 문단 추가 (#jp-edition-1220)
+- book-iphone-repair.html: MacBook & iPad Used Buyer Field Kit Kindle B0HTQT9R3Y · Payhip 중고 맥북·아이패드 불량 감별 키트 l27Wb · Gumroad CHECK99 (UTM 3종)
+- en-iphone-repair.html: MacBook & iPad Field Kit Kindle ASIN B0HTQT9R3Y 문장 추가
+- hanok-mornings.html · en-hanok-mornings.html: Hangul Warm-Ups Paperback (B0HWZNKHXS · $12.99) 카드 추가
+
+**5. 반영 페이지**
+
+- cou-stickers.html(35팩 Reviewing · Vol.1~27 · #cou-review-status 16:30) · index.html#cou(밴드 · 탭 블록 재생성) · books.html · en-books.html · channels.html(#cou-sticker-reviews-1219 · 스티커 현황 행) · llms.txt · llms-full.txt · feed.xml · sitemap.xml(book-iphone-repair·hanok-mornings·en-hanok-mornings lastmod 2026-12-20)
