@@ -18,6 +18,14 @@ def pay(url, content, label):
             % (u, label))
 
 
+def gum(url, content, label):
+    """Gumroad 버튼 — pay()와 같은 UTM(cou_tabs_1220)을 붙인다."""
+    u = "%s?utm_source=official_site&utm_medium=referral&utm_campaign=%s&utm_content=%s" % (
+        url, CAMPAIGN, content)
+    return ('<a class="cou-btn pay" href="%s" target="_blank" rel="noopener">%s</a>'
+            % (u, label))
+
+
 def soon(key, label, cls="pay soon"):
     return ('<button type="button" class="cou-btn %s" data-cou-note="%s">%s</button>'
             % (cls, key, label))
@@ -241,6 +249,50 @@ def section_ko():
         [pay("https://payhip.com/b/uqTjQ", "index_men_203040", "Payhip US$0.99"),
          soon("men-booth", "BOOTH 준비 중", "booth soon"), store()],
         [note("men-booth", SOON_BOOTH)])
+    c_office = card(
+        "👩 2030 직장인 · 12/20 라이브", "mint",
+        "새싹 쿠우: 2030 여성 직장인·갓생·칼퇴", "Cou Sprout: 2030 Office Woman &amp; Gatsaeng · 16종",
+        "출근길 아이스아메리카노 수혈 · 점심 메뉴 고민 · 상사 눈치에 식은땀 · 칼퇴 시각 환호 · 야근 멍·다크서클 · 월급날 반짝 · 샐러드 vs 야식 유혹 · 주말 침대 껌딱지 · 갓생 필라테스 · 갓생 야간 러닝 · 택배 언박싱 행복 · 휴가 비행기 · 지각 위기 토스트 질주 · 회의 중 졸음 · 단톡방 수다 폭발 · 셀프 토닥",
+        'US$2.99 · 런칭 코드 <b>OFFICE2030</b> → <span class="cou-99">US$0.99</span> (선착순 100명)',
+        "LINE 35호 <b>심사 대기</b>(審査待ち · 50371503) · Stipop 31301 Reviewing",
+        "/assets/cou-tab-office.jpg",
+        "새싹 쿠우 2030 여성 직장인·갓생·칼퇴 16종 미리보기",
+        [pay("https://payhip.com/b/5c4HU", "index_office_2030", "Payhip US$0.99"),
+         soon("office-booth", "BOOTH 준비 중", "booth soon"), store()],
+        [note("office-booth", SOON_BOOTH)])
+    c_family = card(
+        "👨‍👩‍👧 405060 가족 · 12/20 라이브", "sun",
+        "쿠우 405060 가족 단톡방·안부·효도", "Cou Panda: 405060 Family Group Chat &amp; Filial Love · 16종",
+        "아침 인사 · 유자차 · 등산 · 보자기 반찬 · 감사 인사 · 카네이션 꽃다발 · 미역국 밥상 · 토닥토닥 · 우산 · 비타민 · 꽃벤치 · 가족 앨범 · 안전운전 · 생신 케이크 · 노을 굿나잇 · 네잎클로버",
+        'US$2.99 · 런칭 코드 <b>FAMILY99</b> → <span class="cou-99">US$0.99</span> (선착순 100명)',
+        "LINE 36호 <b>심사 대기</b>(審査待ち · 50371901) · Stipop 31332 Reviewing",
+        "/assets/cou-tab-family.jpg",
+        "쿠우 405060 가족 단톡방·안부·효도 16종 미리보기",
+        [pay("https://payhip.com/b/0dqo7", "index_family_405060", "Payhip US$0.99"),
+         soon("family-booth", "BOOTH 준비 중", "booth soon"), store()],
+        [note("family-booth", SOON_BOOTH)])
+    c_genz = card(
+        "🎓 1020 Z세대 · 12/20 라이브", "sun",
+        "쿠우 1020 Z세대·시험·알바·밈", "Cou Panda: 1020 Gen Z Exam &amp; Part-Time &amp; Meme · 16종",
+        "밤샘 시험 공부 · 합격 점프 · 시험 망침 · 알바 카운터 · 알바 탈진 · 월급날 금고 · 헤드폰 음악 · 셀카 · 탕후루·버블티 · 흘겨보기 · 레이저 집중 · 눈물 엄지척 · 수업 졸음 · 방학 환호 · 지각 질주 · 새벽 3시 폰",
+        'US$2.99 · 런칭 코드 <b>GENZ99</b> → <span class="cou-99">US$0.99</span> (선착순 100명)',
+        "LINE 37호 <b>심사 대기</b>(審査待ち · 50372563) · Stipop 31341 Reviewing",
+        "/assets/cou-tab-genz.jpg",
+        "쿠우 1020 Z세대·시험·알바·밈 16종 미리보기",
+        [pay("https://payhip.com/b/5asRL", "index_genz_1020", "Payhip US$0.99"),
+         soon("genz-booth", "BOOTH 준비 중", "booth soon"), store()],
+        [note("genz-booth", SOON_BOOTH)])
+    c_winter = card(
+        "❄️ 겨울·온천 · Payhip · Gumroad 라이브", "sun",
+        "쿠우 겨울·눈·온천·힐링", "Cou Panda Cozy Winter Snow &amp; Onsen · 16종",
+        "눈사람과 목도리 · 붕어빵 · 유자 온천 · 귀마개·스카프 인사 · 니트 장갑 · 고타쓰와 귤 · 눈싸움 윙크 · 뜨개질 · 호빵 · 레트로 난로 코코아 · 투명 눈 우산 · 아이스 스케이트 · 핫팩 · 별 잠옷·양말 · 눈천사 · 오로라 소원",
+        'US$2.99 · 런칭 코드 <b>WINTER99</b> → <span class="cou-99">US$0.99</span> (선착순 100명 · Gumroad 자동 적용)',
+        "Gumroad 12/20 12:20 KST 게시 <b>라이브</b> (US$2.99 → US$0.99 자동 적용) · Payhip 라이브",
+        "/assets/cou-tab-winter.jpg",
+        "쿠우 겨울·눈·온천·힐링 16종 미리보기",
+        [gum("https://gomgomhimusic.gumroad.com/l/cou-panda-winter-snow-onsen-sticker-pack", "index_winter_gumroad", "Gumroad US$0.99"),
+         pay("https://payhip.com/b/AptBj", "index_winter_payhip", "Payhip US$0.99"), store()],
+        [])
     kwave_shorts = ('\n        <div class="cou-shorts">\n'
                     '          <h3>▶ 쿠우 팬더나라 천국 · 유튜브 쇼츠</h3>\n'
                     '          <p>벚꽃과 남산타워, 하트 응원봉과 음표가 가득한 한국 K-POP 천국 편이에요.</p>\n'
@@ -250,18 +302,25 @@ def section_ko():
                     + '\n          </div>\n        </div>')
     p_kwave = _panel(
         "cou-panel-kwave", "cou-tab-kwave", False,
-        "응원봉과 치맥 사이에서 쿠우가 한국의 신나는 밤과 맛있는 낮을 오갑니다. K-한류의 열기 · K-푸드의 정 · 203040 남성의 회식·헬스·아재개그 일상까지 16컷씩 담았어요.",
-        c_kpop + "\n" + c_kfood + "\n" + c_men, kwave_shorts)
+        "응원봉과 치맥 사이에서 쿠우가 한국의 신나는 밤과 맛있는 낮을 오갑니다. K-한류의 열기와 K-푸드의 정을 16컷씩 담았어요.",
+        c_kpop + "\n" + c_kfood, kwave_shorts)
+
+    # --- 탭 3b: 세대별·일상 (2026-12-20 14:00 추가 — 겨울·온천 Gumroad 라이브 · 2030 직장인 · 405060 가족 · 1020 Z세대)
+    p_daily = _panel(
+        "cou-panel-daily", "cou-tab-daily", False,
+        "같은 하루도 나이와 처지에 따라 다른 말이 필요합니다. 겨울·온천의 포근함, 2030 직장인의 칼퇴와 갓생, 203040 남성의 회식과 아재개그, 405060 가족의 안부와 효도, 1020 Z세대의 시험·알바·밈까지 세대별 일상 16종 에디션을 모았어요.",
+        c_winter + "\n" + c_office + "\n" + c_men + "\n" + c_family + "\n" + c_genz)
 
     # --- 탭 4: 플래너·올인원 번들
     c_mega = card(
-        "🎁 올인원 · 12/19 라이브", "lilac",
+        "🎁 올인원 · Payhip · Gumroad 라이브", "lilac",
         "쿠우 올인원 메가 번들", "All-in-One Mega Bundle · 2027 플래너 + 색칠·한글 샘플러 + 스티커팩 3종 (96 PNG)",
         "56쪽 2027 디지털 플래너 + 22쪽 색칠·한글 샘플러 + 스티커팩 3종(카페·오시카쓰 · 크리스마스 · 오쇼가쓰) 96 PNG · 파일 150개 구성",
         'US$9.99 · 런칭 코드 <b>MEGA399</b> → <span class="cou-99">US$3.99</span> (US$6 할인)',
-        None,
+        "Gumroad 12/20 13:50 KST 게시 <b>라이브</b> (US$9.99 → US$3.99 자동 적용) · Payhip 라이브",
         "/assets/cou-tab-mega.jpg", "쿠우 올인원 메가 번들 미리보기",
         [pay("https://payhip.com/b/1quLU", "index_mega", "Payhip US$3.99"),
+         gum("https://gomgomhimusic.gumroad.com/l/cou-panda-all-in-one-mega-bundle", "index_mega_gumroad", "Gumroad US$3.99"),
          store()],
         [])
     c_planner = card(
@@ -297,11 +356,11 @@ def section_ko():
         c_mega + "\n" + c_planner + "\n" + c_wall + "\n" + c_hub)
 
     platform = '''    <div class="cou-platform" id="cou-platform-status">
-      <h3>LINE · OGQ · Stipop 심사 현황 <small style="font-weight:600;color:#8a7784;font-size:13px">(2026-12-20 11:55 기준)</small></h3>
+      <h3>LINE · OGQ · Stipop 심사 현황 <small style="font-weight:600;color:#8a7784;font-size:13px">(2026-12-20 14:05 기준)</small></h3>
       <ul>
-        <li><b>LINE Creators Market</b>: <b>39팩 심사 대기</b>(審査待ち). 12월 20일 37~39호를 더했습니다: 1020 Z세대(50372563) · 게이머·밤샘·야식(50372779) · 쇼핑·플렉스·텅장(50373015). 같은 날 제출한 멕시코(50370155) · 새싹 유머·텐션(50370434) · 203040 남성(50371000) · 도쿄(50338452) · 교토(50338655) · 두바이·중동(50365309) · 태국·대만(50365616) · K-POP(50365815) · K-푸드(50366124) · 새싹 25~28호(50367209 · 50367508 · 50368009 · 50368499)도 심사 중. 40~44호(반려동물·집사 · 힐링·딥슬립 · Yes or No · Sorry &amp; Apology · Angry &amp; Grumpy) 제출 진행 중</li>
-        <li><b>Stipop Studio</b>: <b>14팩 Reviewing</b> · Office Reaction(30321) · Convenience Daily(30346) · Animated Everyday(30373) · Dubai Middle East(31101) · Thailand &amp; Taiwan(31109) · K-POP(31133) · K-Food(31158) · Sprout Heart Comfort(31168) · Sprout Romance(31182) · Sprout 365 Everyday(31191) · Indonesia Ramadan(31205) · Brazil Carnival(31213) · Philippines Fiesta(31223) · Paris K-Beauty(31248). 15~16차 멕시코 · 새싹 유머·텐션 제출 진행 중</li>
-        <li><b>NAVER OGQ Market</b>: <b>Vol.1~17 발송 완료</b>(각 24종). Vol.17 쇼핑·예스노는 12월 20일 11:50 KST에 발송했고 Vol.18 사과·반려동물 24종은 Gmail 발송 승인 대기 중입니다. 아직 승인된 팩은 없습니다</li>
+        <li><b>LINE Creators Market</b>: <b>50팩 심사 대기</b>(審査待ち). 12월 20일 35~50호를 하루 만에 더했습니다: 35호 2030 여성 직장인(50371503) · 36호 405060 가족(50371901) · 37호 1020 Z세대(50372563) · 38호 게이머·밤샘·야식(50372779) · 39호 쇼핑·플렉스·텅장(50373015) · 40호 반려동물 집사(50373434) · 41호 힐링·딥슬립(50373656) · 42호 예스·노·오케이·거절(50373871) · 43호 미안해·사과·화해(50374106) · 44호 삐짐·화남·투정(50374383) · 45호 오열·눈물·감동(50374895) · 46호 굿모닝·굿나잇(50375144) · 47호 수줍·고마워(50375363) · 48호 주식·코인·투자 희비(50376824) · 49호 병원·치과·검진(50377253) · 50호 드라이브·주차·안전운전(50377477). 같은 날 제출한 멕시코(50370155) · 새싹 유머·텐션(50370434) · 203040 남성(50371000) · 도쿄(50338452) · 교토(50338655) · 두바이·중동(50365309) · 태국·대만(50365616) · K-POP(50365815) · K-푸드(50366124) · 새싹 25~28호(50367209 · 50367508 · 50368009 · 50368499)도 심사 중. 오늘 일일 제출 한도 30/30회를 다 써 51호부터는 12월 21일 00:00 리셋 뒤 이어 올립니다</li>
+        <li><b>Stipop Studio</b>: <b>20팩 Reviewing</b> · Office Reaction(30321) · Convenience Daily(30346) · Animated Everyday(30373) · Dubai Middle East(31101) · Thailand &amp; Taiwan(31109) · K-POP(31133) · K-Food(31158) · Sprout Heart Comfort(31168) · Sprout Romance(31182) · Sprout 365 Everyday(31191) · Indonesia Ramadan(31205) · Brazil Carnival(31213) · Philippines Fiesta(31223) · Paris K-Beauty(31248) · Mexico(31266) · Sprout Humor(31279) · 203040 Men's Moments(31289) · Cou Sprout Office Woman(31301) · 405060 Family Love(31332) · 1020 Gen Z Moments(31341). 21~22차(반려동물·힐링) 제출 진행 중</li>
+        <li><b>NAVER OGQ Market</b>: <b>Vol.1~24 발송 완료</b>(각 24종). Vol.23 월드푸드·카페디저트 24종은 12월 20일 13:45 KST, Vol.24 생활케어·문화·우주 24종은 13:53 KST에 발송해 네이버 메일함(fulab@naver.com) 수신을 확인했습니다. 아직 승인된 팩은 없습니다</li>
       </ul>
       <p>심사가 끝나면 각 스토어에 차례로 공개됩니다. 자세한 현황은 <a href="/channels.html">공식 채널 페이지</a>에서 확인하실 수 있어요.</p>
     </div>
@@ -330,6 +389,7 @@ def section_ko():
       <button type="button" class="cou-tab is-active" role="tab" id="cou-tab-sprout" aria-selected="true" aria-controls="cou-panel-sprout" data-cou-tab="sprout">🌱 새싹 감동·로맨스</button>
       <button type="button" class="cou-tab" role="tab" id="cou-tab-travel" aria-selected="false" aria-controls="cou-panel-travel" tabindex="-1" data-cou-tab="travel">🌏 세계여행 에디션</button>
       <button type="button" class="cou-tab" role="tab" id="cou-tab-kwave" aria-selected="false" aria-controls="cou-panel-kwave" tabindex="-1" data-cou-tab="kwave">🎤 K-한류·K-푸드</button>
+      <button type="button" class="cou-tab" role="tab" id="cou-tab-daily" aria-selected="false" aria-controls="cou-panel-daily" tabindex="-1" data-cou-tab="daily">👥 세대별·일상</button>
       <button type="button" class="cou-tab" role="tab" id="cou-tab-bundle" aria-selected="false" aria-controls="cou-panel-bundle" tabindex="-1" data-cou-tab="bundle">🎁 플래너·올인원 번들</button>
     </div>
 
@@ -339,7 +399,7 @@ def section_ko():
 
 %(platform)s
   </div>
-</section>''' % {"panels": "\n".join([p_sprout, p_travel, p_kwave, p_bundle]), "platform": platform}
+</section>''' % {"panels": "\n".join([p_sprout, p_travel, p_kwave, p_daily, p_bundle]), "platform": platform}
 
 
 def section_en():
@@ -512,6 +572,50 @@ def section_en():
         [pay("https://payhip.com/b/uqTjQ", "cou_page_men_203040", "Payhip US$0.99"),
          soon("men-booth", "BOOTH soon", "booth soon"), store()],
         [note("men-booth", SOON_BOOTH)])
+    c_office = card(
+        "👩 2030 Office Woman · live 20 Dec 2026", "mint",
+        "Cou Sprout: 2030 Office Woman &amp; Gatsaeng", "Cou Sprout: 2030 Office Woman &amp; Gatsaeng Digital Sticker Pack: 16 Kawaii PNGs",
+        "Iced americano transfusion before work · lunch menu dilemma · sweating under the boss's eye · clock-out cheer at the clock · overtime daze with dark circles · payday sparkle · salad vs midnight snack temptation · weekend bed sticky · gatsaeng pilates stretch · gatsaeng night run · parcel unboxing joy · vacation airplane · late rush with toast in mouth · struggling not to doze in a meeting · group chat laugh · self-hug after work",
+        'US$2.99 · launch code <b>OFFICE2030</b> → <span class="cou-99">US$0.99</span> (first 100 orders)',
+        "LINE pack 35 under review (審査待ち · sticker ID 50371503) · Stipop 31301 Reviewing",
+        "/assets/cou-tab-office.jpg",
+        "Cou Sprout 2030 Office Woman and Gatsaeng 16-sticker preview sheet",
+        [pay("https://payhip.com/b/5c4HU", "cou_page_office_2030", "Payhip US$0.99"),
+         soon("office-booth", "BOOTH soon", "booth soon"), store()],
+        [note("office-booth", SOON_BOOTH)])
+    c_family = card(
+        "👨‍👩‍👧 405060 Family · live 20 Dec 2026", "sun",
+        "Cou Panda: 405060 Family Group Chat &amp; Filial Love", "Cou Panda: 405060 Family Group Chat &amp; Filial Love Digital Sticker Pack (16 Kawaii PNGs)",
+        "Warm morning hello wave · citron tea tray · hiking yahoo cheer · bojagi bundle of side dishes · grateful bow · carnation bouquet · seaweed soup table · pat pat with heart · umbrella care · vitamins thumbs up · flower bench calm · family photo album · safe drive wink · birthday cake joy · sunset goodnight · four-leaf clover",
+        'US$2.99 · launch code <b>FAMILY99</b> → <span class="cou-99">US$0.99</span> (first 100 orders)',
+        "LINE pack 36 under review (審査待ち · sticker ID 50371901) · Stipop 31332 Reviewing",
+        "/assets/cou-tab-family.jpg",
+        "Cou Panda 405060 Family Group Chat and Filial Love 16-sticker preview sheet",
+        [pay("https://payhip.com/b/0dqo7", "cou_page_family_405060", "Payhip US$0.99"),
+         soon("family-booth", "BOOTH soon", "booth soon"), store()],
+        [note("family-booth", SOON_BOOTH)])
+    c_genz = card(
+        "🎓 1020 Gen Z · live 20 Dec 2026", "sun",
+        "Cou Panda: 1020 Gen Z Exam &amp; Part-Time &amp; Meme", "Cou Panda: 1020 Gen Z Exam & Part-Time & Meme Digital Sticker Pack (16 Kawaii PNGs)",
+        "Exam cram night · exam pass jump · exam result meltdown · part-time counter wave · part-time soul drain · payday treasure box · headphones vibe · mirror selfie · tanghulu and bubble tea · suspicious squint · laser focus · thumbs up happy tears · class yawn doze · vacation bag toss · 10-minute dash · 3 AM phone giggle",
+        'US$2.99 · launch code <b>GENZ99</b> → <span class="cou-99">US$0.99</span> (first 100 orders)',
+        "LINE pack 37 under review (審査待ち · sticker ID 50372563) · Stipop 31341 Reviewing",
+        "/assets/cou-tab-genz.jpg",
+        "Cou Panda 1020 Gen Z Exam and Part-Time and Meme 16-sticker preview sheet",
+        [pay("https://payhip.com/b/5asRL", "cou_page_genz_1020", "Payhip US$0.99"),
+         soon("genz-booth", "BOOTH soon", "booth soon"), store()],
+        [note("genz-booth", SOON_BOOTH)])
+    c_winter = card(
+        "❄️ Winter &amp; Onsen · live on Payhip and Gumroad", "sun",
+        "Cou Panda Cozy Winter Snow &amp; Onsen", "Cou Panda Cozy Winter Snow &amp; Onsen Digital Sticker Pack: 16 Kawaii PNGs",
+        "Mini snowman and scarf · steaming taiyaki · yuzu outdoor onsen · earmuffs and scarf wave · knitted mittens · kotatsu and mandarin · snowball wink · knitting a scarf · steamed bun smile · retro stove and marshmallow cocoa · clear snow umbrella · pastel ice skates · hot pack cheeks · star pajamas and socks · snow angel · aurora wish",
+        'US$2.99 · launch code <b>WINTER99</b> → <span class="cou-99">US$0.99</span> (first 100 orders · applied automatically on Gumroad)',
+        "Gumroad <b>live</b> (published 20 Dec 2026 12:20 KST · US$2.99 → US$0.99 applied at checkout) · Payhip live",
+        "/assets/cou-tab-winter.jpg",
+        "Cou Panda Cozy Winter Snow and Onsen 16-sticker preview",
+        [gum("https://gomgomhimusic.gumroad.com/l/cou-panda-winter-snow-onsen-sticker-pack", "cou_page_winter_gumroad", "Gumroad US$0.99"),
+         pay("https://payhip.com/b/AptBj", "cou_page_winter_payhip", "Payhip US$0.99"), store()],
+        [])
     kwave_shorts = ('\n        <div class="cou-shorts">\n'
                     '          <h3>▶ Cou Panda Paradise · YouTube Shorts</h3>\n'
                     '          <p>A Korea K-POP paradise clip with cherry blossoms, N Seoul Tower, heart lightsticks and music notes.</p>\n'
@@ -521,17 +625,24 @@ def section_en():
                     + '\n          </div>\n        </div>')
     p_kwave = _panel(
         "cou-panel-kwave", "cou-tab-kwave", False,
-        "Between lightsticks and chimaek, Cou dances through Korea's loudest night and tastiest day. Sixteen stickers each for the K-Wave, K-Food and 203040 Men's hoesik, gym and dad joke lines.",
-        c_kpop + "\n" + c_kfood + "\n" + c_men, kwave_shorts)
+        "Between lightsticks and chimaek, Cou dances through Korea's loudest night and tastiest day. Sixteen stickers each for the K-Wave and K-Food lines.",
+        c_kpop + "\n" + c_kfood, kwave_shorts)
+
+    # --- tab 3b: Generations & Everyday (added 2026-12-20 14:00 — Winter Onsen live on Gumroad, 2030 Office Woman, 405060 Family, 1020 Gen Z)
+    p_daily = _panel(
+        "cou-panel-daily", "cou-tab-daily", False,
+        "The same day needs different words at every stage of life. The warmth of Winter and Onsen, the clock-out and gatsaeng of the 2030 office worker, the 203040 men's hoesik and dad jokes, the 405060 family good-morning and filial love, and the 1020 Gen Z exams, part-time shifts and memes: sixteen-sticker editions for each generation.",
+        c_winter + "\n" + c_office + "\n" + c_men + "\n" + c_family + "\n" + c_genz)
 
     c_mega = card(
-        "🎁 All-in-One · live 19 Dec 2026", "lilac",
+        "🎁 All-in-One · live on Payhip and Gumroad", "lilac",
         "Cou Panda All-in-One Mega Bundle", "2027 Digital Planner + Coloring &amp; Hangul Sampler + 3 Sticker Packs (96 PNGs)",
         "56-page 2027 hyperlinked digital planner + 22-page Coloring &amp; Hangul Sampler + 3 themed sticker packs (Cafe &amp; Oshikatsu · Christmas · Oshogatsu) · 96 PNGs · 150 files",
         'US$9.99 · launch code <b>MEGA399</b> → <span class="cou-99">US$3.99</span> (US$6 off)',
-        None,
+        "Gumroad <b>live</b> (published 20 Dec 2026 13:50 KST · US$9.99 → US$3.99 applied at checkout) · Payhip live",
         "/assets/cou-tab-mega.jpg", "Cou Panda All-in-One Mega Bundle preview",
         [pay("https://payhip.com/b/1quLU", "cou_page_mega", "Payhip US$3.99"),
+         gum("https://gomgomhimusic.gumroad.com/l/cou-panda-all-in-one-mega-bundle", "cou_page_mega_gumroad", "Gumroad US$3.99"),
          store()],
         [])
     c_planner = card(
@@ -567,11 +678,11 @@ def section_en():
         c_mega + "\n" + c_planner + "\n" + c_wall + "\n" + c_hub)
 
     platform = '''    <div class="cou-platform" id="cou-platform-status">
-      <h3>LINE · OGQ · Stipop review status <small style="font-weight:600;color:#8a7784;font-size:13px">(as of 20 December 2026, 11:55 KST)</small></h3>
+      <h3>LINE · OGQ · Stipop review status <small style="font-weight:600;color:#8a7784;font-size:13px">(as of 20 December 2026, 14:05 KST)</small></h3>
       <ul>
-        <li><b>LINE Creators Market</b>: <b>39 packs under review (審査待ち)</b>. Packs 37 to 39 were added on 20 December 2026: 1020 Gen Z (50372563) · Gamer &amp; All-Nighter (50372779) · Shopping Haul &amp; Thrifty (50373015). Also in review from the same day: Mexico (50370155) · Sprout Humor (50370434) · 203040 Men (50371000) · Tokyo (50338452) · Kyoto (50338655) · Dubai &amp; Middle East (50365309) · Thailand &amp; Taiwan (50365616) · K-POP (50365815) · K-Food &amp; Mukbang (50366124) and Sprout packs 25 to 28 (50367209 · 50367508 · 50368009 · 50368499). Packs 40 to 44 (Pet Butler · Healing Sleep · Yes or No · Sorry &amp; Apology · Angry &amp; Grumpy) are being submitted in order.</li>
-        <li><b>Stipop Studio</b>: <b>14 packs Reviewing</b> · Office Reaction (30321) · Convenience Daily (30346) · Animated Everyday (30373) · Dubai Middle East (31101) · Thailand &amp; Taiwan (31109) · K-POP (31133) · K-Food (31158) · Sprout Heart Comfort (31168) · Sprout Romance (31182) · Sprout 365 Everyday (31191) · Indonesia Ramadan (31205) · Brazil Carnival (31213) · Philippines Fiesta (31223) · Paris K-Beauty (31248). Packs 15 and 16 (Mexico · Sprout Humor) are being submitted next.</li>
-        <li><b>NAVER OGQ Market</b>: <b>Vol.1 to 17 sent</b> (24 stickers each). Vol.17 Shopping &amp; Yes/No was emailed on 20 December 2026 at 11:50 KST and Vol.18 Sorry &amp; Pet Butler is waiting for Gmail send approval. No pack has been approved yet.</li>
+        <li><b>LINE Creators Market</b>: <b>50 packs under review (審査待ち)</b>. Packs 35 to 50 were added on 20 December 2026: 35 Office Woman (50371503) · 36 405060 Family (50371901) · 37 1020 Gen Z (50372563) · 38 Gamer &amp; All-Nighter (50372779) · 39 Shopping Haul &amp; Thrifty (50373015) · 40 Pet Butler (50373434) · 41 Healing &amp; Deep Sleep (50373656) · 42 Yes No OK Decline (50373871) · 43 Sorry &amp; Apology (50374106) · 44 Pout &amp; Grumpy (50374383) · 45 Crying &amp; Emotional (50374895) · 46 Good Morning &amp; Night (50375144) · 47 Shy &amp; Thank You (50375363) · 48 Stock &amp; Crypto (50376824) · 49 Clinic &amp; Checkup (50377253) · 50 Drive &amp; Parking (50377477). Also in review from the same day: Mexico (50370155) · Sprout Humor (50370434) · 203040 Men (50371000) · Tokyo (50338452) · Kyoto (50338655) · Dubai &amp; Middle East (50365309) · Thailand &amp; Taiwan (50365616) · K-POP (50365815) · K-Food &amp; Mukbang (50366124) and Sprout packs 25 to 28 (50367209 · 50367508 · 50368009 · 50368499). Today's 30 of 30 daily submissions are used; packs from 51 on follow after the midnight reset on 21 December 2026</li>
+        <li><b>Stipop Studio</b>: <b>20 packs Reviewing</b> · Office Reaction (30321) · Convenience Daily (30346) · Animated Everyday (30373) · Dubai Middle East (31101) · Thailand &amp; Taiwan (31109) · K-POP (31133) · K-Food (31158) · Sprout Heart Comfort (31168) · Sprout Romance (31182) · Sprout 365 Everyday (31191) · Indonesia Ramadan (31205) · Brazil Carnival (31213) · Philippines Fiesta (31223) · Paris K-Beauty (31248) · Mexico (31266) · Sprout Humor (31279) · 203040 Men's Moments (31289) · Office Woman (31301) · 405060 Family Love (31332) · 1020 Gen Z Moments (31341). Packs 21 and 22 (Pet Butler · Healing) are being submitted next</li>
+        <li><b>NAVER OGQ Market</b>: <b>Vol.1 to 24 sent</b> (24 stickers each). Vol.23 World Food &amp; Cafe Dessert was emailed on 20 December 2026 at 13:45 KST and Vol.24 Lifestyle Care &amp; Culture Space at 13:53 KST, both received in the store's NAVER mailbox (fulab@naver.com). No pack has been approved yet</li>
       </ul>
       <p>None of these are on sale on those platforms until approved. Status details are kept on the <a href="/channels.html">channels page</a>.</p>
     </div>
@@ -600,6 +711,7 @@ def section_en():
       <button type="button" class="cou-tab is-active" role="tab" id="cou-tab-sprout" aria-selected="true" aria-controls="cou-panel-sprout" data-cou-tab="sprout">🌱 Sprout Comfort &amp; Romance</button>
       <button type="button" class="cou-tab" role="tab" id="cou-tab-travel" aria-selected="false" aria-controls="cou-panel-travel" tabindex="-1" data-cou-tab="travel">🌏 World Travel Editions</button>
       <button type="button" class="cou-tab" role="tab" id="cou-tab-kwave" aria-selected="false" aria-controls="cou-panel-kwave" tabindex="-1" data-cou-tab="kwave">🎤 K-Wave · K-Food</button>
+      <button type="button" class="cou-tab" role="tab" id="cou-tab-daily" aria-selected="false" aria-controls="cou-panel-daily" tabindex="-1" data-cou-tab="daily">👥 Generations &amp; Everyday</button>
       <button type="button" class="cou-tab" role="tab" id="cou-tab-bundle" aria-selected="false" aria-controls="cou-panel-bundle" tabindex="-1" data-cou-tab="bundle">🎁 Planner &amp; Mega Bundle</button>
     </div>
 
@@ -609,7 +721,7 @@ def section_en():
 
 %(platform)s
   </div>
-</section>''' % {"panels": "\n".join([p_sprout, p_travel, p_kwave, p_bundle]), "platform": platform}
+</section>''' % {"panels": "\n".join([p_sprout, p_travel, p_kwave, p_daily, p_bundle]), "platform": platform}
 
 
 if __name__ == "__main__":
