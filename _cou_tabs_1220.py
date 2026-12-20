@@ -75,30 +75,43 @@ def section_ko():
 
     # --- 탭 1: 새싹 감동·로맨스
     c1 = card(
-        "🌱 NEW · 12/20 완성", "mint",
+        "🌱 라이브 · 12/20", "mint",
         "새싹 쿠우: 마음 토닥 감동·위로", "Cou Sprout: Heart-Comfort &amp; Healing · 16종",
         "오늘도 수고했어 토닥토닥 · 말 없이 옆에 앉아주기 · 든든한 포옹 · 작은 성취 폭죽 · 울어도 괜찮아 · 따뜻한 차 한 잔 · 네잎클로버 · 고마움 · 구름 쿠션 · 반짝이는 영감 · 미소 전염 · 응원 풍선 · 마음 밴드 · 천천히 가도 괜찮아 · 종이비행기 · 해바라기",
-        '정가 US$2.99 · 런칭 코드 <b>SPROUT99</b> → <span class="cou-99">US$0.99</span> (등록 진행 중)',
-        "LINE 25호 <b>심사 대기</b>(審査待ち · 50367209) · OGQ Vol.10 메일 발송 완료 · Stipop 제출 예정",
+        'US$2.99 · 런칭 코드 <b>SPROUT99</b> → <span class="cou-99">US$0.99</span> (선착순 100명)',
+        "LINE 25호 <b>심사 대기</b>(審査待ち · 50367209) · OGQ Vol.10 메일 발송 완료",
         "/assets/cou-tab-sprout-healing.jpg",
         "새싹 쿠우 마음 토닥 감동·위로 16종 미리보기",
-        [soon("sprout-h-pay", "Payhip 준비 중"), soon("sprout-h-booth", "BOOTH 준비 중", "booth soon"), store()],
-        [note("sprout-h-pay", SOON_PAY), note("sprout-h-booth", SOON_BOOTH)])
+        [pay("https://payhip.com/b/EzL5v", "index_sprout_healing", "Payhip US$0.99"),
+         soon("sprout-h-booth", "BOOTH 준비 중", "booth soon"), store()],
+        [note("sprout-h-booth", SOON_BOOTH)])
     c2 = card(
-        "💕 NEW · 12/20 완성", "lilac",
+        "💕 라이브 · 12/20", "lilac",
         "새싹 쿠우: 심쿵 커플·썸 로맨스", "Cou Panda: Sprout Romance · 16종",
         "설렘의 고백 · 보고 싶어 · 미안해 · 삐침 · 포근한 포옹 · 달콤한 꿈 · 데이트 · 넌 최고야 · 같이 먹자 · 조심히 들어가 · 질투 · 사랑해 · 이리 봐 · 고마워 · 급한데 기다려 · 내 곁에",
-        '정가 US$2.99 · 런칭 코드 <b>SPROUT99</b> → <span class="cou-99">US$0.99</span> (등록 진행 중)',
-        "LINE 26호 심사 제출 진행 중 · OGQ Vol.10(감동·위로 16 + 로맨스 8 = 24종) 메일 발송 완료",
+        'US$2.99 · 런칭 코드 <b>ROMANCE99</b> → <span class="cou-99">US$0.99</span> (선착순 100명)',
+        "LINE 26호 <b>심사 대기</b>(審査待ち · 50367508) · OGQ Vol.10(감동·위로 16 + 로맨스 8 = 24종) 메일 발송 완료",
         "/assets/cou-tab-sprout-romance.jpg",
         "새싹 쿠우 심쿵 커플·썸 로맨스 16종 미리보기",
-        [soon("sprout-r-pay", "Payhip 준비 중"), soon("sprout-r-booth", "BOOTH 준비 중", "booth soon"), store()],
-        [note("sprout-r-pay", SOON_PAY), note("sprout-r-booth", SOON_BOOTH)])
+        [pay("https://payhip.com/b/LrhbF", "index_sprout_romance", "Payhip US$0.99"),
+         soon("sprout-r-booth", "BOOTH 준비 중", "booth soon"), store()],
+        [note("sprout-r-booth", SOON_BOOTH)])
+    c3 = card(
+        "🌱 NEW · 12/20 라이브", "mint",
+        "새싹 쿠우: 365일 만능 일상·기념일", "Cou Sprout 365: Everyday &amp; Anniversary · 16종",
+        "생일 축하해 · 대박 완벽해 · 오늘도 갓생 스타트 · 주말엔 이불 밖은 위험해 · 비 오는 날 감성 · 합격·승진 성공 기원 · 진짜?! 깜짝이야! · 화이팅! 할 수 있어 · 잠깐만 기다려줘 · 완전 내 스타일이야! · 부자 되세요! · 여행 떠나자! · 아자아자 월요병 타파 · 굿모닝 상쾌한 아침 · 나만의 소확행 · 언제나 고마워요",
+        'US$2.99 · 런칭 코드 <b>SPROUT365</b> → <span class="cou-99">US$0.99</span> (선착순 100명)',
+        "LINE 27호 <b>심사 대기</b>(審査待ち · 50368009)",
+        "/assets/cou-tab-sprout-365.jpg",
+        "새싹 쿠우 365일 만능 일상·기념일 16종 미리보기",
+        [pay("https://payhip.com/b/BxSzZ", "index_sprout_365", "Payhip US$0.99"),
+         soon("sprout-365-booth", "BOOTH 준비 중", "booth soon"), store()],
+        [note("sprout-365-booth", SOON_BOOTH)])
     p_sprout = _panel(
         "cou-panel-sprout", "cou-tab-sprout", True,
-        "머리 위 두 갈래 새싹이 기쁠 땐 쫑긋, 위로가 필요할 땐 살며시 기대어 감정을 대신 말해요. 오늘 가장 가까운 마음을 골라 눌러 주세요.",
-        c1 + "\n" + c2,
-        '\n        <p class="cou-foot">🌱 머리 위 두 갈래 초록 새싹이 감정에 따라 쫑긋 솟거나 살며시 처지고 하트로 휘어지는 새싹 특화 에디션이에요. 다음 새싹 에디션도 차례로 준비 중입니다.</p>')
+        "머리 위 두 갈래 새싹이 기쁠 땐 쫑긋 · 위로가 필요할 땐 살며시 기대어 감정을 대신 말해요. 오늘 가장 가까운 마음을 골라 눌러 주세요. 12월 20일 감동·위로 · 심쿵 로맨스 · 365 일상·기념일 세 팩이 모두 Payhip에 라이브입니다.",
+        c1 + "\n" + c2 + "\n" + c3,
+        '\n        <p class="cou-foot">🌱 머리 위 두 갈래 초록 새싹이 감정에 따라 쫑긋 솟거나 살며시 처지고 하트로 휘어지는 새싹 특화 에디션이에요. 감동·위로 · 심쿵 로맨스 · 365 일상·기념일 세 팩이 라이브이고 다음 새싹 에디션도 차례로 준비 중입니다.</p>')
 
     # --- 탭 2: 세계여행
     c_tokyo = card(
@@ -141,6 +154,16 @@ def section_ko():
         [pay("https://payhip.com/b/KrUJ6", "index_dubai", "Payhip US$0.99"),
          soon("dubai-booth", "BOOTH 준비 중", "booth soon"), store()],
         [note("dubai-booth", SOON_BOOTH)])
+    c_indo = card(
+        "🇮🇩 인도네시아 · 12/20 라이브", "sun",
+        "쿠우 인도네시아 라마단·발리·한류", "Cou Panda Indonesia Ramadan &amp; Bali Hallyu Edition · 16종",
+        "라마단 초승달 랜턴 · 콜락 타크질 · 르바란 케투팟 · 바틱 셔츠 · 나시고렝 · 사테 아얌 · 발리 사원 분할문 · 발리 서핑 · 프랑지파니 꽃관 · 코모도 드래곤 인형 · 오랑우탄 인형 · 자바 커피 · 한류 하트 인사 · 무지개 구름 위 휴식 · 와양 쿨릿 · 벡작 인력거",
+        'US$2.99 · 런칭 코드 <b>INDO99</b> → <span class="cou-99">US$0.99</span> (선착순 100명)',
+        "LINE 28호 <b>심사 대기</b>(審査待ち · 50368499) · 한국어·English·日本語·中文(繁體)·Bahasa Indonesia 5개 언어",
+        "/assets/cou-tab-indonesia.jpg", "쿠우 인도네시아 라마단·발리·한류 16종 미리보기",
+        [pay("https://payhip.com/b/pt5v9", "index_indonesia", "Payhip US$0.99"),
+         soon("indo-booth", "BOOTH 준비 중", "booth soon"), store()],
+        [note("indo-booth", SOON_BOOTH)])
     travel_shorts = ('\n        <div class="cou-shorts">\n'
                      '          <h3>▶ 쿠우 팬더나라 천국 · 유튜브 쇼츠</h3>\n'
                      '          <p>무지개 구름 위에서 날개 달고 노는 8초 천국 영상이에요. 영상을 본 뒤 스티커가 더 궁금해지면 위의 카드에서 바로 받아 보세요.</p>\n'
@@ -153,8 +176,8 @@ def section_ko():
                      + '\n          </div>\n        </div>')
     p_travel = _panel(
         "cou-panel-travel", "cou-tab-travel", False,
-        "쿠우가 도쿄의 벚꽃길, 교토의 대나무 숲, 방콕의 송크란, 타이베이의 홍등, 두바이의 사막까지 여행을 다녀왔어요. 각 도시의 달콤하고 신나고 행운 가득한 순간을 16컷에 담았습니다.",
-        c_tokyo + "\n" + c_kyoto + "\n" + c_thai + "\n" + c_dubai, travel_shorts)
+        "쿠우가 도쿄의 벚꽃길 · 교토의 대나무 숲 · 방콕의 송크란 · 타이베이의 홍등 · 두바이의 사막 · 인도네시아의 라마단과 발리까지 여행을 다녀왔어요. 각 나라의 달콤하고 신나고 행운 가득한 순간을 16컷에 담았습니다.",
+        c_tokyo + "\n" + c_kyoto + "\n" + c_thai + "\n" + c_dubai + "\n" + c_indo, travel_shorts)
 
     # --- 탭 3: K-한류·K-푸드
     c_kpop = card(
@@ -235,9 +258,9 @@ def section_ko():
     platform = '''    <div class="cou-platform" id="cou-platform-status">
       <h3>LINE · OGQ · Stipop 심사 현황 <small style="font-weight:600;color:#8a7784;font-size:13px">(2026-12-20 오전 기준)</small></h3>
       <ul>
-        <li><b>LINE Creators Market</b> — 25호 새싹 감동·위로(50367209)까지 심사 대기(審査待ち) · 26호 새싹 심쿵 로맨스 제출 진행 중</li>
-        <li><b>Stipop Studio</b> — Reviewing: Office Reaction(30321) · Convenience Daily(30346) · Animated Everyday(30373) · Dubai Middle East(31101) · 태국·대만 · K-POP · K-푸드 · 새싹 차례로 제출</li>
-        <li><b>NAVER OGQ Market</b> — Vol.8(두바이·방콕·타이베이 24종) · Vol.9(K-POP·K-푸드 24종) · Vol.10(새싹 24종) 메일 발송 완료 · 앞선 7팩은 심사 중</li>
+        <li><b>LINE Creators Market</b>: 25~28호 모두 심사 대기(審査待ち): 새싹 감동·위로(50367209) · 새싹 심쿵 로맨스(50367508) · 새싹 365(50368009) · 인도네시아(50368499). 12월 20일 제출한 도쿄(50338452) · 교토(50338655) · 두바이·중동(50365309) · 태국·대만(50365616) · K-POP(50365815) · K-푸드(50366124)도 심사 중</li>
+        <li><b>Stipop Studio</b>: Reviewing: Office Reaction(30321) · Convenience Daily(30346) · Animated Everyday(30373) · Dubai Middle East(31101) · Thailand &amp; Taiwan(31109) · K-POP(31133) · K-Food · 새싹 · 인도네시아 차례로 제출</li>
+        <li><b>NAVER OGQ Market</b>: Vol.8(두바이·방콕·타이베이 24종) · Vol.9(K-POP·K-푸드 24종) · Vol.10(새싹 24종) 메일 발송 완료 · 앞선 7팩은 심사 중</li>
       </ul>
       <p>심사가 끝나면 각 스토어에 차례로 공개됩니다. 자세한 현황은 <a href="/channels.html">공식 채널 페이지</a>에서 확인하실 수 있어요.</p>
     </div>
@@ -258,7 +281,7 @@ def section_ko():
         </ul>
       </div>
       <figure class="cou-hero-img" style="margin:0">
-        <img src="/assets/cou-tab-sprout-healing.jpg" width="900" height="600" loading="lazy" alt="새싹 쿠우 마음 토닥 감동·위로 16종 미리보기 — 머리 위 두 갈래 새싹이 달린 판다 스티커들">
+        <img src="/assets/cou-tab-sprout-healing.jpg" width="900" height="600" loading="lazy" alt="새싹 쿠우 마음 토닥 감동·위로 16종 미리보기 · 머리 위 두 갈래 새싹이 달린 판다 스티커들">
       </figure>
     </div>
 
@@ -284,30 +307,43 @@ def section_en():
     SOON_BOOTH = "The BOOTH (Japan) shop is being prepared. This button will link to it as soon as the shop opens."
 
     c1 = card(
-        "🌱 NEW · 20 Dec 2026", "mint",
+        "🌱 NEW · live 20 Dec 2026", "mint",
         "Cou Sprout: Heart-Comfort &amp; Healing", "Cou Sprout: Heart-Comfort &amp; Healing Digital Sticker Pack · 16 PNGs",
         "Pat pat, you did great today · Sit beside you quietly · Big reassuring heart hug · Party popper congrats · It is OK to cry · Warm tea after work · Lucky four-leaf clover · Thank you heart · Cloud cushion · Bright idea · Smile is contagious · Love &amp; endless cheer · Heart bandage · Grow slowly, it is OK · Paper plane courage · Sunflower shine",
-        'Regular US$2.99 · launch code <b>SPROUT99</b> → <span class="cou-99">US$0.99</span> (listing in progress)',
-        "LINE pack 25 under review (審査待ち · sticker ID 50367209) · OGQ Vol.10 emailed · Stipop submission next",
+        'US$2.99 · launch code <b>SPROUT99</b> → <span class="cou-99">US$0.99</span> (first 100 orders)',
+        "LINE pack 25 under review (審査待ち · sticker ID 50367209) · OGQ Vol.10 emailed",
         "/assets/cou-tab-sprout-healing.jpg",
         "Cou Sprout Heart-Comfort and Healing 16-sticker preview sheet",
-        [soon("sprout-h-pay", "Payhip soon"), soon("sprout-h-booth", "BOOTH soon", "booth soon"), store()],
-        [note("sprout-h-pay", SOON_PAY), note("sprout-h-booth", SOON_BOOTH)])
+        [pay("https://payhip.com/b/EzL5v", "cou_page_sprout_healing", "Payhip US$0.99"),
+         soon("sprout-h-booth", "BOOTH soon", "booth soon"), store()],
+        [note("sprout-h-booth", SOON_BOOTH)])
     c2 = card(
-        "💕 NEW · 20 Dec 2026", "lilac",
+        "💕 NEW · live 20 Dec 2026", "lilac",
         "Cou Panda: Sprout Romance", "Cou Panda Sprout Romance Digital Sticker Pack · 16 PNGs",
         "Heart confession · Miss you · Sorry, forgive me · Pout hmph · Cozy hug · Sweet dreams · Date day · You are the best · Let us eat · Get home safe · Jealous · Love you · Look at me · Thank you · Hurry, waiting · My side",
-        'Regular US$2.99 · launch code <b>SPROUT99</b> → <span class="cou-99">US$0.99</span> (listing in progress)',
-        "LINE pack 26 being submitted · OGQ Vol.10 (Sprout Healing 16 + Sprout Romance 8 = 24 stickers) emailed",
+        'US$2.99 · launch code <b>ROMANCE99</b> → <span class="cou-99">US$0.99</span> (first 100 orders)',
+        "LINE pack 26 under review (審査待ち · sticker ID 50367508) · OGQ Vol.10 (Sprout Healing 16 + Sprout Romance 8 = 24 stickers) emailed",
         "/assets/cou-tab-sprout-romance.jpg",
         "Cou Panda Sprout Romance 16-sticker preview sheet",
-        [soon("sprout-r-pay", "Payhip soon"), soon("sprout-r-booth", "BOOTH soon", "booth soon"), store()],
-        [note("sprout-r-pay", SOON_PAY), note("sprout-r-booth", SOON_BOOTH)])
+        [pay("https://payhip.com/b/LrhbF", "cou_page_sprout_romance", "Payhip US$0.99"),
+         soon("sprout-r-booth", "BOOTH soon", "booth soon"), store()],
+        [note("sprout-r-booth", SOON_BOOTH)])
+    c3 = card(
+        "🌱 NEW · live 20 Dec 2026", "mint",
+        "Cou Sprout 365: Everyday &amp; Anniversary", "Cou Sprout 365 Digital Sticker Pack · 16 PNGs",
+        "Happy birthday cupcake · Perfect OK sign · Gatsaeng morning start · Weekend blanket burrito · Rainy day mood · Pass and promotion luck · Really?! Surprise! · Fighting! You can do it · Wait a moment please · Totally my style · Be rich! golden piggy · Let's go travel! · Beat the Monday blues · Good morning sunshine · My small happiness · Always thank you",
+        'US$2.99 · launch code <b>SPROUT365</b> → <span class="cou-99">US$0.99</span> (first 100 orders)',
+        "LINE pack 27 under review (審査待ち · sticker ID 50368009)",
+        "/assets/cou-tab-sprout-365.jpg",
+        "Cou Sprout 365 Everyday and Anniversary 16-sticker preview sheet",
+        [pay("https://payhip.com/b/BxSzZ", "cou_page_sprout_365", "Payhip US$0.99"),
+         soon("sprout-365-booth", "BOOTH soon", "booth soon"), store()],
+        [note("sprout-365-booth", SOON_BOOTH)])
     p_sprout = _panel(
         "cou-panel-sprout", "cou-tab-sprout", True,
-        "Two living sprouts on his head perk up with joy and lean in softly when you need comfort. Pick the feeling closest to your heart today.",
-        c1 + "\n" + c2,
-        '\n        <p class="cou-foot">🌱 Both Sprout editions show the two green leaves on top of Cou\'s head in every single sticker, bending into a heart or drooping gently to match the mood.</p>')
+        "Two living sprouts on his head perk up with joy and lean in softly when you need comfort. Pick the feeling closest to your heart today. Three Sprout packs are live on Payhip: Heart-Comfort &amp; Healing, Sprout Romance and Sprout 365.",
+        c1 + "\n" + c2 + "\n" + c3,
+        '\n        <p class="cou-foot">🌱 Every Sprout edition shows the two green leaves on top of Cou\'s head in every single sticker, bending into a heart or drooping gently to match the mood. Heart-Comfort &amp; Healing, Sprout Romance and Sprout 365 are live on Payhip.</p>')
 
     c_tokyo = card(
         "🇯🇵 Tokyo · live 20 Dec 2026", "mint",
@@ -349,6 +385,16 @@ def section_en():
         [pay("https://payhip.com/b/KrUJ6", "cou_page_dubai", "Payhip US$0.99"),
          soon("dubai-booth", "BOOTH soon", "booth soon"), store()],
         [note("dubai-booth", SOON_BOOTH)])
+    c_indo = card(
+        "🇮🇩 Indonesia · live 20 Dec 2026", "sun",
+        "Cou Panda Indonesia Ramadan &amp; Bali Hallyu Edition", "Cou Panda Indonesia Ramadan and Bali Hallyu Edition · 16 PNGs",
+        "Ramadan crescent lantern · Ramadan kolak takjil · Eid ketupat · Batik shirt · Nasi goreng · Chicken satay · Bali temple gate · Bali beach surf · Frangipani crown · Komodo dragon plush · Orangutan plush hug · Javanese coffee · Hallyu heart greeting · Rainbow cloud rest · Wayang kulit puppet · Becak ride",
+        'US$2.99 · launch code <b>INDO99</b> → <span class="cou-99">US$0.99</span> (first 100 orders)',
+        "LINE pack 28 under review (審査待ち · sticker ID 50368499) · five languages: 한국어 · English · 日本語 · 中文(繁體) · Bahasa Indonesia",
+        "/assets/cou-tab-indonesia.jpg", "Cou Panda Indonesia Ramadan and Bali Hallyu Edition 16-sticker preview sheet",
+        [pay("https://payhip.com/b/pt5v9", "cou_page_indonesia", "Payhip US$0.99"),
+         soon("indo-booth", "BOOTH soon", "booth soon"), store()],
+        [note("indo-booth", SOON_BOOTH)])
     travel_shorts = ('\n        <div class="cou-shorts">\n'
                      '          <h3>▶ Cou Panda Paradise · YouTube Shorts</h3>\n'
                      '          <p>Eight-second paradise clips of Cou flying above a rainbow cloud. Watch first, then pick the matching sticker pack above.</p>\n'
@@ -361,8 +407,8 @@ def section_en():
                      + '\n          </div>\n        </div>')
     p_travel = _panel(
         "cou-panel-travel", "cou-tab-travel", False,
-        "Cou travelled from the cherry blossom streets of Tokyo and the bamboo groves of Kyoto to Songkran in Thailand, the red lanterns of Jiufen and the desert of Dubai. Each city gets 16 sweet and lucky moments.",
-        c_tokyo + "\n" + c_kyoto + "\n" + c_thai + "\n" + c_dubai, travel_shorts)
+        "Cou travelled from the cherry blossom streets of Tokyo and the bamboo groves of Kyoto to Songkran in Thailand, the red lanterns of Jiufen, the desert of Dubai and Ramadan and Bali in Indonesia. Each country gets 16 sweet and lucky moments.",
+        c_tokyo + "\n" + c_kyoto + "\n" + c_thai + "\n" + c_dubai + "\n" + c_indo, travel_shorts)
 
     c_kpop = card(
         "🎤 K-POP · live 20 Dec 2026", "lilac",
@@ -441,9 +487,9 @@ def section_en():
     platform = '''    <div class="cou-platform" id="cou-platform-status">
       <h3>LINE · OGQ · Stipop review status <small style="font-weight:600;color:#8a7784;font-size:13px">(as of 20 December 2026, morning KST)</small></h3>
       <ul>
-        <li><b>LINE Creators Market</b> — 25 packs 審査待ち (under review) through Sprout Heart-Comfort (sticker ID 50367209); Sprout Romance is being submitted as pack 26.</li>
-        <li><b>Stipop Studio</b> — Reviewing: Office Reaction (30321) · Convenience Daily (30346) · Animated Everyday (30373) · Dubai Middle East (31101) · Thailand &amp; Taiwan, K-POP, K-Food and Sprout submissions follow in order.</li>
-        <li><b>NAVER OGQ Market</b> — Vol.8 (Dubai · Bangkok · Taipei, 24 stickers), Vol.9 (K-POP · K-Food, 24) and Vol.10 (Sprout, 24) were emailed to the store's NAVER mailbox on 20 December 2026; seven earlier packs are under review.</li>
+        <li><b>LINE Creators Market</b>: packs 25 to 28 are 審査待ち (under review): Sprout Heart-Comfort (50367209) · Sprout Romance (50367508) · Sprout 365 (50368009) · Indonesia (50368499). The 20 December editions also in review include Tokyo (50338452), Kyoto (50338655), Dubai &amp; Middle East (50365309), Thailand &amp; Taiwan (50365616), K-POP (50365815) and K-Food &amp; Mukbang (50366124).</li>
+        <li><b>Stipop Studio</b>: Reviewing: Office Reaction (30321) · Convenience Daily (30346) · Animated Everyday (30373) · Dubai Middle East (31101) · Thailand &amp; Taiwan (31109) · K-POP (31133) · K-Food, Sprout and Indonesia submissions follow in order.</li>
+        <li><b>NAVER OGQ Market</b>: Vol.8 (Dubai · Bangkok · Taipei, 24 stickers), Vol.9 (K-POP · K-Food, 24) and Vol.10 (Sprout, 24) were emailed to the store's NAVER mailbox on 20 December 2026; seven earlier packs are under review.</li>
       </ul>
       <p>None of these are on sale on those platforms until approved. Status details are kept on the <a href="/channels.html">channels page</a>.</p>
     </div>
