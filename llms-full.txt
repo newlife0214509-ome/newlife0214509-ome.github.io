@@ -745,3 +745,23 @@ The official pages were updated the same day: en-choseol.html (free banner), en-
 **5. 반영 페이지**
 
 - cou-stickers.html(29팩 · 탭 섹션에 세대별·일상 탭 + 카드 4종 · #cou-review-status 14:05) · index.html#cou(탭 섹션 + 밴드 신작 17종) · books.html#cou-sticker-packs-1220 · en-books.html#cou-sticker-packs-1220 · book-choseol.html#ost-bgm-1219 · en-choseol.html#ost-bgm-1219 · channels.html#sab-1220-morning · llms.txt · llms-full.txt
+
+### 2026-12-20 (5) · Gumroad 신규 라이브 5종(배경화면 30종 · 30초 감별 체크리스트 · 베트남 한글 교실 패키지 · 2027 플래너 · 군대·충성) · 스티커 현황 LINE 50팩 · Stipop 26팩 · OGQ Vol.1~24 발송 완료 · Vol.25 진행 중
+
+**1. Gumroad 신규 라이브 5종 (2026-12-20 · 이쪽 curl 200 · 공개 HTML is_published:true · 정가 → 런칭 코드 할인 · 첫 100명)**
+
+- 📱 Cou Panda Aesthetic Wallpapers: 30-Pack for iPhone, iPad & Desktop 4K https://gomgomhimusic.gumroad.com/l/cou-panda-aesthetic-wallpapers-30-pack · permalink hgarwm · 정가 $2.99 → WALL99 $0.99 ($2 off) · ZIP 16.7MB · Design > Graphics · Payhip에도 라이브(E76AB)
+- 🛠️ Used iPhone 30-Second Defect Check: Pocket Checklist + Notion Tracker (IMEI, Activation Lock, Parts History) https://gomgomhimusic.gumroad.com/l/used-iphone-30-second-defect-check · permalink iqude · 정가 $3.99 → CHECK99 $0.99 ($3 off) · ZIP 439KB · Payhip에도 라이브(SE69R)
+- 🇻🇳 Cou Panda Hangul Classroom Pack | 42p Student Worksheets + Teacher Guide | Vietnamese Edition https://gomgomhimusic.gumroad.com/l/cou-panda-hangul-classroom-pack-vietnamese · permalink klpunc · 정가 $14.99 → VNCLASS99 $9.99 ($5 off) · ZIP 2.9MB · Education > Classroom · Payhip에도 라이브(wmyIf)
+- 📓 2027 Cou Panda Digital Planner & Poem Diary: 56-Page Hyperlinked PDF for GoodNotes, iPad + 24 Stickers https://gomgomhimusic.gumroad.com/l/2027-cou-panda-digital-planner · permalink pjuzqp · 14:29 KST 게시 · 정가 $6.99 → PLAN2027 $2.99 ($4 off) · ZIP 9.1MB · Design > Graphics · Payhip에도 라이브(w6rWK)
+- 🪖 Cou Panda Pastel Military & Salute Digital Sticker Pack — 16 Kawaii PNGs https://gomgomhimusic.gumroad.com/l/cou-panda-pastel-military-salute-sticker-pack · permalink bgomwd · 14:40 KST 게시 · 정가 $2.99 → MILITARY99 $0.99 ($2 off) · ZIP 12.0MB · Design > Graphics · Payhip에도 라이브(9JMaV)
+
+**2. 스티커·이모티콘 심사 현황 (2026-12-20 14:55 기준)**
+
+- LINE Creators Market: **50팩 審査待ち** (12-20 35~50호 16팩 추가: 35호 2030 여성 직장인 50371503 · 36호 405060 가족 50371901 · 37호 1020 Z세대 50372563 · 38호 게이머 50372779 · 39호 쇼핑 50373015 · 40호 반려동물 집사 50373434 · 41호 힐링·딥슬립 50373656 · 42호 예스·노 50373871 · 43호 미안해·사과 50374106 · 44호 삐짐·화남 50374383 · 45호 오열·눈물 50374895 · 46호 굿모닝·굿나잇 50375144 · 47호 수줍·고마워 50375363 · 48호 주식·코인 50376824 · 49호 병원·검진 50377253 · 50호 드라이브·주차 50377477 · 오늘 30/30회 한도 소진 · 51호부터 12-21 00:00 리셋 뒤)
+- Stipop Studio: **26팩 Reviewing** (30321 · 30346 · 30373 · 31101 · 31109 · 31133 · 31158 · 31168 · 31182 · 31191 · 31205 · 31213 · 31223 · 31248 · 31266 Mexico · 31279 Sprout Humor · 31289 203040 Men's Moments · 31301 Office Woman · 31332 405060 Family Love · 31341 1020 Gen Z Moments · 31397 Clinic & Recovery(23차 14:16) · 31408 Drive & Parking(24차 14:25) · 31424 World Food Tour(25차 14:35) · 31433 Dessert & Eats(26차 14:43))
+- NAVER OGQ Market: **Vol.1~24 발송 완료 · Vol.25 발송 진행 중** (각 24종 · Vol.25 개발자·IT·AI 직장인 12 + 자취·집안일·분리수거 12 = 24종 · 승인된 팩 0)
+
+**3. 반영 페이지**
+
+- cou-stickers.html(29팩 표 군대·충성 Gumroad 링크 · 탭 2027 플래너·배경화면 Gumroad 버튼 · 디지털 팩 표 3종 Gumroad 링크 · #cou-review-status Stipop 26 · OGQ Vol.25) · index.html#cou(플래너·배경화면 Gumroad 버튼 · 밴드 2개 갱신) · books.html#cou-digital-packs-1219 · books.html#fixu-checklists-1219 · books.html#cou-vn-classroom-1220 · en-books.html · channels.html#sab-1220-morning(Gumroad 5행 추가) · channels.html#cou-sticker-reviews-1219 · ko-field-kit.html · en-iphone-repair.html · book-cou-vietnamese.html · en-cou-vietnamese.html · llms.txt · llms-full.txt · sitemap.xml

@@ -324,23 +324,25 @@ def section_ko():
          store()],
         [])
     c_planner = card(
-        "📒 2027 플래너 · 12/19 라이브", "mint",
+        "📒 2027 플래너 · Payhip · Gumroad 라이브", "mint",
         "2027 쿠우 디지털 플래너 &amp; 시 노트", "2027 Cou Panda Digital Planner &amp; Poem Diary · 56쪽 PDF + 스티커 24종",
         "2027 한국 공휴일이 반영된 월간·주간·일간 플래너 · 습관 트래커 · 『초설』 시 12편 수록 · 색칠 페이지 2쪽 · 메모 페이지 4쪽",
         'US$6.99 · 런칭 코드 <b>PLAN2027</b> → <span class="cou-99">US$2.99</span>',
-        None,
+        "Gumroad 12/20 14:29 KST 게시 <b>라이브</b> (US$6.99 → US$2.99) · Payhip 라이브",
         "/assets/cou-tab-planner.jpg", "2027 쿠우 디지털 플래너·시 노트 미리보기",
         [pay("https://payhip.com/b/w6rWK", "index_planner", "Payhip US$2.99"),
+         gum("https://gomgomhimusic.gumroad.com/l/2027-cou-panda-digital-planner", "index_planner_gumroad", "Gumroad US$2.99"),
          store()],
         [])
     c_wall = card(
-        "🖼 배경화면 · 12/19 라이브", "sun",
+        "🖼 배경화면 · Payhip · Gumroad 라이브", "sun",
         "쿠우 미적 배경화면 30종", "Aesthetic Wallpapers 30-Pack · iPhone · iPad · Desktop 4K",
         "파스텔 테마 10종 × 아이폰 1290×2796 · 아이패드 2048×2732 · 데스크톱 4K 3840×2160 · 잠금화면 시계 자리를 비워 둔 구성",
         'US$2.99 · 런칭 코드 <b>WALL99</b> → <span class="cou-99">US$0.99</span>',
-        None,
+        "Gumroad 12/20 게시 <b>라이브</b> (US$2.99 → US$0.99) · Payhip 라이브",
         "/assets/cou-tab-wallpapers.jpg", "쿠우 배경화면 30종 미리보기",
         [pay("https://payhip.com/b/E76AB", "index_wallpapers", "Payhip US$0.99"),
+         gum("https://gomgomhimusic.gumroad.com/l/cou-panda-aesthetic-wallpapers-30-pack", "index_wallpapers_gumroad", "Gumroad US$0.99"),
          store()],
         [])
     c_hub = card(
@@ -356,11 +358,11 @@ def section_ko():
         c_mega + "\n" + c_planner + "\n" + c_wall + "\n" + c_hub)
 
     platform = '''    <div class="cou-platform" id="cou-platform-status">
-      <h3>LINE · OGQ · Stipop 심사 현황 <small style="font-weight:600;color:#8a7784;font-size:13px">(2026-12-20 14:05 기준)</small></h3>
+      <h3>LINE · OGQ · Stipop 심사 현황 <small style="font-weight:600;color:#8a7784;font-size:13px">(2026-12-20 14:55 기준)</small></h3>
       <ul>
         <li><b>LINE Creators Market</b>: <b>50팩 심사 대기</b>(審査待ち). 12월 20일 35~50호를 하루 만에 더했습니다: 35호 2030 여성 직장인(50371503) · 36호 405060 가족(50371901) · 37호 1020 Z세대(50372563) · 38호 게이머·밤샘·야식(50372779) · 39호 쇼핑·플렉스·텅장(50373015) · 40호 반려동물 집사(50373434) · 41호 힐링·딥슬립(50373656) · 42호 예스·노·오케이·거절(50373871) · 43호 미안해·사과·화해(50374106) · 44호 삐짐·화남·투정(50374383) · 45호 오열·눈물·감동(50374895) · 46호 굿모닝·굿나잇(50375144) · 47호 수줍·고마워(50375363) · 48호 주식·코인·투자 희비(50376824) · 49호 병원·치과·검진(50377253) · 50호 드라이브·주차·안전운전(50377477). 같은 날 제출한 멕시코(50370155) · 새싹 유머·텐션(50370434) · 203040 남성(50371000) · 도쿄(50338452) · 교토(50338655) · 두바이·중동(50365309) · 태국·대만(50365616) · K-POP(50365815) · K-푸드(50366124) · 새싹 25~28호(50367209 · 50367508 · 50368009 · 50368499)도 심사 중. 오늘 일일 제출 한도 30/30회를 다 써 51호부터는 12월 21일 00:00 리셋 뒤 이어 올립니다</li>
-        <li><b>Stipop Studio</b>: <b>20팩 Reviewing</b> · Office Reaction(30321) · Convenience Daily(30346) · Animated Everyday(30373) · Dubai Middle East(31101) · Thailand &amp; Taiwan(31109) · K-POP(31133) · K-Food(31158) · Sprout Heart Comfort(31168) · Sprout Romance(31182) · Sprout 365 Everyday(31191) · Indonesia Ramadan(31205) · Brazil Carnival(31213) · Philippines Fiesta(31223) · Paris K-Beauty(31248) · Mexico(31266) · Sprout Humor(31279) · 203040 Men's Moments(31289) · Cou Sprout Office Woman(31301) · 405060 Family Love(31332) · 1020 Gen Z Moments(31341). 21~22차(반려동물·힐링) 제출 진행 중</li>
-        <li><b>NAVER OGQ Market</b>: <b>Vol.1~24 발송 완료</b>(각 24종). Vol.23 월드푸드·카페디저트 24종은 12월 20일 13:45 KST, Vol.24 생활케어·문화·우주 24종은 13:53 KST에 발송해 네이버 메일함(fulab@naver.com) 수신을 확인했습니다. 아직 승인된 팩은 없습니다</li>
+        <li><b>Stipop Studio</b>: <b>26팩 Reviewing</b> · Office Reaction(30321) · Convenience Daily(30346) · Animated Everyday(30373) · Dubai Middle East(31101) · Thailand &amp; Taiwan(31109) · K-POP(31133) · K-Food(31158) · Sprout Heart Comfort(31168) · Sprout Romance(31182) · Sprout 365 Everyday(31191) · Indonesia Ramadan(31205) · Brazil Carnival(31213) · Philippines Fiesta(31223) · Paris K-Beauty(31248) · Mexico(31266) · Sprout Humor(31279) · 203040 Men's Moments(31289) · Cou Sprout Office Woman(31301) · 405060 Family Love(31332) · 1020 Gen Z Moments(31341) · Clinic &amp; Recovery(31397) · Drive &amp; Parking(31408) · World Food Tour(31424) · Dessert &amp; Eats(31433)</li>
+        <li><b>NAVER OGQ Market</b>: <b>Vol.1~24 발송 완료 · Vol.25 발송 진행 중</b>(각 24종). Vol.23 월드푸드·카페디저트 24종은 12월 20일 13:45 KST, Vol.24 생활케어·문화·우주 24종은 13:53 KST에 발송해 네이버 메일함(fulab@naver.com) 수신을 확인했습니다. Vol.25는 개발자·IT·AI 직장인 12종 + 자취·집안일·분리수거 12종 = 24종입니다. 아직 승인된 팩은 없습니다</li>
       </ul>
       <p>심사가 끝나면 각 스토어에 차례로 공개됩니다. 자세한 현황은 <a href="/channels.html">공식 채널 페이지</a>에서 확인하실 수 있어요.</p>
     </div>
@@ -646,23 +648,25 @@ def section_en():
          store()],
         [])
     c_planner = card(
-        "📒 2027 Planner · live 19 Dec 2026", "mint",
+        "📒 2027 Planner · live on Payhip and Gumroad", "mint",
         "2027 Cou Panda Digital Planner &amp; Poem Diary", "56-Page Hyperlinked PDF + 24 Stickers",
         "12 monthly planners with 2027 Korean public holidays · weekly and daily pages · habit trackers · 12 CHOSEOL poem notes in Korean and English · 2 coloring pages · 4 note pages",
         'US$6.99 · launch code <b>PLAN2027</b> → <span class="cou-99">US$2.99</span>',
-        None,
+        "Gumroad <b>live</b> (published 20 Dec 2026 14:29 KST · US$6.99 → US$2.99) · Payhip live",
         "/assets/cou-tab-planner.jpg", "2027 Cou Panda Digital Planner and Poem Diary preview",
         [pay("https://payhip.com/b/w6rWK", "cou_page_planner", "Payhip US$2.99"),
+         gum("https://gomgomhimusic.gumroad.com/l/2027-cou-panda-digital-planner", "cou_page_planner_gumroad", "Gumroad US$2.99"),
          store()],
         [])
     c_wall = card(
-        "🖼 Wallpapers · live 19 Dec 2026", "sun",
+        "🖼 Wallpapers · live on Payhip and Gumroad", "sun",
         "Cou Panda Aesthetic Wallpapers 30-Pack", "iPhone · iPad · Desktop 4K",
         "10 pastel themes × 3 sizes: iPhone 1290×2796 (top kept clear for the lock-screen clock) · iPad 2048×2732 · Desktop 4K 3840×2160",
         'US$2.99 · launch code <b>WALL99</b> → <span class="cou-99">US$0.99</span>',
-        None,
+        "Gumroad <b>live</b> (published 20 Dec 2026 · US$2.99 → US$0.99) · Payhip live",
         "/assets/cou-tab-wallpapers.jpg", "Cou Panda Aesthetic Wallpapers 30-Pack preview",
         [pay("https://payhip.com/b/E76AB", "cou_page_wallpapers", "Payhip US$0.99"),
+         gum("https://gomgomhimusic.gumroad.com/l/cou-panda-aesthetic-wallpapers-30-pack", "cou_page_wallpapers_gumroad", "Gumroad US$0.99"),
          store()],
         [])
     c_hub = card(
@@ -678,11 +682,11 @@ def section_en():
         c_mega + "\n" + c_planner + "\n" + c_wall + "\n" + c_hub)
 
     platform = '''    <div class="cou-platform" id="cou-platform-status">
-      <h3>LINE · OGQ · Stipop review status <small style="font-weight:600;color:#8a7784;font-size:13px">(as of 20 December 2026, 14:05 KST)</small></h3>
+      <h3>LINE · OGQ · Stipop review status <small style="font-weight:600;color:#8a7784;font-size:13px">(as of 20 December 2026, 14:55 KST)</small></h3>
       <ul>
         <li><b>LINE Creators Market</b>: <b>50 packs under review (審査待ち)</b>. Packs 35 to 50 were added on 20 December 2026: 35 Office Woman (50371503) · 36 405060 Family (50371901) · 37 1020 Gen Z (50372563) · 38 Gamer &amp; All-Nighter (50372779) · 39 Shopping Haul &amp; Thrifty (50373015) · 40 Pet Butler (50373434) · 41 Healing &amp; Deep Sleep (50373656) · 42 Yes No OK Decline (50373871) · 43 Sorry &amp; Apology (50374106) · 44 Pout &amp; Grumpy (50374383) · 45 Crying &amp; Emotional (50374895) · 46 Good Morning &amp; Night (50375144) · 47 Shy &amp; Thank You (50375363) · 48 Stock &amp; Crypto (50376824) · 49 Clinic &amp; Checkup (50377253) · 50 Drive &amp; Parking (50377477). Also in review from the same day: Mexico (50370155) · Sprout Humor (50370434) · 203040 Men (50371000) · Tokyo (50338452) · Kyoto (50338655) · Dubai &amp; Middle East (50365309) · Thailand &amp; Taiwan (50365616) · K-POP (50365815) · K-Food &amp; Mukbang (50366124) and Sprout packs 25 to 28 (50367209 · 50367508 · 50368009 · 50368499). Today's 30 of 30 daily submissions are used; packs from 51 on follow after the midnight reset on 21 December 2026</li>
-        <li><b>Stipop Studio</b>: <b>20 packs Reviewing</b> · Office Reaction (30321) · Convenience Daily (30346) · Animated Everyday (30373) · Dubai Middle East (31101) · Thailand &amp; Taiwan (31109) · K-POP (31133) · K-Food (31158) · Sprout Heart Comfort (31168) · Sprout Romance (31182) · Sprout 365 Everyday (31191) · Indonesia Ramadan (31205) · Brazil Carnival (31213) · Philippines Fiesta (31223) · Paris K-Beauty (31248) · Mexico (31266) · Sprout Humor (31279) · 203040 Men's Moments (31289) · Office Woman (31301) · 405060 Family Love (31332) · 1020 Gen Z Moments (31341). Packs 21 and 22 (Pet Butler · Healing) are being submitted next</li>
-        <li><b>NAVER OGQ Market</b>: <b>Vol.1 to 24 sent</b> (24 stickers each). Vol.23 World Food &amp; Cafe Dessert was emailed on 20 December 2026 at 13:45 KST and Vol.24 Lifestyle Care &amp; Culture Space at 13:53 KST, both received in the store's NAVER mailbox (fulab@naver.com). No pack has been approved yet</li>
+        <li><b>Stipop Studio</b>: <b>26 packs Reviewing</b> · Office Reaction (30321) · Convenience Daily (30346) · Animated Everyday (30373) · Dubai Middle East (31101) · Thailand &amp; Taiwan (31109) · K-POP (31133) · K-Food (31158) · Sprout Heart Comfort (31168) · Sprout Romance (31182) · Sprout 365 Everyday (31191) · Indonesia Ramadan (31205) · Brazil Carnival (31213) · Philippines Fiesta (31223) · Paris K-Beauty (31248) · Mexico (31266) · Sprout Humor (31279) · 203040 Men's Moments (31289) · Office Woman (31301) · 405060 Family Love (31332) · 1020 Gen Z Moments (31341) · Clinic &amp; Recovery (31397) · Drive &amp; Parking (31408) · World Food Tour (31424) · Dessert &amp; Eats (31433)</li>
+        <li><b>NAVER OGQ Market</b>: <b>Vol.1 to 24 sent · Vol.25 being sent</b> (24 stickers each). Vol.23 World Food &amp; Cafe Dessert was emailed on 20 December 2026 at 13:45 KST and Vol.24 Lifestyle Care &amp; Culture Space at 13:53 KST, both received in the store's NAVER mailbox (fulab@naver.com). Vol.25 holds 24 stickers: 12 Developer &amp; IT Office plus 12 Home &amp; Chores. No pack has been approved yet</li>
       </ul>
       <p>None of these are on sale on those platforms until approved. Status details are kept on the <a href="/channels.html">channels page</a>.</p>
     </div>
