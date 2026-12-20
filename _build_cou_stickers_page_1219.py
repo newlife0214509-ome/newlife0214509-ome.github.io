@@ -1,15 +1,21 @@
 # -*- coding: utf-8 -*-
 """2026-12-19 16:30 회차 판매 돌파 — 쿠우 스티커팩 전용 공식 랜딩 페이지 `cou-stickers.html` 생성.
 
-- 12팩 표: Payhip·Gumroad 링크에 UTM 부착 (utm_source=official_site, utm_medium=referral,
-  utm_campaign=cou_stickers_page_1219, utm_content=cou-stickers)
+- 2026-12-20 개편: 12/20 라이브 6종(도쿄 sZyKo · 교토 874dF · 태국·대만 3sj8t · 두바이 KrUJ6 ·
+  K-POP y7SXR · K-푸드 ta876)을 18팩 표에 더하고, 상단에 쿠우 탄생 스토리 + 탭 섹션
+  (`_cou_tabs_1220.section_en()` — 새싹 감동·로맨스 / 세계여행 / K-한류·K-푸드 / 플래너·번들)을 넣는다.
+- 12팩 표·디지털 팩 표의 Payhip 링크에 UTM 부착 (utm_source=official_site, utm_medium=referral,
+  utm_campaign=cou_stickers_page_1219, utm_content=cou-stickers).
 - JSON-LD: ipad-cheonan.html의 Organization/LocalBusiness/WebSite 노드를 그대로 쓰고
-  WebPage(#person author) + ItemList(12팩) + BreadcrumbList를 더한다.
-- 멱등: 매번 같은 파일을 다시 만든다.
+  WebPage(#person author) + ItemList(18팩) + ItemList(2026-12-19 디지털 팩 3종) + BreadcrumbList를 더한다.
+- 멱등: 매번 같은 파일을 다시 만든다. (이전 패치가 넣었던 디지털 팩 절·Redbubble·핀 문단·탭 섹션을 모두 템플릿에 포함)
 """
-import io, json, os, re
+import io, json, os, re, sys
 
 D = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, D)
+from _cou_tabs_1220 import section_en
+
 BASE = "https://newlife0214509-ome.github.io"
 PERSON_ID = BASE + "/#person"
 PAGE = BASE + "/cou-stickers.html"
@@ -60,12 +66,34 @@ PACKS = [
     ("Cou Panda Kawaii Military &amp; Salute Sticker Pack — 16 PNGs",
      "Beret salute, helmet wave, mess tin ramen, choco pie, PX snack basket, night watch, discharge bouquet",
      "9JMaV", None, "MILITARY99"),
+    # --- 2026-12-20 라이브 6종 ---
+    ("Cou Panda Kawaii Tokyo Stroll &amp; Sweets Sticker Pack: 16 PNGs",
+     "Cherry blossom avenue walk, rolled crepe bite, Tokyo Tower night view, matcha parfait, retro streetcar window, tiny bookstore, caramel pudding, flower market bouquet, calico cat hello, sunset bench, strawberry shortcake, crescent moon night walk",
+     "sZyKo", None, "TOKYO99"),
+    ("Cou Panda Kawaii Kyoto Kimono &amp; Matcha Sticker Pack: 16 PNGs",
+     "Kimono bow, matcha teacup, three-color dango, torii walk, bamboo breath, nerikiri wagashi, paper umbrella, stone lane lookback, matcha ice cream, tatami nap, uji kintoki shaved ice, lantern evening, petal catching, yukata goldfish, moon night greeting",
+     "874dF", None, "KYOTO99"),
+    ("Cou Panda Thailand and Taiwan Lucky Edition Digital Sticker Pack: 16 Kawaii PNGs",
+     "Songkran water splash with a tiny rainbow, water gun fun, elephant pants, mango sticky rice, coconut with pink paper umbrella, lotus bloom, Muay Thai cheer, wai greeting · Jiufen red lanterns, bubble milk tea, night market chicken cutlet, sky lantern wish, lucky beckoning cat, golden tangerine, red envelope, lucky pouch",
+     "3sj8t", None, "LUCKY99"),
+    ("Cou Panda Dubai &amp; Middle East Digital Sticker Pack: 16 Kawaii PNGs",
+     "Coral supercar drift, Burj Khalifa selfie, rooftop cafe coffee, white thobe and keffiyeh welcome, camel ride, desert 4WD safari, falcon friend, gahwa and dates, Gold Souk treasure chest, luxury yacht, palm island hammock, fanous lantern, attar and incense, shukran thank-you, desert night stars",
+     "KrUJ6", None, "DUBAI99"),
+    ("Cou Panda K-POP Concert &amp; Lightstick Digital Sticker Pack: 16 Kawaii PNGs",
+     "Glow lightstick cheer, tears of joy, big heart pose, finger heart wink, ticketing success, concert goods shopping, photocard pull, idol stage dance, mic singing, ending fairy confetti, fan meeting autograph, slogan sing-along, encore shout, overnight queue, headphones loop, goods unboxing",
+     "y7SXR", None, "KPOP99"),
+    ("Cou Panda Global K-Food &amp; Mukbang Digital Sticker Pack: 16 Kawaii PNGs",
+     "Chimaek toast, buldak ramen fire breath, tteokbokki, samgyeopsal grill, lettuce wrap, fresh gimbap roll, bibimbap mix, bungeoppang, hotteok, strawberry bingsu, mango bingsu, dalgona candy, iced Americano and salt bread, kimchi jjigae, Korean corn dog cheese pull, full belly pat",
+     "ta876", None, "KFOOD99"),
 ]
 
-TITLE = "COU Panda Digital Sticker Packs — 12 packs for GoodNotes, iPad and chat | Gomgomhi"
-DESC = ("12 COU Panda digital sticker packs by Myeongeun Oh (Gomgomhi): a 38-sticker pack and eleven 16-sticker "
-        "seasonal editions — US$2.99 on Payhip and Gumroad, US$0.99 with the launch code at checkout. "
-        "Transparent PNG + white-border die-cut sets for GoodNotes, iPad and dark-mode chat.")
+# Gumroad 예약 출간(12월 20일 12:10 · 12:15 KST)은 겨울·군대 2종뿐이다.
+GUMROAD_SCHEDULED = {"WINTER99": "12:10", "MILITARY99": "12:15"}
+
+TITLE = "COU Panda Digital Sticker Packs — 18 packs for GoodNotes, iPad and chat | Gomgomhi"
+DESC = ("18 COU Panda digital sticker packs by Myeongeun Oh (Gomgomhi): a 38-sticker pack, eleven 16-sticker seasonal "
+        "editions and six new 20 December editions (Tokyo, Kyoto, Thailand & Taiwan, Dubai & Middle East, K-POP, K-Food) — "
+        "US$2.99 on Payhip, US$0.99 with the launch code at checkout. Transparent PNG + white-border die-cut sets.")
 OGIMG = BASE + "/assets/cou-sticker-pack-preview.png"
 
 rows = []
@@ -73,8 +101,10 @@ for name, inside, ph, gm, code in PACKS:
     pay = "https://payhip.com/b/%s?%s" % (ph, UTM)
     if gm:
         g = ('<a href="https://gomgomhimusic.gumroad.com/l/%s?%s" target="_blank" rel="noopener">Gumroad</a>' % (gm, UTM))
+    elif code in GUMROAD_SCHEDULED:
+        g = '<span style="color:#64748b">Gumroad: scheduled 20 Dec 2026, %s KST</span>' % GUMROAD_SCHEDULED[code]
     else:
-        g = '<span style="color:#64748b">Gumroad: scheduled 20 Dec 2026, %s KST</span>' % ("12:10" if code == "WINTER99" else "12:15")
+        g = '<span style="color:#64748b">Gumroad: not listed</span>'
     rows.append(
         '      <tr><td><strong>%s</strong></td><td>%s</td><td>US$2.99 · code <b>%s</b> → <b>US$0.99</b> (first 100 orders)</td>'
         '<td><a href="%s" target="_blank" rel="noopener">Payhip</a> · %s</td></tr>' % (name, inside, code, pay, g)
@@ -87,18 +117,28 @@ for i, (name, inside, ph, gm, code) in enumerate(PACKS, 1):
     items.append({"@type": "ListItem", "position": i, "name": nm,
                   "url": "https://payhip.com/b/%s" % ph})
 
+DIGITAL_1219 = [
+    ("Cou Panda All-in-One Mega Bundle: 2027 Digital Planner + Coloring & Hangul Sampler + 3 Sticker Packs (96 PNGs)", "1quLU"),
+    ("Cou Panda Aesthetic Wallpapers: 30-Pack for iPhone iPad & Desktop 4K", "E76AB"),
+    ("2027 Cou Panda Digital Planner & Poem Diary: 56-Page Hyperlinked PDF + 24 Stickers", "w6rWK"),
+]
+ditems = [{"@type": "ListItem", "position": i, "name": n, "url": "https://payhip.com/b/%s" % ph}
+          for i, (n, ph) in enumerate(DIGITAL_1219, 1)]
+
 webpage = {"@type": "WebPage", "@id": PAGE + "#webpage", "name": TITLE.split(" | ")[0],
            "inLanguage": "en", "isPartOf": {"@id": BASE + "/#website"},
            "about": {"@id": PAGE + "#stickers"},
            "author": {"@type": "Person", "@id": PERSON_ID, "name": "오명은", "alternateName": "곰곰히"}}
 itemlist = {"@type": "ItemList", "@id": PAGE + "#stickers", "name": "COU Panda Digital Sticker Packs",
             "numberOfItems": len(PACKS), "itemListElement": items}
+itemlist2 = {"@type": "ItemList", "@id": PAGE + "#digital-packs-1219", "name": "COU Panda digital packs (19 December 2026)",
+             "numberOfItems": len(DIGITAL_1219), "itemListElement": ditems}
 crumbs = {"@type": "BreadcrumbList", "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": BASE + "/"},
     {"@type": "ListItem", "position": 2, "name": "Book list", "item": BASE + "/en-books.html"},
     {"@type": "ListItem", "position": 3, "name": "COU Panda digital sticker packs", "item": PAGE},
 ]}
-ld = json.dumps({"@context": "https://schema.org", "@graph": [org, lb, site, webpage, itemlist, crumbs]},
+ld = json.dumps({"@context": "https://schema.org", "@graph": [org, lb, site, webpage, itemlist, itemlist2, crumbs]},
                 ensure_ascii=False, separators=(",", ":"))
 
 HTML = '''<!DOCTYPE html>
@@ -122,8 +162,9 @@ HTML = '''<!DOCTYPE html>
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/images/fixu-logo.jpg">
 <link rel="apple-touch-icon" href="/images/fixu-logo.jpg">
-<link rel="stylesheet" href="/assets/style.css?v=20261204a">
+<link rel="stylesheet" href="/assets/style.css?v=20261220a">
 <script type="application/ld+json">%(ld)s</script>
+<script defer src="/assets/cou-tabs.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -141,8 +182,11 @@ HTML = '''<!DOCTYPE html>
 <div class="wrap breadcrumb"><a href="/">Home</a> › <a href="/en-books.html">Books</a> › COU Panda digital sticker packs</div>
 <article class="wrap">
 
-<h1>COU Panda Digital Sticker Packs — 12 packs for GoodNotes, iPad and chat</h1>
-<p class="lead">Twelve digital sticker packs made from the COU Panda illustrations, released on 19 December 2026: the 38-sticker <b>Cou Panda Digital Sticker Pack</b> and eleven 16-sticker seasonal and everyday editions — Christmas, Oshogatsu (Japanese New Year), Office &amp; Toilet reactions, Convenience Store &amp; Daily, Lunar New Year &amp; Seollal, Chuseok, Spring Sakura Picnic, Summer Beach &amp; Fireworks, Autumn Maple &amp; Reading, Winter Snow &amp; Onsen and Military &amp; Salute. Each pack is <b>US$2.99</b> on Payhip and Gumroad; the launch code entered at checkout brings it to <b>US$0.99</b> (first 100 orders, one code per pack).</p>
+<h1>COU Panda Digital Sticker Packs — 18 packs for GoodNotes, iPad and chat</h1>
+<p class="lead">Eighteen digital sticker packs made from the COU Panda illustrations. The first twelve were released on 19 December 2026: the 38-sticker <b>Cou Panda Digital Sticker Pack</b> and eleven 16-sticker seasonal and everyday editions — Christmas, Oshogatsu (Japanese New Year), Office &amp; Toilet reactions, Convenience Store &amp; Daily, Lunar New Year &amp; Seollal, Chuseok, Spring Sakura Picnic, Summer Beach &amp; Fireworks, Autumn Maple &amp; Reading, Winter Snow &amp; Onsen and Military &amp; Salute. Six more 16-sticker editions went live on 20 December 2026: <b>Tokyo Stroll &amp; Sweets</b>, <b>Kyoto Kimono &amp; Matcha</b>, <b>Thailand &amp; Taiwan Lucky</b>, <b>Dubai &amp; Middle East</b>, <b>K-POP Concert &amp; Lightstick</b> and <b>Global K-Food &amp; Mukbang</b>. Each pack is <b>US$2.99</b> on Payhip; the launch code entered at checkout brings it to <b>US$0.99</b> (first 100 orders, one code per pack).</p>
+%(cou_tabs)s
+
+<h2 id="cou-packs-12">The original 12 COU Panda sticker packs (19 December 2026)</h2>
 <p style="margin:10px 0 0"><img src="/assets/cou-sticker-pack-preview.png" width="1200" height="800" loading="lazy" alt="Preview sheet of the 38-sticker Cou Panda digital sticker pack — 23 full-color and 15 color-your-own line-art panda stickers" style="max-width:100%;height:auto;border:1px solid #e2e8f0;border-radius:12px"></p>
 <div style="overflow-x:auto"><table class="tbl" style="min-width:640px">
   <thead><tr><th>Sticker pack</th><th>What's inside</th><th>Price · launch code</th><th>Buy</th></tr></thead>
@@ -150,15 +194,31 @@ HTML = '''<!DOCTYPE html>
 %(rows)s
   </tbody>
 </table></div>
-<p class="note" style="margin-top:12px">Prices and codes are as displayed on the live product pages on 19 December 2026 (checked 16:30 KST). Each pack holds transparent 1024 × 1024 px PNG stickers (300 dpi) plus a 512 px white-border die-cut set for dark-mode chat, with a preview sheet. The stickers carry no text, so they work in any language; the art is AI-generated, then cut out and cleaned by hand. Cou Panda is Myeongeun Oh's registered trademark character (Korean trademark registration no. 40-2407604). Links from this page carry UTM tags so the owner can see which page sends the visits.</p>
+<p class="note" style="margin-top:12px">Prices and codes are as displayed on the live product pages. The first 12 packs were checked on 19 December 2026 (16:30 KST) and the six new packs on 20 December 2026 (09:45 KST). Each pack holds transparent 1024 × 1024 px PNG stickers (300 dpi) plus a 512 px white-border die-cut set for dark-mode chat, with a preview sheet. The stickers carry no text, so they work in any language; the art is AI-generated, then cut out and cleaned by hand. Cou Panda is Myeongeun Oh's registered trademark character (Korean trademark registration no. 40-2407604). Links from this page carry UTM tags so the owner can see which page sends the visits.</p>
 
-<h2>Also submitted for review — not on sale yet (19 December 2026)</h2>
+<h2 id="cou-review-status">Also submitted for review — not on sale yet (20 December 2026)</h2>
 <ul>
-  <li><b>LINE Creators Market</b> — 13 packs 審査待ち (under review): the 12 still packs plus the animated <b>Cou Panda Animated Everyday</b> (16 APNG stickers, sticker ID 50335645, KRW 2,500+ tier).</li>
-  <li><b>Stipop Studio</b> — 3 packs Reviewing: Cou Panda Office Reaction (ID 30321 · US$0.99), Cou Panda Convenience Daily (ID 30346 · US$0.99) and Cou Panda Animated Everyday (ID 30373 · US$1.99).</li>
-  <li><b>NAVER OGQ Market</b> — seven 24-sticker packs (168 stickers: six still packs and the animated Cou Panda Animated Moments) under review.</li>
+  <li><b>LINE Creators Market</b> — 25 packs 審査待ち (under review) through <b>Cou Sprout: Heart-Comfort</b> (sticker ID 50367209); the new <b>Cou Panda: Sprout Romance</b> is being submitted as pack 26. The 20 December editions already in review include Tokyo (50338452), Kyoto (50338655), Dubai &amp; Middle East (50365309), Thailand &amp; Taiwan (50365616), K-POP (50365815) and K-Food &amp; Mukbang (50366124).</li>
+  <li><b>Stipop Studio</b> — Reviewing: Cou Panda Office Reaction (ID 30321 · US$0.99), Cou Panda Convenience Daily (ID 30346 · US$0.99), Cou Panda Animated Everyday (ID 30373 · US$1.99) and Cou Panda Dubai Middle East (ID 31101 · US$0.99); Thailand &amp; Taiwan, K-POP, K-Food and Sprout submissions follow in order.</li>
+  <li><b>NAVER OGQ Market</b> — Vol.8 (Dubai · Bangkok · Taipei, 24 stickers), Vol.9 (K-POP · K-Food, 24) and Vol.10 (Sprout Healing 16 + Sprout Romance 8 = 24) were emailed to the store's NAVER mailbox for the free listing flow on 20 December 2026; seven earlier 24-sticker packs (168 stickers) are under review.</li>
 </ul>
-<p class="note">None of these are on sale on those platforms until approved. Status details are kept on the <a href="/channels.html">channels page</a>.</p>
+<p class="note">None of these are on sale on those platforms until approved. Status details are kept on the <a href="/channels.html">channels page</a>, and the Korean story-and-tabs view of the whole Cou line is on the <a href="/#cou">main home page</a>.</p>
+
+<h2 id="cou-digital-packs-1219">More COU Panda digital packs: Mega Bundle, wallpapers and the 2027 planner (19 December 2026)</h2>
+<p class="lead">Three larger COU Panda downloads went live on Payhip on 19 December 2026: the <b>All-in-One Mega Bundle</b> (the 2027 planner, a 22-page coloring and Hangul sampler and three sticker packs in one 17.5 MB ZIP), the <b>Aesthetic Wallpapers 30-Pack</b> for iPhone, iPad and desktop 4K, and the <b>2027 Cou Panda Digital Planner &amp; Poem Diary</b> on its own. Each launch code is limited to 100 orders.</p>
+<div style="overflow-x:auto"><table class="tbl" style="min-width:640px">
+  <thead><tr><th>Product</th><th>What's inside</th><th>Price · launch code</th><th>Buy</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Cou Panda All-in-One Mega Bundle: 2027 Digital Planner + Coloring &amp; Hangul Sampler + 3 Sticker Packs (96 PNGs)</strong></td><td>56-page hyperlinked 2027 digital planner (A4 · 643 links) + 24 planner decor sticker designs as die-cut and plain PNG (48 files) + 22-page Coloring &amp; Hangul Sampler + 3 themed sticker packs (Cafe &amp; Oshikatsu · Christmas · Oshogatsu · 48 designs · 96 PNG) · 72 sticker designs and 144 PNG files in all · ZIP 17.5 MB · 150 files</td><td>US$9.99 · code <b>MEGA399</b> → <b>US$3.99</b> ($6 off · first 100 orders)</td><td><a href="https://payhip.com/b/1quLU?utm_source=official_site&amp;utm_medium=referral&amp;utm_campaign=cou_digital_packs_1219&amp;utm_content=cou-stickers" target="_blank" rel="noopener">Payhip</a></td></tr>
+    <tr><td><strong>Cou Panda Aesthetic Wallpapers: 30-Pack for iPhone iPad &amp; Desktop 4K</strong></td><td>10 pastel themes × 3 sizes: iPhone 10 JPG 1290×2796 (top kept clear for the lock-screen clock) · iPad 10 JPG 2048×2732 · Desktop 4K 10 JPG 3840×2160 · one preview sheet of all 30 · ZIP 16 MB</td><td>US$2.99 · code <b>WALL99</b> → <b>US$0.99</b> (first 100 orders)</td><td><a href="https://payhip.com/b/E76AB?utm_source=official_site&amp;utm_medium=referral&amp;utm_campaign=cou_digital_packs_1219&amp;utm_content=cou-stickers" target="_blank" rel="noopener">Payhip</a></td></tr>
+    <tr><td><strong>2027 Cou Panda Digital Planner &amp; Poem Diary: 56-Page Hyperlinked PDF + 24 Stickers</strong></td><td>56-page A4 hyperlinked planner: 12 monthly planners with 2027 Korean public holidays · weekly and daily pages · habit trackers · 12 CHOSEOL poem notes in Korean and English · 2 coloring pages · 4 note pages · 24 decor sticker designs (die-cut and plain PNG) · ZIP 9 MB</td><td>US$6.99 · code <b>PLAN2027</b> → <b>US$2.99</b> (first 100 orders)</td><td><a href="https://payhip.com/b/w6rWK?utm_source=official_site&amp;utm_medium=referral&amp;utm_campaign=cou_digital_packs_1219&amp;utm_content=cou-stickers" target="_blank" rel="noopener">Payhip</a></td></tr>
+  </tbody>
+</table></div>
+<p class="note" style="margin-top:12px">Prices and codes are as shown on the live Payhip pages, checked 19 December 2026 (21:10 KST). All three are instant digital downloads; the art is AI-generated and arranged by hand. Cou Panda is Myeongeun Oh's registered trademark character (Korean trademark registration no. 40-2407604).</p>
+<p class="note" id="redbubble-1219" style="margin-top:8px"><b>COU Panda print-on-demand goods on Redbubble</b> · ten designs are uploaded to the <a href="https://gomgomhi.redbubble.com" target="_blank" rel="noopener">gomgomhi Redbubble shop</a> for T-shirts, stickers, mugs, tote bags, phone cases and more. The shop page is live, but the account is in Redbubble's new-artist review (up to 5 business days), so nothing is listed for sale there yet. The ten designs will be linked here once the shop opens.</p>
+<p class="note" id="cou-pins-1219-2316" style="margin-top:12px"><b>Two new pins and a Japanese write-up (19 December 2026)</b> · two pins on the <a href="https://www.pinterest.com/myeongeuno/cou-panda-digital-stickers/" target="_blank" rel="noopener">Cou Panda Digital Stickers</a> board link straight to the digital packs above: <a href="https://www.pinterest.com/pin/286823070015436179/" target="_blank" rel="noopener">“Cou Panda All-in-One Mega Bundle: 2027 Digital Planner Coloring &amp; Hangul Sampler 3 Sticker Packs (96 PNGs)”</a> (US$9.99 · code <b>MEGA399</b> → US$3.99) and <a href="https://www.pinterest.com/pin/286823070015436209/" target="_blank" rel="noopener">“Cou Panda Aesthetic Wallpapers: 30-Pack for iPhone iPad &amp; Desktop 4K”</a> (US$2.99 · code <b>WALL99</b> → US$0.99). A Japanese walkthrough of the 2027 planner, the Mega Bundle and the wallpaper pack is on note.com: <a href="https://note.com/gomgomhi/n/n00d44e4e90a9" target="_blank" rel="noopener">クウの2027年手帳ができました。56ページのデジタルプランナーと壁紙30枚・オールインワンセットの使い方</a> (19 December 2026, 21:13 KST).</p>
+<p class="note" id="cou-pins-1219-2355" style="margin-top:12px"><b>Three more pins and a Japanese article (19 December 2026)</b> · three pins on the <a href="https://www.pinterest.com/myeongeuno/cou-panda-digital-stickers/" target="_blank" rel="noopener">Cou Panda Digital Stickers</a> board link to the 16-sticker editions above: <a href="https://www.pinterest.com/pin/286823070015438041/" target="_blank" rel="noopener">“Cou Panda Lunar New Year and Seollal sticker pack: 16 kawaii PNGs for US$0.99 with code LUNAR99”</a> (payhip.com/b/ZCl8B) · <a href="https://www.pinterest.com/pin/286823070015438079/" target="_blank" rel="noopener">“Cou Panda Military and Salute sticker pack: 16 pastel army PNGs for US$0.99 with code MILITARY99”</a> (payhip.com/b/9JMaV) · <a href="https://www.pinterest.com/pin/286823070015438125/" target="_blank" rel="noopener">“Cou Panda Chuseok and Hangawi sticker pack: 16 harvest moon PNGs for US$0.99 with code MOON99”</a> (payhip.com/b/1EF3m). The eighth Japanese note.com article previews the Japanese edition of CHOSEOL (Amazon.co.jp · 20 December 2026 09:05 KST), the Choseol OST BGM pack and the Tokyo and Kyoto sticker packs: <a href="https://note.com/gomgomhi/n/n35f292c4c3de" target="_blank" rel="noopener">明日12月20日9時5分。『初雪』132篇のなかから二篇と『初雪 OST』と東京・京都のクウのステッカー</a> (19 December 2026, 23:43 KST).</p>
+<p class="note" id="cou-pins-1220-0922" style="margin-top:12px"><b>Three paradise video pins and three YouTube Shorts (20 December 2026)</b> · the Cou Panda Paradise 9:16 clips are on YouTube Shorts (<a href="https://www.youtube.com/shorts/0B0e8v2QngU" target="_blank" rel="noopener">Dubai &amp; Middle East</a> · <a href="https://www.youtube.com/shorts/NZaPM1fJlvw" target="_blank" rel="noopener">Thailand &amp; Taiwan</a> · <a href="https://www.youtube.com/shorts/QRC15FbKVGU" target="_blank" rel="noopener">Korea K-POP</a>) and as video pins on <a href="https://www.pinterest.com/myeongeuno/cou-panda-digital-stickers/" target="_blank" rel="noopener">Cou Panda Digital Stickers</a>: <a href="https://www.pinterest.com/pin/286823070015446869/" target="_blank" rel="noopener">Dubai</a> · <a href="https://www.pinterest.com/pin/286823070015446918/" target="_blank" rel="noopener">Thailand &amp; Taiwan</a> (links to payhip.com/b/3sj8t · code LUCKY99) · <a href="https://www.pinterest.com/pin/286823070015446986/" target="_blank" rel="noopener">Korea K-POP</a>.</p>
 
 <h2>More</h2>
 <ul>
@@ -194,10 +254,11 @@ HTML = '''<!DOCTYPE html>
 </body>
 </html>
 '''
-for _k, _v in {"title": TITLE, "desc": DESC, "page": PAGE, "base": BASE, "ogimg": OGIMG, "ld": ld, "rows": rows_html}.items():
+for _k, _v in {"title": TITLE, "desc": DESC, "page": PAGE, "base": BASE, "ogimg": OGIMG,
+               "ld": ld, "rows": rows_html, "cou_tabs": section_en()}.items():
     HTML = HTML.replace("%(" + _k + ")s", _v)
 
 out = os.path.join(D, "cou-stickers.html")
 io.open(out, "w", encoding="utf-8", newline="\n").write(HTML)
 head = HTML.split("</head>")[0].encode()
-print("wrote", out, len(HTML.encode()), "bytes · head", len(head), "bytes")
+print("wrote", out, len(HTML.encode()), "bytes · head", len(head), "bytes · packs", len(PACKS))

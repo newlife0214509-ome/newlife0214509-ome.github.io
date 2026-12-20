@@ -147,3 +147,69 @@ footer.site li{margin-bottom:7px}
    태국어는 라틴 문자보다 글자 높이가 커서 기본 줄간격(1.35~1.5)에서는 첨자가 위 줄과 붙는다. */
 [lang="th"]{line-height:1.95;word-break:keep-all}
 .info-list [lang="th"],.tbl [lang="th"]{line-height:1.95}
+
+/* 2026-12-20: 쿠우(Cou) 탄생 스토리 + 탭 섹션 (index.html · cou-stickers.html 공용, cou- 접두사로 격리) */
+.cou-section{margin:30px 0 0;padding:38px 0 30px;background:radial-gradient(1200px 380px at 8% -10%,#ffe9f1 0,rgba(255,233,241,0) 60%),radial-gradient(1000px 420px at 100% 0,#e6f7ef 0,rgba(230,247,239,0) 62%),linear-gradient(180deg,#fffaf6 0,#ffffff 55%);border-top:1px solid #f1e4ea;border-bottom:1px solid #eef2f7}
+.cou-hero{display:grid;grid-template-columns:1.08fr .92fr;gap:28px;align-items:center;margin-bottom:26px}
+.cou-eyebrow{display:inline-block;background:#fff;border:1px solid #ffd3e2;color:#c2447a;font-weight:800;font-size:13px;padding:5px 12px;border-radius:999px;margin-bottom:12px}
+.cou-hero h2{font-size:29px;line-height:1.35;margin:0 0 12px;letter-spacing:-.5px;color:#3b2b35}
+.cou-story{margin:0 0 16px;color:#54444f;font-size:16.5px;line-height:1.85}
+.cou-chips{display:flex;flex-wrap:wrap;gap:7px;margin:0;padding:0;list-style:none}
+.cou-chips li{background:#fff;border:1px solid #e9e2ee;border-radius:999px;padding:5px 11px;font-size:13px;color:#6b5a67;font-weight:600}
+.cou-hero-img{border-radius:20px;overflow:hidden;border:1px solid #f3dbe5;box-shadow:0 16px 36px rgba(194,68,122,.14);background:#fff}
+.cou-hero-img img{width:100%;height:auto;display:block}
+.cou-tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 10px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.cou-tabs::-webkit-scrollbar{display:none}
+.cou-tab{flex:0 0 auto;border:1px solid #ecdde6;background:#fff;color:#5b4654;font-weight:800;font-size:15px;padding:11px 16px;border-radius:999px;cursor:pointer;font-family:inherit;transition:.16s;white-space:nowrap}
+.cou-tab:hover{border-color:#f0a9c4;background:#fff7fb}
+.cou-tab.is-active{background:linear-gradient(135deg,#ff8fb5,#b98af0);color:#fff;border-color:transparent;box-shadow:0 8px 20px rgba(185,138,240,.28)}
+.cou-tab:focus-visible{outline:3px solid #b98af0;outline-offset:2px}
+.cou-panel[hidden]{display:none}
+.cou-panel-lead{margin:6px 0 16px;color:#5f4e5a;font-size:16px}
+.cou-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.cou-card{display:flex;flex-direction:column;background:#fff;border:1px solid #f0e3ea;border-radius:18px;overflow:hidden;transition:.16s}
+.cou-card:hover{border-color:#f2b4cb;box-shadow:0 12px 28px rgba(194,68,122,.10);transform:translateY(-2px)}
+.cou-card-img{margin:0;background:#fdf6f9;border-bottom:1px solid #f5e8ee}
+.cou-card-img img{width:100%;height:auto;display:block;aspect-ratio:3/2;object-fit:cover}
+.cou-card-img.sq img{aspect-ratio:1/1;object-fit:cover}
+.cou-card-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.cou-badge{align-self:flex-start;font-size:12.5px;font-weight:800;color:#a63e6c;background:#fff0f6;border:1px solid #ffd3e2;border-radius:999px;padding:3px 10px}
+.cou-badge.mint{color:#1d7a5c;background:#eafaf2;border-color:#bfe8d6}
+.cou-badge.lilac{color:#6b46c1;background:#f3edff;border-color:#dfd0ff}
+.cou-badge.sun{color:#a16207;background:#fff7e0;border-color:#ffe29a}
+.cou-card h3{margin:0;font-size:18.5px;line-height:1.4;color:#33232d}
+.cou-card h3 small{display:block;font-size:13px;font-weight:600;color:#8a7784;margin-top:2px}
+.cou-card p{margin:0;color:#5b4a56;font-size:14.8px;line-height:1.7}
+.cou-card p.cou-price{margin-top:2px;font-weight:700;color:#3b2b35}
+.cou-card p.cou-price b{color:#c2447a}
+.cou-99{display:inline-block;background:#ff8fb5;color:#fff;font-weight:800;border-radius:8px;padding:1px 8px;margin-left:4px}
+.cou-card p.cou-status{font-size:13.5px;color:#6d5d69;background:#faf7fb;border:1px dashed #e3d7e6;border-radius:10px;padding:8px 10px}
+.cou-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:6px}
+.cou-btn{display:inline-flex;align-items:center;justify-content:center;gap:4px;border-radius:10px;padding:10px 14px;font-size:14px;font-weight:800;border:1px solid transparent;cursor:pointer;font-family:inherit;text-decoration:none;line-height:1.2}
+.cou-btn:hover{text-decoration:none}
+.cou-btn.pay{background:linear-gradient(135deg,#ff8fb5,#c78bf0);color:#fff;box-shadow:0 6px 16px rgba(199,139,240,.26)}
+.cou-btn.pay:hover{filter:brightness(1.05)}
+.cou-btn.pay.soon{background:#f6eef8;color:#8b6aa6;box-shadow:none;border-color:#e6d8ee}
+.cou-btn.booth{background:#fff;border-color:#ffc9a8;color:#b45309}
+.cou-btn.booth:hover{background:#fff7ed}
+.cou-btn.booth.soon{color:#9a7b5c;border-color:#ead9cb;background:#fcf9f6}
+.cou-btn.store{background:#fff;border-color:#c9d6ee;color:#1d4ed8}
+.cou-btn.store:hover{background:#eff5ff}
+.cou-card p.cou-booth-note{font-size:13px;color:#8a6d57;background:#fff8f1;border:1px solid #f7e2cf;border-radius:9px;padding:8px 10px}
+.cou-shorts{margin-top:18px;background:#fff;border:1px solid #f0e3ea;border-radius:18px;padding:16px 18px}
+.cou-shorts h3{margin:0 0 4px;font-size:17px;color:#33232d}
+.cou-shorts p{margin:0 0 12px;font-size:14px;color:#6d5d69}
+.cou-shorts-row{display:flex;gap:12px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+.cou-shorts-row::-webkit-scrollbar{display:none}
+.cou-short{flex:0 0 168px;text-decoration:none;color:#33232d;font-weight:700;font-size:14px}
+.cou-short img{width:168px;height:298px;object-fit:cover;border-radius:14px;border:1px solid #f0dbe6;display:block;margin-bottom:6px}
+.cou-short:hover img{box-shadow:0 8px 20px rgba(194,68,122,.18)}
+.cou-short span{display:block;line-height:1.4}
+.cou-platform{margin-top:20px;background:#fff;border:1px solid #e9e2ee;border-radius:16px;padding:16px 18px}
+.cou-platform h3{margin:0 0 8px;font-size:17px;color:#33232d}
+.cou-platform ul{margin:0 0 8px;padding-left:18px;color:#5b4a56;font-size:14.5px;line-height:1.7}
+.cou-platform b{color:#3b2b35}
+.cou-platform p{margin:0;font-size:14px;color:#6d5d69}
+.cou-foot{margin:16px 0 0;font-size:14.5px;color:#6d5d69}
+@media (max-width:900px){.cou-hero{grid-template-columns:1fr}.cou-grid{grid-template-columns:1fr}}
+@media (max-width:640px){.cou-hero h2{font-size:23px}.cou-card h3{font-size:17px}.cou-short{flex-basis:150px}.cou-short img{width:150px;height:266px}}
