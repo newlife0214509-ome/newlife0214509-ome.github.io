@@ -895,6 +895,7 @@ The official pages were updated the same day: en-choseol.html (free banner), en-
 
 - **note.com 제10~12기사** — https://note.com/gomgomhi/n/ndb009e7ba1f3 (제10 · 08:47 KST) · https://note.com/gomgomhi/n/ncd3302af4556 (제11 · 12:49 KST) · https://note.com/gomgomhi/n/n881470dd2c62 (제12 · 22:37 KST) — 이쪽 curl 전부 200
 - **dev.to 3편** — 4eak · m33 · 1ed3(id 5323832) — 이쪽 curl 전부 200 · https://newlife0214509-ome.github.io/channels.html#sab-1221-pm
+- **dev.to 쿠우 글** — https://dev.to/fixucheonan/six-free-coloring-pages-and-a-100-page-hangul-workbook-how-i-make-korean-learning-material-with-ibf (2026-12-22 04:13 KST · id 5331668 · 이쪽 @fixucheonan · 200 · 92,192B)
 - **Pinterest 13핀** (467447~473946) — 이쪽 curl 전부 200 · 크몽 #910599 보강(200)
 - **유페이퍼 13종 승인대기** — 엠대시(—) 제거 재판매신청(2026-12-21 14:50) · 예스24·교보 제휴사 재전송요청 반영 대기
 - **The Early Shelf** — CHOSEOL https://theearlyshelf.com/campaign-details?id=6b264ac386e549eb58edb4d0 · Field Kit https://theearlyshelf.com/campaign-details?id=6b25e0509a36e16a09a84f20 (구 /book/… 슬러그는 Book not found · 새 주소 curl 200 · 22,248B)
