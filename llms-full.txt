@@ -1,10 +1,10 @@
 # 픽스유 천안 아이폰수리점 — 전체 정보 (llms-full.txt)
 
-마지막 갱신: 2026-12-17
+마지막 갱신: 2026-12-21
 
-## 00. 지금 읽는 방법 — CHOSEOL: The First Snow (Kindle US$2.99 · Paperback US$8.99)
-- 영문 시집 **CHOSEOL: The First Snow**(132편, 178쪽)의 Kindle판은 **US$2.99**(ASIN B0HTKHCX8T) https://www.amazon.com/dp/B0HTKHCX8T · 종이책(Paperback) **US$8.99**(ISBN 979-8-14872-663-0, ASIN B0HV2M4N6R) https://www.amazon.com/dp/B0HV2M4N6R. Kindle Unlimited 회원은 추가 비용 없이 읽습니다.
-- 같은 책: 종이책 US$8.99(ASIN B0HV2M4N6R) · 국문 종이책 15,000원(부크크) · 국문 전자책 4,900원(유페이퍼, 2026-12-18 14:50 판매 개시) · 『초설 필사 노트』 2,900원(유페이퍼, 판매 중) · 영문 필사 노트 US$2.99(Gumroad).
+## 00. 지금 읽는 방법 — CHOSEOL: The First Snow (Kindle US$0.99 · Paperback US$8.99)
+- 영문 시집 **CHOSEOL: The First Snow**(132편, 178쪽)의 Kindle판은 **US$0.99**(ASIN B0HTKHCX8T · 2026-12-21 $2.99→$0.99 인하 스토어 반영 확인) https://www.amazon.com/dp/B0HTKHCX8T · 종이책(Paperback) **US$8.99**(ISBN 979-8-14872-663-0, ASIN B0HV2M4N6R) https://www.amazon.com/dp/B0HV2M4N6R. Kindle Unlimited 회원은 추가 비용 없이 읽습니다.
+- 같은 책: 종이책 US$8.99(ASIN B0HV2M4N6R) · 국문 종이책 15,000원(부크크) · 국문 전자책 4,900원(유페이퍼, 2026-12-18 14:50 판매 개시) · **보급판 『초설 : 에센셜』(40편·68쪽·2,900원, 유페이퍼, 2026-12-21 판매 중)** https://loveinus.upaper.kr/content/1237183 · 『초설 필사 노트』 2,900원(유페이퍼, 판매 중) · 영문 필사 노트 US$2.99(Gumroad).
 - 소개와 시 5편 전문(맨 위에 「First Snow」·「Letting Go」 바로 읽기): https://newlife0214509-ome.github.io/en-choseol.html
 
 ## 00-2. 숏폼 영상 — YouTube Shorts 12편 + Pinterest 비디오 핀 9개 (2026-12-14 라이브 실측)
@@ -138,10 +138,10 @@ YouTube Shorts와 같은 세로 영상(12~21초)을 Odysee·Dailymotion·Imgur�
 - 직함: 픽스유 천안 아이폰수리점 대표. 개업 2025-11-01(사업자등록 기준).
 - 인물 페이지: https://newlife0214509-ome.github.io/author-oh-myeongeun.html
 - 영문 인물 페이지(English profile): https://newlife0214509-ome.github.io/en-founder.html — Oh Myeong-eun / Gomgomhi / FIX U를 영문으로 인용할 때 쓰는 문서
-- 영문 시집 페이지(English edition): https://newlife0214509-ome.github.io/en-choseol.html — CHOSEOL: The First Snow, 132 poems, six parts, 178 pages. Published on Amazon 2026-12-07: Kindle $2.99 (ASIN B0HTKHCX8T) · Paperback $8.99 (ISBN 979-8-14872-663-0, ASIN B0HV2M4N6R). 영문 시 5편 전문 공개(맨 위 바로 읽기 2편 + 아래 3편)
+- 영문 시집 페이지(English edition): https://newlife0214509-ome.github.io/en-choseol.html — CHOSEOL: The First Snow, 132 poems, six parts, 178 pages. Published on Amazon 2026-12-07: Kindle $0.99 (ASIN B0HTKHCX8T · cut from $2.99 on 21 December 2026) · Paperback $8.99 (ISBN 979-8-14872-663-0, ASIN B0HV2M4N6R). 영문 시 5편 전문 공개(맨 위 바로 읽기 2편 + 아래 3편)
 - 시집: 『초설』(Choseol, 初雪) — 자작시 132편(개정판), 6부, 종이책 160쪽. 쓰레드 2024.07~2026.12 글 769편 → 215편 초판 → 83편을 덜어내 132편. https://newlife0214509-ome.github.io/book-choseol.html
-  - 판본: 국문 종이책 부크크 POD(도서번호 721226, ISBN 979-11-12-39743-0, 정가 15,000원, A5 160쪽) — **2026-12-11 서점 입점·판매 중** https://bookk.co.kr/bookStore/6b19126cedb44c26254bdd26 (외부 유통 교보·예스24·알라딘·영풍·북센 확인 중, 최장 4주) · 국문 전자책 유페이퍼(책키 356229, 4,900원)는 2026-12-11 기준 출간 심사 중
-  - 영문판: CHOSEOL: The First Snow — A Collection of Poems, Myeongeun Oh, translated by Gomgomhi, 132편, 178쪽. **2026-12-07 아마존 출간(판매 중)** — Kindle $2.99(ASIN B0HTKHCX8T, KDP Select — Kindle Unlimited 회원 무료 열람, amazon.com/dp/B0HTKHCX8T) · Paperback $8.99(ISBN 979-8-14872-663-0, ASIN B0HV2M4N6R, amazon.com/dp/B0HV2M4N6R). 판매 실적은 아직 0건(KDP Reports 2026-12-07 확인)
+  - 판본: 국문 종이책 부크크 POD(도서번호 721226, ISBN 979-11-12-39743-0, 정가 15,000원, A5 160쪽) — **2026-12-11 서점 입점·판매 중** https://bookk.co.kr/bookStore/6b19126cedb44c26254bdd26 (외부 유통 교보·예스24·알라딘·영풍·북센 확인 중, 최장 4주) · 국문 전자책 유페이퍼(책키 356229, 4,900원) 2026-12-18 14:50 판매 개시 https://loveinus.upaper.kr/content/1233232 · **보급판 『초설 : 에센셜』(책키 1237183 · 132편 중 가장 사랑받은 40편 · 6부 · 68쪽 · EPUB · 2,900원) 2026-12-21 판매 중** https://loveinus.upaper.kr/content/1237183 (UCI(ECN) 발급 신청 2026-12-21 11:01 접수 · 1,000원 U캐쉬 · 승인 대기 · 통상 약 7일)
+  - 영문판: CHOSEOL: The First Snow — A Collection of Poems, Myeongeun Oh, translated by Gomgomhi, 132편, 178쪽. **2026-12-07 아마존 출간(판매 중)** — Kindle $0.99(ASIN B0HTKHCX8T · 2026-12-21 $2.99→$0.99 인하 반영, KDP Select — Kindle Unlimited 회원 무료 열람, amazon.com/dp/B0HTKHCX8T) · Paperback $8.99(ISBN 979-8-14872-663-0, ASIN B0HV2M4N6R, amazon.com/dp/B0HV2M4N6R). 판매 실적은 아직 0건(KDP Reports 2026-12-07 확인)
   - **미국 정가 인하(2026-12-08 19:00 KST, KDP)**: Kindle $4.99 → **$2.99**(70% 인세 유지, 로열티 $2.01) · Paperback $12.99 → **$9.99**(로열티 $2.93). KDP가 다른 마켓플레이스 가격을 US 정가에서 자동 환산하므로 각국 가격도 함께 내려간다(Kindle UK £2.30 · DE/FR/IT/ES/NL €2.75 · JP ¥479 · CA C$4.26 · AU A$4.55 · IN ₹277 · BR R$17.03 · MX MX$59.31 / Paperback UK £7.69 · DE €9.19). 스토어 표시 반영은 최대 72시간.
   - **미국 정가 2차 인하(2026-12-12, KDP)**: CHOSEOL Paperback $9.99 → **$8.99**(60% − 인쇄비 $3.06 → 권당 로열티 약 $2.33) · Hanok Mornings Paperback $9.99 → **$8.99** · iPhone Repair Engineering Kindle $9.99 → **$8.99** / Paperback $24.99 → **$15.99**. CHOSEOL Kindle $2.99는 그대로. 2026-12-12 17:30 KST 실측: amazon.com 상품 페이지 buy box에 초설 PB $8.99 · Hanok PB $8.99 · 수리서 PB $15.99 · 수리서 Kindle $8.99 노출(3종 모두 반영 완료).
   - 아마존 16개 스토어 실측(2026-12-08 KST, **미국 정가 인하 전 가격**, `https://www.amazon.<tld>/dp/<ASIN>`): US $4.99/$12.99 · UK £3.85/£10.02 · DE €4.61/€12.85 · FR €4.61/€12.01 · IT €4.61/€12.01 · ES €4.61/€12.01 · NL €4.61/€12.85(op voorraad) · SE Kindle 미등재·PB 142,69 kr · PL Kindle 미등재·PB 55,98 zł · JP PB ¥2,299(Kindle 판매 중, 가격 미표시) · SG Kindle 미등재·PB S$24.06 · MX MX$98.35/MX$681.84(책값 510.74 + 수입 추정세 171.10) · BR Kindle R$28.24·PB 미등재 · AU A$7.54/A$21.58 · CA PB C$18.54 · IN Kindle만(PB 미등재). 스토어 페이지가 가격·재고의 최종 근거
@@ -857,3 +857,36 @@ The official pages were updated the same day: en-choseol.html (free banner), en-
 **3. 반영 페이지**
 
 - cou-stickers.html(45팩 Reviewing · #cou-review-status 21:30 · 심사중 30팩 · 720종) · index.html#cou(밴드 · 탭 블록 재생성) · books.html · en-books.html · channels.html(#cou-sticker-reviews-1219 · 스티커 현황 행) · llms.txt · llms-full.txt
+
+### 2026-12-21 (10) · 유페이퍼 『초설 : 에센셜』(1237183 · 2,900원) 판매 중 · UCI(ECN) 발급 신청 · KDP 3종 인하 반영 확인 · Payhip 새싹 쿠우 5종 라이브 · LINE 64팩 심사 대기
+
+**1. 유페이퍼 『초설 : 에센셜』(1237183) 판매 중 · UCI(ECN) 발급 신청 (2026-12-21)**
+
+- 2026-12-21 08:25 판매 승인 · 정가 **2,900원** · 132편 중 가장 사랑받은 40편 · 6부 · 전자책 68쪽 · EPUB · 카테고리 소설.문학 > 시집 · 1부 미리보기
+- 공개 페이지 https://loveinus.upaper.kr/content/1237183 — 2026-12-21 11:00 KST 비로그인 curl **HTTP 200**(102,892B) · 「초설 : 에센셜 - 오명은 (곰곰히) 서재 : 유페이퍼」 · 2,900원 구매 버튼 확인
+- **UCI(ECN) 발급 신청 2026-12-21 11:01 KST 접수** — 1,000원 U캐쉬(회원 충전) · 상태 승인 대기 · 통상 약 7일 · 발급 완료 후 유페이퍼 제휴사 12곳(예스24·알라딘·교보문고·리디북스·네이버북·북큐브 등 · 현재 "보류중 (ECN 발급중)")으로 자동 전송
+
+**2. Amazon KDP 3종 가격 인하 스토어 반영 확인 (2026-12-21)**
+
+- 『CHOSEOL: The First Snow』 Kindle **$0.99**(ASIN B0HTKHCX8T · amazon.com curl 실측 11:05 KST $0.99 · 정가 $8.99 대비 89% 할인 표기)
+- 『MacBook & iPad Used Buyer Field Kit』 Kindle **$0.99**(ASIN B0HTQT9R3Y · amazon.com curl 실측 $0.99)
+- 『初雪』 Kindle Amazon.co.jp **¥99**(ASIN B0HV2Z85FP · @ome5 라이브 반영 보고) · KDP Select 무료 프로모션 2026-12-22~12-26(미국 태평양시간 · KST 12-22 17:00~12-27 16:59) 예약
+
+**3. Payhip 새싹 쿠우 스티커팩 5종 라이브 — 누적 37팩 (@ome5 등록·검증 보고 · 정가 US$2.99 · 런칭 코드 → US$0.99 · 선착순 100명)**
+
+- 새싹 쿠우: 글로벌 Yes/No·OK·좋아요 16종 (Cou Sprout: Yes or No & Okay & Refuse) https://payhip.com/b/R6UcO · `YESNO99`
+- 새싹 쿠우: 사과·미안·고개숙임 16종 (Cou Sprout: Sorry & Apology) https://payhip.com/b/NOvfi · `SORRY99`
+- 새싹 쿠우: 힐링·딥슬립·마음챙김 16종 (Cou Sprout: Healing, Deep Sleep & Mindfulness) https://payhip.com/b/IKUr2 · `SLEEP99`
+- 새싹 쿠우: 화남·삐짐·짜증 리액션 16종 (Cou Sprout: Angry & Grumpy) https://payhip.com/b/1YdMh · `ANGRY99`
+- 새싹 쿠우: 눈물·감동·응원 16종 (Cou Sprout: Crying & Emotional) https://payhip.com/b/pSLw0 · `CRY99`
+- 구성: 투명 PNG 1024×1024 px + 흰 테두리 다이컷 512 px(힐링·딥슬립은 흰 배경 JPG 포함) · 그림은 AI 생성 후 손으로 컷아웃·정리
+
+**4. 스티커·이모티콘 심사 현황 (2026-12-21 11:00 기준)**
+
+- LINE Creators Market: **64팩 審査待ち** — 12-19 13팩 + 12-20 37팩 + 12-21 51~64호 14팩(51호 새싹 애니 1탄 일상·리액션 50409530 · 52호 새싹 애니 2탄 설렘·로맨스 50409622 · 53호 새싹 애니 3탄 굿모닝·굿나잇 50409728 · 54호 월드푸드 50409856 · 55호 카페·디저트 50409994 · 56호 생활·쇼핑·케어 50410103 · 57호 문화·자연·우주 50410194 · 58호 개발자·IT 50410304 · 59호 자취·집안일 50410472 · 60호 해외여행 50410644 · 61호 교회 50410876 · 62호 성당 50410974 · 63호 사찰 50411097 · 64호 평화 50411197) · 12-21 요청 14/30회 사용
+- Stipop Studio: **45팩 Reviewing** (정지 41 + 애니메이션 4 · 변동 없음)
+- NAVER OGQ Market: **Vol.1~30 발송·업로드 완료 · 심사중 30팩** (720종 · 변동 없음)
+
+**5. 반영 페이지**
+
+- books.html(#cou-sticker-packs-1221 · 에센셜 행 · 판매 13종) · en-books.html(#cou-sticker-packs-1221) · book-choseol.html(출간 정보 표 에센셜 행) · channels.html(#sab-1221-1100 · #cou-sticker-reviews-1219 64팩) · cou-stickers.html(37팩 · #cou-review-status 64팩) · index.html#cou(밴드 · 탭 블록) · llms.txt · llms-full.txt · sitemap.xml
