@@ -921,3 +921,13 @@ The official pages were updated the same day: en-choseol.html (free banner), en-
 - **Pinterest @myeongeuno 신규 3핀**(2026-12-22 오전 @ome5 게시 · 이쪽 비로그인 curl 200 · 1.43~1.48MB): https://www.pinterest.com/pin/286823070015485218/ 『初雪』 무료 프로모 예고 · https://www.pinterest.com/pin/286823070015485283/ B0HW6D8JR5 $6.99 · https://www.pinterest.com/pin/286823070015485395/ 크몽 #910599.
 - **크몽 #910599 수정 제출 완료·판매중 유지**(11:25 @ome5 보고 · 이쪽 curl 11:36 KST 200 · 184,996B): 제목 「부모님 폰 글씨 음량 사진 카톡 한 번에 정리(PDF)」 · STANDARD 10,000원 / DELUXE 29,000원 / PREMIUM 49,000원. title·meta description·JSON-LD lowPrice/highPrice는 아직 19,000원(크몽 갱신 대기).
 - 검증: `python3 work/validate_site.py work/gh-deploy` PROBLEMS 0 · channels.html#sab-1222-1130 · llms.txt (12) 절.
+### 2026-12-22 (3) 오후~밤 동기화 — 부크크 735504 최종 입점(7종) · 크몽 #950676 승인·판매중 · KDP K-Culture Calm(B0HX87M1MJ) 포함 12판본 전부 Live · 『初雪』 무료 프로모션 진행 중 · Awesome Gang 12/24 · listicle.fulinlabs 라이브 · 통합 사업부 JSON-LD
+
+- **부크크 735504 『쿠우와 함께하는 첫눈·겨울 한글 + 색칠』 전자책 최종 입점**(2026-12-22 16:47 @ome5 보고 · 이쪽 curl 08:00 KST 200 · 제목 확인): 4,900원 · ISBN 979-11-12-41452-6 · 판매 중 https://bookk.co.kr/bookStore/6b239c0b3fd9e72cbcc2d81a — 부크크 판매 7종(전자 2 + 종이 5).
+- **Amazon KDP 『K-Culture Calm』 Paperback(ASIN B0HX87M1MJ) Live** — $12.99 · 8.5×8.5 108쪽 · ISBN 9798154433881 · 12-22 16:33 KST 출간 완료 메일 · 21:52 KST 키워드 업데이트 재출간 완료 → KDP 12판본 전부 Live https://www.amazon.com/dp/B0HX87M1MJ
+- **크몽 #950676 『홈페이지 SEO AI 노출 진단』 승인·판매 중** — 99,000원~ · STANDARD 99,000 / DELUXE 250,000 / PREMIUM 350,000원 https://www.kmong.com/gig/950676 · 크몽 판매중 2건(#910599 · #950676).
+- **크몽 #910599** 3단 옵션 10,000 / 29,000 / 49,000원 · 12-23 08:00 KST 페이지 메타 「10,000원부터」 반영 확인 · 찜 128명.
+- **『初雪』(B0HV2Z85FP) 무료 프로모션 진행 중** — 12-22 17:00 ~ 12-27 16:59 KST · 17:07 KST ¥0 실측 · KDP Promotion Manager In Progress · Awesome Gang $0.00 무료 등재 12/24(목) 예정 · Sapphire Books 라이브 https://www.sapphirebooks.space/promo/165dd896-ac72-48d6-95b0-ba1126967b56
+- **listicle.fulinlabs.com/tools/fix-u 신규 라이브(dofollow)** — 2026-12-23 03:19 KST 야간 SEO·GEO 51회차 https://listicle.fulinlabs.com/tools/fix-u · index.html · channels.html #fixu sameAs 추가.
+- **통합 사업부 JSON-LD**(author-oh-myeongeun.html): Person #person 1개 · Organization #gomgomhi-studio / #gomgomhi-entertainment / #fixu · CreativeWorkSeries #cou-panda-ip(상표권 제40-2407604호) · founder/creator → #person.
+- 검증: `python3 work/validate_site.py work/gh-deploy` PROBLEMS 0 · channels.html#sab-1222-night · llms.txt (13) 절 · sitemap lastmod 2026-12-23.
