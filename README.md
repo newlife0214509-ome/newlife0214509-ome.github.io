@@ -8,7 +8,7 @@ ChatGPT·Claude·Grok·Gemini·Perplexity가 읽기 좋은 형태로 만든 **�
 | 책 | 판본 | 가격 | 구매 링크 |
 |---|---|---|---|
 | 『초설』(Choseol) 국문 시집 | 종이책(부크크) · 전자책(유페이퍼) | 15,000원 · 4,900원 | 심사 중 — [시집 페이지](https://newlife0214509-ome.github.io/book-choseol.html) |
-| *CHOSEOL: The First Snow* | Kindle · Paperback | US$2.99 · US$8.99 | <https://www.amazon.com/dp/B0HTKHCX8T> · <https://www.amazon.com/dp/B0HV2M4N6R> |
+| *CHOSEOL: The First Snow* | Kindle · Paperback | US$2.99 · US$9.99 | <https://www.amazon.com/dp/B0HTKHCX8T> · <https://www.amazon.com/dp/B0HV2M4N6R> |
 | 『초설 필사 노트』 | PDF (30편 필사) | 2,900원 | <https://loveinus.upaper.kr/content/1233889> |
 | *CHOSEOL — A Transcription Notebook* | Printable PDF | US$3.99 | <https://gomgomhimusic.gumroad.com/l/choseol-transcription-notebook> |
 | 『아이폰 수리 엔지니어링』 | 전자책(EPUB 2.0) | 9,900원 | <https://loveinus.upaper.kr/content/1233489> |
