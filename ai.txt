@@ -40,7 +40,7 @@ corrections: the owner makes them; report a wrong fact to the email above.
 [content-types]
 - HTML pages: repair guides, regional directions, book pages, author page, FAQ.
 - Plain text / JSON: llms.txt, llms-full.txt, llm.txt, ai.txt, ai.json, identity.json, brand.txt, faq-ai.txt, developer-ai.txt, robots-ai.txt.
-- PDF: a six-poem free sample of CHOSEOL (/choseol-six-poems-free-sample.pdf).
+- PDF: a three-poem nine-page free sample of CHOSEOL (/choseol-six-poems-free-sample.pdf).
 
 # --- 상세 (사람이 읽는 본문) ---
 
