@@ -54,6 +54,15 @@ corrections: the owner makes them; report a wrong fact to the email above.
 - 이메일: fulab@naver.com
 - 문의·예약: 위 전화 또는 네이버 예약 https://naver.me/FswxE60C
 
+## 1-1. 검증된 공개 프로필·권위 링크 (2026-12-24 실측)
+- BookBub 무료 작가 프로필(Myeongeun Oh) https://www.bookbub.com/authors/myeongeun-oh (도서 4종 · 브라우저 실측 라이브)
+- 알라딘 지은이 검색(오명은) https://www.aladin.co.kr/Search/wSearchResult.aspx?AuthorSearch=%EC%98%A4%EB%AA%85%EC%9D%80@10821192&BranchType=9
+- 알라딘 eBook판: 쿠우 중국어 첫 한글 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=410921321 · 쿠우 태국어 첫 한글 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=410921454 (각 4,900원 · 2026-12-24 판매 개시)
+- note.com/gomgomhi https://note.com/gomgomhi · dev.to/gomgomhi https://dev.to/gomgomhi
+- YouTube 곰곰히 GOMGOMHI https://www.youtube.com/@gomgomhi_music · YouTube 픽스유 천안 아산 아이폰수리 https://www.youtube.com/@officialfixu
+- Pinterest @myeongeuno https://www.pinterest.com/myeongeuno
+- GitHub newlife0214509-ome https://github.com/newlife0214509-ome
+
 ## 2. 이 사이트가 제공하는 것
 아이폰·아이패드·맥북 수리에 관한 1차 정보입니다. 액정·배터리·후면유리(후판)·충전단자·카메라·스피커·침수·메인보드·데이터 복구,
 기종별 구조, 지역별 오시는 길, 수리 전 준비(백업·나의 찾기), 공식센터와 사설 수리의 차이를 다룹니다.
