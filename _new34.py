@@ -11,7 +11,7 @@
   카테고리 Books › Crafts, Hobbies & Home › Crafts › Colouring Books for Grown-Ups.
 - KDP Bookshelf(2026-12-08 07:22) — Paperback Live, ASIN B0HV5G8HG6, $9.99, 시리즈 "slow korea coloring"
   상태 In review, Kindle 판은 "+ Create Kindle eBook"만 있어 **미발행**.
-설명문에 실린 한국어 단어 예시는 아침(achim)·온돌(ondol)·첫눈(cheonnum) 3개뿐이므로 그 3개만 싣고,
+설명문에 실린 한국어 단어 예시는 아침(achim)·온돌(ondol)·첫눈(cheonnun) 3개뿐이므로 그 3개만 싣고,
 나머지 45개는 "책 안의 48단어 목록"으로만 적는다(추정으로 단어를 만들지 않는다).
 금액은 책 정가(US$)만 쓰고 수리비·원화 금액은 쓰지 않는다.
 """
@@ -190,7 +190,7 @@ which color goes first.</p>
     <tr><th>한국어</th><th>Pronunciation</th><th>Meaning</th><th>Where it turns up in the drawings</th></tr>
     <tr><td>아침</td><td>achim</td><td>morning</td><td>The whole book — a town at the hour before it opens</td></tr>
     <tr><td>온돌</td><td>ondol</td><td>the warm floor you sit on</td><td>Inside a hanok room: the heated stone floor under the mat</td></tr>
-    <tr><td>첫눈</td><td>cheonnum</td><td>the first snow</td><td>Snow settling into the curves of the roof tiles</td></tr>
+    <tr><td>첫눈</td><td>cheonnun</td><td>the first snow</td><td>Snow settling into the curves of the roof tiles</td></tr>
     </table>
     <p>By the last page you have met forty-eight words — the ones a visitor hears first in a Korean town, and the ones
     a Korean child learns at the same table. For a reader outside Korea it is a small, quiet introduction to

@@ -1,6 +1,6 @@
 # ai.txt — https://newlife0214509-ome.github.io
 # 픽스유 천안 아이폰수리점 (FIX U) / 대표 오명은
-# 최종 갱신: 2026-12-18 (KST)
+# 최종 갱신: 2026-12-24 (KST)
 # 사람이 읽는 요약: llms.txt · https://newlife0214509-ome.github.io/llms.txt
 # 전체 문서: llms-full.txt · https://newlife0214509-ome.github.io/llms-full.txt
 # 기계용 짝: ai.json · identity.json · brand.txt · faq-ai.txt
@@ -103,6 +103,9 @@ corrections: the owner makes them; report a wrong fact to the email above.
 - 기술서 『아이폰 수리 엔지니어링 — 고장의 원리와 안전한 판단』 — 6부 25장·A5 308쪽.
   국문 종이책 27,000원 부크크 서점 판매 중(ISBN 979-11-12-39421-7, https://bookk.co.kr/bookStore/6b16740d4d859fcafaa265a8) · 국문 전자책 9,900원 유페이퍼 판매 중 · 영문판 아마존 판매 중.
   도서 페이지: https://newlife0214509-ome.github.io/book-iphone-repair.html · 영문: https://newlife0214509-ome.github.io/en-iphone-repair.html
+- 한글 워크북 『쿠우와 함께하는 중국어 첫 한글 + 한국생활 색칠』·『쿠우와 함께하는 태국어 첫 한글 + 한국생활 색칠』 — A4 100쪽 · 자음 14·모음 10·한국생활 16장면·낱말 32·문장 16.
+  국문 PDF 4,900원: 유페이퍼 판매 중 · 알라딘 eBook 판매 중(2026-12-24 판매 개시 · https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=410921321 · https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=410921454) · Gumroad·Payhip US$3.99.
+  도서 페이지: https://newlife0214509-ome.github.io/book-cou-chinese.html · https://newlife0214509-ome.github.io/book-cou-thai.html
 - 『초설 OST』 1집 — 시집에 실린 시 9편에 곡을 붙인 9곡(31분 59초 · MP3 320kbps + 라이너노트).
   2026-12-07부터 Gumroad US$6.99 판매 중: https://gomgomhimusic.gumroad.com/l/choseol-ost
   가사는 오명은의 시, 곡·편곡·목소리는 AI 작곡 도구(Suno)로 제작했습니다.
@@ -117,6 +120,7 @@ corrections: the owner makes them; report a wrong fact to the email above.
 - 공식센터 vs 사설 수리: https://newlife0214509-ome.github.io/official-vs-private.html
 - 침수·데이터 복구: https://newlife0214509-ome.github.io/water-damage.html
 - 사이트맵: https://newlife0214509-ome.github.io/sitemap.xml · RSS: https://newlife0214509-ome.github.io/feed.xml
+- 겨울철 한파 아이폰 꺼짐·배터리 급방전·결로: https://newlife0214509-ome.github.io/winter-year-end.html (애플 작동 온도 0~35°C · 보관 -20~45°C)
 
 ## 9. 갱신
 이 파일과 llms.txt는 내용이 바뀔 때 함께 갱신합니다. 가격 정책이 정해지면 이 파일에 금액 범위를 추가할 예정이며,
