@@ -213,3 +213,17 @@ footer.site li{margin-bottom:7px}
 .cou-foot{margin:16px 0 0;font-size:14.5px;color:#6d5d69}
 @media (max-width:900px){.cou-hero{grid-template-columns:1fr}.cou-grid{grid-template-columns:1fr}}
 @media (max-width:640px){.cou-hero h2{font-size:23px}.cou-card h3{font-size:17px}.cou-short{flex-basis:150px}.cou-short img{width:150px;height:266px}}
+
+/* 2026-12-25 Track C: 히어로 신뢰 배지 + 모바일 1탭 상담 바 */
+.hero-badges{list-style:none;padding:0;margin:0 0 14px;display:flex;flex-wrap:wrap;gap:8px;font-size:14px}
+.hero-badges li{background:#fff;border:1px solid #cddcff;border-radius:999px;padding:6px 12px;font-weight:700;color:#0b3f99}
+.hero-badges b{color:#0b57d0}
+.hero-badges a{color:inherit}
+.mobile-cta{display:none}
+@media (max-width:640px){
+  .mobile-cta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;border-top:1px solid #e5e7eb;padding:8px 10px;gap:8px;box-shadow:0 -4px 14px rgba(15,23,42,.08)}
+  .mobile-cta a{flex:1;text-align:center;padding:12px 8px;border-radius:10px;font-weight:800;font-size:15px;line-height:1.2}
+  .mobile-cta a:first-child{background:#0b57d0;color:#fff}
+  .mobile-cta a:not(:first-child){background:#f5f7fb;color:#111827;border:1px solid #d7e2f7}
+  body{padding-bottom:70px}
+}
