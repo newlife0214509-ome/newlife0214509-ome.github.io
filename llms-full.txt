@@ -1,6 +1,6 @@
 # 픽스유 천안 아이폰수리점 — 전체 정보 (llms-full.txt)
 
-마지막 갱신: 2026-12-25
+마지막 갱신: 2026-12-26
 
 ## 00. 지금 읽는 방법 — CHOSEOL: The First Snow (Kindle US$2.99 · Paperback US$9.99)
 - 영문 시집 **CHOSEOL: The First Snow**(132편, 178쪽)의 Kindle판은 **US$2.99**(ASIN B0HTKHCX8T · 2026-12-22 11:33 KST amazon.com $2.99 스토어 반영 확인 · 70% 인세) https://www.amazon.com/dp/B0HTKHCX8T · 종이책(Paperback) **US$9.99**(ISBN 979-8-14872-663-0, ASIN B0HV2M4N6R) https://www.amazon.com/dp/B0HV2M4N6R. Kindle Unlimited 회원은 추가 비용 없이 읽습니다.
@@ -81,7 +81,7 @@ YouTube Shorts와 같은 세로 영상(12~21초)을 Odysee·Dailymotion·Imgur�
 - 『초설』(Choseol), 국문 시집 — 시인 오명은(곰곰히, 픽스유 대표)의 자작시 132편·6부·종이책 160쪽. **종이책 15,000원, 2026-12-11 부크크 서점 판매 개시**(ISBN 979-11-12-39743-0, 도서번호 721226, POD 영업일 2~8일): https://bookk.co.kr/bookStore/6b19126cedb44c26254bdd26 · 전자책(유페이퍼 4,900원)은 심사 중. https://newlife0214509-ome.github.io/book-choseol.html
 - 『아이폰 수리 엔지니어링』, 국문 기술서 — 6부 25장·A5 308쪽. 전자책 9,900원 판매 중: [아이폰 수리 엔지니어링 전자책 9,900원](https://loveinus.upaper.kr/content/1233489)(책키 356487). 종이책 27,000원(부크크, ISBN 979-11-12-39421-7) 판매 중: https://bookk.co.kr/bookStore/6b16740d4d859fcafaa265a8
 - iPhone Repair Engineering: How iPhones Fail and How to Decide, 영문 기술서 — 25장·250쪽·ISBN 979-8-14935-557-0. Amazon KDP 판매 중(2026-12-09 시작) — Kindle US$8.99(ASIN B0HV891G4Q, https://www.amazon.com/dp/B0HV891G4Q) · Paperback US$15.99(ASIN B0HV8KN116, https://www.amazon.com/dp/B0HV8KN116).
-- Hanok Mornings: A Korean Coloring Book for Adults & Teens, 컬러링북 — 그림 48점·108쪽·8.5×8.5in·페이지마다 한국어 단어 하나. 아마존 영문판 종이책 US$8.99 판매 중(ASIN B0HV5G8HG6, ISBN 979-8-14981-591-3) https://www.amazon.com/dp/B0HV5G8HG6 · 국문판 종이책 16,900원 판매 중(부크크 도서번호 720159, ISBN 979-11-12-39595-5, A4 108쪽, 2026-12-10 판매 개시, 교보·예스24·알라딘·영풍문고·북센 유통 확인 중 최장 4주) https://bookk.co.kr/bookStore/6b17d221a9da38c97923d350 — 전자책판 없음. https://newlife0214509-ome.github.io/hanok-mornings.html
+- Hanok Mornings: A Korean Coloring Book for Adults & Teens, 컬러링북 — 그림 48점·108쪽·8.5×8.5in·페이지마다 한국어 단어 하나. 아마존 영문판 종이책 US$8.99 판매 중(ASIN B0HV5G8HG6, ISBN 979-8-14981-591-3) https://www.amazon.com/dp/B0HV5G8HG6 · 국문판 종이책 16,900원 판매 중(부크크 도서번호 720159, ISBN 979-11-12-39595-5, A4 108쪽, 2026-12-10 판매 개시, 교보·예스24·알라딘·영풍문고·북센 유통 확인 중 최장 4주) https://bookk.co.kr/bookStore/6b17d221a9da38c97923d350 — 전자책판 없음. https://newlife0214509-ome.github.io/hanok-mornings.html · English edition: https://newlife0214509-ome.github.io/en-hanok-mornings.html
 - 『초설 필사 노트』, 시집에서 고른 30편을 옮겨 적는 노트 — 국문 PDF 2,900원(2026-12-13 인하 승인·판매 중) https://loveinus.upaper.kr/content/1233889 (결제 즉시 내려받기) · 영문판 US$2.99 https://gomgomhimusic.gumroad.com/l/choseol-transcription-notebook
 - 『쿠우와 함께하는 한글 쓰기 + 색칠』, 아이를 위한 한글 워크북 — 판다 쿠우(COU)와 자음·모음을 획순대로 쓰고 색칠하는 100쪽. 영문·출력용 PDF판 US$3.99 판매 중 https://gomgomhimusic.gumroad.com/l/learn-hangul-color-cou-panda · 국문판은 부크크 종이책 15,900원(ISBN 979-11-12-39742-3, 2026-12-11 판매 개시, https://bookk.co.kr/bookStore/6b190c1c8220d02284b780a6)·부크크 전자책 4,900원(2026-12-16 판매 중, 도서번호 726346, ISBN 979-11-12-40380-3, https://bookk.co.kr/bookStore/6b19efc981187fc9717aafa4)·유페이퍼 4,900원(책키 1233946, 2026-12-15 판매 중).
 - 『쿠우와 함께하는 K-한류 크리스마스 한글 + 색칠』, 겨울 낱말로 배우는 한글 워크북 — 겨울 낱말 20개(산타·한복·트리·초롱·눈사람·붕어빵·호떡·군고구마·김밥·떡국·한옥·복주머니·경복궁·남산타워·태권도·부채·종·별·선물·새해)를 하루 한 장씩 읽고 쓰고 색칠하는 A4 31쪽 PDF, 4~7세(영문판 안내 4~9세). 국문 PDF 4,900원 판매 중 https://loveinus.upaper.kr/content/1234153 (유페이퍼, 2026-12-10 출간, 결제 즉시 내려받기·DRM 미적용) · 영문·출력용 PDF US$3.99 https://gomgomhimusic.gumroad.com/l/kwave-christmas-hangul-coloring · 공식 페이지 https://newlife0214509-ome.github.io/book-cou-kwave-christmas.html (영문 https://newlife0214509-ome.github.io/en-cou-kwave-christmas.html)
@@ -315,7 +315,7 @@ A. 시 132편은 오명은이 직접 쓴 것입니다. 표지와 삽화 6점, �
 천안·아산에서 오는 맥북 수리. 배터리 부풀음(하판·트랙패드 들뜸), 액정 파손, 액체 침수, 충전 불량, 키보드 불량을 다룹니다. 기종과 연식에 따라 부품 구조와 수급이 달라 접수 전에 모델명을 확인해 가능 여부와 예상 시간을 안내합니다. 배터리·액정·키보드 교체는 데이터와 무관합니다. 천안 불당동에서 차로 2~3분(1.5km) · 천안아산역 1번 출구 도보 약 7분(400m) · 건물 지하 4층까지 2시간 무료 주차. 상세: https://newlife0214509-ome.github.io/macbook.html
 
 ### 4-8. 보험 청구 서류
-여행자보험과 일상생활 배상책임보험 청구에 필요한 수리 서류를 발급합니다. 통신사 보험 청구는 해당하지 않습니다. 보험사와 상품마다 요구 서류가 달라, 보험사 안내 목록을 가지고 오시면 그에 맞춰 준비합니다. 보험금 지급 여부와 금액은 보험사가 결정합니다.
+여행자보험과 일상생활 배상책임보험 청구에 필요한 수리 서류를 발급합니다. 통신사 보험 청구는 해당하지 않습니다. 보험사와 상품마다 요구 서류가 달라, 보험사 안내 목록을 가지고 오시면 그에 맞춰 준비합니다. 보험금 지급 여부와 금액은 보험사가 결정합니다. 안내 페이지: https://newlife0214509-ome.github.io/insurance.html
 
 ### 4-9. 카메라 수리
 렌즈 유리 파손, 사진에 찍히는 검은 점·멍, 초점·손떨림 보정 불량, 전면 카메라·페이스 ID를 부위별로 확인합니다. 렌즈가 깨지면 파편과 먼지가 센서로 들어가므로 오래 두지 않는 편이 좋습니다. 기종에 따라 렌즈 유리만 교체할 수 있는 경우와 모듈까지 교체해야 하는 경우가 있습니다. 자세한 판단 기준: https://newlife0214509-ome.github.io/iphone-camera.html
@@ -338,6 +338,7 @@ A. 시 132편은 오명은이 직접 쓴 것입니다. 표지와 삽화 6점, �
 ### 4-15. 지역별 안내
 - 천안 불당동·신불당: https://newlife0214509-ome.github.io/buldang.html — 불당동 중심에서 차로 2~3분(1.5km 내외, 번영로→지하차도→광장로). 아이폰 액정·배터리 당일 수리, 지하 4층 2시간 무료 주차.
 - 배방·탕정: https://newlife0214509-ome.github.io/baebang-tangjeong.html — 매장이 있는 배방읍(광장로) 안내와 탕정면에서 오는 길. 탕정면 행정복지센터 기준 차로 약 13분(5.3km, 탕정면로→이순신대로→불당터널→고속철대로).
+- 배방읍·배방역: https://newlife0214509-ome.github.io/baebang.html — 매장이 있는 배방읍 안내. 배방역·읍내에서 차로 11~12분.
 - 천안아산역·펜타폴리스: https://newlife0214509-ome.github.io/cheonan-asan-station.html — 역 1번 출구 도보 약 7분(400m), 애플 공식 서비스센터(갤러리아 센터시티 9층, 도보 6분)와의 역할 차이, 여행 중 파손 대응.
 - 천안 쌍용동·백석동: https://newlife0214509-ome.github.io/ssangyong-baekseok.html — 쌍용동 중심에서 차로 약 3.6km·13분, 백석동 3.8km·11분 안팎(백석3로→시청로→광장로). 1호선 봉명역·쌍용역→아산역 2정거장(약 5분)+도보 약 9분.
 - 천안 두정동·성정동: https://newlife0214509-ome.github.io/dujeong.html — 두정역 6.7~7.2km·21~23분, 성정동 5.5~5.7km·19~20분 안팎(성정두정로→동서대로→시청로→광장로). 1호선 두정역→아산역 4정거장(약 12분)+도보 9분, 천안 시내버스 20번(천안아산역 방면).
