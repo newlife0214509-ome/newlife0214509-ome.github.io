@@ -64,6 +64,7 @@ User-agent: CCBot
 Allow: /
 
 Sitemap: https://newlife0214509-ome.github.io/sitemap.xml
+Sitemap: https://newlife0214509-ome.github.io/cheonan-asan-iphone-repair-guide/sitemap.xml
 # ai.txt: https://newlife0214509-ome.github.io/ai.txt
 # ai.json: https://newlife0214509-ome.github.io/ai.json
 # identity.json: https://newlife0214509-ome.github.io/identity.json

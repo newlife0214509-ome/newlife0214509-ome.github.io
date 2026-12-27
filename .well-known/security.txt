@@ -1,0 +1,5 @@
+# 픽스유 천안 아이폰수리점 — security contact (RFC 9116)
+Contact: mailto:sudombly.com@gmail.com
+Expires: 2027-12-20T00:00:00.000Z
+Preferred-Languages: ko, en, ja
+Canonical: https://newlife0214509-ome.github.io/.well-known/security.txt

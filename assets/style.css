@@ -284,3 +284,9 @@ table a{overflow-wrap:anywhere}
 .m-br{display:none}
 @media (max-width:640px){.brand .m-br{display:inline}}
 @media (max-width:380px){.hd:has(> .lang-dd){padding:8px 12px;column-gap:4px}}
+
+/* 2026-12-27 P0-5: cross-document View Transitions — same-origin page moves cross-fade
+   (Chrome/Edge 126+, Safari 18.2+, Firefox 162+). Reduced-motion users get instant navigation. */
+@media (prefers-reduced-motion: no-preference){
+  @view-transition { navigation: auto; }
+}
