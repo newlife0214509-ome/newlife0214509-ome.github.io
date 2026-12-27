@@ -241,3 +241,18 @@ main > section:not(.hero),.cou-section,.cou-card,main .faq{content-visibility:au
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
   .cou-card:hover{transform:none}
 }
+
+
+/* 2026-12-27: 정적 언어 전환 버튼 (KO | EN | JA · CSS만 · 외부 JS 0 · 헤더 6페이지) */
+.lang-switch{display:inline-flex;align-items:center;gap:1px;padding:2px;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:13px;font-weight:700;line-height:1;white-space:nowrap;flex:0 0 auto}
+.lang-switch a,.lang-switch span{display:inline-flex;align-items:center;justify-content:center;min-height:32px;padding:0 8px;border-radius:999px;color:var(--muted)}
+.lang-switch a:hover{background:var(--soft);text-decoration:none;color:var(--ink)}
+.lang-switch .on{background:#eaf1ff;color:var(--blue)}
+@media (max-width:640px){
+  /* 390px: 1행 브랜드+전화 / 2행 메뉴(가로 스크롤)+KO|EN|JA. 전환 버튼이 있는 헤더만 2열 그리드로 둔다. */
+  .hd:has(> .lang-switch){display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"brand call" "nav lang";column-gap:10px;row-gap:2px;align-items:center;padding-left:16px;padding-right:16px}
+  .hd:has(> .lang-switch) .brand{grid-area:brand}
+  .hd:has(> .lang-switch) .call{grid-area:call;justify-self:end;margin-left:0}
+  .hd:has(> .lang-switch) nav.main{grid-area:nav;width:auto;min-width:0;margin-left:0}
+  .hd:has(> .lang-switch) .lang-switch{grid-area:lang;justify-self:end;margin-left:0}
+}

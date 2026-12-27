@@ -124,4 +124,4 @@ Base URL: https://newlife0214509-ome.github.io
 - [developer-ai.txt — 사이트 구조·수정 요청](https://newlife0214509-ome.github.io/developer-ai.txt)
 - [robots-ai.txt — AI 크롤러 허용 목록](https://newlife0214509-ome.github.io/robots-ai.txt)
 - [channels.html — 공식 채널·교차검증 링크 전체](https://newlife0214509-ome.github.io/channels.html)
-- [sitemap.xml](https://newlife0214509-ome.github.io/sitemap.xml) — 전체 페이지 URL 108개 · [feed.xml](https://newlife0214509-ome.github.io/feed.xml) · [robots.txt](https://newlife0214509-ome.github.io/robots.txt)
+- [sitemap.xml](https://newlife0214509-ome.github.io/sitemap.xml) — 전체 페이지 URL 110개 · [feed.xml](https://newlife0214509-ome.github.io/feed.xml) · [robots.txt](https://newlife0214509-ome.github.io/robots.txt)

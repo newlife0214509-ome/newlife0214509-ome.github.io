@@ -1366,3 +1366,10 @@ A. 네. 전국 택배수리로 아이폰·아이패드·맥북의 액정·배터
 - `hasOfferCatalog` 12개 항목 URL = 이 문서의 12개 직링크와 동일 이름·동일 URL
 - 리뷰 수치: 네이버 플레이스 방문자 리뷰 134건 · 평균 ★4.96 (2026-12-25 실측)
 - 12종 표준 팩트 블록은 2026-12-25 실측 12페이지 · `faq.html` · `services.html` 과 같은 내용이다
+---
+
+## 12. 日本語ページ：ja-choseol.html · ja-author.html (2026-12-27 新設)
+
+- [初雪（チョソル）日本語ページ](https://newlife0214509-ome.github.io/ja-choseol.html)：詩人・オ・ミョンウン本人の自作詩から生まれた歌と詩集。『初雪: 静かな夜に届く 132の韓国詩』（韓日対訳・全132篇・6部・Kindle 328ページ・ASIN B0HV2Z85FP・Amazon.co.jp・定価 ¥99・KDP Select 登録・2026年12月20日 11:12 KST 配信開始）· 2026年12月27日 08:20 KST 時点 Amazon.co.jp 詩歌部門 無料タイトル 5位 · 『初雪 OST』9曲（31分59秒）· 新曲「高気圧（6,900ウォン分の晴れ）」（第5部136ページの自作詩「고기압」原文をそのまま歌詞に・2026-12-26 公開・YouTube Shorts 2TaQZKOtZGs・フルバージョン OX7t4-NfXx8）· 収録詩3篇（눈・고양이별・사랑의 문법）の韓国語原文と日本語訳全文 · 詩人プロフィールは ja-author.html。
+- [詩人オ・ミョンウン 日本語プロフィール](https://newlife0214509-ome.github.io/ja-author.html)：韓国・アサン（충남 아산시 배방읍）の iPhone 修理店 FIX U 代表、詩人・作家。ペンネーム 곰곰히（Gomgomhi）。事業部: Gomgomhi Studio（出版・文学・技術・教育）· Gomgomhi Entertainment（音源・OST・映像・キャラクターIP クウ・グッズ）· FIX U（修理）。統合カタログ: 詩集『初雪』（韓日対訳・韓国語版・英語版）· 『初雪 OST』9曲 · 新曲「高気圧」· Hanok Mornings · クウ（COU Panda）多言語ハングル＋ぬりえワークブック · クウ ステッカー · アイフォン修理技術書『아이폰 수리 엔지니어링』· 中古iPhone 実戦キット。
+- 言語切替: KO（book-choseol.html · author-oh-myeongeun.html）· EN（en-choseol.html · en-founder.html）· JA（ja-choseol.html · ja-author.html）· hreflang 相互参照 · 外部翻訳スクリプトなし（静的HTML）。
