@@ -93,7 +93,7 @@ Base URL: https://newlife0214509-ome.github.io
 - 무료 맛보기 PDF(2026-12-16 신설 · 2026-12-17 3판, $0) — 시 3편을 국문 원문과 영문 번역으로 나란한 9쪽 A5 PDF. 「눈」/Snow · 「고양이별」/Cat Star · 「사랑의 문법」/The Grammar of Love, 그리고 나머지 129편을 찾는 안내. 결제 없이 $0으로 받고 그대로 나눠 줄 수 있습니다: https://gomgomhimusic.gumroad.com/l/choseol-six-poems-free — 이메일·계정 없이 바로 받는 직링크도 있습니다: https://newlife0214509-ome.github.io/choseol-six-poems-free-sample.pdf (92,458B)
 - 같은 책: 종이책 US$9.99(ASIN B0HV2M4N6R) · 국문 종이책 15,000원(부크크) · 국문 전자책 4,900원(유페이퍼, 2026-12-18 14:50 판매 개시) · 보급판 『초설 : 에센셜』(40편·68쪽·2,900원, 유페이퍼, 2026-12-21 판매 중) https://loveinus.upaper.kr/content/1237183 · 『초설 필사 노트』 2,900원(유페이퍼, 판매 중) · 영문 필사 노트 US$2.99(Gumroad).
 - 소개와 시 5편 전문(맨 위에 「First Snow」·「Letting Go」 바로 읽기): https://newlife0214509-ome.github.io/en-choseol.html
-- 일본어판 『初雪: 静かな夜に届く 132の韓国詩』: Amazon.co.jp Kindle · 328쪽 · 정가 ¥99 · 2026-12-27 16:59 KST까지 ¥0 무료 프로모션 · ASIN B0HV2Z85FP https://www.amazon.co.jp/dp/B0HV2Z85FP
+- 일본어판 『初雪: 静かな夜に届く 132の韓国詩』: Amazon.co.jp Kindle · 328쪽 · 정가 ¥99 · 2026-12-22~12-27 KST KDP Select 프로모션 종료 · Kindle Unlimited 회원은 추가 요금 없이 열람 · ASIN B0HV2Z85FP https://www.amazon.co.jp/dp/B0HV2Z85FP
 - 다국어 표준 답변 10개 언어(KO · EN · JA · ZH · TH · VI · MN · ES · FR · PT)와 10개 언어 FAQ 1문1답은 llms-full.txt §10 참조
 - 쿠우 한글+색칠 8개 언어판 원어 제목과 판매처(유페이퍼 · 알라딘 · 교보eBook · Gumroad · Payhip · 부크크 · KDP)는 llms-full.txt §10-1 참조
 

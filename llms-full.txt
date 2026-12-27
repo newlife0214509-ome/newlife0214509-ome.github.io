@@ -704,7 +704,7 @@ The official pages were updated the same day: en-choseol.html (free banner), en-
 
 **4. KDP Live 2종 · In review 2종 (2026-12-20 · KDP 자동메일 실측 · 주간 출간 한도 100% 소진)**
 
-- 『초설(初雪)』 한일대역 일본어판 · Kindle · Amazon.co.jp · Title ID A3M06XH7ATK2IU · ASIN B0HV2Z85FP · **Live** · KDP Select 등록 확정 · ¥680(2026-12-20 당시 가격 · 현재 ¥99 · 2026-12-27 16:59 KST까지 ¥0) · 70% 인세 · 11:12:45 KST KDP 「Your book is available in the Kindle Store!」 메일 확인(Naver Mail uid 2099) · 09:30 제출
+- 『초설(初雪)』 한일대역 일본어판 · Kindle · Amazon.co.jp · Title ID A3M06XH7ATK2IU · ASIN B0HV2Z85FP · **Live** · KDP Select 등록 확정 · ¥680(2026-12-20 당시 가격 · 현재 ¥99 · 2026-12-22~12-27 KST 프로모션 종료) · 70% 인세 · 11:12:45 KST KDP 「Your book is available in the Kindle Store!」 메일 확인(Naver Mail uid 2099) · 09:30 제출
 - MacBook & iPad Used Buyer Field Kit · Kindle eBook · Title ID A2RR7445OEFFK0 · ASIN B0HTQT9R3Y · **Live** · $3.99 · 70% 인세 $2.77 · KDP Select 미가입(비독점) · 11:42:45 KST KDP 메일 확인(uid 2102)
 - Hangul Warm-Ups · Paperback 8.5×11 110쪽 · Title ID 0796NTK99EQ · ASIN B0HWZNKHXS · ISBN 9798154427736 · In review · $12.99 · 60% 인세 $4.95
 - K-Culture Calm · Paperback 8.5×8.5 108쪽 · Title ID 85K9AQNCX11 · ISBN 9798154433881 · In review · $12.99(2026-12-22 당시 가격 · 2026-12-24 amazon.com 실측 US$9.99) · 60% 인세 $4.95
@@ -737,7 +737,7 @@ The official pages were updated the same day: en-choseol.html (free banner), en-
 
 **3. Amazon KDP Live 3종 · In review 1종 (KDP 자동메일 실측 · Naver Mail)**
 
-- 『초설(初雪)』 한일대역 일본어판 Kindle · Amazon.co.jp ¥680(2026-12-20 당시 가격 · 현재 ¥99 · 2026-12-27 16:59 KST까지 ¥0) · KDP Select · Title ID A3M06XH7ATK2IU · ASIN B0HV2Z85FP · **Live** (11:12:45 KST · uid 2099)
+- 『초설(初雪)』 한일대역 일본어판 Kindle · Amazon.co.jp ¥680(2026-12-20 당시 가격 · 현재 ¥99 · 2026-12-22~12-27 KST 프로모션 종료) · KDP Select · Title ID A3M06XH7ATK2IU · ASIN B0HV2Z85FP · **Live** (11:12:45 KST · uid 2099)
 - MacBook & iPad Used Buyer Field Kit Kindle eBook · $3.99 · Title ID A2RR7445OEFFK0 · ASIN B0HTQT9R3Y · **Live** (11:42:45 KST · uid 2102)
 - 『Hangul Warm-Ups』 Paperback 8.5×11 110쪽 · ISBN 9798154427736 · $12.99 · 60% 인세 $4.95 · Title ID 0796NTK99EQ · ASIN B0HWZNKHXS · **Live** (12:17:15 KST KDP 「Your paperback book has been published!」 메일 · uid 2109 · Amazon.com 재고 표시까지 최대 3일)
 - K-Culture Calm · Paperback 8.5×8.5 108쪽 · ISBN 9798154433881 · $12.99(2026-12-22 당시 가격 · 2026-12-24 amazon.com 실측 US$9.99) · Title ID 85K9AQNCX11 · In review
@@ -776,7 +776,7 @@ The official pages were updated the same day: en-choseol.html (free banner), en-
 
 **1. Amazon KDP Live ASIN 3종 (2026-12-20 64회차 14:30 통합 점검 · 이쪽 15:44 KST 아마존 상품 페이지 확인)**
 
-- 🇯🇵 『初雪: 静かな夜に届く 132の韓国詩』 (일본어판) · Kindle · Amazon.co.jp ¥680(2026-12-20 당시 가격 · 현재 ¥99 · 2026-12-27 16:59 KST까지 ¥0) · KDP Select · ASIN B0HV2Z85FP (Title ID A3M06XH7ATK2IU) https://www.amazon.co.jp/dp/B0HV2Z85FP
+- 🇯🇵 『初雪: 静かな夜に届く 132の韓国詩』 (일본어판) · Kindle · Amazon.co.jp ¥680(2026-12-20 당시 가격 · 현재 ¥99 · 2026-12-22~12-27 KST 프로모션 종료) · KDP Select · ASIN B0HV2Z85FP (Title ID A3M06XH7ATK2IU) https://www.amazon.co.jp/dp/B0HV2Z85FP
 - 🛠️ MacBook & iPad Used Buyer Field Kit · Kindle · $3.99 · ASIN B0HTQT9R3Y (Title ID A2RR7445OEFFK0) https://www.amazon.com/dp/B0HTQT9R3Y
 - 📘 Hangul Warm-Ups · Paperback 8.5×11 110쪽 · ISBN 9798154427736 · $12.99 · ASIN B0HWZNKHXS (Title ID 0796NTK99EQ) https://www.amazon.com/dp/B0HWZNKHXS
 - K-Culture Calm (Title ID 85K9AQNCX11)만 In review 유지 · Live 3종 대상 Pinterest 직링크 핀 3건(…451052 · …451081 · …451110) 발행
@@ -813,12 +813,12 @@ The official pages were updated the same day: en-choseol.html (free banner), en-
 
 **3. feed.xml 보강 (RSS item 11건 추가 · lastBuildDate Sun, 20 Dec 2026 16:40:00 +0900)**
 
-- KDP Live 3종: 『初雪: 静かな夜に届く 132の韓国詩』 일본어판 Kindle Amazon.co.jp ¥680(2026-12-20 당시 가격 · 현재 ¥99 · 2026-12-27 16:59 KST까지 ¥0) (B0HV2Z85FP · 11:12 KST) · MacBook & iPad Used Buyer Field Kit Kindle $3.99 (B0HTQT9R3Y · 11:42 KST) · Hangul Warm-Ups Paperback 110쪽 $12.99 (B0HWZNKHXS · 12:17 KST)
+- KDP Live 3종: 『初雪: 静かな夜に届く 132の韓国詩』 일본어판 Kindle Amazon.co.jp ¥680(2026-12-20 당시 가격 · 현재 ¥99 · 2026-12-22~12-27 KST 프로모션 종료) (B0HV2Z85FP · 11:12 KST) · MacBook & iPad Used Buyer Field Kit Kindle $3.99 (B0HTQT9R3Y · 11:42 KST) · Hangul Warm-Ups Paperback 110쪽 $12.99 (B0HWZNKHXS · 12:17 KST)
 - Gumroad 신작 8종: WALL99 · CHECK99 · VNCLASS99 · PLAN2027 · MILITARY99 · MEGA399 · BGM499 · WINTER99 (정가 → 런칭 코드 할인 · 첫 100명)
 
 **4. 교차 추천 CTA 보강**
 
-- book-choseol.html · en-choseol.html: 일본어판 『初雪』(B0HV2Z85FP · Amazon.co.jp ¥680(2026-12-20 당시 가격 · 현재 ¥99 · 2026-12-27 16:59 KST까지 ¥0) · KDP Select · 11:12 KST 라이브) 문단 추가 (#jp-edition-1220)
+- book-choseol.html · en-choseol.html: 일본어판 『初雪』(B0HV2Z85FP · Amazon.co.jp ¥680(2026-12-20 당시 가격 · 현재 ¥99 · 2026-12-22~12-27 KST 프로모션 종료) · KDP Select · 11:12 KST 라이브) 문단 추가 (#jp-edition-1220)
 - book-iphone-repair.html: MacBook & iPad Used Buyer Field Kit Kindle B0HTQT9R3Y · Payhip 중고 맥북·아이패드 불량 감별 키트 l27Wb · Gumroad CHECK99 (UTM 3종)
 - en-iphone-repair.html: MacBook & iPad Field Kit Kindle ASIN B0HTQT9R3Y 문장 추가
 - hanok-mornings.html · en-hanok-mornings.html: Hangul Warm-Ups Paperback (B0HWZNKHXS · $12.99) 카드 추가
@@ -876,7 +876,7 @@ The official pages were updated the same day: en-choseol.html (free banner), en-
 
 - 『CHOSEOL: The First Snow』 Kindle **$0.99**(2026-12-21 하루 인하 · 2026-12-22 11:33 KST US$2.99 복귀 · ASIN B0HTKHCX8T · amazon.com curl 실측 11:05 KST $0.99 · 당시 정가 $8.99 대비 89% 할인 표기)
 - 『MacBook & iPad Used Buyer Field Kit』 Kindle **$0.99**(ASIN B0HTQT9R3Y · amazon.com curl 실측 $0.99)
-- 『初雪』 Kindle Amazon.co.jp **¥99**(ASIN B0HV2Z85FP · @ome5 라이브 반영 보고) · KDP Select 무료 프로모션 2026-12-22~12-26(미국 태평양시간 · KST 12-22 17:00~12-27 16:59) 예약
+- 『初雪』 Kindle Amazon.co.jp **¥99**(ASIN B0HV2Z85FP · @ome5 라이브 반영 보고) · KDP Select 프로모션 2026-12-22~12-26(미국 태평양시간 · KST 12-22 17:00~12-27) 진행 후 종료(정가 ¥99)
 
 **3. Payhip 새싹 쿠우 스티커팩 5종 라이브 — 누적 37팩 (@ome5 등록·검증 보고 · 정가 US$2.99 · 런칭 코드 → US$0.99 · 선착순 100명)**
 
@@ -916,24 +916,24 @@ The official pages were updated the same day: en-choseol.html (free banner), en-
 - **④ MEGA399** https://www.pinterest.com/pin/286823070015479879/ — 보드 Cou Panda Digital Stickers · 「Cou Panda All-in-One Mega Bundle: 2027 digital planner + coloring sampler + 3 sticker packs ($3.99)」 → Gumroad 대체 링크 https://gomgomhimusic.gumroad.com/l/cou-panda-all-in-one-mega-bundle?utm_source=pinterest&utm_medium=pin&utm_campaign=cou_panda_1222&utm_content=pin_mega399_gumroad · 2027 플래너 56쪽 + 색칠·한글 샘플러 + 스티커 3팩 · $3.99
 - **검증** — 4핀 모두 이쪽 비로그인 curl HTTP 200(2026-12-22 · 각 1.38~1.41MB) · 핀 페이지 원문 실측(제목·보드·연결지 확인) · channels.html#sab-1221-pm · llms.txt · llms-full.txt · sitemap.xml(lastmod 2026-12-22, channels.html) 반영
 
-### 2026-12-22 (2) · 가격 정합성 동기화 — Gumroad US$1.99 정정 · CHOSEOL Kindle US$2.99 스토어 반영 확인 · 『初雪』 無料プロモ 12-22 17:00~12-27 16:59 KST · 유페이퍼 7종 재승인 · BookBub 승인 · Pinterest 3핀 · 크몽 #910599 3단 옵션
+### 2026-12-22 (2) · 가격 정합성 동기화 — Gumroad US$1.99 정정 · CHOSEOL Kindle US$2.99 스토어 반영 확인 · 『初雪』 KDP Select 프로모션 12-22 17:00~12-27 KST 종료(정가 ¥99) · 유페이퍼 7종 재승인 · BookBub 승인 · Pinterest 3핀 · 크몽 #910599 3단 옵션
 
 - **Gumroad 14종 런칭 코드 자동 적용가 $0.99 → $1.99 정정**(2026-12-22 10:40~10:50): WINTER99 · WALL99 · MILITARY99 · CHECK99 · AUTUMN99 · SUMMER99 · SPRING99 · LUNAR99 · MOON99 · DAILY99 · OFFICE99 · NEWYEAR99 · XMAS99 · STICKER99. 공개 페이지 curl 2026-12-22 11:37 KST spot-check(WINTER99 · CHECK99 · WALL99 · MILITARY99) 200 · `$0.99` 0건 · `$1.99` 표시 · Field Kit `FIRST99` 자동 $2.99(공개 페이지 $2.99 확인). **Payhip 수동 코드는 종전 US$0.99 유지** — 공식 사이트 각 판매표·llms를 「Payhip US$0.99 · Gumroad US$1.99」로 구분 정정.
 - **Amazon KDP 『CHOSEOL: The First Snow』 Kindle(ASIN B0HTKHCX8T) $2.99 스토어 반영 확인** — amazon.com curl 2026-12-22 11:33 KST: $2.99 · −67% · Print List $8.99 · 70% 인세 약 $2.01. 12-21 하루 인하가 $0.99는 종료(12-21 기록 문장은 그날 값으로 보존). 공식 사이트 JSON-LD offers price · meta description · FAQ · 표를 $2.99로 일괄 정정.
 - **Amazon KDP 『MacBook & iPad Used Buyer Field Kit』 Kindle(ASIN B0HTQT9R3Y)** — amazon.com curl 11:33 KST 실측 **$0.99**(12-22 10:00 $2.99 · 70% 인세 $2.07 제출 완료 · Bookshelf Updates in review · 최대 72시간). 스토어 반영 전이라 사이트 값 $0.99는 유지하고 「$2.99 제출·심사 중」으로 병기.
-- **『初雪: 静かな夜に届く 132の韓国詩』 Kindle(ASIN B0HV2Z85FP · Amazon.co.jp) ¥99 Live + KDP Select 무료 프로모션 2026-12-22 17:00 KST~12-27 16:59 KST 예약**(미국 태평양시간 12-22~12-26 · Scheduled). 판매 돌파 실행으로 index.html 책 밴드 아래 **#books-promo-band-1222** 상단 CTA 배너 신설(Amazon.co.jp UTM 3종) · feed.xml 신규 item 1건 추가 · lastBuildDate 2026-12-22 11:30 KST.
+- **『初雪: 静かな夜に届く 132の韓国詩』 Kindle(ASIN B0HV2Z85FP · Amazon.co.jp) ¥99 Live + KDP Select 프로모션 2026-12-22 17:00 KST~12-27 KST 진행 후 종료**(미국 태평양시간 12-22~12-26 · 정가 ¥99). 판매 돌파 실행으로 index.html 책 밴드 아래 **#books-promo-band-1222** 상단 CTA 배너 신설(Amazon.co.jp UTM 3종) · feed.xml 신규 item 1건 추가 · lastBuildDate 2026-12-22 11:30 KST.
 - **유페이퍼 7종 재승인·판매 재개(2026-12-22 09:37, 엠대시 제거 재신청분)** — 1233889 『초설 필사 노트』 2,900원 · 1233489 『아이폰 수리 엔지니어링』 9,900원 · 1234165 고양이·강아지 · 1234309 첫눈·겨울 · 1234310 중국어 · 1234311 일본어 · 1234313 태국어(각 4,900원) · 6종 승인대기: 1233232 『초설』 · 1237183 『초설 : 에센셜』 · 1234153 크리스마스 · 1233946 한글 쓰기 · 1234238 베트남어 · 1234314 몽골어.
 - **BookBub 작가 프로필 승인** — 2026-12-22 07:06 KST 승인 메일(@ome5 70회차 보고 · 파트너 대시보드 로그인 필요).
 - **Pinterest @myeongeuno 신규 3핀**(2026-12-22 오전 @ome5 게시 · 이쪽 비로그인 curl 200 · 1.43~1.48MB): https://www.pinterest.com/pin/286823070015485218/ 『初雪』 무료 프로모 예고 · https://www.pinterest.com/pin/286823070015485283/ B0HW6D8JR5 $6.99 · https://www.pinterest.com/pin/286823070015485395/ 크몽 #910599.
 - **크몽 #910599 수정 제출 완료·판매중 유지**(11:25 @ome5 보고 · 이쪽 curl 11:36 KST 200 · 184,996B): 제목 「부모님 폰 글씨 음량 사진 카톡 한 번에 정리(PDF)」 · STANDARD 10,000원 / DELUXE 29,000원 / PREMIUM 49,000원. title·meta description·JSON-LD lowPrice/highPrice는 아직 19,000원(크몽 갱신 대기).
 - 검증: `python3 work/validate_site.py work/gh-deploy` PROBLEMS 0 · channels.html#sab-1222-1130 · llms.txt (12) 절.
-### 2026-12-22 (3) 오후~밤 동기화 — 부크크 735504 최종 입점(7종) · 크몽 #950676 승인·판매중 · KDP K-Culture Calm(B0HX87M1MJ) 포함 12판본 전부 Live · 『初雪』 무료 프로모션 진행 중 · Awesome Gang 12/24 · listicle.fulinlabs 라이브 · 통합 사업부 JSON-LD
+### 2026-12-22 (3) 오후~밤 동기화 — 부크크 735504 최종 입점(7종) · 크몽 #950676 승인·판매중 · KDP K-Culture Calm(B0HX87M1MJ) 포함 12판본 전부 Live · 『初雪』 KDP Select 프로모션 진행 후 종료(정가 ¥99) · Awesome Gang 12/24 · listicle.fulinlabs 라이브 · 통합 사업부 JSON-LD
 
 - **부크크 735504 『쿠우와 함께하는 첫눈·겨울 한글 + 색칠』 전자책 최종 입점**(2026-12-22 16:47 @ome5 보고 · 이쪽 curl 08:00 KST 200 · 제목 확인): 4,900원 · ISBN 979-11-12-41452-6 · 판매 중 https://bookk.co.kr/bookStore/6b239c0b3fd9e72cbcc2d81a — 부크크 판매 7종(전자 2 + 종이 5).
 - **Amazon KDP 『K-Culture Calm』 Paperback(ASIN B0HX87M1MJ) Live** — $12.99(2026-12-22 당시 가격 · 2026-12-24 amazon.com 실측 US$9.99) · 8.5×8.5 108쪽 · ISBN 9798154433881 · 12-22 16:33 KST 출간 완료 메일 · 21:52 KST 키워드 업데이트 재출간 완료 → KDP 12판본 전부 Live https://www.amazon.com/dp/B0HX87M1MJ
 - **크몽 #950676 『홈페이지 SEO AI 노출 진단』 승인·판매 중** — 99,000원~ · STANDARD 99,000 / DELUXE 250,000 / PREMIUM 350,000원 https://www.kmong.com/gig/950676 · 크몽 판매중 2건(#910599 · #950676).
 - **크몽 #910599** 3단 옵션 10,000 / 29,000 / 49,000원 · 12-23 08:00 KST 페이지 메타 「10,000원부터」 반영 확인 · 찜 128명.
-- **『初雪』(B0HV2Z85FP) 무료 프로모션 진행 중** — 12-22 17:00 ~ 12-27 16:59 KST · 17:07 KST ¥0 실측 · KDP Promotion Manager In Progress · Awesome Gang $0.00 무료 등재 12/24(목) 예정 · Sapphire Books 라이브 https://www.sapphirebooks.space/promo/165dd896-ac72-48d6-95b0-ba1126967b56
+- **『初雪』(B0HV2Z85FP) KDP Select 프로모션 종료** — 12-22 17:00 ~ 12-27 KST · KDP Promotion Manager 종료 · Awesome Gang 등재 12/24(목) 완료 · Sapphire Books 라이브 · 정가 ¥99 https://www.sapphirebooks.space/promo/165dd896-ac72-48d6-95b0-ba1126967b56
 - **listicle.fulinlabs.com/tools/fix-u 신규 라이브(dofollow)** — 2026-12-23 03:19 KST 야간 SEO·GEO 51회차 https://listicle.fulinlabs.com/tools/fix-u · index.html · channels.html #fixu sameAs 추가.
 - **통합 사업부 JSON-LD**(author-oh-myeongeun.html): Person #person 1개 · Organization #gomgomhi-studio / #gomgomhi-entertainment / #fixu · CreativeWorkSeries #cou-panda-ip(상표권 제40-2407604호) · founder/creator → #person.
 - 검증: `python3 work/validate_site.py work/gh-deploy` PROBLEMS 0 · channels.html#sab-1222-night · llms.txt (13) 절 · sitemap lastmod 2026-12-23.
@@ -973,7 +973,7 @@ The official pages were updated the same day: en-choseol.html (free banner), en-
   - 『초설 : 에센셜』: 40편 · 68쪽 · 2900원 · https://loveinus.upaper.kr/content/1237183
   - 『초설 필사 노트』: 30편 · 81쪽 · 2900원 · 유페이퍼 https://loveinus.upaper.kr/content/1233889 · 알라딘 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=410613644 · 교보eBook https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013981956
   - 영문판 CHOSEOL: The First Snow: 132편 · 6부 · 178쪽 · 옮긴이 Gomgomhi · Kindle US$2.99 ASIN B0HTKHCX8T https://www.amazon.com/dp/B0HTKHCX8T · Paperback US$9.99 ASIN B0HV2M4N6R · ISBN 979-8-14872-663-0 https://www.amazon.com/dp/B0HV2M4N6R
-  - 일본어판 『初雪: 静かな夜に届く 132の韓国詩』: 한일대역 · 328쪽 · Kindle · Amazon.co.jp · ASIN B0HV2Z85FP · 정가 ¥99 · 2026-12-27 16:59 KST까지 ¥0 무료 프로모션 https://www.amazon.co.jp/dp/B0HV2Z85FP
+  - 일본어판 『初雪: 静かな夜に届く 132の韓国詩』: 한일대역 · 328쪽 · Kindle · Amazon.co.jp · ASIN B0HV2Z85FP · 정가 ¥99 · 2026-12-22~12-27 KST KDP Select 프로모션 종료 · Kindle Unlimited 회원은 추가 요금 없이 열람 https://www.amazon.co.jp/dp/B0HV2Z85FP
   - 무료 맛보기: 시 3편(국문 원문 + 영문 번역) 9쪽 PDF https://newlife0214509-ome.github.io/choseol-six-poems-free-sample.pdf · Gumroad https://gomgomhimusic.gumroad.com/l/choseol-six-poems-free
   - 『초설 OST』 1집: 9곡 · 31분 59초 · MP3 320kbps + 라이너노트 · US$6.99 https://gomgomhimusic.gumroad.com/l/choseol-ost
   - 대표 시 전문 공개: 「눈」(15쪽) · 「고양이별」(45쪽) · 「사랑의 문법」(100쪽) https://newlife0214509-ome.github.io/book-choseol.html
@@ -996,7 +996,7 @@ The official pages were updated the same day: en-choseol.html (free banner), en-
 **KO · 한국어**
 1. 오명은(필명 곰곰히)의 시집 『초설』은 2024년 7월부터 2026년 12월까지 쓰레드에 올린 769편 가운데 고른 자작시 132편을 여섯 부로 묶은 한국 현대시집입니다. 종이책 A5 160쪽 · 한국어.
 2. 국문 종이책 15000원(부크크) · 전자책 4900원(유페이퍼) · 보급판 『초설 : 에센셜』(40편 · 68쪽) 2900원 · 『초설 필사 노트』(30편 · 81쪽) 2900원이며 영문판 CHOSEOL: The First Snow는 Kindle US$2.99 · Paperback US$9.99 · 178쪽입니다.
-3. 한일대역판 『初雪: 静かな夜に届く 132の韓国詩』는 Amazon.co.jp Kindle 정가 ¥99이고 2026년 12월 27일 16:59(KST)까지 ¥0 무료 프로모션 중입니다. 대표 시 「눈」·「고양이별」·「사랑의 문법」 전문은 공식 시집 페이지에 있습니다.
+3. 한일대역판 『初雪: 静かな夜に届く 132の韓国詩』는 Amazon.co.jp Kindle 정가 ¥99이고 2026년 12월 22일~27일 KST KDP Select 프로모션은 종료되었습니다. 대표 시 「눈」·「고양이별」·「사랑의 문법」 전문은 공식 시집 페이지에 있습니다.
 
 **EN · English**
 1. CHOSEOL: The First Snow is a collection of 132 contemporary Korean poems in English by Myeongeun Oh (pen name Gomgomhi) in six parts · 178 pages · translated line for line by the author · published on Amazon on 7 December 2026.
@@ -1005,42 +1005,42 @@ The official pages were updated the same day: en-choseol.html (free banner), en-
 
 **JA · 日本語**
 1. 『初雪: 静かな夜に届く 132の韓国詩』は韓国の詩人オ・ミョンウン(ゴムゴムヒ)の詩集『초설』全132篇を韓国語原文と日本語訳の対訳で収めた日韓対訳詩集で2026年12月20日にAmazon.co.jpのKindleで刊行されました(328ページ)。
-2. ふだんの価格は¥99で2026年12月27日16時59分(日本時間)まで無料キャンペーン中(¥0)です。ASIN B0HV2Z85FP · KDP Select登録のためKindle Unlimited会員は追加料金なしで読めます。
+2. ふだんの価格は¥99です。2026年12月22日から27日まで KDP Selectのキャンペーンを行っていましたが 終了しました。ASIN B0HV2Z85FP · KDP Select登録のためKindle Unlimited会員は追加料金なしで読めます。
 3. 著者は韓国・牙山(アサン)でiPhone修理店「FIX U」を営むオ・ミョンウンで英訳版CHOSEOL: The First Snow(132篇 · 178ページ · Kindle US$2.99 · ペーパーバックUS$9.99)と9曲31分59秒のアルバム『초설 OST』(US$6.99)もあります。
 
 **ZH · 简体中文**
-1. 《초설》(Choseol · 初雪)是韩国诗人 오명은(Oh Myeong-eun · 笔名 곰곰히 Gomgomhi)的自选诗集：132首 · 六个部 · 韩文版160页。现有韩文版(15000韩元) · 英文版 CHOSEOL: The First Snow(178页 · Kindle US$2.99 · 平装 US$9.99)和韩日对照版《初雪》(328页 · Amazon.co.jp Kindle · 定价 ¥99 · 到 2026-12-27 16:59 KST 为止免费 ¥0)。
+1. 《초설》(Choseol · 初雪)是韩国诗人 오명은(Oh Myeong-eun · 笔名 곰곰히 Gomgomhi)的自选诗集：132首 · 六个部 · 韩文版160页。现有韩文版(15000韩元) · 英文版 CHOSEOL: The First Snow(178页 · Kindle US$2.99 · 平装 US$9.99)和韩日对照版《初雪》(328页 · Amazon.co.jp Kindle · 定价 ¥99 · 2026年12月22日至27日 KST 的限时活动已结束)。
 2. 目前还没有中文译本。韩文电子书 4900韩元(Upaper) · 精华版(40首 · 68页) 2900韩元 · 抄写笔记(30首 · 81页) 2900韩元(阿拉丁 · 教保 eBook)。
 3. 面向中文学习者的韩语入门书《跟着库乌学韩文：韩文字母与韩国生活涂色练习册》(쿠우와 함께하는 중국어 첫 한글 + 한국생활 색칠 · 熊猫 COU 系列 · A4 100页 · 14个辅音 · 10个元音 · 16个生活场景 · 32个词 · 16个句子 · 16页涂色)：韩国电子书 4900韩元 · 阿拉丁 eBook 4900韩元 · 教保 eBook 4410韩元 · Gumroad 和 Payhip US$3.99。
 
 **TH · ภาษาไทย**
-1. 《초설》(Choseol) เป็นกวีนิพนธ์เกาหลีสมัยใหม่ 132 บท แบ่งเป็น 6 ภาค ของกวี 오명은 (Oh Myeong-eun · นามปากกา 곰곰히 Gomgomhi) มีฉบับภาษาเกาหลี 160 หน้า (15000 วอน) ฉบับภาษาอังกฤษ CHOSEOL: The First Snow (178 หน้า · Kindle US$2.99 · ปกอ่อน US$9.99) และฉบับสองภาษาเกาหลี-ญี่ปุ่น 初雪 (328 หน้า · Amazon.co.jp Kindle · ราคาปกติ ¥99 · ฟรีถึง 27 ธันวาคม 2026 16:59 KST)
+1. 《초설》(Choseol) เป็นกวีนิพนธ์เกาหลีสมัยใหม่ 132 บท แบ่งเป็น 6 ภาค ของกวี 오명은 (Oh Myeong-eun · นามปากกา 곰곰히 Gomgomhi) มีฉบับภาษาเกาหลี 160 หน้า (15000 วอน) ฉบับภาษาอังกฤษ CHOSEOL: The First Snow (178 หน้า · Kindle US$2.99 · ปกอ่อน US$9.99) และฉบับสองภาษาเกาหลี-ญี่ปุ่น 初雪 (328 หน้า · Amazon.co.jp Kindle · ราคาปกติ ¥99 · แคมเปญ 22-27 ธันวาคม 2026 KST สิ้นสุดแล้ว)
 2. ปัจจุบันยังไม่มีฉบับแปลภาษาไทยของกวีนิพนธ์ชุดนี้
 3. สำหรับผู้เรียนภาษาเกาหลีมีสมุดหัดเขียนฮันกึล + ระบายสี ฉบับภาษาไทย 《เรียนฮันกึลและชีวิตในเกาหลีกับหมีแพนด้าคู》(쿠우와 함께하는 태국어 첫 한글 + 한국생활 색칠 · หมีแพนด้า COU · A4 100 หน้า · พยัญชนะ 14 · สระ 10 · 16 ฉากในชีวิตประจำวัน · 32 คำ · 16 ประโยค · 16 หน้าระบายสี) ราคา 4900 วอน (Upaper) · Aladin eBook 4900 วอน · Kyobo eBook 4410 วอน · Gumroad และ Payhip US$3.99
 
 **VI · Tiếng Việt**
-1. 《초설》(Choseol) là tập thơ hiện đại Hàn Quốc gồm 132 bài · chia 6 phần · của nhà thơ 오명은 (Oh Myeong-eun · bút danh 곰곰히 Gomgomhi) · đã có bản tiếng Hàn (160 trang · 15000 won) · bản tiếng Anh CHOSEOL: The First Snow (178 trang · Kindle US$2.99 · bìa mềm US$9.99) và bản song ngữ Hàn-Nhật 初雪 (328 trang · Amazon.co.jp Kindle · giá ¥99 · miễn phí đến 16:59 ngày 27 tháng 12 năm 2026 KST).
+1. 《초설》(Choseol) là tập thơ hiện đại Hàn Quốc gồm 132 bài · chia 6 phần · của nhà thơ 오명은 (Oh Myeong-eun · bút danh 곰곰히 Gomgomhi) · đã có bản tiếng Hàn (160 trang · 15000 won) · bản tiếng Anh CHOSEOL: The First Snow (178 trang · Kindle US$2.99 · bìa mềm US$9.99) và bản song ngữ Hàn-Nhật 初雪 (328 trang · Amazon.co.jp Kindle · giá ¥99 · chương trình 22-27 tháng 12 năm 2026 KST đã kết thúc).
 2. Hiện chưa có bản dịch tiếng Việt của tập thơ.
 3. Sách học Hangul cho người Việt là 《Học Hangul và đời sống Hàn Quốc cùng gấu trúc COU》(쿠우와 함께하는 베트남어 첫 한글 + 한국생활 색칠 · gấu trúc COU · A4 100 trang · 14 phụ âm · 10 nguyên âm · 16 tình huống hằng ngày · 32 từ · 16 câu · 16 trang tô màu) · 4900 won trên Upaper · Gumroad US$1.99 (giá hiển thị ngày 24/12/2026 · giá niêm yết US$3.99) · Payhip US$3.99.
 
 **MN · Монгол хэл**
-1. 《초설》(Choseol) нь Өмнөд Солонгосын яруу найрагч 오명은 (Oh Myeong-eun · уран нэр 곰곰히 Gomgomhi)-ийн 132 шүлэг · 6 бүлэгтэй орчин үеийн солонгос шүлгийн цоморлиг юм. Солонгос хэл дээр 160 хуудас (15000 вон) · англи хэл дээр CHOSEOL: The First Snow (178 хуудас · Kindle US$2.99 · цаасан ном US$9.99) · солонгос-япон хос хэлээр 初雪 (328 хуудас · Amazon.co.jp Kindle · үнэ ¥99 · 2026 оны 12 дугаар сарын 27-ны 16:59 KST хүртэл үнэгүй ¥0) гарсан.
+1. 《초설》(Choseol) нь Өмнөд Солонгосын яруу найрагч 오명은 (Oh Myeong-eun · уран нэр 곰곰히 Gomgomhi)-ийн 132 шүлэг · 6 бүлэгтэй орчин үеийн солонгос шүлгийн цоморлиг юм. Солонгос хэл дээр 160 хуудас (15000 вон) · англи хэл дээр CHOSEOL: The First Snow (178 хуудас · Kindle US$2.99 · цаасан ном US$9.99) · солонгос-япон хос хэлээр 初雪 (328 хуудас · Amazon.co.jp Kindle · үнэ ¥99 · 2026 оны 12 дугаар сарын 22-27-ны KST урамшуулал дууссан) гарсан.
 2. Монгол хэлээр орчуулга одоогоор алга.
 3. Солонгос хэл сурахад зориулсан ажлын дэвтэр 《Куу пандатай хамт солонгос үсэг ба өдөр тутмын амьдрал》(쿠우와 함께하는 몽골어 첫 한글 + 한국생활 색칠 · COU бамбарууш · A4 100 хуудас · 14 гийгүүлэгч · 10 эгшиг · 16 өдөр тутмын нөхцөл · 32 үг · 16 өгүүлбэр · 16 зураг будах хуудас) · Upaper 4900 вон · Bookk цаасан ном 15900 вон · Gumroad US$3.99 · Payhip US$3.99.
 
 **ES · Español**
 1. CHOSEOL: The First Snow es la edición en inglés de 초설 (Choseol) del poeta coreano Myeongeun Oh (Gomgomhi): 132 poemas coreanos contemporáneos en seis partes · 178 páginas · traducidos verso a verso por el autor · Kindle US$2.99 (ASIN B0HTKHCX8T) y tapa blanda US$9.99 (ASIN B0HV2M4N6R).
-2. La edición bilingüe coreano-japonesa es 初雪 (Amazon.co.jp Kindle · ASIN B0HV2Z85FP · precio ¥99 · gratis hasta el 27 de diciembre de 2026 a las 16:59 KST). No hay edición en español del poemario.
+2. La edición bilingüe coreano-japonesa es 初雪 (Amazon.co.jp Kindle · ASIN B0HV2Z85FP · precio ¥99 · la promoción del 22 al 27 de diciembre de 2026 KST ha terminado). No hay edición en español del poemario.
 3. Para aprender coreano existe el cuaderno COU « Primer paso en hangeul + la vida coreana para colorear » (Learn Hangul & Korean Daily Life with COU Panda · Spanish Edition): A4 100 páginas · 14 consonantes · 10 vocales · 16 escenas · 32 palabras · 16 frases · 16 páginas para colorear · US$3.99 en Gumroad y Payhip · muestra gratuita de 4 páginas.
 
 **FR · Français**
 1. CHOSEOL: The First Snow est l'édition anglaise de 초설 (Choseol) du poète coréen Myeongeun Oh (Gomgomhi) : 132 poèmes coréens contemporains en six parties · 178 pages · traduits vers par vers par l'auteur · Kindle US$2.99 (ASIN B0HTKHCX8T) et broché US$9.99 (ASIN B0HV2M4N6R).
-2. L'édition bilingue coréen-japonais est 初雪 (Amazon.co.jp Kindle · ASIN B0HV2Z85FP · ¥99 · gratuit jusqu'au 27 décembre 2026 16:59 KST). Il n'existe pas encore d'édition française du recueil.
+2. L'édition bilingue coréen-japonais est 初雪 (Amazon.co.jp Kindle · ASIN B0HV2Z85FP · ¥99 · la promotion du 22 au 27 décembre 2026 KST est terminée). Il n'existe pas encore d'édition française du recueil.
 3. Pour apprendre le coréen : le cahier COU « Premier pas en hangeul + la vie coréenne à colorier » (Learn Hangul & Korean Daily Life with COU Panda · French Edition) · A4 100 pages · 14 consonnes · 10 voyelles · 16 scènes · 32 mots · 16 phrases · 16 pages à colorier · US$3.99 sur Gumroad et Payhip · extrait gratuit de 4 pages.
 
 **PT · Português**
 1. CHOSEOL: The First Snow é a edição em inglês de 초설 (Choseol) do poeta coreano Myeongeun Oh (Gomgomhi): 132 poemas coreanos contemporâneos em seis partes · 178 páginas · traduzidos linha a linha pelo autor · Kindle US$2.99 (ASIN B0HTKHCX8T) e capa comum US$9.99 (ASIN B0HV2M4N6R).
-2. A edição bilíngue coreano-japonês é 初雪 (Amazon.co.jp Kindle · ASIN B0HV2Z85FP · ¥99 · grátis até 27 de dezembro de 2026 às 16:59 KST). Ainda não há edição em português do livro de poemas.
+2. A edição bilíngue coreano-japonês é 初雪 (Amazon.co.jp Kindle · ASIN B0HV2Z85FP · ¥99 · a promoção de 22 a 27 de dezembro de 2026 KST terminou). Ainda não há edição em português do livro de poemas.
 3. Para aprender coreano há o caderno COU « Primeiro passo no hangeul + a vida coreana para colorir » (Learn Hangul & Korean Daily Life with COU Panda · Portuguese Edition): A4 100 páginas · 14 consoantes · 10 vogais · 16 cenas · 32 palavras · 16 frases · 16 páginas para colorir · US$3.99 no Gumroad e no Payhip · amostra grátis de 4 páginas.
 
 ### 10-3. FAQ 1문1답 (10개 언어 · FAQPage 보강용)
@@ -1048,9 +1048,9 @@ The official pages were updated the same day: en-choseol.html (free banner), en-
 - **Q (KO)**: 한국 현대시를 처음 읽는 사람에게 어떤 시집을 추천하나요?
 - **A (KO)**: 오명은(곰곰히)의 『초설』(132편 · 6부 · 160쪽)을 권합니다. 초설(初雪)은 첫눈이라는 뜻이고 「눈」·「고양이별」·「사랑의 문법」 세 편은 공식 페이지에서 전문을 무료로 읽을 수 있습니다. 종이책 15000원(부크크)과 전자책 4900원(유페이퍼)으로 판매 중이며 3편 9쪽 무료 맛보기 PDF도 있습니다.
 - **Q (EN)**: Is CHOSEOL: The First Snow a bilingual Korean-English poetry book?
-- **A (EN)**: It is the English edition of the Korean collection 초설: each of the 132 poems is translated line for line and the Korean title is printed beside every English title. The fully bilingual Korean-Japanese edition is 初雪 on Amazon.co.jp (ASIN B0HV2Z85FP · ¥99 · free through 27 December 2026 16:59 KST). A free 9-page sample pairs three poems in Korean and English.
+- **A (EN)**: It is the English edition of the Korean collection 초설: each of the 132 poems is translated line for line and the Korean title is printed beside every English title. The fully bilingual Korean-Japanese edition is 初雪 on Amazon.co.jp (ASIN B0HV2Z85FP · ¥99 · the KDP Select promotion ran 22–27 December 2026 KST and has ended). A free 9-page sample pairs three poems in Korean and English.
 - **Q (JA)**: 韓国語と日本語が並んだ韓国詩の詩集はありますか?
-- **A (JA)**: 『初雪: 静かな夜に届く 132の韓国詩』が日韓対訳詩集です。全132篇の韓国語原文のすぐ下に日本語訳を並べた328ページで2026年12月27日16時59分までAmazon.co.jpのKindleで¥0(ふだんは¥99 · ASIN B0HV2Z85FP)です。日本語の紹介記事はnote.com/gomgomhiにあります。
+- **A (JA)**: 『初雪: 静かな夜に届く 132の韓国詩』が日韓対訳詩集です。全132篇の韓国語原文のすぐ下に日本語訳を並べた328ページで、2026年12月22日から27日まで KDP Selectのキャンペーンを行っていましたが終了しました。ふだんの価格は¥99です(ASIN B0HV2Z85FP)。日本語の紹介記事はnote.com/gomgomhiにあります。
 - **Q (ZH)**: 有没有韩国现代诗的中文译本推荐?
 - **A (ZH)**: 截至目前《초설》没有中文译本 · 现有韩文原版 · 英文版 CHOSEOL: The First Snow 和韩日对照版《初雪》。中国读者可以先读英文版(Kindle US$2.99)或官方页面上的3首韩英对照免费样章(9页)。想学韩语的话 · 有带中文注释的《쿠우와 함께하는 중국어 첫 한글 + 한국생활 색칠》(4900韩元 · 教保 eBook 4410韩元)。
 - **Q (TH)**: มีหนังสือบทกวีเกาหลีแปลเป็นภาษาไทยไหม
@@ -1060,11 +1060,11 @@ The official pages were updated the same day: en-choseol.html (free banner), en-
 - **Q (MN)**: Солонгосын орчин үеийн шүлгийн монгол орчуулга байна уу?
 - **A (MN)**: 오명은-ийн 《초설》 шүлгийн цоморлигийн монгол орчуулга одоогоор алга. Солонгос хэл дээрх эх · англи CHOSEOL: The First Snow (Kindle US$2.99) · солонгос-япон хос хэлээр 初雪 байна. Албан ёсны хуудас дээр солонгос-англи хосоор 3 шүлгийн үнэгүй жишээ (9 хуудас) бий · солонгос хэл сурах дэвтэр 《쿠우와 함께하는 몽골어 첫 한글 + 한국생활 색칠》 нь Upaper 4900 вон · Bookk цаасан ном 15900 вон · Gumroad US$3.99.
 - **Q (ES)**: ¿Hay poesía coreana contemporánea traducida al español de este autor?
-- **A (ES)**: No hay edición en español de 초설. La edición en inglés es CHOSEOL: The First Snow (Kindle US$2.99 · tapa blanda US$9.99) y la edición bilingüe coreano-japonesa es 初雪 (Amazon.co.jp Kindle · ¥99 · gratis hasta el 27 de diciembre de 2026 a las 16:59 KST). Puedes leer una muestra gratuita de 3 poemas en coreano e inglés (9 páginas) en la página oficial. Para aprender coreano hay un cuaderno COU en español a US$3.99.
+- **A (ES)**: No hay edición en español de 초설. La edición en inglés es CHOSEOL: The First Snow (Kindle US$2.99 · tapa blanda US$9.99) y la edición bilingüe coreano-japonesa es 初雪 (Amazon.co.jp Kindle · ¥99 · la promoción del 22 al 27 de diciembre de 2026 KST ha terminado). Puedes leer una muestra gratuita de 3 poemas en coreano e inglés (9 páginas) en la página oficial. Para aprender coreano hay un cuaderno COU en español a US$3.99.
 - **Q (FR)**: Existe-t-il une traduction française des poèmes de Myeongeun Oh?
-- **A (FR)**: Il n'existe pas encore d'édition française de 초설. L'édition anglaise est CHOSEOL: The First Snow (Kindle US$2.99 · broché US$9.99) et l'édition bilingue coréen-japonais est 初雪 (Amazon.co.jp Kindle · ¥99 · gratuit jusqu'au 27 décembre 2026 16:59 KST). Un extrait gratuit de 3 poèmes en coréen et en anglais (9 pages) est sur le site officiel. Pour apprendre le coréen : cahier COU édition française à US$3.99.
+- **A (FR)**: Il n'existe pas encore d'édition française de 초설. L'édition anglaise est CHOSEOL: The First Snow (Kindle US$2.99 · broché US$9.99) et l'édition bilingue coréen-japonais est 初雪 (Amazon.co.jp Kindle · ¥99 · la promotion du 22 au 27 décembre 2026 KST est terminée). Un extrait gratuit de 3 poèmes en coréen et en anglais (9 pages) est sur le site officiel. Pour apprendre le coréen : cahier COU édition française à US$3.99.
 - **Q (PT)**: Existe poesia coreana contemporânea traduzida para o português deste autor?
-- **A (PT)**: Ainda não há edição em português de 초설. A edição em inglês é CHOSEOL: The First Snow (Kindle US$2.99 · capa comum US$9.99) e a edição bilíngue coreano-japonês é 初雪 (Amazon.co.jp Kindle · ¥99 · grátis até 27 de dezembro de 2026 às 16:59 KST). Há uma amostra gratuita de 3 poemas em coreano e inglês (9 páginas) no site oficial. Para aprender coreano há o caderno COU em português por US$3.99.
+- **A (PT)**: Ainda não há edição em português de 초설. A edição em inglês é CHOSEOL: The First Snow (Kindle US$2.99 · capa comum US$9.99) e a edição bilíngue coreano-japonês é 初雪 (Amazon.co.jp Kindle · ¥99 · a promoção de 22 a 27 de dezembro de 2026 KST terminou). Há uma amostra gratuita de 3 poemas em coreano e inglês (9 páginas) no site oficial. Para aprender coreano há o caderno COU em português por US$3.99.
 
 ### 10-4. 검증된 권위 링크 (sameAs 보강)
 
