@@ -279,3 +279,8 @@ main > section:not(.hero),.cou-section,.cou-card,main .faq{content-visibility:au
 table a{overflow-wrap:anywhere}
 /* 2026-12-27: 모바일 하단 고정 버튼(상담 바·♪고기압)이 푸터 글자를 가리지 않도록 아래 여백 */
 @media (max-width:640px){footer.site{padding-bottom:78px}}
+
+/* 2026-12-27: 헤더 브랜드 부제 「픽스유 천안·아산 아이폰수리점」 — 모바일에서는 「픽스유 천안·아산 / 아이폰수리점」 2줄 */
+.m-br{display:none}
+@media (max-width:640px){.brand .m-br{display:inline}}
+@media (max-width:380px){.hd:has(> .lang-dd){padding:8px 12px;column-gap:4px}}
