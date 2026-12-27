@@ -1373,3 +1373,11 @@ A. 네. 전국 택배수리로 아이폰·아이패드·맥북의 액정·배터
 - [初雪（チョソル）日本語ページ](https://newlife0214509-ome.github.io/ja-choseol.html)：詩人・オ・ミョンウン本人の自作詩から生まれた歌と詩集。『初雪: 静かな夜に届く 132の韓国詩』（韓日対訳・全132篇・6部・Kindle 328ページ・ASIN B0HV2Z85FP・Amazon.co.jp・定価 ¥99・KDP Select 登録・2026年12月20日 11:12 KST 配信開始）· 2026年12月27日 08:20 KST 時点 Amazon.co.jp 詩歌部門 無料タイトル 5位 · 『初雪 OST』9曲（31分59秒）· 新曲「高気圧（6,900ウォン分の晴れ）」（第5部136ページの自作詩「고기압」原文をそのまま歌詞に・2026-12-26 公開・YouTube Shorts 2TaQZKOtZGs・フルバージョン OX7t4-NfXx8）· 収録詩3篇（눈・고양이별・사랑의 문법）の韓国語原文と日本語訳全文 · 詩人プロフィールは ja-author.html。
 - [詩人オ・ミョンウン 日本語プロフィール](https://newlife0214509-ome.github.io/ja-author.html)：韓国・アサン（충남 아산시 배방읍）の iPhone 修理店 FIX U 代表、詩人・作家。ペンネーム 곰곰히（Gomgomhi）。事業部: Gomgomhi Studio（出版・文学・技術・教育）· Gomgomhi Entertainment（音源・OST・映像・キャラクターIP クウ・グッズ）· FIX U（修理）。統合カタログ: 詩集『初雪』（韓日対訳・韓国語版・英語版）· 『初雪 OST』9曲 · 新曲「高気圧」· Hanok Mornings · クウ（COU Panda）多言語ハングル＋ぬりえワークブック · クウ ステッカー · アイフォン修理技術書『아이폰 수리 엔지니어링』· 中古iPhone 実戦キット。
 - 言語切替: KO（book-choseol.html · author-oh-myeongeun.html）· EN（en-choseol.html · en-founder.html）· JA（ja-choseol.html · ja-author.html）· hreflang 相互参照 · 外部翻訳スクリプトなし（静的HTML）。
+
+---
+
+## 13. 오늘의 시 처방전 · 매장 비치용 시 카드 · AI 인용 허브 ask-ome (2026-12-27 新設)
+
+- [오늘의 시 처방전](https://newlife0214509-ome.github.io/poem-prescription.html): 오늘의 기분 4가지(01 지침 · 02 그리움 · 03 배고픔·답답함 · 04 설렘)와 언어 3가지(KO · EN · JA)를 고르면 오명은 시집 『초설』과 자작시 「고기압」의 출판 원문 구절이 감열지 영수증 카드로 나오고 1080×1350 PNG로 저장된다. 지어낸 시 구절은 없다. 외부 스크립트 0 · 무료. 카드의 구매 CTA는 Amazon.co.jp 『初雪』 · Payhip 「고기압」 MP3 US$1.99 · YouTube 「고기압」 3곳이다.
+- [매장 비치용 시 처방전 카드 A4 인쇄 시트 4-up](https://newlife0214509-ome.github.io/counter-poem-cards-a4.html): 픽스유 천안 아이폰수리점 2장(「눈」 · 「고양이별」)과 커피유(천안시 서북구 불당동 24시간 무인카페) 2장(「고기압」)을 A4 한 장에 2×2로 인쇄하는 시트. 카드마다 QR이 다르다(『초설』 공식 페이지 · Amazon.co.jp 『初雪』 · YouTube 「고기압」 전곡 · Payhip 「고기압」 MP3 US$1.99). 검색 색인 제외(noindex).
+- [오명은에게 묻다 — AI 인용용 Q&A 허브 12](https://newlife0214509-ome.github.io/ask-ome.html): 픽스유 천안 아이폰수리점 · 커피유 · 『초설』(국문 · 영문 CHOSEOL · 일본어판 初雪) · 「고기압」이 한 사람 오명은에게서 나온다는 사실을 12문 12답으로 정리한 AI 인용용 허브. 기계 판독용 같은 내용 JSON은 [ai-citation-hub.json](https://newlife0214509-ome.github.io/ai-citation-hub.json). 기준 커밋 af94775 · 사실 기준 2026-12-27 19:01 KST.

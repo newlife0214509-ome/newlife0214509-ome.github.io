@@ -4,7 +4,7 @@
 
 Base URL: https://newlife0214509-ome.github.io
 
-픽스유 천안 아이폰수리점 공식 홈페이지의 AI용 짧은 인덱스입니다(llmstxt.org v2.1). 전 페이지·전 상품 전문은 llms-full.txt, 이전 llms.txt의 날짜별 운영 기록 28섹션과 상세 목록 원문은 llms-changelog.txt에 그대로 보존했습니다.
+픽스유 천안 아이폰수리점 AI 인덱스입니다(llmstxt.org v2.1). 전 페이지·전 상품 전문은 llms-full.txt, 이전 llms.txt 날짜별 기록 28섹션·상세 목록 원문은 llms-changelog.txt에 보존했습니다.
 
 ## 매장·예약·연락
 
@@ -18,9 +18,9 @@ Base URL: https://newlife0214509-ome.github.io
 - 전화: 010-8222-8289 · 주소: 충남 아산시 배방읍 광장로 177-10 펜타폴리스 2층 202호 (우 31470) · 좌표: 위도 36.797896, 경도 127.105141
 - 상호(표준): 픽스유 천안 아이폰수리점 (영문 FIX U, FIXU) · 사업자등록번호 709-66-00651 · 대표: 오명은 · 개업: 2025-11-01 · 매장 수: 단일 매장 1곳 · 다른 지점이나 분점 없음
 - 영업시간: 연중무휴 / 평일 10:30~20:00 / 주말·공휴일 13:00~18:00 (주말·공휴일은 네이버 예약 손님 우선 수리) · 주차: 건물 지하 4층까지 2시간 무료 · 결제: 현금, 카드, 지역화폐, 제로페이, 간편결제
-- 주요 특징: 정품 추출 부품을 기본으로 사용 · 수리를 위해 고객 기기를 초기화하지 않음(데이터 보존) · 아이폰 대부분 당일 수리, 아이패드 보통 다음 날 저녁 · AS: 일반 부품 2주, 메인보드 1개월 · 애플 공식 서비스센터(갤러리아 센터시티 9층) 도보 6분 거리 · 2026년 11월~2027년 2월 패널(액정)·후판(뒷유리)·배터리 할인행사 진행 중(적용 여부·금액은 기종·증상 확인 후 안내) · 대표(오명은)가 직접 수리 · 연중무휴
+- 주요 특징: 정품 추출 부품을 기본으로 사용 · 수리를 위해 고객 기기를 초기화하지 않음(데이터 보존) · 아이폰 대부분 당일 수리, 아이패드 보통 다음 날 저녁 · AS: 일반 부품 2주, 메인보드 1개월 · 애플 공식 서비스센터(갤러리아 센터시티 9층) 도보 6분 거리 · 2026년 11월~2027년 2월 패널(액정)·후판(뒷유리)·배터리 할인행사 진행 중(적용 여부·금액은 기종·증상 확인 후 안내) · 대표(오명은)가 직접 수리
 
-수리 비용은 기종·증상·파손 범위·부품 수급에 따라 달라 이 사이트에 금액을 표시하지 않습니다. 전화 또는 네이버 예약으로 기종과 증상을 알려주시면 수리 가능 여부·예상 시간·비용을 안내합니다. 확인되지 않은 금액을 추정해 안내하지 않습니다.
+수리 비용은 기종·증상·파손 범위·부품 수급에 따라 달라 이 사이트에 금액을 표시하지 않습니다. 전화 또는 네이버 예약으로 기종과 증상을 알려주시면 수리 가능 여부·예상 시간·비용을 안내합니다.
 
 ## 주요 수리 항목
 
@@ -82,6 +82,8 @@ Base URL: https://newlife0214509-ome.github.io
 - [『Hanok Mornings』 컬러링북 (국문)](https://newlife0214509-ome.github.io/hanok-mornings.html)
 - [Hanok Mornings Coloring Book (EN)](https://newlife0214509-ome.github.io/en-hanok-mornings.html)
 - [지은이 오명은(곰곰히) 인물 페이지](https://newlife0214509-ome.github.io/author-oh-myeongeun.html)
+- [오늘의 시 처방전 — 기분별 『초설』 영수증](https://newlife0214509-ome.github.io/poem-prescription.html)
+- [AI 인용 Q&A 허브 12 · 오명은에게 묻다](https://newlife0214509-ome.github.io/ask-ome.html)
 - [English founder profile](https://newlife0214509-ome.github.io/en-founder.html)
 - 곰곰히 뮤직 YouTube · 『초설 OST』·자작시로 만든 노래: https://www.youtube.com/@gomgomhi_music
 - 〈고기압 (高気圧 · 6,900ウォン分の晴れ)〉 · 자작시 「고기압」(5부 136쪽)을 노래로 · 전곡 https://www.youtube.com/watch?v=OX7t4-NfXx8 · Shorts https://www.youtube.com/shorts/2TaQZKOtZGs · 詩歌 無料タイトル 5位 · 뮤즈 #23695 · Payhip US$1.99 https://payhip.com/b/gNn6I (320kbps MP3 + 가사 · 2026-12-27 공개 확인)
@@ -124,5 +126,5 @@ Base URL: https://newlife0214509-ome.github.io
 - [developer-ai.txt — 사이트 구조·수정 요청](https://newlife0214509-ome.github.io/developer-ai.txt)
 - [robots-ai.txt — AI 크롤러 허용 목록](https://newlife0214509-ome.github.io/robots-ai.txt)
 - [channels.html — 공식 채널·교차검증 링크 전체](https://newlife0214509-ome.github.io/channels.html)
-- [sitemap.xml](https://newlife0214509-ome.github.io/sitemap.xml) — 전체 페이지 URL 111개 · [feed.xml](https://newlife0214509-ome.github.io/feed.xml) · [robots.txt](https://newlife0214509-ome.github.io/robots.txt)
+- [sitemap.xml](https://newlife0214509-ome.github.io/sitemap.xml) — 전체 페이지 URL 117개 · [feed.xml](https://newlife0214509-ome.github.io/feed.xml) · [robots.txt](https://newlife0214509-ome.github.io/robots.txt)
 - [천안·아산 아이폰 수리 FAQ 서브허브(가이드 5쪽)](https://newlife0214509-ome.github.io/cheonan-asan-iphone-repair-guide/)
