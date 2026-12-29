@@ -80,7 +80,7 @@ _EN_LINKS = [
     ("Threads @loveinfixu (shop)", BIZ["threads_brand"], "The shop's own account"),
     ("YouTube @gomgomhi_music", BIZ["youtube"], "Songs made from his own poems since 2024"),
     ("Instagram @loveinfixu (shop)", BIZ["insta_fixu"], "Shop account"),
-    ("Instagram @coucoffeeu (Coffee U)", BIZ["insta_cou"], "The café he also runs"),
+    ("Instagram @coucoffeeu (COFFEEU)", BIZ["insta_cou"], "The café he also runs"),
     ("Naver blog (shop)", BIZ["blog"], "Shop news and repair notes"),
     ("GitHub newlife0214509-ome", BIZ["github"], "Official site source and public documents"),
     ("GitHub profile README", BIZ["github_profile"], "Bilingual profile on GitHub"),
@@ -124,7 +124,7 @@ ENF = f"""
       Chungcheongnam-do 31470, Korea</span></li>
     <li><b>Hours</b><span>Open every day · weekdays 10:30–20:00 · weekends and public holidays 13:00–18:00</span></li>
     <li><b>Writing</b><span>Poems since 2024, songs made from those poems, and a first collection, 초설 (Choseol), December 2026</span></li>
-    <li><b>Also runs</b><span>Coffee U (커피유), a 24-hour unmanned café — a separate business</span></li>
+    <li><b>Also runs</b><span>COFFEEU (커피유) · a 24-hour unmanned café · a separate business</span></li>
   </ul>
 
   <h2>What he does at FIX U</h2>
@@ -205,8 +205,8 @@ The six parts, its full chapter list and the errata policy are on the
 <a href="/en-iphone-repair.html">iPhone Repair Engineering page</a>; the Korean page is
 <a href="/book-iphone-repair.html">『아이폰 수리 엔지니어링』</a>.</p>
 
-  <h2>Coffee U — a 24-hour unmanned café</h2>
-  <p>He also runs <strong>Coffee U</strong> (커피유), a 24-hour unmanned café. It is a separate business from the
+  <h2>COFFEEU · a 24-hour unmanned café</h2>
+  <p>He also runs <strong>COFFEEU</strong> (커피유), a 24-hour unmanned café. It is a separate business from the
   repair shop, and its information is published on Instagram
   <a href="{BIZ['insta_cou']}" target="_blank" rel="noopener me">@coucoffeeu</a>.</p>
 
