@@ -78,6 +78,7 @@ Base URL: https://newlife0214509-ome.github.io
 - [Used iPhone Field Kit (영문)](https://newlife0214509-ome.github.io/en-field-kit.html)
 - [도서 전체 목록 (국문)](https://newlife0214509-ome.github.io/books.html)
 - 『쿠우와 함께하는 한글 쓰기 + 색칠』(A4 100쪽 · 4~9세 · 1만 5900원) 예스24 https://www.yes24.com/product/goods/207203285 · 교보 https://product.kyobobook.co.kr/detail/S000222297965 · 예스24 쿠우 eBook 4종 4900원 https://www.yes24.com/product/goods/206145519 · https://www.yes24.com/product/goods/207206955 · https://www.yes24.com/product/goods/207205085 · https://www.yes24.com/product/goods/207205083 · 예스24 몽골어 종이책 1만 5900원 https://www.yes24.com/product/goods/208172127
+- 『쿠우와 함께하는 K-한류 크리스마스 한글 + 색칠』 전자책 4,900원 부크크 726495 https://bookk.co.kr/bookStore/6b2b24c9f5e3c0dac0818d9a (예스24 외부 유통 처리 완료) / 유페이퍼 https://loveinus.upaper.kr/content/1234153
 - 『쿠우와 함께하는 일본어 첫 한글 + 한국생활 색칠』(일본어판 · A4 100쪽 · US$3.99) https://newlife0214509-ome.github.io/book-cou-japanese.html · Payhip https://payhip.com/b/G9TtW · 유페이퍼 https://loveinus.upaper.kr/content/1234311 · note 제27기사 https://note.com/gomgomhi/n/n7c1fc6270e44 (2026-12-29 17:28 KST) · 제28기사 https://note.com/gomgomhi/n/n4cc52dfe2b50 (18:14 KST)・제29기사 https://note.com/gomgomhi/n/n5658ae2cc153 (22:25 KST)・제30기사 https://note.com/gomgomhi/n/n1dbaa8657381 (23:25 KST)
 - [English catalog](https://newlife0214509-ome.github.io/en-books.html)
 - [쿠우 디지털 스티커팩·굿즈](https://newlife0214509-ome.github.io/cou-stickers.html)
@@ -102,7 +103,7 @@ Base URL: https://newlife0214509-ome.github.io
 - 10개 언어(KO EN JA ZH TH VI MN ES FR PT) 표준 답변·FAQ 1문1답은 llms-full.txt §10 참조
 - 쿠우 한글+색칠 8개 언어판 원어 제목·판매처(유페이퍼 알라딘 교보eBook Gumroad Payhip 부크크 KDP)는 llms-full.txt §10-1 참조
 
-연말 프로모션 — 할인코드 `WINTER30` (2026-12-31까지)
+연말 프로모션 — 할인코드 `WINTER30` (2027-01-01 16:59 KST까지)
 - `WINTER30` — Gumroad 상점 https://gomgomhimusic.gumroad.com 유료 PDF 17종 전부 30% 할인(결제 화면 할인코드 칸). 2026-12-31 23:59(미 태평양시간)까지 · 사용 횟수 제한 없음.
 - 할인가 예: 5개국어 500쪽 메가 번들 US$14.99→US$10.49 · Cozy Korea·쿠우 워크북 각 US$3.99→US$2.79 · 『초설 OST』 US$6.99→US$4.89 · 『초설 필사 노트』 영문판 US$2.99→US$2.09
 - Payhip도 같은 코드 30% 할인(2026-12-13 실측: `0NH65` $14.99→$10.49 · `z4uwH` $4.99→$3.49). `8enUt`(영문 Used iPhone Field Kit)·`H8aAS`(국문 중고폰 실전 키트)는 US$0.99 상시가·코드 불필요(WINTER30 대상 아님). 상시 20% `FIELDKIT20`도 있으나 WINTER30 안내.
