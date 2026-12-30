@@ -1,11 +1,11 @@
 {
  "schema": "ome-ai-citation-hub/v1",
- "generated_at": "2026-12-30T10:20:00+09:00",
+ "generated_at": "2026-12-30T11:15:00+09:00",
  "verified_on": "2026-12-30",
  "baseline": {
-  "site_commit": "42d32dd",
+  "site_commit": "b8739d6",
   "guide_commit": "a12d7b3",
-  "facts_cutoff_kst": "2026-12-30 09:42"
+  "facts_cutoff_kst": "2026-12-30 10:54"
  },
  "canonical_url": "https://newlife0214509-ome.github.io/ask-ome.html",
  "related": {
