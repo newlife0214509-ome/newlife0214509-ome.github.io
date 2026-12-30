@@ -342,26 +342,26 @@ body.jp-page{background:#FDFBF7;color:#2E2926;font-family:"Hiragino Kaku Gothic 
     © 2026 픽스유 천안 아이폰수리점. All rights reserved.
   </div>
 </footer>
-<!-- 2026-12-26 고기압 미니 BGM 플레이어 (기본 OFF · preload=none) · 2026-12-27 일본어 페이지 반영 -->
-<audio id="bgm-audio" src="/audio/gogiab-bgm.mp3" preload="none" loop></audio>
-<button id="bgm-btn" class="bgm-pill" type="button" aria-label="BGM「高気圧」を再生" aria-pressed="false">♪ 高気圧</button>
+<!-- 2026-12-31: BGM 플레이어 · 첫 곡 과메기 플로우(로컬 mp3 · preload=none) → 끝나면 유튜브 @gomgomhi_music 18곡 랜덤 · 기본 OFF · 클릭 시 볼륨 0.3 · 유튜브 IFrame API 는 클릭 뒤에만 로드 -->
+<audio id="bgm-audio" src="/audio/gwamegi-flow-bgm.mp3" preload="none"></audio>
+<div class="bgm-bar" role="group" aria-label="BGM">
+<button id="bgm-btn" class="bgm-pill" type="button" aria-label="BGM「과메기 플로우」を再生" aria-pressed="false">♪ 과메기 플로우</button>
+<button id="bgm-next" class="bgm-pill bgm-next" type="button" aria-label="次の曲">⏭</button>
+</div>
+<div id="bgm-yt" aria-hidden="true"></div>
 <style>
-.bgm-pill{position:fixed;right:20px;bottom:24px;z-index:900;display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:8px 14px;border:1px solid #d7e2f7;border-radius:999px;background:rgba(255,255,255,.94);color:var(--blue-d,#083f99);font-family:inherit;font-size:14px;font-weight:700;line-height:1;letter-spacing:.2px;white-space:nowrap;box-shadow:0 4px 14px rgba(15,23,42,.12);cursor:pointer;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.bgm-bar{position:fixed;right:20px;bottom:24px;z-index:900;display:flex;align-items:center;gap:8px;max-width:calc(100vw - 24px)}
+.bgm-pill{display:inline-flex;align-items:center;gap:6px;min-height:40px;min-width:0;padding:8px 14px;border:1px solid #d7e2f7;border-radius:999px;background:rgba(255,255,255,.94);color:var(--blue-d,#083f99);font-family:inherit;font-size:14px;font-weight:700;line-height:1;letter-spacing:.2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;box-shadow:0 4px 14px rgba(15,23,42,.12);cursor:pointer;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
 .bgm-pill:hover{border-color:var(--blue,#0b57d0)}
 .bgm-pill[aria-pressed="true"]{border-color:var(--blue,#0b57d0);color:var(--blue,#0b57d0);background:#f3f7ff;box-shadow:0 4px 16px rgba(11,87,208,.2)}
-.bgm-pill[aria-pressed="true"]::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor;animation:bgm-dot 1.4s ease-in-out infinite}
+.bgm-pill[aria-pressed="true"]::before{content:"";flex:0 0 auto;width:7px;height:7px;border-radius:50%;background:currentColor;animation:bgm-dot 1.4s ease-in-out infinite}
+.bgm-next{flex:0 0 auto;padding:8px 11px;font-size:15px}
+#bgm-yt{position:fixed;left:-9999px;top:0;width:1px;height:1px;border:0;opacity:0;pointer-events:none}
 @keyframes bgm-dot{0%,100%{opacity:.35}50%{opacity:1}}
 @media (prefers-reduced-motion:reduce){.bgm-pill[aria-pressed="true"]::before{animation:none}}
-@media (max-width:640px){.bgm-pill{right:12px;bottom:16px;max-width:calc(100vw - 24px)}}
+@media (max-width:640px){.bgm-bar{right:12px;bottom:16px;gap:6px}.bgm-pill{padding:7px 10px;font-size:12px}.bgm-next{padding:7px 8px}}
 </style>
-<script>
-(function(){
-  var a=document.getElementById('bgm-audio'),b=document.getElementById('bgm-btn');if(!a||!b)return;a.volume=0.3;
-  function s(p){b.textContent=p?'❚❚ 高気圧':'♪ 高気圧';b.setAttribute('aria-pressed',p?'true':'false');}
-  b.addEventListener('click',function(){if(a.paused){a.play().then(function(){s(true)},function(){s(false)});}else{a.pause();s(false);}});
-  a.addEventListener('pause',function(){s(false);});
-})();
-</script>
+<script src="/assets/bgm.js?v=20261231a" defer></script>
 <script type="speculationrules">
 {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/audio/*"}},{"not":{"href_matches":"/*.pdf"}},{"not":{"href_matches":"/*.xml"}},{"not":{"href_matches":"/*.txt"}},{"not":{"href_matches":"/*.json"}},{"not":{"href_matches":"/*.csv"}},{"not":{"href_matches":"/*\\?*"}},{"not":{"selector_matches":"[target=_blank]"}}]},"eagerness":"moderate"}],
 "prerender":[{"where":{"and":[{"href_matches":"/*.html"},{"not":{"href_matches":"/*\\?*"}},{"not":{"selector_matches":"[target=_blank]"}}]},"eagerness":"conservative"}]}
