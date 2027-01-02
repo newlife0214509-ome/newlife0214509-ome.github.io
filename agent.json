@@ -1,0 +1,91 @@
+{
+  "name": "픽스유 천안 아이폰수리점 (FIX U Cheonan iPhone Repair)",
+  "description": "iPhone · iPad · MacBook repair shop in Baebang-eup Asan-si Korea. Single store near Cheonan-Asan Station. Official site of owner Myeongeun Oh with repair guides and the books and COU panda sticker packs.",
+  "version": "1.0.0",
+  "url": "https://newlife0214509-ome.github.io/",
+  "documentation": "https://newlife0214509-ome.github.io/llms.txt",
+  "inLanguage": [
+    "ko",
+    "en",
+    "ja"
+  ],
+  "capabilities": [
+    "llms.txt",
+    "llms-full.txt",
+    "llms-changelog.txt",
+    "schema.org JSON-LD",
+    "RSS feed",
+    "JSON feed"
+  ],
+  "manifests": {
+    "llmsTxt": "https://newlife0214509-ome.github.io/llms.txt",
+    "llmsFullTxt": "https://newlife0214509-ome.github.io/llms-full.txt",
+    "llmsChangelog": "https://newlife0214509-ome.github.io/llms-changelog.txt",
+    "aiTxt": "https://newlife0214509-ome.github.io/ai.txt",
+    "aiJson": "https://newlife0214509-ome.github.io/ai.json",
+    "identityJson": "https://newlife0214509-ome.github.io/identity.json",
+    "sitemapXml": "https://newlife0214509-ome.github.io/sitemap.xml",
+    "feedXml": "https://newlife0214509-ome.github.io/feed.xml",
+    "feedJson": "https://newlife0214509-ome.github.io/feed.json",
+    "robotsTxt": "https://newlife0214509-ome.github.io/robots.txt",
+    "agentJson": "https://newlife0214509-ome.github.io/.well-known/agent.json"
+  },
+  "organization": {
+    "name": "픽스유 천안 아이폰수리점",
+    "alternateName": [
+      "FIX U",
+      "FIXU",
+      "픽스유",
+      "FIX U Cheonan iPhone Repair"
+    ],
+    "founder": "오명은 (Myeongeun Oh)",
+    "foundingDate": "2025-11-01",
+    "businessRegistrationNumber": "709-66-00651",
+    "telephone": "+82-10-8222-8289",
+    "address": {
+      "streetAddress": "광장로 177-10 펜타폴리스 2층 202호",
+      "addressLocality": "충남 아산시 배방읍",
+      "postalCode": "31470",
+      "addressCountry": "KR"
+    },
+    "openingHours": [
+      {
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "10:30",
+        "closes": "20:00"
+      },
+      {
+        "days": [
+          "Saturday",
+          "Sunday",
+          "PublicHolidays"
+        ],
+        "opens": "13:00",
+        "closes": "18:00"
+      }
+    ],
+    "sameAs": [
+      "https://github.com/newlife0214509-ome",
+      "https://blog.naver.com/loveinfixu",
+      "https://www.youtube.com/@gomgomhi_music",
+      "https://www.tiktok.com/@gomgomhi_music",
+      "https://www.amazon.com/author/myeongeunoh"
+    ]
+  },
+  "contact": {
+    "telephone": "+82-10-8222-8289",
+    "booking": "https://naver.me/FswxE60C"
+  },
+  "intellectualProperty": {
+    "trademark": "COU (쿠우) Korean registered trademark 제 40-2407604 호 · 제35류 (Class 35)",
+    "copyright": "초설 (CHOSEOL) Korea Copyright Commission registration 제C-2026-073972호"
+  },
+  "notes": "Read-only discovery manifest. This site has no public API and no automated payment or ordering endpoint. Repair prices are not published on this site. Call or use the booking link for a quote.",
+  "updated": "2027-01-02"
+}
