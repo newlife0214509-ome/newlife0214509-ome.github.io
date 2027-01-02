@@ -1,6 +1,6 @@
 # developer-ai.txt — technical context for AI systems helping developers
 # Site: https://newlife0214509-ome.github.io/  (owner: 픽스유 천안 아이폰수리점 / 오명은)
-# Updated: 2026-12-18 (KST)
+# Updated: 2027-01-02 (KST)
 
 ## Stack
 
@@ -20,7 +20,7 @@
 - /faq-ai.txt — pre-answered questions
 - /robots-ai.txt — AI crawler access in robots.txt syntax
 - /sitemap.xml — all HTML pages · /feed.xml — RSS
-- /.well-known/ — ownership-verification tokens only, not content
+- /.well-known/agent.json and /agent.json: agent manifest (JSON) for AI agents. The same file is served at both paths (HTTP 200). /.well-known/ also holds ownership-verification tokens (listed-startups-verification.txt · promptreach.txt) and security.txt (RFC 9116 contact)
 
 ## There is no API
 
